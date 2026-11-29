@@ -426,7 +426,15 @@ table.deals { font-size: 15px; }
 .cia-link, .facts a, .kv a { color: var(--ink); font-weight: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: var(--faint); }
 .lead h3 .cia-link { text-decoration: none; }
 .lead h3 .cia-link::after { color: var(--ink); }
-.cia-logo { display: none; }
+/* logo da companhia: a imagem pura, pequena, alinhada ao texto, sem moldura. Sem logo, o monograma em tinta. */
+.cia-logo, .cia-logo.sm { width: 28px; height: 28px; border-radius: 0; background: none !important; box-shadow: none; overflow: visible;
+  color: var(--ink) !important; font: 700 11.5px/1 var(--font); letter-spacing: 0; }
+.cia-logo.lg { width: 48px; height: 48px; font-size: 17px; }
+.cia-logo.xs { width: 18px; height: 18px; font-size: 9px; }
+.cia-logo img { padding: 0; background: var(--bg); transition: none; }
+/* no escuro, as marcas (quase todas desenhadas para fundo claro) ganham um fundo branco justo, para continuarem legíveis */
+:root[data-theme="dark"] .cia-logo img.ok { background: #fff; padding: 2px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .cia-logo img.ok { background: #fff; padding: 2px; } }
 .avatar { background: none; color: var(--ink); box-shadow: inset 0 0 0 1px var(--sep); }
 .star[aria-pressed="true"] { color: var(--ink); }
 .ag-date { color: var(--ink); }
@@ -489,6 +497,7 @@ tr.hl td { font-weight: 600; }
 @media (max-width: 900px) {
   .cia-grid { grid-template-columns: minmax(0, 1fr); }
   .cia-title h2 { font-size: 38px; }
+  .cia-logo.lg { width: 40px; height: 40px; }
   .stat-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; margin-top: 28px; }
   .stat b { font-size: 23px; }
 }
