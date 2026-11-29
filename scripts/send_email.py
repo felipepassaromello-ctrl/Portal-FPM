@@ -7,6 +7,7 @@ Variáveis de ambiente (cadastradas como segredos no GitHub, nunca no código):
   MAIL_TO             destinatário(s), separados por vírgula
   MAIL_CC             (opcional) cópia, separados por vírgula
   MAIL_TO_OVERRIDE    (opcional) substitui MAIL_TO e MAIL_CC, para testes; "eu" envia só para GMAIL_USER
+  PORTAL_URL          (opcional) endereço do portal usado nos links; no Actions vem da variável PORTAL_URL
 
 Só envia se a análise do dia já tiver sido publicada, para nunca mandar o briefing de ontem.
 Use --force para ignorar essa checagem e --dry-run para gerar o HTML sem enviar.
@@ -29,7 +30,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data"
 BRT = timezone(timedelta(hours=-3))
-SITE_URL = "https://felipepassaromello-ctrl.github.io/Portal-FPM/"
+# endereço do portal nos links do e-mail: variável PORTAL_URL (vars.PORTAL_URL no Actions) ou o padrão abaixo
+SITE_URL = ((os.environ.get("PORTAL_URL") or "").strip().rstrip("/") or "https://felipepassaromello-ctrl.github.io/Portal-FPM") + "/"
 SENT_FILE = DATA / "email_sent.json"  # evita mandar duas vezes no mesmo dia
 SEND_UNTIL = dtime(10, 30)  # depois disso o envio do dia é cancelado (horário de Brasília)
 
