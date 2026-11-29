@@ -44,27 +44,41 @@ const APARELHOS = [
 mkdirSync(out, { recursive: true });
 const browser = await chromium.launch({ args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
 let falhas = 0;
+async function tirar(ctx, ap, tema, [nome, url, depois]) {
+  const page = await ctx.newPage();
+  const erros = [];
+  page.on("pageerror", (e) => erros.push(e.message));
+  try {
+    await page.goto(`${base}/${url}`, { waitUntil: "networkidle", timeout: 90000 });
+    await page.waitForTimeout(nome.includes("mundo") ? 16000 : 1500);
+    // a aba entra com um fade: só fotografa com ela inteira na tela
+    await page.waitForFunction(() => { const v = document.querySelector(".view:not([hidden])"); return !v || getComputedStyle(v).opacity === "1"; }, null, { timeout: 15000 }).catch(() => {});
+    if (depois) { await depois(page); await page.waitForTimeout(700); }
+    const arq = `${out}/${nome}-${ap}${tema === "escuro" ? "-escuro" : ""}.png`;
+    await page.screenshot({ path: arq, timeout: 120000 });
+    console.log("ok  ", arq, erros.length ? `(erros: ${erros.join(" | ")})` : "");
+  } catch (e) { falhas++; console.log("FALHA", nome, ap, tema, e.message.split("\n")[0]); }
+  await page.close();
+}
+const contexto = async (opts, tema) => {
+  const ctx = await browser.newContext({ ...opts, colorScheme: tema === "escuro" ? "dark" : "light", locale: "pt-BR", timezoneId: "America/Sao_Paulo" });
+  await ctx.addInitScript((t) => { try { localStorage.setItem("n1:theme", JSON.stringify(t)); } catch {} }, tema === "escuro" ? "dark" : "light");
+  return ctx;
+};
+const quer = (t) => !so || so.test(t[0]);
+const ehMundo = (t) => t[0].includes("mundo");
 for (const [ap, opts] of APARELHOS) {
   for (const tema of ["claro", "escuro"]) {
-    const ctx = await browser.newContext({ ...opts, colorScheme: tema === "escuro" ? "dark" : "light", locale: "pt-BR", timezoneId: "America/Sao_Paulo" });
-    await ctx.addInitScript((t) => { try { localStorage.setItem("n1:theme", JSON.stringify(t)); } catch {} }, tema === "escuro" ? "dark" : "light");
-    for (const [nome, url, depois, escuro] of TELAS) {
-      if ((tema === "escuro" && !escuro) || (so && !so.test(nome))) continue;
-      const page = await ctx.newPage();
-      const erros = [];
-      page.on("pageerror", (e) => erros.push(e.message));
-      try {
-        await page.goto(`${base}/${url}`, { waitUntil: "networkidle", timeout: 90000 });
-        await page.waitForTimeout(nome.includes("mundo") ? 16000 : 1500);
-        if (depois) { await depois(page); await page.waitForTimeout(700); }
-        const arq = `${out}/${nome}-${ap}${tema === "escuro" ? "-escuro" : ""}.png`;
-        await page.screenshot({ path: arq, timeout: 120000 });
-        console.log("ok  ", arq, erros.length ? `(erros: ${erros.join(" | ")})` : "");
-      } catch (e) { falhas++; console.log("FALHA", nome, ap, tema, e.message.split("\n")[0]); }
-      await page.close();
-    }
+    const ctx = await contexto(opts, tema);
+    for (const t of TELAS) if (quer(t) && !ehMundo(t) && (tema === "claro" || t[3])) await tirar(ctx, ap, tema, t);
     await ctx.close();
   }
+}
+// o Mundo por último: o 3D ocupa o navegador e atrasaria as telas seguintes
+for (const [ap, opts] of APARELHOS) {
+  const ctx = await contexto(opts, "claro");
+  for (const t of TELAS) if (quer(t) && ehMundo(t)) await tirar(ctx, ap, "claro", t);
+  await ctx.close();
 }
 await browser.close();
 process.exit(falhas ? 1 : 0);
