@@ -5,17 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
   <title>Portal FPM</title>
   <meta name="description" content="Briefing diário personalizado: M&A, mercados, política, macro e internacional.">
-  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1113" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/icon-180.png?v=2">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Portal FPM">
+  <link rel="preload" href="fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portal.css">
   <link rel="stylesheet" href="assistente.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23111'/><text x='16' y='20.5' font-family='-apple-system,Helvetica,Arial' font-size='10' font-weight='700' text-anchor='middle' fill='%23fff'>FPM</text></svg>">
   <script>
@@ -25,7 +24,7 @@
       if (t) r.dataset.theme = t; else delete r.dataset.theme;
       document.querySelectorAll('meta[name="theme-color"]').forEach((m) => {
         const dark = t ? t === "dark" : m.media.includes("dark");
-        m.content = dark ? "#000000" : "#f5f5f7";
+        m.content = dark ? "#0f1113" : "#ffffff";
       });
     }
     try { fpmTheme(JSON.parse(localStorage.getItem("n1:theme"))); } catch {}
@@ -84,11 +83,6 @@
         <svg class="ic"><use href="#i-search"/></svg><span>Buscar</span><kbd>⌘K</kbd>
       </button>
       <nav id="tabs" class="side-nav" aria-label="Seções"></nav>
-      <div class="side-foot">
-        <span id="status" class="status-pill" title="Última atualização"></span>
-        <span id="footer-gen" class="small muted"></span>
-        <button class="link-btn small" data-shortcuts type="button">Atalhos de teclado</button>
-      </div>
     </aside>
 
     <div class="content">
@@ -121,9 +115,10 @@
         <!-- BRIEFING -->
         <section id="view-brief" class="view">
           <div class="brief-layout">
+            <div class="brief-col">
             <article class="brief">
               <div class="eyebrow-row">
-                <span class="eyebrow">Manchete do dia</span>
+                <span class="eyebrow">Manchete</span>
                 <span class="brief-meta-row"><span id="brief-meta" class="muted small"></span><button id="brief-listen" class="listen-btn" type="button" hidden title="Ouvir o briefing em voz alta"><svg class="ic"><use href="#i-listen"/></svg><span>Ouvir</span></button></span>
               </div>
               <h2 id="brief-headline" class="brief-headline"><span class="skel skel-title"></span><span class="skel skel-title" style="width:70%"></span></h2>
@@ -135,6 +130,11 @@
                 <li class="skel-li"><span class="skel skel-line"></span><span class="skel skel-line" style="width:72%"></span></li>
               </ol>
             </article>
+            <section class="widget" id="w-later" hidden>
+              <div class="widget-head"><h3 class="group-label">Desde as 8h</h3><button class="link-btn small" data-goto="later" type="button" id="brief-later-all">Ver todas</button></div>
+              <ul id="brief-later" class="list-plain rows"></ul>
+            </section>
+            </div>
 
             <aside class="brief-aside">
               <div class="widget">
@@ -152,6 +152,10 @@
               <div class="widget" id="w-agenda" hidden>
                 <div class="widget-head"><h3 class="group-label">Próximos dias</h3><button class="link-btn small" data-goto="agenda" type="button">Agenda</button></div>
                 <ul id="brief-agenda" class="list-plain agenda-mini"></ul>
+              </div>
+              <div class="widget" id="w-deals" hidden>
+                <div class="widget-head"><h3 class="group-label">Deals da semana</h3><button class="link-btn small" data-goto="base" type="button" id="brief-deals-all">Base de deals</button></div>
+                <ul id="brief-deals" class="list-plain rows"></ul>
               </div>
               <div class="widget side-block">
                 <h3 class="group-label">No radar</h3>
@@ -368,6 +372,11 @@
           <div id="sources" class="sources"></div>
         </section>
       </main>
+      <footer class="site-foot">
+        <span id="status" class="status-pill" title="Última atualização"></span>
+        <span id="footer-gen"></span>
+        <button class="link-btn" data-shortcuts type="button">Atalhos de teclado</button>
+      </footer>
     </div>
   </div>
 

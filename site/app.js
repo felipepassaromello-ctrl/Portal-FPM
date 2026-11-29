@@ -274,6 +274,20 @@
           ${typeof r.p === "number" ? `<span class="fav-q ${up ? "up" : "down"}">${fmtNum(r.p)}<i>${r.d1 != null ? `${up ? "+" : "−"}${fmtNum(Math.abs(r.d1))}%` : ""}</i></span>` : ""}</a>`;
       }).join("");
     }
+    // desde as 8h: o que chegou depois do fechamento da edição (as mais recentes)
+    const later = state.edition ? [] : [...(d.upcoming || [])].sort((x, z) => z.published.localeCompare(x.published));
+    $("#w-later").hidden = !later.length;
+    $("#brief-later-all").textContent = `Todas as ${later.length}`;
+    $("#brief-later").innerHTML = later.slice(0, 4).map((it) => `<li><span class="ag-date">${new Date(it.published).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" })}</span>
+      <a href="#" data-jump="${it.id}">${esc(it.headline || it.title)}<small>${esc(it.outlets[0].source)}</small></a></li>`).join("");
+    // deals da semana: os de maior nota que entraram na base nos últimos 7 dias
+    const week = Object.values((state.base || {}).deals || {}).filter((x) => (x.first_seen || "") >= plusDays(-7) && x.buyer && x.target);
+    const seenBuyer = new Set();
+    const topDeals = week.sort((x, z) => (z.importance || 0) - (x.importance || 0) || (z.first_seen || "").localeCompare(x.first_seen || ""))
+      .filter((x) => !seenBuyer.has(x.buyer) && seenBuyer.add(x.buyer)).slice(0, 4);
+    $("#w-deals").hidden = !topDeals.length;
+    $("#brief-deals").innerHTML = topDeals.map((x) => `<li><span class="ag-date">${esc(fmtDay(x.first_seen))}</span>
+      <span>${ciaLinked(x.buyer)} → ${ciaLinked(x.target)}</span>${x.value && !/divulgad/i.test(x.value) ? `<span class="v">${esc(x.value)}</span>` : ""}</li>`).join("");
     // leads que apareceram nesta edição
     const fresh = Object.values((state.leads || {}).leads || {}).filter((l) => l.first_seen === d.date).sort((a, z) => (z.importance || 0) - (a.importance || 0));
     $("#w-leads").hidden = !fresh.length;
@@ -487,6 +501,7 @@
   async function loadBase() {
     try { state.base = await fetchJSON("data/deals_db.json"); } catch { state.base = null; }
     renderBase();
+    renderBriefSide();
     renderTabs();
   }
 
@@ -672,7 +687,7 @@
     const tabs = tabsAvailable();
     if (!tabs.some((t) => t.id === state.tab)) state.tab = "brief";
     const byId = Object.fromEntries(tabs.map((t) => [t.id, t]));
-    const navBtn = (t) => `<button class="nav-item" data-tab="${t.id}" ${state.tab === t.id ? 'aria-current="page"' : ""}>${icon(t.icon)}<span>${t.label}</span>${counts[t.id] != null ? `<span class="count">${counts[t.id]}</span>` : ""}</button>`;
+    const navBtn = (t) => `<button class="nav-item" data-tab="${t.id}" ${state.tab === t.id ? 'aria-current="page"' : ""}>${icon(t.icon)}<span>${t.label}</span>${counts[t.id] ? `<span class="count">${counts[t.id]}</span>` : ""}</button>`;
     let html = "", group = "";
     for (const id of NAV_ORDER) {
       const t = byId[id];
@@ -681,7 +696,7 @@
       html += navBtn(t);
       if (id === "sources") html += `<a class="nav-item" href="cias.html">${icon("cias")}<span>Companhias</span>${icon("chev", "ext")}</a>`
         + `<a class="nav-item" href="cias.html#pessoas">${icon("people")}<span>Pessoas</span>${icon("chev", "ext")}</a>`
-        + `<a class="nav-item" href="mundo.html">${icon("globe")}<span>Mundo das companhias</span>${icon("chev", "ext")}</a>`;
+        + `<a class="nav-item" href="mundo.html">${icon("globe")}<span>Mundo</span>${icon("chev", "ext")}</a>`;
     }
     $("#tabs").innerHTML = html;
     // celular: quatro abas fixas + "Mais"
@@ -718,11 +733,15 @@
     $("#market").closest(".widget").hidden = !m.length;
     $("#market").innerHTML = m.map((q) => {
       const up = q.change_pct >= 0;
-      const dec = q.unit === "R$" ? 4 : q.price > 1000 ? 0 : 2;
+      const dec = q.unit === "R$" ? 2 : q.price > 1000 ? 0 : 2;
+      // a linha dos últimos pregões, na mesma cor da variação
+      const sp = (q.spark || []).filter((v) => typeof v === "number");
+      const lo = Math.min(...sp), hi = Math.max(...sp);
+      const pts = sp.map((v, i) => `${((i / (sp.length - 1)) * 88).toFixed(1)},${(24 - ((v - lo) / (hi - lo || 1)) * 22).toFixed(1)}`).join(" ");
       return `<div class="mkt ${up ? "up" : "down"}" title="${esc(q.name)}: ${fmtNum(q.price, dec)}">
-        <span class="mkt-name">${esc(q.name)}</span>
-        <span class="mkt-chg">${up ? "+" : "−"}${fmtNum(Math.abs(q.change_pct))}%</span>
-        <span class="mkt-price">${q.unit === "R$" ? "R$ " : ""}${fmtNum(q.price, dec)}</span></div>`;
+        <span class="mkt-name">${esc(q.name)}<small class="mkt-price">${q.unit === "R$" ? "R$ " : ""}${fmtNum(q.price, dec)}</small></span>
+        ${sp.length > 1 ? `<svg class="mkt-spark" viewBox="0 0 88 26" aria-hidden="true"><polyline points="${pts}"/></svg>` : "<span></span>"}
+        <span class="mkt-chg">${up ? "+" : "−"}${fmtNum(Math.abs(q.change_pct))}%</span></div>`;
     }).join("");
   }
 

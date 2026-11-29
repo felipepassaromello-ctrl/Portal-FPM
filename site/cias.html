@@ -5,14 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
   <title>Companhias · Portal FPM</title>
   <meta name="description" content="Companhias abertas: perfil, acionistas, administração, financeiro, notícias, operações e documentos na CVM.">
-  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1113" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/icon-180.png?v=2">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portal.css">
   <link rel="stylesheet" href="assistente.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23111'/><text x='16' y='20.5' font-family='-apple-system,Helvetica,Arial' font-size='10' font-weight='700' text-anchor='middle' fill='%23fff'>FPM</text></svg>">
   <script>
@@ -22,7 +21,7 @@
       if (t) r.dataset.theme = t; else delete r.dataset.theme;
       document.querySelectorAll('meta[name="theme-color"]').forEach((m) => {
         const dark = t ? t === "dark" : m.media.includes("dark");
-        m.content = dark ? "#000000" : "#f5f5f7";
+        m.content = dark ? "#0f1113" : "#ffffff";
       });
     }
     try { fpmTheme(JSON.parse(localStorage.getItem("n1:theme"))); } catch {}
@@ -70,17 +69,16 @@
         <a class="nav-item" href="index.html#leads"><svg class="ic"><use href="#i-leads"/></svg><span>Leads</span></a>
         <a class="nav-item" href="index.html#ofertas"><svg class="ic"><use href="#i-ofertas"/></svg><span>Ofertas públicas</span></a>
         <a class="nav-item" href="index.html#base"><svg class="ic"><use href="#i-base"/></svg><span>Base de deals</span></a>
-        <div class="nav-group">Companhias</div>
-        <a class="nav-item" href="#cias" data-view="cias"><svg class="ic"><use href="#i-cias"/></svg><span>Companhias</span></a>
-        <a class="nav-item" href="#pessoas" data-view="pessoas"><svg class="ic"><use href="#i-people"/></svg><span>Pessoas</span></a>
-        <a class="nav-item" href="mundo.html"><svg class="ic"><use href="#i-globe"/></svg><span>Mundo das companhias</span></a>
-        <a class="nav-item" href="#docs" data-view="docs"><svg class="ic"><use href="#i-docs"/></svg><span>Documentos CVM</span></a>
-        <div id="side-favs"></div>
         <div class="nav-group">Fontes</div>
         <a class="nav-item" href="index.html#official"><svg class="ic"><use href="#i-official"/></svg><span>Oficiais</span></a>
         <a class="nav-item" href="index.html#sources"><svg class="ic"><use href="#i-sources"/></svg><span>Fontes</span></a>
+        <div class="nav-group">Companhias</div>
+        <a class="nav-item" href="#cias" data-view="cias"><svg class="ic"><use href="#i-cias"/></svg><span>Companhias</span></a>
+        <a class="nav-item" href="#pessoas" data-view="pessoas"><svg class="ic"><use href="#i-people"/></svg><span>Pessoas</span></a>
+        <a class="nav-item" href="mundo.html"><svg class="ic"><use href="#i-globe"/></svg><span>Mundo</span></a>
+        <a class="nav-item" href="#docs" data-view="docs"><svg class="ic"><use href="#i-docs"/></svg><span>Documentos CVM</span></a>
+        <div id="side-favs"></div>
       </nav>
-      <div class="side-foot"><span id="footer-gen" class="small muted"></span></div>
     </aside>
 
     <div class="content">
@@ -233,6 +231,7 @@
 
         <p class="footnote muted small">Fontes: CVM (cadastro, Formulário Cadastral, Formulário de Referência, DFP, ITR, documentos e ofertas) e cotações do Yahoo Finance com atraso. Resumos de documentos feitos por IA a partir do texto; confira sempre o original.</p>
       </main>
+      <footer class="site-foot"><span id="footer-gen"></span></footer>
     </div>
   </div>
 
