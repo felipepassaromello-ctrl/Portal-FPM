@@ -978,17 +978,17 @@
   const root = document.createElement("div");
   root.className = `fa fa-${PAGE}`;
   root.innerHTML = `
-    <button class="fa-fab" type="button" aria-label="Abrir o assistente" aria-expanded="false" aria-controls="fa-panel">${ICON_CHAT}</button>
-    <section class="fa-panel" id="fa-panel" role="dialog" aria-label="Assistente do portal" hidden>
+    <button class="fa-fab" type="button" aria-label="Abrir o Salvatore" title="Salvatore, o assistente do portal" aria-expanded="false" aria-controls="fa-panel">${ICON_CHAT}</button>
+    <section class="fa-panel" id="fa-panel" role="dialog" aria-label="Salvatore, o assistente do portal" hidden>
       <header class="fa-head">
-        <div class="fa-title"><b>Assistente</b><small>Notícias, deals, companhias e pessoas</small></div>
+        <div class="fa-title"><b>Salvatore</b><small>Notícias, deals, companhias e pessoas</small></div>
         <button class="fa-big fa-hbtn" type="button" aria-label="Ampliar" title="Ampliar">${ICON_BIG}</button>
         <button class="fa-close fa-hbtn" type="button" aria-label="Fechar" title="Fechar">${ICON_X}</button>
       </header>
       <div class="fa-log" aria-live="polite"></div>
       <div class="fa-chips"></div>
       <form class="fa-form" autocomplete="off">
-        <input class="fa-input" type="text" enterkeyhint="send" placeholder="Pergunte algo…" aria-label="Pergunta" maxlength="200">
+        <input class="fa-input" type="text" enterkeyhint="send" placeholder="Pergunte ao Salvatore…" aria-label="Pergunta ao Salvatore" maxlength="200">
         <button class="fa-send" type="submit" aria-label="Enviar">${ICON_SEND}</button>
       </form>
     </section>`;
@@ -1008,7 +1008,7 @@
   }
   function renderLog() {
     log.innerHTML = "";
-    if (!history.length) bubble("bot", `<p>Oi! Sou o assistente do portal. Pergunte sobre as notícias e os deals de hoje, fatos relevantes de uma companhia, ou peça para eu abrir uma página.</p>`);
+    if (!history.length) bubble("bot", `<p>Oi! Sou o Salvatore, o assistente do portal. Pergunte sobre as notícias e os deals de hoje, fatos relevantes de uma companhia, ou peça para eu abrir uma página.</p>`);
     for (const m of history) bubble(m.who, m.html);
     chips.innerHTML = history.length ? "" : SUGGEST.map((s) => `<button type="button" class="fa-chip">${esc(s)}</button>`).join("");
   }
