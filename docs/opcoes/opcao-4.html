@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opção 4 · Aparelho</title>
+<!-- Direção 4, "Aparelho": o briefing como um instrumento de mesa. Corpo de alumínio claro, um visor preto de matriz de
+     pontos com a manchete e os mercados, e um teclado de teclas quadradas que é a navegação.
+     Referências: Teenage Engineering (OP-1, EP-133) e o Nothing OS (tipografia de pontos, preto, branco e um vermelho). -->
+<style>
+@font-face { font-family: "Doto"; font-weight: 100 900; src: url("fonts/doto-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Schibsted"; font-weight: 400 900; src: url("fonts/schibsted-grotesk-latin-wght-normal.woff2") format("woff2"); }
+:root { --corpo: #dcdddf; --preto: #0b0b0c; --tecla: #2a2b2e; --branco: #fff; --laranja: #ff4f00; --verde: #37d67a; --apagado: #2c2d30; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--corpo); color: var(--preto); font: 600 16px/1.35 "Schibsted", sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+.aparelho { max-width: 1440px; margin: 0 auto; padding: 22px 34px 60px; }
+.mini { font: 700 11.5px/1.2 "Schibsted"; letter-spacing: .02em; text-transform: lowercase; }
+
+.cabeca { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.cabeca .modelo { font: 900 15px "Schibsted"; letter-spacing: -.01em; }
+.cabeca .modelo span { font-weight: 600; }
+
+/* o visor: preto, matriz de pontos */
+.visor { background: var(--preto); color: var(--branco); padding: 26px 30px 24px; display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 20px 40px; }
+.visor .ao-vivo { display: flex; align-items: center; gap: 10px; font: 900 15px "Doto"; letter-spacing: .08em; text-transform: uppercase; }
+.visor .ao-vivo::before { content: ""; width: 11px; height: 11px; border-radius: 50%; background: var(--laranja); }
+.visor h1 { margin: 12px 0 0; font: 900 58px/1.02 "Doto"; letter-spacing: -.01em; text-transform: uppercase; text-wrap: balance; }
+.relogio { text-align: right; }
+.relogio b { display: block; font: 900 92px/.9 "Doto"; letter-spacing: -.04em; }
+.relogio span { display: block; margin-top: 8px; font: 900 15px/1.35 "Doto"; letter-spacing: .08em; text-transform: uppercase; }
+.pontos { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 18px; margin-top: 6px; padding-top: 20px; border-top: 2px dotted var(--branco); }
+.med svg { display: block; width: 100%; max-width: 104px; height: auto; }
+.med .nm { margin-top: 10px; font: 800 14px "Schibsted"; }
+.med .vl { font: 900 21px/1.15 "Doto"; letter-spacing: -.01em; white-space: nowrap; }
+.med .ch { font: 900 17px "Doto"; }
+.sobe { color: var(--verde); } .cai { color: var(--laranja); }
+
+/* o teclado: a navegação */
+.teclado { display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 8px; margin: 14px 0 44px; }
+.tecla { aspect-ratio: 1; display: flex; flex-direction: column; justify-content: space-between; padding: 10px 11px; background: var(--tecla); color: var(--branco); border-radius: 3px; }
+.tecla[aria-current] { background: var(--laranja); color: var(--preto); }
+.tecla b { font: 900 26px/1 "Doto"; text-align: right; min-height: 26px; }
+.tecla span { font: 700 13px/1.15 "Schibsted"; }
+.tecla i { font: 900 13px "Doto"; font-style: normal; position: absolute; }
+.tecla { position: relative; }
+
+.mesa { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 60px; }
+h2 { margin: 0 0 4px; padding-bottom: 8px; border-bottom: 4px solid var(--preto); font: 900 15px "Schibsted"; text-transform: lowercase; display: flex; justify-content: space-between; }
+.faixas { margin: 0 0 40px; padding: 0; list-style: none; }
+.faixas li { display: grid; grid-template-columns: 64px 1fr auto; gap: 14px; align-items: baseline; padding: 12px 0; border-bottom: 1.5px solid var(--preto); }
+.faixas .n { font: 900 34px/.9 "Doto"; }
+.faixas .t { font: 700 21px/1.2 "Schibsted"; letter-spacing: -.02em; }
+.faixas .t small { display: block; margin-top: 3px; font: 700 12px "Schibsted"; text-transform: lowercase; letter-spacing: .02em; }
+.faixas .v { font: 900 22px "Doto"; white-space: nowrap; text-align: right; }
+.faixas.menor .t { font-size: 18px; } .faixas.menor .n { font-size: 22px; }
+.resumo { margin: 14px 0 40px; font: 600 23px/1.3 "Schibsted"; letter-spacing: -.02em; max-width: 40ch; }
+
+@media (max-width: 900px) {
+  .aparelho { padding: 12px 12px 40px; }
+  .visor { grid-template-columns: minmax(0, 1fr); padding: 18px 16px; gap: 14px; }
+  .visor h1 { font-size: 34px; }
+  .relogio { text-align: left; display: flex; align-items: baseline; gap: 14px; } .relogio b { font-size: 46px; } .relogio span { font-size: 12px; margin: 0; }
+  .pontos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 12px; }
+  .med svg { max-width: 76px; } .med .vl { font-size: 17px; } .med .ch { font-size: 15px; }
+  .teclado { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-bottom: 30px; }
+  .tecla { padding: 8px 9px; } .tecla b { font-size: 21px; } .tecla span { font-size: 12px; }
+  .mesa { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .faixas li { grid-template-columns: 44px 1fr; gap: 10px; } .faixas .v { grid-column: 2; text-align: left; font-size: 19px; }
+  .faixas .t { font-size: 18px; } .faixas .n { font-size: 26px; } .resumo { font-size: 19px; }
+  .cabeca .mini { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="aparelho">
+  <div class="cabeca">
+    <div class="modelo">FPM–1 <span>briefing diário</span></div>
+    <div class="mini" id="serie"></div>
+  </div>
+
+  <section class="visor">
+    <div>
+      <div class="ao-vivo" id="v-de"></div>
+      <h1 id="v-titulo"></h1>
+    </div>
+    <div class="relogio"><b id="v-dia"></b><span id="v-quando"></span></div>
+    <div class="pontos" id="pontos"></div>
+  </section>
+
+  <nav class="teclado" id="teclado"></nav>
+
+  <main class="mesa">
+    <div>
+      <h2><span>a manchete</span><span id="m-fonte"></span></h2>
+      <p class="resumo" id="m-resumo"></p>
+      <h2><span>o essencial</span><span>mais 6</span></h2>
+      <ol class="faixas" id="essencial"></ol>
+    </div>
+    <div>
+      <h2><span>deals da semana</span><span id="d-n"></span></h2>
+      <ul class="faixas menor" id="deals"></ul>
+      <h2><span>assembleias</span><span>próximos dias</span></h2>
+      <ul class="faixas menor" id="agenda"></ul>
+    </div>
+  </main>
+</div>
+
+<script src="dados.js"></script>
+<script>
+const D = window.DADOS, $ = (s) => document.querySelector(s), c = D.contagem;
+const pct = (x) => (x > 0 ? "+" : "−") + Math.abs(x).toFixed(2).replace(".", ",") + "%";
+$("#serie").textContent = `edição ${D.data.split("-").reverse().join(".")} · ${c.unicas} notícias únicas de ${c.materias} matérias · ${c.fontes_ok}/${c.fontes} fontes`;
+$("#v-de").textContent = `${D.manchete_cat} · ${D.manchete_fonte} · ${D.manchete_hora}`;
+$("#v-titulo").textContent = D.manchete;
+$("#v-dia").textContent = D.data.slice(8) + "." + D.data.slice(5, 7);
+$("#v-quando").innerHTML = `domingo<br>fechada ${D.atualizado}`;
+// gráfico de matriz: 5 pregões em colunas de pontos, acesos até a altura do valor
+function matriz(s, cor) {
+  const lo = Math.min(...s), hi = Math.max(...s), L = 7; let o = "";
+  s.forEach((v, x) => { const h = 1 + Math.round(((v - lo) / (hi - lo || 1)) * (L - 1));
+    for (let y = 0; y < L; y++) o += `<circle cx="${6 + x * 12}" cy="${6 + (L - 1 - y) * 12}" r="4.2" fill="${y < h ? cor : "#2c2d30"}"/>`; });
+  return `<svg viewBox="0 0 60 ${L * 12}">${o}</svg>`;
+}
+$("#pontos").innerHTML = D.mercados.map((m) => { const up = m.chg >= 0;
+  return `<div class="med">${matriz(m.spark, up ? "#37d67a" : "#ff4f00")}<div class="nm">${m.n}</div><div class="vl">${m.v}</div><div class="ch ${up ? "sobe" : "cai"}">${pct(m.chg)}</div></div>`; }).join("");
+$("#teclado").innerHTML = D.abas.map(([n, q], i) => `<a class="tecla" href="#"${i ? "" : " aria-current"}><i>${i + 1}</i><b>${q ?? ""}</b><span>${n.toLowerCase()}</span></a>`).join("");
+$("#m-fonte").textContent = `nota ${D.noticias[0].nota}/10`;
+$("#m-resumo").textContent = `${D.manchete_resumo} ${D.manchete_porque}`;
+$("#essencial").innerHTML = D.essencial.slice(1, 7).map((e, i) => `<li><span class="n">0${i + 2}</span><span class="t">${e.t}<small>${e.fonte}</small></span></li>`).join("");
+const curto = (v) => v.replace("cerca de ", "").replace(/ \(.*/, "").replace("bilhões", "bi").replace("milhões", "mi");
+const vistos = new Set();
+$("#d-n").textContent = `${c.deals_semana} novos`;
+$("#deals").innerHTML = D.deals.filter((x) => !vistos.has(x.comprador) && vistos.add(x.comprador) && x.comprador.length < 20).slice(0, 3).map((x) => `<li><span class="n">${x.data}</span><span class="t">${x.comprador} compra ${x.alvo}</span><span class="v">${curto(x.valor)}</span></li>`).join("");
+$("#agenda").innerHTML = D.agenda.map((a) => `<li><span class="n">${a.data}</span><span class="t">${a.cia}</span><span class="v">${a.tipo}</span></li>`).join("");
+</script>
+</body>
+</html>
