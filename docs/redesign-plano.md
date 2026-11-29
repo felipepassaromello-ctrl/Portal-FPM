@@ -21,16 +21,15 @@ A cena 3D (`src/mundo/map.js`) tem uma ideia só, levada até o fim: **maquete d
 
 Isso é o que o resto do portal não tem: um material, uma luz, uma regra de cor.
 
-**Achado importante:** o próprio Mundo está dividido. A cena virou diurna (#96, #97), mas a interface por cima
-(`site/mundo.css`) continua na linguagem da versão noturna (#94): vidro escuro `rgba(9,13,25,.62)`, acento neon
-`#3cf0b4` com `box-shadow: 0 0 10px` (brilho), cantoneiras de "instrumento", vinheta escura, rótulos mono em caixa alta
-espaçada (13 ocorrências de `text-transform: uppercase`). Quando digo "o Mundo manda", é a **cena** que manda,
-não esse painel. O painel do Mundo entra no plano (Etapa 6).
+**Achado importante:** o próprio Mundo está dividido. A cena virou diurna (#96, #97) e os rótulos sobre ela já são
+cartões brancos com texto mono. Mas as barras e os painéis (`site/mundo.css`) continuam na linguagem da versão
+noturna (#94): vidro azul-escuro `rgba(9,13,25,.62)`, acento neon `#3cf0b4` com `box-shadow: 0 0 10px` (brilho) e
+vinheta escura. Quando digo "o Mundo manda", é a **cena** e os rótulos brancos que mandam, não esse vidro escuro.
+Os painéis do Mundo entram no plano (Etapa 6). Conferido nos prints da Etapa 0 (`docs/prints/antes/15-mundo-*.png`).
 
 ## 2. Diagnóstico: o que denuncia "cara de IA" hoje
 
-Levantado no código (`site/styles.css`, 1.165 linhas). Os prints do "antes" não puderam ser tirados nesta sessão
-(o servidor local foi bloqueado pelo modo de permissão); eles são a Etapa 0.
+Levantado no código (`site/styles.css`, 1.165 linhas). Os prints do "antes" estão na Etapa 0 (PR #108).
 
 1. **É um kit da Apple, não uma identidade.** O cabeçalho do CSS diz: "Linguagem de app da Apple: fundo agrupado,
    cartões brancos com cantos contínuos, barra lateral translúcida". Fundo `#f5f5f7`, tinta `#1d1d1f`, acento `#0071e3`,
