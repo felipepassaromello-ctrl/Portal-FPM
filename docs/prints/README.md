@@ -4,7 +4,9 @@ Registro visual para comparar antes e depois de cada etapa do redesenho (`docs/r
 fora de `site/`, então nada daqui é publicado.
 
 - `antes/`: o portal em 29/11/2026, antes de qualquer mudança (edição de 29/11, dados reais).
-- Cada etapa do redesenho grava a sua pasta (`etapa-1/`, ...) com as mesmas telas.
+- `etapa-1/`: depois da Etapa 1 (tokens), com as mesmas telas e a mesma edição. Inclui `prova-serifa.png`, a manchete
+  em Newsreader e em Source Serif 4 lado a lado, para o Felipe escolher.
+- Cada etapa seguinte grava a sua pasta com as mesmas telas.
 
 Telas: 01 Briefing, 02 Notícias, 03 leitor aberto, 04 Deals do dia, 05 Leads, 06 Base de deals, 07 Ofertas públicas,
 08 Agenda, 09 Oficiais, 10 busca ⌘K, 11 Companhias, 12 perfil da Petrobras, 13 Pessoas, 14 perfil de uma pessoa,

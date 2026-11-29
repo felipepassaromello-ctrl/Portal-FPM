@@ -3,17 +3,17 @@
 .fa {
   --fa-bg: var(--bg-elev, #fff); --fa-ink: var(--ink, #1d1d1f); --fa-muted: var(--muted, rgba(60, 60, 67, .6));
   --fa-sep: var(--sep, rgba(60, 60, 67, .14)); --fa-fill: var(--fill-2, rgba(120, 120, 128, .08)); --fa-accent: var(--accent, #0071e3);
-  --fa-user: var(--accent, #0071e3); --fa-user-ink: #fff; --fa-shadow: var(--shadow-pop, 0 24px 70px -10px rgba(0, 0, 0, .3));
+  --fa-user: var(--accent, #0071e3); --fa-user-ink: var(--accent-ink, #fff); --fa-shadow: var(--shadow-pop, 0 24px 70px -10px rgba(0, 0, 0, .3));
   --fa-bottom: max(22px, env(safe-area-inset-bottom)); --fa-right: max(22px, env(safe-area-inset-right));
   font-family: var(--font, -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif);
 }
 .fa-mundo {
   --fa-bg: rgba(14, 18, 30, .86); --fa-ink: #eef2fb; --fa-muted: rgba(200, 210, 232, .6); --fa-sep: rgba(255, 255, 255, .09);
-  --fa-fill: rgba(255, 255, 255, .06); --fa-accent: #7ab8ff; --fa-user: #3d6fd6; --fa-shadow: 0 24px 70px -10px rgba(0, 0, 0, .6);
+  --fa-fill: rgba(255, 255, 255, .06); --fa-accent: #7ab8ff; --fa-user: #3d6fd6; --fa-user-ink: #fff; --fa-shadow: 0 24px 70px -10px rgba(0, 0, 0, .6);
 }
 
 .fa-fab { position: fixed; z-index: 60; right: var(--fa-right); bottom: var(--fa-bottom); width: 52px; height: 52px; border: 0; border-radius: 50%;
-  display: grid; place-items: center; cursor: pointer; color: #fff; background: var(--fa-accent);
+  display: grid; place-items: center; cursor: pointer; color: var(--accent-ink, #fff); background: var(--fa-accent);
   box-shadow: 0 6px 18px -4px color-mix(in srgb, var(--fa-accent) 60%, transparent), 0 2px 6px rgba(0, 0, 0, .16);
   transition: transform .2s var(--ease-out, ease-out), opacity .2s var(--ease-out, ease-out); -webkit-tap-highlight-color: transparent; }
 .fa-fab svg { width: 26px; height: 26px; }
@@ -77,7 +77,7 @@
 .fa-input { flex: 1; min-width: 0; height: 40px; padding: 0 14px; border-radius: 20px; border: .5px solid var(--fa-sep); outline: none;
   font: inherit; font-size: 15px; color: var(--fa-ink); background: var(--fa-fill); }
 .fa-input:focus { border-color: color-mix(in srgb, var(--fa-accent) 60%, transparent); }
-.fa-send { width: 36px; height: 36px; flex: none; border: 0; border-radius: 50%; display: grid; place-items: center; cursor: pointer; color: #fff; background: var(--fa-accent); }
+.fa-send { width: 36px; height: 36px; flex: none; border: 0; border-radius: 50%; display: grid; place-items: center; cursor: pointer; color: var(--accent-ink, #fff); background: var(--fa-accent); }
 .fa-send svg { width: 18px; height: 18px; }
 
 /* no celular: acima da barra de abas, e o painel vira folha de baixo */
