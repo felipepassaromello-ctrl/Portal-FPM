@@ -175,13 +175,13 @@ export function createMap(canvas, world, opts = {}) {
   for (const i of comps) {
     const th = themeOf(world.nodes[i]);
     if (!th || (themeCount[th] || 0) >= 14) continue;
-    let best = -1, bd = nFree > freeBlocks.length * 0.4 ? -1 : 6;
+    let best = -1, bd = nFree > freeBlocks.length * 0.6 ? -1 : 8.5;
     for (let k = 0; k < freeBlocks.length; k++) { const f = freeBlocks[k]; if (f.used || f.p.j !== M.plate[i]) continue; // de preferência à frente ou ao lado: atrás (ao norte) o prédio taparia a vista
       const d = Math.hypot(f.cx - X[i], f.cz - Z[i]) + (f.cz < Z[i] - 0.3 && Math.abs(f.cx - X[i]) < SX[i] + 1.2 ? 4 : 0); if (d < bd) { bd = d; best = k; } }
     if (best < 0) {
       // sem quadra livre por perto: se a companhia for grande, o negócio fica no próprio terreno dela, do lado oeste
-      const w = (SX[i] + SZ[i]) / 2, sc = clamp(w * 0.8, 0.8, 1.05);
-      if (w < 0.8) continue;
+      const w = (SX[i] + SZ[i]) / 2, sc = clamp(w * 0.85, 0.66, 1.05);
+      if (w < 0.62) continue;
       themeCount[th] = (themeCount[th] || 0) + 1;
       themed.push({ x: X[i] - SX[i] / 2 - 0.66 * sc, z: Z[i] + SZ[i] * 0.25, th, node: i, plate: M.plate[i], s: sc, inLot: true });
       continue;

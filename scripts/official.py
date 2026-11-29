@@ -278,6 +278,9 @@ def dou_cade(day: date) -> tuple[list[dict], str | None]:
                                 "date": day.isoformat(), "section": secao.upper(), "link": link})
         except Exception as exc:  # noqa: BLE001
             errors.append(f"{secao}: {type(exc).__name__}: {exc}")
+    # sábado e domingo não há Diário Oficial: a página do dia não existe (404). Isso não é falha da fonte.
+    if day.weekday() >= 5 and errors and all("404" in e for e in errors):
+        errors = []
     return out, ("; ".join(errors) or None) if not out else None
 
 
