@@ -1,6 +1,6 @@
 # Portal FPM
 
-**Site:** https://felipepassaromello-ctrl.github.io/Portal-FPM/
+**Site:** https://portal-fpm.pages.dev/ (só abre para os e-mails aprovados; veja [Acesso ao site](#acesso-ao-site))
 
 Portal de notícias pessoal que se atualiza sozinho: M&A e deals, mercados, macro, política, internacional e empresas, com resumo, nota de importância, como interpretar e impacto de cada notícia, além de um briefing do dia escrito por IA.
 
@@ -24,7 +24,7 @@ GitHub Actions (de hora em hora)
        FCA, Formulário de Referência, DFP e ITR → ficha, acionistas, administração, financeiro de cada companhia;
        ofertas públicas da Resolução 160; liga notícias, deals e leads às companhias (config/aliases.json)
   └─ scripts/cias.py: todos os documentos entregues à CVM (IPE), com resumo
-  └─ publica o site no GitHub Pages
+  └─ publica o site no Cloudflare Pages, atrás do Cloudflare Access
 ```
 
 **Edições:** cada edição cobre as 24h até as 08h do seu dia (horário de Brasília). A edição de terça tem tudo o
@@ -55,9 +55,9 @@ O site (`site/`) é HTML/CSS/JS puro, sem build. Ele confere a cada 5 minutos se
 
 ## Como colocar no ar
 
-1. **GitHub Pages**: em *Settings → Pages → Build and deployment*, escolha **Source: GitHub Actions**.
+1. **Cloudflare Pages e Access**: siga [Acesso ao site](#acesso-ao-site), nessa ordem (o Access vem antes da primeira publicação).
 2. **Branch**: faça o merge desta branch na `main`. O workflow `Atualizar portal` só roda agendado a partir da branch padrão.
-3. **Primeira edição**: em *Actions → Atualizar portal → Run workflow*. Em 2–4 minutos o endereço aparece no resumo da execução (algo como `https://<seu-usuario>.github.io/<repositório>/`). Salve como página inicial do navegador do escritório.
+3. **Primeira edição**: em *Actions → Atualizar portal → Run workflow*. Em 2–4 minutos o site está no endereço do projeto (`https://<projeto>.pages.dev/`). Salve como página inicial do navegador do escritório.
 
 Até a primeira execução, o site mostra **dados de exemplo fictícios**, com um aviso no topo.
 
@@ -65,9 +65,41 @@ Até a primeira execução, o site mostra **dados de exemplo fictícios**, com u
 
 Definidos em `.github/workflows/update.yml`, no horário de Brasília: 05:40 (edição da manhã), de hora em hora das 06h às 20h em dias úteis, e 09h, 15h e 19h nos fins de semana. O GitHub pode atrasar execuções agendadas em alguns minutos.
 
+## Acesso ao site
+
+O repositório é público, mas o site não: ele fica no **Cloudflare Pages**, com o **Cloudflare Access** na frente. Quem abre o endereço digita o e-mail, recebe um código e só entra se o e-mail estiver na lista aprovada. A sessão dura 1 mês. A lista de e-mails fica só no painel da Cloudflare, nunca neste repositório.
+
+O site é enviado pelo workflow `Atualizar portal` (Direct Upload com o `wrangler`), e não pela integração Git da Cloudflare, porque parte dele (`site/data/cias` e `site/pdf`) não está no repositório: vem do cache do Actions.
+
+**O que o Access não cobre:** o que está no repositório continua público, inclusive `site/data/` (a edição do dia, o arquivo de edições, as bases de deals e de leads). O Access fecha o site, as cópias de PDF e os perfis das companhias; não fecha esses arquivos.
+
+### Configuração (uma vez, no painel da Cloudflare e no GitHub)
+
+1. **Projeto**: em *Workers & Pages → Create → Pages → Direct Upload*, crie o projeto `portal-fpm` com `main` como branch de produção. Pode subir uma pasta vazia só para criar.
+2. **Access, antes de publicar o site de verdade**: em *Zero Trust → Access → Applications*, crie uma aplicação *Self-hosted* cobrindo os **dois** endereços: `portal-fpm.pages.dev` e `*.portal-fpm.pages.dev` (cada publicação ganha também um endereço próprio, `<código>.portal-fpm.pages.dev`; sem o curinga, ele fica aberto). Login por código no e-mail (*One-time PIN*), duração da sessão de 1 mês e uma regra *Allow* com os e-mails aprovados.
+3. **Service Token do vigia**: em *Zero Trust → Access → Service Auth*, crie um Service Token e, na mesma aplicação, uma segunda regra com a ação *Service Auth* que aceite esse token. Guarde o Client ID e o Client Secret (o segredo só aparece uma vez).
+4. **Token de publicação**: em *My Profile → API Tokens*, crie um token com a permissão *Account → Cloudflare Pages → Edit*.
+5. **GitHub** (*Settings → Secrets and variables → Actions*):
+   - segredos `CLOUDFLARE_API_TOKEN` (o do passo 4) e `CLOUDFLARE_ACCOUNT_ID` (o ID da conta, no painel);
+   - variável `PORTAL_URL`, com o endereço do site (`https://portal-fpm.pages.dev/`): é o link que vai no e-mail diário;
+   - variável `CF_PAGES_PROJECT`, só se o projeto não se chamar `portal-fpm`.
+6. **Rotinas do Claude Code** (vigia e melhorias): no ambiente das rotinas, cadastre `CF_ACCESS_CLIENT_ID` e `CF_ACCESS_CLIENT_SECRET` (o Service Token do passo 3), `PORTAL_URL` se o endereço não for o padrão, e libere o endereço do site na rede do ambiente. Sem o token, o vigia avisa "[acesso] o vigia não conseguiu entrar (Service Token)" em vez de conferir o site.
+
+Para conferir: abra o site numa janela anônima (tem de pedir o e-mail), tente com um e-mail fora da lista (o código não chega) e abra também o endereço `<código>.portal-fpm.pages.dev` de uma publicação (em *Workers & Pages → portal-fpm → Deployments*), que tem de pedir o e-mail do mesmo jeito.
+
+### Despublicar o GitHub Pages (depois do corte)
+
+O workflow não publica mais no GitHub Pages, mas a última versão publicada lá continua no ar, aberta, até ser despublicada à mão:
+
+1. *Settings → Pages* do repositório.
+2. No topo, ao lado do endereço do site, abra o menu **⋯** e escolha **Unpublish site**.
+3. Abra `https://felipepassaromello-ctrl.github.io/Portal-FPM/` numa janela anônima: tem de dar 404 (pode levar alguns minutos).
+
+Se o menu não aparecer, mude *Build and deployment → Source* para **Deploy from a branch** e, em *Branch*, escolha **None**.
+
 ## E-mail diário
 
-O workflow `Enviar edição por e-mail` manda a edição do dia nos dias úteis, por volta das 9h, pela conta do Gmail cadastrada. Ele só envia depois que a análise do dia é publicada, tenta de novo às 09:32 se ela atrasar e nunca envia duas vezes no mesmo dia. Endereços e senha ficam em segredos do repositório: `GMAIL_USER`, `GMAIL_APP_PASSWORD` (senha de app do Google), `MAIL_TO` e, opcionalmente, `MAIL_CC`. Para testar, rode o workflow manualmente com `eu` no campo de teste.
+O workflow `Enviar edição por e-mail` manda a edição do dia nos dias úteis, por volta das 9h, pela conta do Gmail cadastrada. Ele só envia depois que a análise do dia é publicada, tenta de novo às 09:32 se ela atrasar e nunca envia duas vezes no mesmo dia. Endereços e senha ficam em segredos do repositório: `GMAIL_USER`, `GMAIL_APP_PASSWORD` (senha de app do Google), `MAIL_TO` e, opcionalmente, `MAIL_CC`. Para testar, rode o workflow manualmente com `eu` no campo de teste. O link do e-mail usa a variável `PORTAL_URL` (padrão: `https://portal-fpm.pages.dev/`).
 
 ## Personalização
 
@@ -76,10 +108,11 @@ O workflow `Enviar edição por e-mail` manda a edição do dia nos dias úteis,
 - Variáveis opcionais (*Settings → Secrets and variables → Actions → Variables*):
   - `CLAUDE_MODEL`: o padrão é `claude-opus-5-5`. Use `claude-sonnet-5-5` para gastar cerca de metade.
   - `MAX_ANALYZE`: quantas notícias por execução vão para a IA (padrão 90).
+  - `PORTAL_URL` e `CF_PAGES_PROJECT`: endereço do site e nome do projeto no Cloudflare Pages (veja [Acesso ao site](#acesso-ao-site)).
 
 ## Custo
 
-Coleta e site são gratuitos em repositório público. A rotina do Claude Code consome a cota do plano do Claude. Só o modo API tem custo à parte, descrito a seguir.
+Coleta e site são gratuitos: o GitHub Actions não cobra de repositório público, e o Cloudflare Pages e o Access têm plano gratuito (até 50 usuários no Access). A rotina do Claude Code consome a cota do plano do Claude. Só o modo API tem custo à parte, descrito a seguir.
 
 No modo API, cada notícia é analisada uma única vez. As análises ficam em cache, e as execuções seguintes só processam o que é novo. Quando não há nada novo, o briefing anterior é reaproveitado e nenhuma chamada é feita. A ordem de grandeza com Opus 5.5 é de alguns dólares por dia, e o custo depende do volume de notícias. Acompanhe pelo console da Anthropic e, se quiser reduzir, mude `CLAUDE_MODEL` para Sonnet 5.5, diminua `MAX_ANALYZE` ou espace os horários.
 

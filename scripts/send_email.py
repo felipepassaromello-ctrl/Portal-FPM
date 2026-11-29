@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data"
 BRT = timezone(timedelta(hours=-3))
 # endereço do portal nos links do e-mail: variável PORTAL_URL (vars.PORTAL_URL no Actions) ou o padrão abaixo
-SITE_URL = ((os.environ.get("PORTAL_URL") or "").strip().rstrip("/") or "https://felipepassaromello-ctrl.github.io/Portal-FPM") + "/"
+SITE_URL = ((os.environ.get("PORTAL_URL") or "").strip().rstrip("/") or "https://portal-fpm.pages.dev") + "/"
 SENT_FILE = DATA / "email_sent.json"  # evita mandar duas vezes no mesmo dia
 SEND_UNTIL = dtime(10, 30)  # depois disso o envio do dia é cancelado (horário de Brasília)
 

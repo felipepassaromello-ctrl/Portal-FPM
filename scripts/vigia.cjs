@@ -20,7 +20,7 @@
 //   - execuções recentes do "Atualizar portal" e do e-mail sem falha, e o portal atualizado nas últimas 2h30 em dia útil.
 const { chromium, devices } = require("playwright");
 
-const SITE = ((process.env.PORTAL_URL || "").trim().replace(/\/+$/, "") || "https://felipepassaromello-ctrl.github.io/Portal-FPM") + "/";
+const SITE = ((process.env.PORTAL_URL || "").trim().replace(/\/+$/, "") || "https://portal-fpm.pages.dev") + "/";
 const API = "https://api.github.com/repos/felipepassaromello-ctrl/Portal-FPM";
 const problems = [];
 const warn = (area, msg) => problems.push(`[${area}] ${msg}`);
@@ -164,7 +164,7 @@ async function checkPages(pdf) {
         return el ? `${el.tagName.toLowerCase()}.${String(el.className).split(" ")[0]}` : "?";
       });
       if (errs.length) warn("página", `${url} (${dev}): erro de JavaScript: ${[...new Set(errs)].slice(0, 2).join(" | ")}`);
-      // o GitHub Pages às vezes devolve 503 por um instante: só vale a falha que se repete numa segunda tentativa
+      // a hospedagem às vezes devolve 503 por um instante: só vale a falha que se repete numa segunda tentativa
       const still = [];
       for (const [code, u] of failed) {
         await new Promise((ok) => setTimeout(ok, 5000));
