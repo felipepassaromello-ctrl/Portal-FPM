@@ -499,3 +499,27 @@ body.mundo { margin: 0; height: 100vh; height: 100dvh; overflow: hidden; overscr
 
 /* rótulos e nomes de bairro não interceptam o ponteiro: arrastar por cima deles move o mapa (o toque é conferido no código) */
 .m-lab-tx, .m-plate, .m-plate.on { pointer-events: none; }
+
+/* ---------------------------------------------------------------- o Mundo fica como está
+   O resto do portal mudou de linguagem (tokens de styles.css e portal.css). A cena 3D e os painéis por cima dela não
+   entram nessa mudança: aqui ficam os valores que eles usavam (tema escuro, Inter, cantos e sombras). */
+body.mundo {
+  --bg: #000000; --bg-elev: #1c1c1e; --bg-2: #2c2c2e; --bg-3: #3a3a3c;
+  --fill: rgba(120, 120, 128, .24); --fill-2: rgba(120, 120, 128, .16);
+  --ink: #f5f5f7; --ink-2: rgba(235, 235, 245, .82); --muted: rgba(235, 235, 245, .58); --faint: rgba(235, 235, 245, .28);
+  --sep: rgba(84, 84, 88, .55); --sep-strong: rgba(120, 120, 128, .6);
+  --accent: #0a84ff; --accent-soft: rgba(10, 132, 255, .18);
+  --pos: #30d158; --neg: #ff453a; --hot: #ff453a; --warm: #ff9f0a; --mild: #0a84ff; --cool: #636366;
+  --c-mna: #0a84ff; --c-mercados: #40c8e0; --c-macro: #7d7aff; --c-politica: #ff375f; --c-internacional: #30d158;
+  --c-empresas: #ff9f0a; --c-tech: #bf5af2; --c-outros: #98989d;
+  --glass: rgba(22, 22, 24, .74); --side: rgba(28, 28, 30, .78);
+  --shadow-1: 0 0 0 .5px rgba(255, 255, 255, .06);
+  --shadow-2: 0 0 0 .5px rgba(255, 255, 255, .08), 0 18px 48px -12px rgba(0, 0, 0, .7);
+  --shadow-pop: 0 0 0 .5px rgba(255, 255, 255, .1), 0 30px 80px -10px rgba(0, 0, 0, .8);
+  color-scheme: dark;
+  --accent-ink: #ffffff; --on-sem: #ffffff;
+  --hot: #ff453a; --warm: #ff9f0a; --mild: #0a84ff; --cool: #636366;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", system-ui, sans-serif;
+  --rz: initial; --r-xl: 22px; --r: 16px; --r-sm: 11px;
+}
