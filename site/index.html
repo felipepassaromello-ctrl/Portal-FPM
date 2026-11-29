@@ -91,11 +91,6 @@
         <span class="logo logo-sm mobile-only" aria-hidden="true">FPM</span>
         <span id="bar-title" class="bar-title"></span>
         <div class="topbar-actions">
-          <button class="tb-btn" id="ed-prev" type="button" title="Edição anterior" aria-label="Edição anterior"><svg class="ic"><use href="#i-back"/></svg></button>
-          <label class="select-wrap" title="Edições anteriores">
-            <select id="archive" aria-label="Edições anteriores"></select>
-          </label>
-          <button class="tb-btn" id="ed-next" type="button" title="Próxima edição" aria-label="Próxima edição"><svg class="ic"><use href="#i-chev"/></svg></button>
           <button class="tb-btn" data-cmdk type="button" title="Buscar (⌘K)" aria-label="Buscar"><svg class="ic"><use href="#i-search"/></svg></button>
           <button id="btn-refresh" class="tb-btn" type="button" title="Atualizar (R)" aria-label="Atualizar"><svg class="ic"><use href="#i-refresh"/></svg></button>
           <button id="btn-theme" class="tb-btn" type="button" title="Tema claro/escuro" aria-label="Tema"><svg class="ic"><use href="#i-theme"/></svg></button>
@@ -107,7 +102,15 @@
       <main class="main">
         <div class="page-head">
           <h1 id="page-title" class="large-title">Briefing</h1>
-          <p id="dateline" class="dateline"><span class="skel skel-line" style="width:280px"></span></p>
+          <div class="page-meta">
+            <p id="dateline" class="dateline"><span class="skel skel-line" style="width:280px"></span></p>
+            <!-- escolher a edição: o dia de hoje ou qualquer dia anterior -->
+            <div class="edition" role="group" aria-label="Escolher a edição">
+              <button class="tb-btn" id="ed-prev" type="button" title="Edição do dia anterior" aria-label="Edição do dia anterior"><svg class="ic"><use href="#i-back"/></svg></button>
+              <label class="edition-pick"><span>Edição</span><select id="archive" aria-label="Edição: escolher o dia"></select></label>
+              <button class="tb-btn" id="ed-next" type="button" title="Edição do dia seguinte" aria-label="Edição do dia seguinte"><svg class="ic"><use href="#i-chev"/></svg></button>
+            </div>
+          </div>
         </div>
 
         <div id="banner" class="banner" hidden></div>
@@ -148,10 +151,6 @@
               <div class="widget" id="w-leads" hidden>
                 <div class="widget-head"><h3 class="group-label">Leads novos</h3><button class="link-btn small" data-goto="leads" type="button">Ver todos</button></div>
                 <ul id="brief-leads" class="list-plain leads-mini"></ul>
-              </div>
-              <div class="widget" id="w-agenda" hidden>
-                <div class="widget-head"><h3 class="group-label">Próximos dias</h3><button class="link-btn small" data-goto="agenda" type="button">Agenda</button></div>
-                <ul id="brief-agenda" class="list-plain agenda-mini"></ul>
               </div>
               <div class="widget" id="w-deals" hidden>
                 <div class="widget-head"><h3 class="group-label">Deals da semana</h3><button class="link-btn small" data-goto="base" type="button" id="brief-deals-all">Base de deals</button></div>
