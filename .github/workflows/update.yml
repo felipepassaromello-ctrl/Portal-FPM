@@ -19,8 +19,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: portal
@@ -29,10 +27,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 40   # folga para a segunda tentativa de publicação (10 minutos no máximo cada)
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
+    timeout-minutes: 45   # folga para as duas tentativas de publicação na Cloudflare
     steps:
       - uses: actions/checkout@v4
 
@@ -147,28 +142,52 @@ jobs:
       - name: Forçar o navegador a carregar o visual novo a cada publicação
         run: sed -i "s#styles.css\"#styles.css?v=${GITHUB_SHA::7}\"#; s#app.js\"#app.js?v=${GITHUB_SHA::7}\"#; s#cias.js\"#cias.js?v=${GITHUB_SHA::7}\"#; s#mundo.css\"#mundo.css?v=${GITHUB_SHA::7}\"#; s#mundo.js\"#mundo.js?v=${GITHUB_SHA::7}\"#; s#assistente.css\"#assistente.css?v=${GITHUB_SHA::7}\"#; s#assistente.js\"#assistente.js?v=${GITHUB_SHA::7}\"#" site/index.html site/cias.html site/mundo.html
 
-      - uses: actions/configure-pages@v5
       # O site publicado não leva as bases internas de trabalho (data/cias/base: perfis brutos da CVM, cotações, ofertas,
       # posições do Mundo). O site não as lê, e a base de perfis trazia dados pessoais do Formulário de Referência.
       - name: Montar o que vai para o site (sem as bases internas)
         run: |
           rm -rf _site && cp -a site _site
           rm -rf _site/data/cias/base
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      # O GitHub Pages às vezes deixa a publicação parada na fila até estourar os 10 minutos que o deploy-pages aceita
-      # (foi o que derrubou a execução das 14h48 de 06/11). O deploy-pages cancela a publicação presa; aqui ela é
-      # tentada de novo uma vez, para a edição não ficar fora do ar até a próxima execução.
-      - id: deploy
-        uses: actions/deploy-pages@v4
-        continue-on-error: true
-      - name: Esperar antes de tentar publicar de novo
-        if: steps.deploy.outcome == 'failure'
-        run: sleep 30
-      - id: deploy_retry
-        if: steps.deploy.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+
+      # O site fica no Cloudflare Pages, atrás do Cloudflare Access (só entram os e-mails aprovados). O envio é por
+      # Direct Upload a partir daqui, e não pela integração Git da Cloudflare, porque site/data/cias e site/pdf não
+      # estão no repositório: vêm do cache do Actions. Segredos: CLOUDFLARE_API_TOKEN e CLOUDFLARE_ACCOUNT_ID.
+      # Limites do plano gratuito: 20.000 arquivos por publicação e 25 MiB por arquivo. O log traz só a contagem e o
+      # tamanho do maior arquivo, nunca nomes ou conteúdo.
+      - name: Conferir os limites do Cloudflare Pages
+        run: |
+          n=$(find _site -type f | wc -l)
+          maior=$(find _site -type f -printf '%s\n' | sort -n | tail -1)
+          echo "Arquivos: $n (limite 19.000). Maior arquivo: $(( ${maior:-0} / 1024 )) KiB (limite 25 MiB)."
+          if [ "$n" -gt 19000 ]; then echo "::error::Arquivos demais para o Cloudflare Pages ($n)."; exit 1; fi
+          if [ "${maior:-0}" -gt $(( 25 * 1024 * 1024 )) ]; then echo "::error::Há arquivo com mais de 25 MiB."; exit 1; fi
+      # Duas tentativas, com 30 s entre elas. A saída do wrangler não vai para o log (traz endereços de publicação);
+      # em caso de erro, só as últimas linhas, com endereços apagados. A mensagem do commit vai sem acentos, que o
+      # wrangler às vezes recusa. O nome desta etapa é usado pelo republicar.yml: se mudar aqui, mude lá.
+      - name: Publicar no Cloudflare Pages
+        timeout-minutes: 15
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_PAGES_PROJECT: ${{ vars.CF_PAGES_PROJECT || 'portal-fpm' }}
+          WRANGLER_SEND_METRICS: "false"
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::Faltam os segredos CLOUDFLARE_API_TOKEN e CLOUDFLARE_ACCOUNT_ID: o site não foi publicado."
+            exit 1
+          fi
+          for tentativa in 1 2; do
+            if timeout 420 npx --yes wrangler@4 pages deploy _site --project-name="$CF_PAGES_PROJECT" --branch=main \
+                 --commit-hash="$GITHUB_SHA" --commit-message="Edicao ${GITHUB_SHA::7}" --commit-dirty=true \
+                 > "$RUNNER_TEMP/wrangler.log" 2>&1; then
+              echo "Publicado no Cloudflare Pages (tentativa $tentativa)."
+              exit 0
+            fi
+            echo "Tentativa $tentativa falhou. Fim da saída do wrangler:"
+            tail -n 15 "$RUNNER_TEMP/wrangler.log" | sed -E 's#https?://[^[:space:]]+#<endereço>#g; s#[[:alnum:]._%+-]+@[[:alnum:].-]+#<e-mail>#g'
+            [ "$tentativa" = 1 ] && sleep 30
+          done
+          exit 1
 
   # E-mail da manhã: sai logo depois da publicação que leva a análise do dia (o push da rotina), às 08:52, sem
   # depender do agendador do GitHub, que às vezes atrasa horas. Nas outras execuções termina na hora: o envio do dia já
@@ -193,6 +212,7 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
           MAIL_CC: ${{ secrets.MAIL_CC }}
+          PORTAL_URL: ${{ vars.PORTAL_URL }}
         run: python scripts/send_email.py --wait-until 08:52
       - name: Registrar envio
         run: |

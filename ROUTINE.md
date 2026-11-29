@@ -91,6 +91,12 @@ ainda não existir, omita o `sha`).
 O push dispara o workflow **Atualizar portal**, que aplica a análise e republica o site em 2 a 4 minutos.
 Não abra pull request.
 
+O site fica no Cloudflare Pages, atrás do Cloudflare Access (`https://portal-fpm.pages.dev/`, ou o endereço em
+`PORTAL_URL`): abrir o endereço sem credencial leva à tela de login, não ao portal. Esta rotina não precisa abrir o
+site. Se for conferir a publicação, use o Service Token do ambiente (`CF_ACCESS_CLIENT_ID` e
+`CF_ACCESS_CLIENT_SECRET`), mandando os cabeçalhos `CF-Access-Client-Id` e `CF-Access-Client-Secret` só para esse
+endereço, como faz o `scripts/vigia.cjs`. Nunca escreva o token, nem e-mails da lista de acesso, em arquivos ou logs.
+
 ## 7. Encerrar
 
 Responda com um resumo curto: quantas notícias foram analisadas, quantos documentos da CVM foram resumidos, a manchete do dia e qualquer problema
