@@ -553,3 +553,14 @@ tr.hl td { font-weight: 600; }
   .edition-pick select { flex: 1; min-width: 0; padding: 10px 24px 10px 0; }
 }
 @media print { .edition { display: none; } }
+
+/* notícias dentro do perfil da companhia: a mesma nota de relevância da lista de Notícias */
+.news-row { grid-template-columns: 68px minmax(0, 1fr); gap: 0; padding: 18px 0; border-top: 1px solid var(--sep); }
+.cards.grouped > .news-row + .news-row::after { content: none; }
+.news-row h4 { margin-top: 5px; font: 600 19px/1.28 var(--font); letter-spacing: -.016em; }
+.news-row p { margin: 6px 0; font-size: 16px; color: var(--ink); }
+@media (max-width: 900px) {
+  .news-row { grid-template-columns: 54px minmax(0, 1fr); padding: 16px 0; }
+  .news-row .ring { width: 54px; } .news-row .ring b { font-size: 21px; }
+  .news-row h4 { font-size: 17px; }
+}

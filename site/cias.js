@@ -563,7 +563,7 @@
       <a class="link-btn small" href="index.html#leads" >Abrir na aba Leads ${icon("chev", "ic ic-sm")}</a>
     </article>`).join("");
     const newsHtml = news.map((n) => `<article class="news-row" style="--cat: var(--c-${esc(n.cat || "outros")})">
-      <span class="ring-mini ${n.imp >= 9 ? "i-hot" : n.imp >= 7 ? "i-warm" : n.imp >= 5 ? "i-mild" : ""}">${esc(n.imp ?? "")}</span>
+      ${n.imp != null ? `<span class="ring ${n.imp >= 9 ? "i-hot" : n.imp >= 7 ? "i-warm" : n.imp >= 5 ? "i-mild" : ""}" style="--imp:${+n.imp || 0}" title="Nota de relevância: ${esc(n.imp)} de 10" aria-label="Nota de relevância ${esc(n.imp)} de 10"><b>${esc(n.imp)}</b></span>` : "<span></span>"}
       <div><div class="news-top"><span class="cat-dot">${esc(fmtDate(n.d))}</span><span class="dot-sep">${esc(n.s || "")}</span>${n.deal ? `<span class="badge deal">deal</span>` : ""}</div>
       <h4><a href="${safeUrl(n.l)}" target="_blank" rel="noopener">${esc(n.h)}</a></h4>${n.sum ? `<p>${esc(n.sum)}</p>` : ""}
       <a class="link-btn small" href="index.html#n/${esc(n.id)}@${esc(n.d)}">Ver a análise no portal ${icon("chev", "ic ic-sm")}</a></div></article>`).join("");
