@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 const { chromium } = createRequire(import.meta.url)("playwright");
 const aqui = path.dirname(fileURLToPath(import.meta.url));
-const quais = process.argv.slice(2).length ? process.argv.slice(2) : ["1", "2", "3", "4", "5"];
+const quais = process.argv.slice(2).length ? process.argv.slice(2) : ["1", "2", "3", "4", "5", "3a", "3b", "3c"];
 const browser = await chromium.launch();
 for (const n of quais) {
   for (const [ap, opts] of [["desktop", { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 }], ["iphone", { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true }]]) {

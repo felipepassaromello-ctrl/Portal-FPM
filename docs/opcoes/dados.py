@@ -43,11 +43,12 @@ for t in d['brief']['tldr']:
     m = re.match(r'^(.*)\s\(([^()]+)\)$', t)
     tl.append(dict(t=m.group(1), fonte=m.group(2)) if m else dict(t=t, fonte=''))
 
+desde8 = [dict(t=re.sub(r'\s+-\s+Investing.*$', '', it.get('headline') or it['title']), fonte=fonte(it), hora=hhmm(it['published'])) for it in d['upcoming'][:6]]
 n = len(d['items'])
 D = dict(data=d['date'], dataLonga='Domingo, 29 de novembro de 2026', janela='de 28/11 às 08:00 a 29/11 às 08:00', atualizado=d['generated_at'][11:16],
          manchete=d['brief']['headline'], manchete_resumo=d['items'][0].get('summary', ''), manchete_porque=d['items'][0].get('importance_reason', ''),
          manchete_cat=items[0]['cat'], manchete_fonte=items[0]['fonte'], manchete_hora=items[0]['hora'], aviso=d['brief']['mood'],
-         essencial=tl, noticias=items, mercados=mk, agenda=agenda, deals=deals[:6],
+         essencial=tl, desde8=desde8, desde8_total=len(d['upcoming']), noticias=items, mercados=mk, agenda=agenda, deals=deals[:6],
          contagem=dict(noticias=n, unicas=d['stats']['unique'], materias=d['stats']['raw'], fontes_ok=d['stats']['sources_ok'], fontes=d['stats']['sources_total'],
                        leads=47, ofertas=53, base=len(db), deals_semana=len(rec)),
          abas=[['Briefing', None], ['Notícias', n], ['Desde as 8h', 16], ['Agenda', 16], ['Deals do dia', len(d.get('deals') or [])], ['Leads', 47],

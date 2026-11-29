@@ -28,3 +28,18 @@ hierarquia vem de tamanho, peso e espaço.
   notícias estão com o título original em inglês.
 - Os gráficos de mercado usam os 5 pregões que o portal guarda hoje.
 - As fontes são todas de licença aberta (OFL) e estão em `fonts/`.
+
+## Segunda rodada: três variações da opção 3
+
+O Felipe achou as cinco "poluídas, gritando" e gostou só da metade de baixo da opção 3. As variações `opcao-3a`, `3b` e
+`3c` partem dela: fundo branco, uma grotesca só, texto preto de cor cheia, verde e vermelho contidos apenas na variação
+dos mercados, nenhum acento, rótulos pequenos em caixa normal. Saíram a faixa laranja e o número gigante; o Ibovespa é
+um mercado como os outros. A home tem manchete, o essencial, mercados, próximos dias, desde as 8h e deals.
+
+| | Nome | O que muda | Fonte |
+| --- | --- | --- | --- |
+| 3a | **Duas colunas** | A mais próxima do que ele aprovou: leitura à esquerda, mercados em lista com a linha da semana à direita. | Hanken Grotesk |
+| 3b | **Uma coluna** | A mais arejada: manchete maior e mais leve, mercados numa única linha de números no alto (sem gráfico), o resto em três colunas embaixo. | Instrument Sans |
+| 3c | **Índice ao lado** | A mais compacta: navegação como índice de texto à esquerda, mercados em tabela alinhada (linha, valor e variação). Cabe mais na primeira tela. | Schibsted Grotesk |
+
+As três leem os mesmos dados por `opcao-3x.js`; o desenho de cada uma está no CSS da própria página.

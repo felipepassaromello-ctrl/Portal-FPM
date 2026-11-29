@@ -41,6 +41,39 @@ window.DADOS = {
    "fonte": "Exame"
   }
  ],
+ "desde8": [
+  {
+   "t": "Choques de preços em série devem levar inflação a pico em quatro anos",
+   "fonte": "InfoMoney",
+   "hora": "08:51"
+  },
+  {
+   "t": "Globo lança campanha sobre IA e desinformação",
+   "fonte": "Valor Econômico",
+   "hora": "08:55"
+  },
+  {
+   "t": "Eisenkot and Netanyahu Hold Talks as Coalition Deadline Nears",
+   "fonte": "Bloomberg",
+   "hora": "08:24"
+  },
+  {
+   "t": "Merz Welcomes EU Delay on Stricter CO2 Rules for Plug-In Hybrids",
+   "fonte": "Bloomberg",
+   "hora": "08:06"
+  },
+  {
+   "t": "Why So Many College Students Are Majoring in Sports Business",
+   "fonte": "Wall Street Journal",
+   "hora": "09:00"
+  },
+  {
+   "t": "Pennsylvania Races to Stem Measles Outbreak as Amish Wedding Season Draws Crowds",
+   "fonte": "Wall Street Journal",
+   "hora": "08:31"
+  }
+ ],
+ "desde8_total": 16,
  "noticias": [
   {
    "t": "Nvidia pede a parceiros que pausem envios ao Sudeste Asiático",
