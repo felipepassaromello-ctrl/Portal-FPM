@@ -125,8 +125,8 @@
     try {
       const days = await fetchJSON("data/archive/index.json");
       state.archiveDays = days;
-      sel.innerHTML = `<option value="">Edição de hoje</option>` + days.slice(1).map((d) =>
-        `<option value="${esc(d)}">${new Date(d + "T12:00:00").toLocaleDateString("pt-BR", { weekday: "short", day: "2-digit", month: "short" })}</option>`).join("");
+      const dia = (d) => new Date(d + "T12:00:00").toLocaleDateString("pt-BR", { weekday: "short", day: "2-digit", month: "short" });
+      sel.innerHTML = `<option value="">Hoje${days[0] ? `, ${dia(days[0])}` : ""}</option>` + days.slice(1).map((d) => `<option value="${esc(d)}">${dia(d)}</option>`).join("");
     } catch { sel.hidden = true; }
   }
 
@@ -292,14 +292,6 @@
     const fresh = Object.values((state.leads || {}).leads || {}).filter((l) => l.first_seen === d.date).sort((a, z) => (z.importance || 0) - (a.importance || 0));
     $("#w-leads").hidden = !fresh.length;
     $("#brief-leads").innerHTML = fresh.slice(0, 6).map((l) => `<li><b>${ciaLinked(l.company)}</b> <span class="badge lead">${esc(l.signal)}</span><small>${esc(l.why || "")}</small></li>`).join("");
-    // próximos 7 dias: assembleias das suas companhias e das maiores, vencimentos grandes
-    const soon = plusDays(7), today = isoDay(new Date());
-    const fset = favs();
-    const ev = cias.agenda.filter((e) => e.data >= today && e.data <= soon)
-      .sort((a, z) => (fset.has(z.k) - fset.has(a.k)) || ((cias.resumo[z.k]?.mc || 0) - (cias.resumo[a.k]?.mc || 0)))
-      .slice(0, 6).sort((a, z) => a.data.localeCompare(z.data));
-    $("#w-agenda").hidden = !ev.length;
-    $("#brief-agenda").innerHTML = ev.map((e) => `<li><span class="ag-date">${esc(fmtDay(e.data))}</span><a class="cia-link" href="${ciaHref(e.k)}">${esc(cias.resumo[e.k]?.nm || e.n)}</a> ${e.tipo === "assembleia" ? `${esc(e.t || "Assembleia")}` : `vencimento de ${esc(e.t.toLowerCase())} · ${brl(e.v)}`}</li>`).join("");
   }
 
   // aba Agenda
@@ -1041,7 +1033,7 @@
   }
 
   // nota como anel: o traço cobre nota × 10% da circunferência (r = 15,9155 → circunferência 100)
-  const ring = (n, cls = "") => `<span class="ring ${impClass(n)} ${cls}" style="--imp:${n}">
+  const ring = (n, cls = "") => `<span class="ring ${impClass(n)} ${cls}" style="--imp:${n}" title="Nota de relevância: ${n} de 10" aria-label="Nota de relevância ${n} de 10">
       <svg viewBox="0 0 36 36" aria-hidden="true"><circle class="trk" cx="18" cy="18" r="15.9155"/><circle class="val" cx="18" cy="18" r="15.9155" stroke-dasharray="${n * 10} 100"/></svg><b>${n}</b></span>`;
 
   function newsTop(it) {

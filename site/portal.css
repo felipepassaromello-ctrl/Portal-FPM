@@ -182,18 +182,25 @@ kbd { background: none; box-shadow: none; border: 1px solid var(--sep); color: v
 .card { padding: 0; border-radius: 0; background: none; box-shadow: none; }
 .cards.grouped > .card + .card::after { content: none; }
 .cards.grouped > .card { border-top: 1px solid var(--sep); }
-.news { grid-template-columns: 40px minmax(0, 1fr) auto; gap: 0; padding: 18px 0; }
+.news { grid-template-columns: 68px minmax(0, 1fr) auto; gap: 0; padding: 18px 0; }
 .news:active { background: none; }
 .news.focus { background: var(--bg-2); box-shadow: -16px 0 0 var(--bg-2), 16px 0 0 var(--bg-2); }
 @media (hover: hover) and (pointer: fine) {
   .news:hover { background: none; }
   .news:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 }
-.ring { display: block; width: 40px; height: auto; padding-top: 22px; }
+/* a nota de relevância: o rótulo, "8/10" e uma régua que enche com a nota. Quanto mais alta, mais peso no número. */
+.ring { display: flex; flex-direction: column; align-items: flex-start; place-items: start; width: 68px; height: auto; padding-top: 1px; }
 .ring svg { display: none; }
-.ring b { font: 600 15px/1.3 var(--font); letter-spacing: 0; }
+.ring::before { content: "Nota"; font: 400 13px/1.35 var(--font); }
+.ring b { font: 400 24px/1.1 var(--font); letter-spacing: -.03em; }
+.ring b::after { content: "/10"; margin-left: 1px; font: 400 13px/1 var(--font); letter-spacing: 0; }
+.ring.i-mild b { font-weight: 600; }
+.ring.i-warm b, .ring.i-hot b { font-weight: 800; }
+.ring::after { content: ""; width: 40px; height: 3px; margin-top: 7px; background: linear-gradient(to right, var(--ink) calc(var(--imp, 0) * 10%), var(--sep) 0); }
+.deals .ring { width: auto; } .deals .ring::before, .deals .ring::after { content: none; } .deals .ring b { font-size: 17px; }
 .news.read .ring { opacity: 1; }
-.unread-dot { left: -15px; top: 46px; width: 6px; height: 6px; background: var(--ink); }
+.unread-dot { left: -15px; top: 49px; width: 6px; height: 6px; background: var(--ink); }
 .news-top { gap: 0 6px; font-size: 14px; font-weight: 400; color: var(--ink); }
 .cat-dot { color: var(--ink); font-weight: 600; }
 .cat-dot::before { content: none; }
@@ -287,7 +294,7 @@ table.deals { font-size: 15px; }
 .reader-title { margin: 12px 0 18px; font: 700 34px/1.06 var(--font); letter-spacing: -.034em; }
 .reader-lede { margin-bottom: 28px; font-size: 20px; line-height: 1.42; letter-spacing: -.01em; }
 .reader-score { gap: 0; margin-bottom: 32px; padding: 14px 0; border-radius: 0; background: none; border-top: 1px solid var(--sep); border-bottom: 1px solid var(--sep); align-items: baseline; }
-.reader-score .ring { width: 64px; height: auto; padding: 0; }
+.reader-score .ring { width: 92px; height: auto; padding: 0; }
 .reader-score .ring b { font: 700 30px/1 var(--font); letter-spacing: -.03em; }
 .reader-score p { font-size: 16px; color: var(--ink); }
 .reader-sec { margin-bottom: 28px; }
@@ -349,7 +356,7 @@ table.deals { font-size: 15px; }
   .side-brand { height: 56px; }
   .side-nav { margin: 0 calc(-1 * var(--pad)); padding: 4px calc(var(--pad) - 10px) 10px; }
   .topbar { top: env(safe-area-inset-top); right: calc(var(--pad) - 8px); height: 56px; padding: 0; }
-  #btn-print, #ed-prev, #ed-next { display: none; }
+  #btn-print { display: none; }
   .main { padding: 0 var(--pad) 72px; }
   .page-head { margin: 40px 0 28px; }
   .large-title { font-size: 36px; }
@@ -380,11 +387,13 @@ table.deals { font-size: 15px; }
   #view-feed .filter-row { margin: 0 calc(-1 * var(--pad)); padding: 2px var(--pad) 4px; gap: 22px; }
   .chips.scroller { margin: 0 calc(-1 * var(--pad)); padding: 2px var(--pad) 6px; gap: 22px; }
   .segmented + .segmented, .segmented + .toggle-chip { padding-left: 22px; }
-  .news { grid-template-columns: 30px minmax(0, 1fr); padding: 16px 0; }
-  .news .ring { width: 30px; height: auto; }
-  .news .ring b { font-size: 14px; }
+  .news { grid-template-columns: 54px minmax(0, 1fr); padding: 16px 0; }
+  .news .ring { width: 54px; height: auto; }
+  .news .ring b { font-size: 21px; }
+  .ring::before, .ring b::after { font-size: 12px; }
+  .ring::after { width: 32px; }
   .news h3 { font-size: 18px; }
-  .unread-dot { left: -12px; top: 43px; width: 5px; height: 5px; }
+  .unread-dot { left: -12px; top: 44px; width: 5px; height: 5px; }
   .card.lead { padding: 24px 0 28px; }
   .lead-foot { gap: 12px; }
   .week-grid { grid-template-columns: minmax(0, 1fr); margin-bottom: 48px; }
@@ -526,3 +535,21 @@ tr.hl td { font-weight: 600; }
   background: repeating-linear-gradient(var(--bg) 0 28px, var(--bg-3) 28px 42px, var(--bg) 42px 71px); }
 .loading #view-brief > .section, .loading .brief-aside .widget:has(> ul:empty), .widget:has(> ul:empty) { display: none; }
 .skel-title { height: 46px; margin-bottom: 12px; }
+
+/* ---------------------------------------------------------------- escolher a edição (hoje ou um dia anterior) */
+.page-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 32px; margin-top: 10px; }
+.page-meta .dateline { margin: 0; }
+.edition { display: flex; align-items: center; gap: 2px; }
+.edition-pick { position: relative; display: inline-flex; align-items: baseline; gap: 10px; padding: 0 4px; font-size: 14px; }
+.edition-pick select { appearance: none; -webkit-appearance: none; padding: 6px 24px 6px 0; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; background: none;
+  color: var(--ink); font: 600 16px/1.3 var(--font); cursor: pointer; }
+.edition-pick::after { content: ""; position: absolute; right: 9px; top: 50%; width: 6px; height: 6px; border: solid var(--ink); border-width: 0 1.6px 1.6px 0; transform: translateY(-70%) rotate(45deg); pointer-events: none; }
+.main:has(#view-brief:not([hidden])) .page-meta { margin-top: 0; }
+@media (max-width: 900px) {
+  .page-meta { flex-direction: column; align-items: stretch; gap: 14px; }
+  .edition { margin: 0 -8px; }
+  .edition .tb-btn { width: 44px; height: 44px; }
+  .edition-pick { flex: 1; }
+  .edition-pick select { flex: 1; min-width: 0; padding: 10px 24px 10px 0; }
+}
+@media print { .edition { display: none; } }
