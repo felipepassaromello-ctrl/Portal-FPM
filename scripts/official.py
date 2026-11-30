@@ -243,7 +243,11 @@ def dou_cade(day: date) -> tuple[list[dict], str | None]:
             page = _get(url).decode("utf-8", "replace")
             m = re.search(r'<script id="params" type="application/json">\s*(\{.*?\})\s*</script>', page, re.S)
             if not m:
-                errors.append(f"{secao}: formato inesperado")
+                # diz o que veio no lugar (título e tamanho da página), para dar para saber se é manutenção,
+                # bloqueio ou mudança de formato sem precisar abrir o portal
+                t = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
+                ids = ",".join(sorted(set(re.findall(r'<script[^>]+id="([^"]+)"', page)))[:6])
+                errors.append(f"{secao}: formato inesperado ({len(page)} bytes; título: {(t.group(1).strip()[:60] if t else 'sem título')!r}; scripts: {ids or 'nenhum com id'})")
                 continue
             for art in json.loads(m.group(1)).get("jsonArray", []):
                 hier = art.get("hierarchyStr", "") or ""
