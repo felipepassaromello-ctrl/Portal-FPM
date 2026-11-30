@@ -111,12 +111,14 @@ async function checkRuns() {
 async function checkPages(pdf) {
   const b = await chromium.launch({ args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
   const pages = ["index.html", "index.html#feed", "index.html#deals", "index.html#leads", "index.html#ofertas", "index.html#base",
-    "index.html#official", "index.html#agenda", "cias.html", "cias.html#cia/9512", "mundo.html"];
+    "index.html#official", "index.html#agenda", "cias.html", "cias.html#cia/9512", "mundo.html", "mundo.html#n/k9512"];
   const fr = pdf.frs.find((d) => pdf.idx?.[d.id]);
   if (fr) pages.push(`cias.html#cia/${fr.k}`);
   for (const [dev, opts] of [["computador", { viewport: { width: 1440, height: 900 } }], ["iPhone", { ...devices["iPhone 13"], deviceScaleFactor: 1 }]]) {
     const ctx = await b.newContext(opts);
     for (const url of pages) {
+      // o Mundo é pesado sem placa de vídeo: uma carga por aparelho (o mapa no computador, o link de companhia no iPhone)
+      if (url.startsWith("mundo.html") && (url.includes("#n/") ? dev !== "iPhone" : dev === "iPhone")) continue;
       const p = await ctx.newPage();
       const errs = [], failed = [];
       p.on("pageerror", (e) => errs.push(e.message.slice(0, 140)));
@@ -136,6 +138,20 @@ async function checkPages(pdf) {
         const el = [...document.querySelectorAll("body *")].find((n) => { const r = n.getBoundingClientRect(); return r.width > 0 && r.right > W + 2 && getComputedStyle(n).position !== "fixed"; });
         return el ? `${el.tagName.toLowerCase()}.${String(el.className).split(" ")[0]}` : "?";
       });
+      if (url.startsWith("mundo.html")) {
+        // o Mundo pode falhar sem erro de JavaScript (mapa não monta, aviso de WebGL, link que não abre o painel)
+        await p.waitForTimeout(6000);
+        const m = await p.evaluate(() => ({
+          loading: document.body.classList.contains("loading"),
+          empty: !document.querySelector("#m-empty")?.hidden ? (document.querySelector("#m-empty")?.textContent || "").slice(0, 90) : "",
+          sub: document.querySelector("#m-sub")?.textContent || "",
+          panel: document.querySelector("#m-panel") && !document.querySelector("#m-panel").hidden ? document.querySelector("#m-panel h2")?.textContent || "" : "",
+          canvas: document.querySelector("#map")?.width || 0,
+        }));
+        if (m.empty) warn("mundo", `${url} (${dev}): o mapa não abriu: "${m.empty}"`);
+        else if (m.loading || !m.canvas || !/companhias/.test(m.sub)) warn("mundo", `${url} (${dev}): o mapa não terminou de montar`);
+        else if (url.includes("#n/") && !m.panel) warn("mundo", `${url} (${dev}): o link da companhia não abriu o painel`);
+      }
       if (errs.length) warn("página", `${url} (${dev}): erro de JavaScript: ${[...new Set(errs)].slice(0, 2).join(" | ")}`);
       // o GitHub Pages às vezes devolve 503 por um instante: só vale a falha que se repete numa segunda tentativa
       const still = [];
