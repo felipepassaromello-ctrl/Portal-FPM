@@ -37,13 +37,28 @@ WEEKDAYS = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "se
 MONTHS = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
           "novembro", "dezembro"]
 
-# Visual do portal (padrão de apps da Apple, versão clara): fundo cinza-claro, cartão branco, azul da Apple nos
-# detalhes, fonte do sistema. Cores em hexadecimal (sem rgba) porque nem todo leitor de e-mail entende transparência.
-INK, INK2, MUTED, SEP, BG = "#1d1d1f", "#59595f", "#8a8a8e", "#e4e4e5", "#f5f5f7"
-ACCENT, ACCENT_SOFT, POS, NEG = "#0071e3", "#e6f1fc", "#248a3d", "#d70015"
-SIGNAL, SIGNAL_SOFT = "#b25000", "#fff2e0"
-FONT = "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
-FONT_D = "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+# Visual do portal (linguagem 3a): fundo branco, texto preto de cor cheia, sem cor de destaque, filetes cinza-claros
+# só como divisória, verde e vermelho contidos apenas na variação dos mercados. Feito para e-mail de verdade:
+# - só tabelas e estilo inline, em propriedades longas (o Outlook de mesa usa o motor do Word);
+# - cores em hexadecimal, sem imagem, canto arredondado, sombra ou fundo colorido;
+# - a Hanken Grotesk do portal não chega ao e-mail (Gmail e Outlook descartam webfont): a pilha abaixo dá uma
+#   grotesca em qualquer aparelho;
+# - modo escuro: as classes do bloco <style> valem onde o leitor respeita a preferência (Apple Mail, iOS); o Gmail no
+#   celular e o Outlook de mesa invertem as cores por conta própria, e preto sobre branco é o caso que inverte limpo.
+INK, SEP, WHITE = "#14161a", "#e4e5e7", "#ffffff"
+POS, NEG = "#1d7a4c", "#b3382f"
+FONT = "'Helvetica Neue', Helvetica, Arial, sans-serif"
+DARK_CSS = (":root{color-scheme:light dark;supported-color-schemes:light dark}"
+            "@media (prefers-color-scheme:dark){"
+            ".bg{background-color:#0f1113 !important}.ink{color:#f2f2f0 !important}.sep{border-color:#2a2d31 !important}"
+            ".pos{color:#4fb181 !important}.neg{color:#e37f75 !important}"
+            ".btn{background-color:#f2f2f0 !important}.btn a{color:#0f1113 !important}}"
+            "@media (max-width:480px){.pad{padding-left:20px !important;padding-right:20px !important}.h1{font-size:28px !important}}")
+
+
+def font(size: float, weight: int = 400, lh: float = 1.45, color: str = INK) -> str:
+    """Texto em propriedades longas: é o que o Outlook de mesa entende sem surpresa."""
+    return f"font-family:{FONT};font-size:{size}px;font-weight:{weight};line-height:{lh};color:{color}"
 
 
 def e(s) -> str:
@@ -85,54 +100,51 @@ def build(digest: dict, today: datetime) -> tuple[str, str, str]:
     if len(subject) > 110:
         subject = subject[:108].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
-    # rótulos como os do site: "O essencial", "Mercados", "No radar" (cinza, sem caixa alta)
-    label = f"margin:30px 0 10px;font:600 13px/1.3 {FONT};color:{MUTED}"
-    box = f"background:{BG};border-radius:16px;padding:6px 18px"
+    T = 'role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%"'
+    line = f"border-top:1px solid {SEP};"
 
-    # mercados: uma linha por ativo, valor à direita e a variação numa pílula verde ou vermelha (como no portal)
+    def section(title: str, inner: str) -> str:
+        """Rótulo pequeno em caixa normal e, embaixo, as linhas separadas por filete."""
+        return (f'<tr><td class="ink" style="padding:36px 0 10px;{font(13, 700, 1.3)}">{title}</td></tr>'
+                f'<tr><td><table {T}>{inner}</table></td></tr>')
+
+    def row(inner: str, pad: str = "12px 0") -> str:
+        return f'<tr><td class="ink sep" style="{line}padding:{pad};{font(15.5)}">{inner}</td></tr>'
+
+    small = lambda t: f'<span class="ink" style="{font(13.5)}">{t}</span>'  # noqa: E731
+    strong = lambda t: f'<span class="ink" style="{font(15.5, 700, 1.4)}">{t}</span>'  # noqa: E731
+
+    # mercados: uma linha por ativo, valor à direita e a variação em verde ou vermelho contido (a única cor do e-mail)
     market = {q["name"]: q for q in digest.get("market", [])}
-    mk_rows = []
+    mk_rows = ""
     for name in ["Ibovespa", "Dólar", "S&P 500", "Treasury 10a", "Brent"]:
         q = market.get(name)
         if not q:
             continue
-        dec = 4 if q["unit"] == "R$" else 0 if q["price"] > 1000 else 2
+        dec = 2 if q["unit"] == "R$" else 0 if q["price"] > 1000 else 2
         up = q["change_pct"] >= 0
-        sep = f"border-top:1px solid {SEP};" if mk_rows else ""
-        mk_rows.append(
-            f'<tr><td style="{sep}padding:10px 0;font:500 14.5px {FONT};color:{INK}">{e(name)}</td>'
-            f'<td align="right" style="{sep}padding:10px 12px 10px 0;font:600 14.5px {FONT};color:{INK};white-space:nowrap">{fmt_num(q["price"], dec)}</td>'
-            f'<td align="right" style="{sep}padding:10px 0;width:74px"><span style="display:inline-block;min-width:58px;text-align:center;'
-            f'font:600 12.5px {FONT};color:#ffffff;background:{POS if up else NEG};border-radius:6px;padding:3px 7px">'
-            f'{"+" if up else "−"}{fmt_num(abs(q["change_pct"]), 2)}%</span></td></tr>')
-    market_html = (f'<h2 style="{label}">Mercados</h2><table role="presentation" cellspacing="0" cellpadding="0" style="width:100%;{box}">'
-                   f'<tr><td style="padding:2px 0"><table role="presentation" cellspacing="0" cellpadding="0" style="width:100%">'
-                   f'{"".join(mk_rows)}</table></td></tr></table>' if mk_rows else "")
+        mk_rows += (
+            f'<tr><td class="ink sep" style="{line}padding:9px 0;{font(15, 700, 1.3)}">{e(name)}</td>'
+            f'<td class="ink sep" align="right" style="{line}padding:9px 16px 9px 0;{font(15, 400, 1.3)};white-space:nowrap">'
+            f'{"R$ " if q["unit"] == "R$" else ""}{fmt_num(q["price"], dec)}</td>'
+            f'<td class="{"pos" if up else "neg"} sep" align="right" width="72" style="{line}padding:9px 0;'
+            f'{font(15, 700, 1.3, POS if up else NEG)};white-space:nowrap">{"+" if up else "−"}{fmt_num(abs(q["change_pct"]), 2)}%</td></tr>')
+    market_html = section("Mercados", mk_rows) if mk_rows else ""
 
-    # o essencial: número num círculo azul-claro, como na lista do briefing do site
+    # o essencial: numerado, um por linha
     tldr = "".join(
-        f'<tr><td style="vertical-align:top;padding:13px 14px 13px 0;width:24px;{"" if n == 1 else f"border-top:1px solid {SEP};"}">'
-        f'<div style="width:24px;height:24px;border-radius:12px;background:{ACCENT_SOFT};color:{ACCENT};text-align:center;'
-        f'font:600 12.5px/24px {FONT}">{n}</div></td>'
-        f'<td style="padding:13px 0;{"" if n == 1 else f"border-top:1px solid {SEP};"}font:400 15.5px/1.5 {FONT};color:{INK}">{e(t)}</td></tr>'
+        f'<tr><td class="ink sep" valign="top" width="30" style="{line}padding:13px 0;{font(14, 700, 1.6)}">{n}</td>'
+        f'<td class="ink sep" style="{line}padding:13px 0;{font(16, 400, 1.45)}">{e(t)}</td></tr>'
         for n, t in enumerate(b.get("tldr", []), 1))
 
-    pill = lambda text, fg, bg: (f'<span style="display:inline-block;font:600 11.5px {FONT};color:{fg};background:{bg};'  # noqa: E731
-                                 f'padding:2px 8px;border-radius:6px">{e(text)}</span>')
-
     deal_rows = ""
-    for k, it in enumerate(unique_deals(digest.get("deals", []))):
+    for it in unique_deals(digest.get("deals", [])):
         d = it["deal"]
-        parts = parties(d.get("buyer"), d.get("target"))
-        sep = f"border-top:1px solid {SEP};" if k else ""
-        deal_rows += (
-            f'<tr><td style="{sep}padding:12px 0;font:400 14.5px/1.5 {FONT};color:{INK}">'
-            f'{pill(d.get("type"), ACCENT, ACCENT_SOFT)}<br>'
-            f'<span style="font-weight:600">{e(parts)}</span><br><span style="color:{MUTED};font-size:13.5px">{e(d.get("value"))} · {e(d.get("stage"))}'
-            f'{" · " + e(d.get("sector")) if d.get("sector") else ""}</span></td></tr>')
-    deals_html = (f'<h2 style="{label}">Deals do dia</h2>'
-                  f'<table role="presentation" cellspacing="0" cellpadding="0" style="width:100%">{deal_rows}</table>'
-                  if deal_rows else "")
+        meta = " · ".join(e(x) for x in [d.get("type"), d.get("value"), d.get("stage"), d.get("sector")] if x)
+        nota = f'Nota {int(it["importance"])}/10' if it.get("importance") else ""
+        deal_rows += row(f'{strong(e(parties(d.get("buyer"), d.get("target"))))}<br>{small(meta)}'
+                         + (f'<br>{small(nota)}' if nota else ""))
+    deals_html = section("Deals do dia", deal_rows) if deal_rows else ""
 
     # Sexta-feira: resumo "M&A da semana" a partir da base histórica de deals.
     week_html = ""
@@ -147,16 +159,13 @@ def build(digest: dict, today: datetime) -> tuple[str, str, str]:
             for x in week:
                 sectors[x.get("sector") or "Outros"] = sectors.get(x.get("sector") or "Outros", 0) + 1
             top_sec = ", ".join(f"{k} ({n})" for k, n in sorted(sectors.items(), key=lambda kv: -kv[1])[:4])
-            rows = "".join(
-                f'<li style="margin:6px 0"><span style="font-weight:600">{e(parties(x.get("buyer"), x.get("target")))}</span>'
-                f'<span style="color:{MUTED}"> · {e(x.get("type"))} · {e(x.get("value") or "valor não divulgado")} · {e(x.get("stage"))}</span></li>'
+            rows = row(strong(f"{len(week)} deals novos e {len(moved)} mudanças de estágio nos últimos 7 dias.")
+                       + (f'<br>{small("Setores mais ativos: " + e(top_sec))}' if top_sec else ""))
+            rows += "".join(
+                row(f'{strong(e(parties(x.get("buyer"), x.get("target"))))}<br>'
+                    + small(" · ".join(e(v) for v in [x.get("type"), x.get("value") or "valor não divulgado", x.get("stage")] if v)))
                 for x in sorted(week, key=lambda x: -x.get("importance", 0))[:8])
-            week_html = (f'<h2 style="{label}">M&amp;A da semana</h2>'
-                         f'<div style="background:{ACCENT_SOFT};border-radius:16px;padding:16px 18px">'
-                         f'<p style="margin:0 0 6px;font:600 15px/1.5 {FONT};color:{INK}">{len(week)} deals novos e {len(moved)} '
-                         f'mudanças de estágio nos últimos 7 dias.</p>'
-                         + (f'<p style="margin:0 0 6px;font:400 14px/1.5 {FONT};color:{INK2}">Setores mais ativos: {e(top_sec)}</p>' if top_sec else "")
-                         + f'<ul style="margin:0;padding-left:18px;font:400 14px/1.5 {FONT};color:{INK}">{rows}</ul></div>')
+            week_html = section("M&amp;A da semana", rows)
 
     # leads que apareceram nesta edição: empresas com transação em aberto (para a equipe abordar)
     leads_db = json.loads((DATA / "leads_db.json").read_text(encoding="utf-8")) if (DATA / "leads_db.json").exists() else {}
@@ -165,59 +174,52 @@ def build(digest: dict, today: datetime) -> tuple[str, str, str]:
     leads_html = ""
     if fresh_leads:
         rows = "".join(
-            f'<tr><td style="{f"border-top:1px solid {SEP};" if k else ""}padding:12px 0;font:400 14.5px/1.5 {FONT};color:{INK}">'
-            f'<span style="font-weight:600">{e(x.get("company"))}</span> {pill(x.get("signal"), SIGNAL, SIGNAL_SOFT)}<br>'
-            f'<span style="color:{INK2};font-size:14px">{e(x.get("why"))}</span>'
-            + (f'<br><span style="color:{MUTED};font-size:13px">Contraparte: {e(x.get("counterparty"))} · Assessores: {e(x.get("advisors") or "não divulgado")}</span>'
-               if x.get("counterparty") and x.get("counterparty") != "não divulgado" else "")
-            + '</td></tr>' for k, x in enumerate(fresh_leads))
-        leads_html = (f'<h2 style="{label}">Leads novos</h2>'
-                      f'<table role="presentation" cellspacing="0" cellpadding="0" style="width:100%">{rows}</table>')
+            row(f'{strong(e(x.get("company")))} {small("· " + e(x.get("signal")))}<br>{e(x.get("why"))}'
+                + (f'<br>{small("Contraparte: " + e(x.get("counterparty")) + " · Assessores: " + e(x.get("advisors") or "não divulgado"))}'
+                   if x.get("counterparty") and x.get("counterparty") != "não divulgado" else ""))
+            for x in fresh_leads)
+        leads_html = section("Leads novos", rows)
 
     def bullets(title: str, items: list[str]) -> str:
-        if not items:
-            return ""
-        lis = "".join(f'<li style="margin:8px 0">{e(w)}</li>' for w in items)
-        return (f'<h2 style="{label}">{title}</h2><div style="background:{BG};border-radius:16px;padding:8px 18px 8px 16px">'
-                f'<ul style="margin:0;padding-left:18px;font:400 14.5px/1.5 {FONT};color:{INK2}">{lis}</ul></div>')
+        return section(title, "".join(row(e(w)) for w in items)) if items else ""
 
     watch_html = bullets("No radar", b.get("watchlist", []))
     conn_html = bullets("Conexões", b.get("connections", []))
     link = f"{SITE_URL}?e={today:%Y%m%d}"
 
-    body = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>{e(subject)}</title></head>
-<body style="margin:0;padding:0;background:{BG};-webkit-text-size-adjust:100%">
-<table role="presentation" cellspacing="0" cellpadding="0" style="width:100%;background:{BG}"><tr><td align="center" style="padding:24px 10px 32px">
-<table role="presentation" cellspacing="0" cellpadding="0" style="width:100%;max-width:640px">
-<tr><td style="padding:0 4px 14px">
-  <table role="presentation" cellspacing="0" cellpadding="0" style="width:100%"><tr>
-    <td style="width:32px"><div style="width:32px;height:32px;border-radius:9px;background:#000000;background-image:linear-gradient(160deg,#3a3a3c,#000000);
-      color:#ffffff;text-align:center;font:700 10.5px/32px {FONT};letter-spacing:.02em">FPM</div></td>
-    <td style="padding-left:10px;font:600 15px {FONT};color:{INK}">Portal FPM</td>
-    <td align="right" style="font:400 13px {FONT};color:{MUTED}">{e(long_date(today))}</td>
+    body = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark"><meta name="supported-color-schemes" content="light dark"><title>{e(subject)}</title>
+<style>{DARK_CSS}</style></head>
+<body class="bg" bgcolor="{WHITE}" style="margin:0;padding:0;background-color:{WHITE};-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%">
+<table {T} class="bg" bgcolor="{WHITE}" style="background-color:{WHITE}"><tr><td align="center" class="pad" style="padding:28px 32px 40px">
+<!--[if mso]><table role="presentation" cellspacing="0" cellpadding="0" border="0" width="600" align="center"><tr><td><![endif]-->
+<table {T} style="max-width:600px">
+<tr><td class="sep" style="padding:0 0 14px;border-bottom:1px solid {SEP}">
+  <table {T}><tr>
+    <td class="ink" style="{font(15, 700, 1.3)}">Portal FPM</td>
+    <td class="ink" align="right" style="{font(13, 400, 1.3)}">{e(long_date(today))}</td>
   </tr></table>
 </td></tr>
-<tr><td style="background:#ffffff;border:1px solid {SEP};border-radius:22px;padding:28px 26px 30px">
-  <div style="font:600 12px/1 {FONT};letter-spacing:.04em;text-transform:uppercase;color:{ACCENT}">Manchete do dia</div>
-  <h1 style="margin:14px 0 12px;font:700 28px/1.16 {FONT_D};letter-spacing:-.03em;color:{INK}">{e(b["headline"])}</h1>
-  <p style="margin:0;font:400 17px/1.45 {FONT};color:{INK2}">{e(b.get("mood"))}</p>
-  <h2 style="{label}">O essencial</h2>
-  <table role="presentation" cellspacing="0" cellpadding="0" style="width:100%">{tldr}</table>
-  {market_html}
-  {week_html}
-  {deals_html}
-  {leads_html}
-  {watch_html}
-  {conn_html}
-  <table role="presentation" cellspacing="0" cellpadding="0" style="margin:30px 0 0"><tr><td style="background:{ACCENT};border-radius:980px">
-    <a href="{link}" style="display:inline-block;padding:12px 22px;font:600 15px {FONT};color:#ffffff;text-decoration:none">Abrir a edição completa</a>
+<tr><td class="ink" style="padding:34px 0 0;{font(13, 700, 1.3)}">Manchete</td></tr>
+<tr><td class="ink h1" style="padding:12px 0 16px;{font(32, 700, 1.1)};letter-spacing:-.6px">{e(b["headline"])}</td></tr>
+<tr><td class="ink" style="{font(18, 400, 1.45)}">{e(b.get("mood"))}</td></tr>
+{section("O essencial", tldr)}
+{market_html}
+{week_html}
+{deals_html}
+{leads_html}
+{watch_html}
+{conn_html}
+<tr><td style="padding:40px 0 0">
+  <table role="presentation" cellspacing="0" cellpadding="0" border="0"><tr><td class="btn" bgcolor="{INK}" style="background-color:{INK}">
+    <a href="{link}" style="display:inline-block;padding:13px 22px;{font(15, 700, 1.2, WHITE)};text-decoration:none">Abrir a edição completa no portal</a>
   </td></tr></table>
 </td></tr>
-<tr><td style="padding:16px 12px 0;font:400 12px/1.5 {FONT};color:{MUTED};text-align:center">
-  Resumo gerado automaticamente a partir de {digest["stats"]["sources_ok"]} veículos nacionais e internacionais.
-  As análises são feitas por IA; confira a fonte original antes de usar.</td></tr>
+<tr><td class="ink sep" style="padding:16px 0 0;margin:0;{font(12.5, 400, 1.5)}">
+  <div style="margin-top:28px;padding-top:16px;border-top:1px solid {SEP}" class="sep">Resumo gerado automaticamente a partir de {digest["stats"]["sources_ok"]} veículos nacionais e internacionais.
+  As análises são feitas por IA; confira a fonte original antes de usar.</div></td></tr>
 </table>
+<!--[if mso]></td></tr></table><![endif]-->
 </td></tr></table></body></html>"""
 
     text = "\n".join([
