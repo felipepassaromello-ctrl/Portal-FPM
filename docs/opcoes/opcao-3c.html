@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opção 3c · Índice ao lado</title>
+<!-- Variação 3c: a mais compacta das três. Schibsted Grotesk, navegação como um índice de texto à esquerda, leitura no
+     meio e os mercados à direita em tabela alinhada (linha da semana, valor e variação). Cabe mais na primeira tela,
+     sem mudar o tom. -->
+<style>
+@font-face { font-family: "Schibsted"; font-weight: 400 900; src: url("fonts/schibsted-grotesk-latin-wght-normal.woff2") format("woff2"); }
+:root { --tinta: #15171a; --papel: #fff; --fio: #e4e5e7; --sobe: #1d7a4c; --cai: #b3382f; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 16px/1.45 "Schibsted", sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+.pagina { max-width: 1440px; margin: 0 auto; padding: 44px 64px 110px; display: grid; grid-template-columns: 168px minmax(0, 1fr) 372px; column-gap: 72px; }
+
+.lado { position: sticky; top: 44px; align-self: start; font-size: 15px; }
+.lado .marca { display: block; font-weight: 800; font-size: 17px; letter-spacing: -.02em; margin-bottom: 34px; }
+#nav a { display: flex; justify-content: space-between; padding: 6px 0; }
+#nav a[aria-current] { font-weight: 800; }
+#nav span { font-size: 13px; }
+#quando { display: block; margin-top: 34px; font-size: 13px; line-height: 1.45; }
+
+.rotulo { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 14px; font-size: 13.5px; font-weight: 700; }
+.rotulo a, .rotulo .leve { font-weight: 400; }
+.rotulo a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+section + section { margin-top: 64px; }
+small { display: block; margin-top: 2px; font-size: 13.5px; font-weight: 400; letter-spacing: 0; }
+
+h1 { margin: 0 0 20px; font-weight: 800; font-size: 50px; line-height: 1.03; letter-spacing: -.04em; text-wrap: balance; }
+#m-resumo { margin: 0 0 12px; max-width: 44ch; font-size: 20px; line-height: 1.4; letter-spacing: -.012em; }
+#m-pe { font-size: 14px; font-weight: 700; }
+
+#essencial li { display: grid; grid-template-columns: 30px 1fr; padding: 12px 0; border-top: 1px solid var(--fio); }
+#essencial .n { font-size: 14px; font-weight: 700; padding-top: 3px; }
+#essencial .t { font-size: 18.5px; font-weight: 700; line-height: 1.25; letter-spacing: -.02em; }
+.dupla { display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; margin-top: 64px; }
+.dupla section + section { margin-top: 0; }
+
+/* mercados em tabela: nome, linha da semana, valor, variação */
+#mercados li { display: grid; grid-template-columns: 1fr 64px 92px 68px; gap: 12px; align-items: center; padding: 9px 0; border-top: 1px solid var(--fio); }
+#mercados .nm { font-size: 15.5px; font-weight: 700; letter-spacing: -.01em; }
+#mercados .nm small { display: none; }
+#mercados svg { width: 64px; height: 20px; overflow: visible; }
+#mercados polyline { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+#mercados .vl { text-align: right; font-size: 15px; }
+#mercados .ch { text-align: right; font-size: 15px; font-weight: 700; }
+.sobe svg, .sobe .ch { color: var(--sobe); } .cai svg, .cai .ch { color: var(--cai); }
+
+.linhas li { display: grid; grid-template-columns: 50px 1fr auto; gap: 12px; align-items: baseline; padding: 10px 0; border-top: 1px solid var(--fio); }
+.linhas .d { font-size: 13.5px; font-weight: 700; }
+.linhas .t { font-size: 15.5px; font-weight: 700; line-height: 1.3; letter-spacing: -.012em; }
+.linhas .v { font-size: 14.5px; white-space: nowrap; }
+
+@media (max-width: 900px) {
+  .pagina { display: block; padding: 18px 20px 72px; }
+  .lado { position: static; margin-bottom: 44px; } .lado .marca { margin-bottom: 10px; }
+  #nav { display: flex; gap: 20px; overflow-x: auto; scrollbar-width: none; margin-right: -20px; padding-right: 20px; white-space: nowrap; } #nav a { gap: 5px; } #quando { display: none; }
+  h1 { font-size: 38px; } #m-resumo { font-size: 18px; }
+  .dupla { grid-template-columns: 1fr; row-gap: 56px; margin-top: 56px; } section + section, .direita { margin-top: 56px; }
+  #mercados li { grid-template-columns: 1fr 56px 84px 64px; gap: 8px; } #mercados svg { width: 56px; }
+  .linhas li { grid-template-columns: 48px 1fr; } .linhas .v { grid-column: 2; }
+}
+</style>
+</head>
+<body>
+<div class="pagina">
+  <aside class="lado"><a class="marca" href="#">Portal FPM</a><nav id="nav"></nav><span id="quando"></span></aside>
+  <main>
+    <section>
+      <p class="rotulo" id="m-rotulo"></p>
+      <h1 id="m-titulo"></h1>
+      <p id="m-resumo"></p>
+      <div id="m-pe"></div>
+    </section>
+    <section>
+      <p class="rotulo"><span>O essencial</span><a href="#" id="mais-noticias"></a></p>
+      <ol id="essencial"></ol>
+    </section>
+    <div class="dupla">
+      <section><p class="rotulo"><span>Desde as 8h</span><a href="#" id="mais-desde8"></a></p><ul class="linhas" id="desde8"></ul></section>
+      <section><p class="rotulo"><span>Deals</span><a href="#" id="mais-deals"></a></p><ul class="linhas" id="deals"></ul></section>
+    </div>
+  </main>
+  <div class="direita">
+    <section><p class="rotulo"><span>Mercados</span><span class="leve">5 pregões</span></p><ul id="mercados"></ul></section>
+    <section><p class="rotulo"><span>Próximos dias</span><a href="#">Agenda</a></p><ul class="linhas" id="agenda"></ul></section>
+  </div>
+</div>
+<script src="dados.js"></script>
+<script src="opcao-3x.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opção 1 · Ilha</title>
+<!-- Direção 1, "Ilha": a home é um pedaço do Mundo das companhias visto de cima. Mar, areia, gramado, quadras com
+     meio-fio na cor da editoria e os mercados como prédios da maquete. Referências: o próprio Mundo (src/mundo/map.js)
+     e os mapas ilustrados da revista Monocle. -->
+<style>
+@font-face { font-family: "Bricolage"; font-weight: 200 800; src: url("fonts/bricolage-grotesque-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Plex Mono"; font-weight: 500; src: url("fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2"); }
+:root {
+  --mar: #2aa9c9; --raso: #86dbe2; --areia: #f6e3a1; --grama: #6db44a; --grama-2: #8fcc62; --tinta: #0d1b24; --branco: #ffffff;
+  --sobe: #00a86b; --cai: #e5383b;
+  --tech: #da6197; --mna: #519bf1; --mercados: #45c1e1; --macro: #9a6bdd; --politica: #dc5b5b; --empresas: #f0ae35;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--mar); color: var(--tinta); font: 500 16px/1.4 "Bricolage", sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+
+/* o mar: barra de navegação escrita na água, com veleiros */
+.mar { position: relative; padding: 22px 36px 46px; overflow: hidden; }
+.topo { display: flex; align-items: center; gap: 30px; height: 44px; margin-bottom: 26px; }
+.marca { font: 800 22px/1 "Bricolage"; letter-spacing: -.02em; background: var(--tinta); color: var(--branco); padding: 9px 11px 10px; }
+.nav { display: flex; gap: 24px; flex-wrap: wrap; font: 700 17px/1 "Bricolage"; letter-spacing: -.01em; }
+.nav a[aria-current] { box-shadow: 0 5px 0 var(--branco); }
+.nav b { font: 500 12.5px "Plex Mono"; margin-left: 4px; }
+.quando { margin-left: auto; text-align: right; font: 500 12.5px/1.35 "Plex Mono"; text-transform: uppercase; letter-spacing: .06em; }
+.barco { position: absolute; width: 34px; }
+
+/* a ilha: areia, água rasa em volta, gramado, quadras */
+.ilha { position: relative; background: var(--grama); border: 9px solid var(--areia); box-shadow: 0 0 0 16px var(--raso); padding: 20px; display: grid; gap: 18px;
+  grid-template-columns: repeat(12, minmax(0, 1fr)); }
+.quadra { background: var(--branco); border: 6px solid var(--c, var(--tinta)); padding: 24px 26px 22px; }
+.bairro { display: flex; align-items: center; gap: 9px; margin: 0 0 14px; font: 500 12.5px/1 "Plex Mono"; text-transform: uppercase; letter-spacing: .1em; }
+.bairro::before { content: ""; width: 11px; height: 11px; background: var(--c); }
+
+.manchete { grid-column: span 8; --c: var(--tech); display: flex; flex-direction: column; }
+.manchete h1 { margin: 0 0 20px; font: 800 80px/.95 "Bricolage"; letter-spacing: -.035em; text-wrap: balance; }
+.manchete .resumo { margin: 0 0 18px; max-width: 44ch; font: 500 24px/1.3 "Bricolage"; letter-spacing: -.015em; }
+.manchete .pe { margin-top: auto; font: 700 16px "Bricolage"; }
+
+.essencial { grid-column: span 4; --c: var(--mna); }
+.essencial ol { margin: 0; padding: 0; list-style: none; counter-reset: e; }
+.essencial li { counter-increment: e; display: grid; grid-template-columns: 30px 1fr; padding: 11px 0; border-top: 2px solid var(--tinta); font: 600 16px/1.25 "Bricolage"; letter-spacing: -.01em; }
+.essencial li:first-child { border-top: 0; padding-top: 0; }
+.essencial li::before { content: counter(e); font: 800 22px/1 "Bricolage"; }
+.essencial li span { display: block; margin-top: 3px; font: 500 12px "Plex Mono"; text-transform: uppercase; letter-spacing: .05em; }
+
+/* os mercados como prédios da maquete: altura pela variação na semana, cobertura verde ou vermelha */
+.pregao { grid-column: span 12; background: var(--grama-2); border: 6px solid var(--mercados); padding: 20px 22px 18px; }
+.pregao .bairro { margin-bottom: 0; }
+.pregao .bairro::before { background: var(--mercados); }
+.pregao .bairro em { font-style: normal; margin-left: auto; text-transform: none; letter-spacing: 0; }
+.skyline { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 10px; align-items: end; }
+.predio { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+.predio svg { display: block; overflow: visible; }
+.placa { width: 100%; margin-top: 6px; background: var(--branco); padding: 7px 9px 8px; font: 500 12px/1.35 "Plex Mono"; text-transform: uppercase; letter-spacing: .05em; }
+.placa b { display: block; font: 800 17px/1.1 "Bricolage"; letter-spacing: -.01em; text-transform: none; }
+.placa i { display: block; font: 800 17px/1.15 "Bricolage"; letter-spacing: -.01em; }
+.placa i.sobe { color: #007a4d; } .placa i.cai { color: #c81e22; }
+
+.agenda { grid-column: span 4; --c: var(--empresas); }
+.deals { grid-column: span 5; --c: var(--macro); }
+.portal { grid-column: span 3; --c: var(--tinta); background: var(--tinta); color: var(--branco); }
+.linhas { margin: 0; padding: 0; list-style: none; }
+.linhas li { display: grid; grid-template-columns: 62px 1fr auto; gap: 10px; align-items: baseline; padding: 9px 0; border-top: 2px solid var(--tinta); font: 600 16px/1.25 "Bricolage"; }
+.linhas li:first-child { border-top: 0; padding-top: 0; }
+.linhas .d { font: 500 13px "Plex Mono"; }
+.linhas .v { font: 800 16px "Bricolage"; text-align: right; }
+.portal a { display: flex; justify-content: space-between; align-items: baseline; padding: 6px 0; border-top: 2px solid var(--branco); font: 600 16px "Bricolage"; }
+.portal a:first-of-type { border-top: 0; }
+.portal a b { font: 800 30px/1 "Bricolage"; letter-spacing: -.03em; }
+.portal .bairro::before { background: var(--branco); }
+.mundo { display: block !important; margin-top: 14px; background: var(--areia); color: var(--tinta); padding: 12px 14px !important; font: 800 17px/1.15 "Bricolage" !important; border: 0 !important; }
+
+.arvore { position: absolute; width: 16px; height: 16px; border-radius: 50%; background: #3f8f3a; box-shadow: 3px 3px 0 rgba(13, 27, 36, .22); }
+.arvore.ipe { background: #f2c230; } .arvore.rosa { background: #e57fb0; }
+
+@media (max-width: 900px) {
+  .mar { padding: 14px 12px 34px; }
+  .topo { flex-wrap: wrap; height: auto; gap: 12px 16px; margin-bottom: 18px; }
+  .nav { order: 3; width: 100%; gap: 10px 16px; font-size: 15px; }
+  .quando { font-size: 11px; }
+  .ilha { border-width: 7px; box-shadow: 0 0 0 10px var(--raso); padding: 10px; gap: 10px; }
+  .ilha > * { grid-column: span 12 !important; }
+  .quadra { padding: 18px 16px; border-width: 5px; }
+  .manchete h1 { font-size: 40px; }
+  .manchete .resumo { font-size: 18px; }
+  .pregao { padding: 14px 10px; }
+  .skyline { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 8px; }
+  .placa { font-size: 10.5px; padding: 6px 6px 7px; } .placa b { font-size: 15px; }
+  .linhas li { grid-template-columns: 52px 1fr; } .linhas .v { grid-column: 2; text-align: left; }
+  .barco, .arvore, .pregao .bairro em { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="mar">
+  <svg class="barco" style="right: 330px; top: 14px" viewBox="0 0 34 30"><path d="M16 2v20L4 22z" fill="#fff"/><path d="M18 6v16h10z" fill="#ffd23f"/><path d="M2 24h30l-4 5H6z" fill="#0d1b24"/></svg>
+  <svg class="barco" style="left: 66%; top: 46px; width: 24px" viewBox="0 0 34 30"><path d="M16 2v20L4 22z" fill="#fff"/><path d="M18 6v16h10z" fill="#e5383b"/><path d="M2 24h30l-4 5H6z" fill="#0d1b24"/></svg>
+  <header class="topo">
+    <a class="marca" href="#">FPM</a>
+    <nav class="nav" id="nav"></nav>
+    <div class="quando" id="quando"></div>
+  </header>
+
+  <main class="ilha">
+    <article class="quadra manchete">
+      <p class="bairro" id="m-bairro"></p>
+      <h1 id="m-titulo"></h1>
+      <p class="resumo" id="m-resumo"></p>
+      <div class="pe" id="m-pe"></div>
+    </article>
+
+    <section class="quadra essencial">
+      <p class="bairro">O essencial de hoje</p>
+      <ol id="essencial"></ol>
+    </section>
+
+    <section class="pregao">
+      <p class="bairro">Mercados <em>cada prédio tem a altura da variação; cobertura verde subiu, vermelha caiu</em></p>
+      <div class="skyline" id="skyline"></div>
+    </section>
+
+    <section class="quadra agenda">
+      <p class="bairro">Próximos dias</p>
+      <ul class="linhas" id="agenda"></ul>
+    </section>
+    <section class="quadra deals">
+      <p class="bairro">Deals da semana</p>
+      <ul class="linhas" id="deals"></ul>
+    </section>
+    <section class="quadra portal">
+      <p class="bairro">Hoje no portal</p>
+      <div id="portal"></div>
+      <a class="mundo" href="#">Abrir o Mundo das&nbsp;companhias&nbsp;→</a>
+    </section>
+
+  </main>
+</div>
+
+<script src="dados.js"></script>
+<script>
+const D = window.DADOS, $ = (s) => document.querySelector(s);
+const pct = (x) => (x > 0 ? "+" : "−") + Math.abs(x).toFixed(2).replace(".", ",") + "%";
+$("#nav").innerHTML = D.abas.filter(([n]) => !/Desde|Ofertas|Pessoas|Base/.test(n)).map(([n, c], i) => `<a href="#"${i ? "" : " aria-current"}>${n}${c != null ? `<b>${c}</b>` : ""}</a>`).join("");
+$("#quando").innerHTML = `${D.dataLonga}<br>fechada às ${D.atualizado} · ${D.contagem.fontes_ok} de ${D.contagem.fontes} fontes`;
+$("#m-bairro").textContent = D.manchete_cat;
+$("#m-titulo").textContent = D.manchete;
+$("#m-resumo").textContent = D.manchete_resumo;
+$("#m-pe").textContent = `${D.manchete_fonte}, ${D.manchete_hora}. ${D.manchete_porque}`;
+$("#essencial").innerHTML = D.essencial.slice(1, 7).map((e) => `<li><div>${e.t}<span>${e.fonte}</span></div></li>`).join("");
+
+// prédio isométrico: face clara à esquerda (sol), vidro à direita, cobertura na cor do movimento
+function predio(h, cor) {
+  const a = 30, b = 15, base = h + 2 * b + 4, W = 2 * a + 16, cx = W / 2;
+  const jan = [];
+  for (let y = base - 9; y > base - h + 4; y -= 9) jan.push(`<path d="M${cx - a} ${y - b}L${cx} ${y}L${cx + a} ${y - b}" fill="none" stroke="#8fa9ba" stroke-width="1"/>`);
+  return `<svg width="${W}" height="${base + 4}" viewBox="0 0 ${W} ${base + 4}">
+    <path d="M${cx} ${base}l${a} ${-b}l26 13l${-a} ${b}z" fill="#0d1b24" opacity=".2"/>
+    <path d="M${cx - a} ${base - b}L${cx} ${base}V${base - h}L${cx - a} ${base - b - h}z" fill="#ffffff"/>
+    <path d="M${cx} ${base}L${cx + a} ${base - b}V${base - b - h}L${cx} ${base - h}z" fill="#c4d6e2"/>
+    ${jan.join("")}
+    <path d="M${cx} ${base - h}L${cx + a} ${base - b - h}L${cx} ${base - 2 * b - h}L${cx - a} ${base - b - h}z" fill="${cor}"/></svg>`;
+}
+const maior = Math.max(...D.mercados.map((m) => Math.abs(m.chg)));
+$("#skyline").innerHTML = D.mercados.map((m) => {
+  const h = Math.round(14 + (Math.abs(m.chg) / maior) * 118);
+  return `<div class="predio">${predio(h, m.chg >= 0 ? "#00a86b" : "#e5383b")}<div class="placa"><b>${m.n}</b>${m.v} <i class="${m.chg >= 0 ? "sobe" : "cai"}">${pct(m.chg)}</i></div></div>`;
+}).join("");
+
+$("#agenda").innerHTML = D.agenda.map((a) => `<li><span class="d">${a.data}</span><span>${a.cia}</span><span class="v">${a.tipo}</span></li>`).join("");
+const vistos = new Set();
+$("#deals").innerHTML = D.deals.filter((x) => !vistos.has(x.comprador) && vistos.add(x.comprador)).slice(0, 4)
+  .map((x) => `<li><span class="d">${x.data}</span><span>${x.comprador} → ${x.alvo}</span><span class="v">${x.valor.replace("cerca de ", "").replace(/ \(.*/, "").replace("bilhões", "bi").replace("milhões", "mi")}</span></li>`).join("");
+const c = D.contagem;
+$("#portal").innerHTML = [["Notícias", c.noticias], ["Leads abertos", c.leads], ["Deals na semana", c.deals_semana], ["Ofertas públicas", c.ofertas]].map(([n, v]) => `<a href="#">${n}<b>${v}</b></a>`).join("");
+</script>
+</body>
+</html>

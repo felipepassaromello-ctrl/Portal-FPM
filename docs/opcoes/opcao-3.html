@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opção 3 · Número</title>
+<!-- Direção 3, "Número": o portal amanhece da cor do mercado. Uma faixa de cor cheia (verde se a bolsa subiu, laranja
+     se caiu) com um número gigante e uma linha só; embaixo, branco, texto preto grande e nada em volta.
+     Referência: Robinhood (um número, uma linha, uma cor). -->
+<style>
+@font-face { font-family: "Unbounded"; font-weight: 200 900; src: url("fonts/unbounded-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Hanken"; font-weight: 100 900; src: url("fonts/hanken-grotesk-latin-wght-normal.woff2") format("woff2"); }
+:root { --cor: #00c805; --cor-texto: #008a03; --sobe: #008a03; --cai: #e04600; --preto: #000; --branco: #fff; }
+body.caiu { --cor: #ff5000; --cor-texto: #e04600; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--branco); color: var(--preto); font: 500 18px/1.4 "Hanken", sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+
+.faixa { position: relative; background: var(--cor); padding: 26px 56px 0; height: 468px; overflow: hidden; }
+.topo { position: relative; z-index: 2; display: flex; align-items: baseline; gap: 34px; font: 700 17px "Hanken"; }
+.topo .marca { font: 800 20px "Unbounded"; letter-spacing: -.02em; margin-right: 10px; }
+.topo a[aria-current] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 7px; }
+.topo .quando { margin-left: auto; font-weight: 700; }
+.indice { position: relative; z-index: 2; margin-top: 54px; }
+.indice .nome { font: 800 24px "Hanken"; letter-spacing: -.01em; }
+.indice .valor { margin: 0 0 0 -8px; font: 800 196px/.95 "Unbounded"; letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
+.indice .var { margin-top: 10px; font: 800 30px "Hanken"; letter-spacing: -.02em; }
+.grafico { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 300px; }
+
+.pagina { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 80px; padding: 56px 56px 80px; }
+.rotulo { margin: 0 0 14px; font: 800 17px "Hanken"; color: var(--cor-texto); }
+h1 { margin: 0 0 20px; font: 800 64px/1 "Hanken"; letter-spacing: -.04em; text-wrap: balance; }
+.resumo { margin: 0 0 12px; max-width: 34ch; font: 500 26px/1.3 "Hanken"; letter-spacing: -.015em; }
+.pe { font: 800 18px "Hanken"; }
+.lista { margin: 64px 0 0; padding: 0; list-style: none; }
+.lista li { display: grid; grid-template-columns: 76px 1fr; align-items: start; margin-bottom: 30px; }
+.lista .n { font: 800 44px/.9 "Unbounded"; letter-spacing: -.05em; color: var(--cor-texto); }
+.lista b { display: block; font: 700 25px/1.18 "Hanken"; letter-spacing: -.02em; }
+.lista span { display: block; margin-top: 4px; font: 800 16px "Hanken"; }
+
+.carteira { margin: 0 0 64px; padding: 0; list-style: none; }
+.carteira li { display: grid; grid-template-columns: 1fr 96px auto; gap: 18px; align-items: center; padding: 13px 0; }
+.carteira .nm { font: 800 23px "Hanken"; letter-spacing: -.02em; }
+.carteira .nm small { display: block; font: 600 16px "Hanken"; letter-spacing: 0; }
+.carteira svg { width: 96px; height: 34px; overflow: visible; }
+.carteira .ch { min-width: 118px; text-align: right; font: 800 23px "Unbounded"; letter-spacing: -.05em; }
+.sobe { color: var(--sobe); } .cai { color: var(--cai); }
+.fila { margin: 0 0 56px; padding: 0; list-style: none; }
+.fila li { display: grid; grid-template-columns: 74px 1fr auto; gap: 14px; align-items: baseline; padding: 9px 0; font: 700 20px/1.25 "Hanken"; letter-spacing: -.015em; }
+.fila .d { font: 800 17px "Unbounded"; letter-spacing: -.05em; }
+.fila .v { font-weight: 800; text-align: right; white-space: nowrap; }
+.totais { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 20px; }
+.totais a b { display: block; font: 800 58px/1 "Unbounded"; letter-spacing: -.06em; }
+.totais a { font: 800 18px "Hanken"; }
+
+@media (max-width: 900px) {
+  .faixa { padding: 16px 18px 0; height: 356px; }
+  .topo { gap: 16px; font-size: 15px; flex-wrap: wrap; } .topo .oculta, .topo .quando { display: none; }
+  .indice { margin-top: 40px; } .indice .nome { font-size: 20px; } .indice .valor { margin-left: -3px; font-size: 74px; } .indice .var { font-size: 21px; }
+  .grafico { height: 170px; }
+  .pagina { grid-template-columns: minmax(0, 1fr); gap: 48px; padding: 34px 18px 60px; }
+  h1 { font-size: 40px; } .resumo { font-size: 21px; }
+  .lista { margin-top: 44px; } .lista li { grid-template-columns: 50px 1fr; margin-bottom: 24px; } .lista .n { font-size: 32px; } .lista b { font-size: 21px; }
+  .carteira li { grid-template-columns: 1fr 64px auto; gap: 10px; } .carteira svg { width: 64px; } .carteira .nm { font-size: 20px; } .carteira .ch { min-width: 96px; font-size: 19px; }
+  .fila li { grid-template-columns: 62px 1fr; font-size: 18px; } .fila .v { grid-column: 2; text-align: left; }
+  .totais a b { font-size: 46px; }
+}
+</style>
+</head>
+<body>
+<header class="faixa">
+  <nav class="topo" id="topo"></nav>
+  <div class="indice">
+    <div class="nome" id="i-nome"></div>
+    <div class="valor" id="i-valor"></div>
+    <div class="var" id="i-var"></div>
+  </div>
+  <svg class="grafico" id="grafico" viewBox="0 0 1440 300" preserveAspectRatio="none"></svg>
+</header>
+
+<main class="pagina">
+  <div>
+    <p class="rotulo" id="m-rotulo"></p>
+    <h1 id="m-titulo"></h1>
+    <p class="resumo" id="m-resumo"></p>
+    <div class="pe" id="m-pe"></div>
+    <ol class="lista" id="lista"></ol>
+  </div>
+  <div>
+    <p class="rotulo">Os outros mercados</p>
+    <ul class="carteira" id="carteira"></ul>
+    <p class="rotulo">Assembleias nos próximos dias</p>
+    <ul class="fila" id="agenda"></ul>
+    <p class="rotulo">Deals da semana</p>
+    <ul class="fila" id="deals"></ul>
+    <div class="totais" id="totais"></div>
+  </div>
+</main>
+
+<script src="dados.js"></script>
+<script>
+const D = window.DADOS, $ = (s) => document.querySelector(s), c = D.contagem;
+const pct = (x) => (x > 0 ? "+" : "−") + Math.abs(x).toFixed(2).replace(".", ",") + "%";
+const ibov = D.mercados[0];
+document.body.classList.toggle("caiu", ibov.chg < 0);
+$("#topo").innerHTML = `<a class="marca" href="#">FPM</a>` + D.abas.filter(([n]) => !/Desde|Ofertas|Pessoas|Base/.test(n)).map(([n], i) => `<a href="#" class="${i > 2 ? "oculta" : ""}"${i ? "" : " aria-current"}>${n}</a>`).join("") + `<span class="quando">${D.dataLonga}</span>`;
+$("#i-nome").textContent = ibov.n;
+$("#i-valor").textContent = ibov.v;
+$("#i-var").textContent = `${pct(ibov.chg)} no último pregão`;
+// uma linha só, preta, de ponta a ponta, com o ponto de hoje
+{ const s = ibov.spark, lo = Math.min(...s), hi = Math.max(...s);
+  const pts = s.map((v, i) => [1440 * (0.36 + 0.6 * (i / (s.length - 1))), 262 - ((v - lo) / (hi - lo)) * 200]);
+  const todos = [[-20, pts[0][1] + 14], ...pts, [1470, pts.at(-1)[1] - 4]];
+  $("#grafico").innerHTML = `<polyline points="${todos.map((p) => p.join(",")).join(" ")}" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>`; }
+$("#m-rotulo").textContent = `A manchete de hoje · ${D.manchete_cat}`;
+$("#m-titulo").textContent = D.manchete;
+$("#m-resumo").textContent = D.manchete_resumo;
+$("#m-pe").textContent = `${D.manchete_fonte}, ${D.manchete_hora}`;
+$("#lista").innerHTML = D.essencial.slice(1, 7).map((e, i) => `<li><span class="n">${i + 2}</span><div><b>${e.t}</b><span>${e.fonte}</span></div></li>`).join("");
+const mini = (s) => { const lo = Math.min(...s), hi = Math.max(...s); return s.map((v, i) => `${(i / (s.length - 1)) * 96},${31 - ((v - lo) / (hi - lo || 1)) * 28}`).join(" "); };
+$("#carteira").innerHTML = D.mercados.slice(1).map((m) => { const k = m.chg >= 0 ? "sobe" : "cai";
+  return `<li><div class="nm">${m.n}<small>${m.v}</small></div><svg viewBox="0 0 96 34"><polyline points="${mini(m.spark)}" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" class="${k}"/></svg><div class="ch ${k}">${pct(m.chg)}</div></li>`; }).join("");
+$("#agenda").innerHTML = D.agenda.map((a) => `<li><span class="d">${a.data}</span><span>${a.cia}</span><span class="v">${a.tipo}</span></li>`).join("");
+const curto = (v) => v.replace("cerca de ", "").replace(/ \(.*/, "").replace("bilhões", "bi").replace("milhões", "mi");
+const vistos = new Set();
+$("#deals").innerHTML = D.deals.filter((x) => !vistos.has(x.comprador) && vistos.add(x.comprador) && x.comprador.length < 20).slice(0, 3).map((x) => `<li><span class="d">${x.data}</span><span>${x.comprador} compra ${x.alvo}</span><span class="v">${curto(x.valor)}</span></li>`).join("");
+$("#totais").innerHTML = [["notícias na edição", c.noticias], ["leads em aberto", c.leads], ["deals novos na semana", c.deals_semana], ["ofertas públicas", c.ofertas]].map(([k, v]) => `<a href="#"><b>${v}</b>${k}</a>`).join("");
+</script>
+</body>
+</html>

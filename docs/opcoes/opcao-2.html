@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opção 2 · Pregão</title>
+<!-- Direção 2, "Pregão": o briefing como tela de terminal. Preto, texto sempre aceso (branco, âmbar, ciano), barras de
+     título em cor cheia, menu numerado pelos atalhos e os mercados como uma faixa de mapa de calor.
+     Referência: o Terminal Bloomberg (função TOP e os monitores de mercado). -->
+<style>
+@font-face { font-family: "Martian"; font-weight: 100 800; font-stretch: 75% 112.5%; src: url("fonts/martian-mono-latin-wdth-normal.woff2") format("woff2"); }
+:root { --preto: #000; --branco: #fff; --ambar: #ffa028; --ciano: #4dc3ff; --verde: #00d26a; --vermelho: #ff433d; --amarelo: #ffe600; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--preto); color: var(--branco); font: 400 13px/1.45 "Martian", monospace; font-stretch: 80%; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+.tela { min-height: 100vh; display: flex; flex-direction: column; }
+
+.comando { display: flex; justify-content: space-between; gap: 20px; background: var(--ambar); color: var(--preto); padding: 7px 16px; font-weight: 700; font-size: 14px; text-transform: uppercase; }
+.menu { display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 9px 16px; color: var(--ambar); font-weight: 600; text-transform: uppercase; }
+.menu a[aria-current] { background: var(--branco); color: var(--preto); padding: 0 6px; }
+.menu b { color: var(--branco); font-weight: 600; }
+
+/* mapa de calor: cada mercado é uma célula de cor cheia, verde ou vermelha */
+.calor { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 2px; padding: 0 2px; }
+.cel { position: relative; padding: 9px 12px 10px; color: var(--preto); background: var(--verde); overflow: hidden; }
+.cel.cai { background: var(--vermelho); }
+.cel span { display: block; font-weight: 700; font-size: 12.5px; text-transform: uppercase; }
+.cel b { display: block; margin: 2px 0 0; font-weight: 800; font-size: 23px; line-height: 1.15; font-stretch: 75%; letter-spacing: -.03em; white-space: nowrap; }
+.cel i { font-style: normal; font-weight: 600; font-size: 12.5px; }
+.cel svg { position: absolute; right: 10px; bottom: 10px; width: 54px; height: 20px; }
+
+.corpo { flex: 1; display: grid; grid-template-columns: minmax(0, 1.72fr) minmax(0, 1fr); gap: 2px; padding: 2px; }
+.painel { min-width: 0; }
+.barra { display: flex; justify-content: space-between; gap: 12px; padding: 4px 14px; background: var(--ciano); color: var(--preto); font-weight: 700; text-transform: uppercase; }
+.barra.ambar { background: var(--ambar); } .barra.amarelo { background: var(--amarelo); } .barra.branco { background: var(--branco); }
+
+.top { padding: 16px 14px 18px; }
+.top .de { color: var(--ciano); font-weight: 600; text-transform: uppercase; }
+.top h1 { margin: 8px 0 10px; font-weight: 800; font-size: 46px; line-height: 1.04; font-stretch: 75%; letter-spacing: -.025em; text-transform: uppercase; text-wrap: balance; }
+.top p { margin: 0; max-width: 78ch; color: var(--ambar); font-size: 15px; font-weight: 500; }
+
+table { width: 100%; border-collapse: collapse; }
+td { padding: 4px 8px; vertical-align: top; }
+td:first-child { padding-left: 14px; }
+tr + tr td { border-top: 1px solid #2a2a2a; }
+.n { color: var(--ambar); width: 34px; white-space: nowrap; }
+.h { color: var(--amarelo); width: 54px; }
+.f { color: var(--ciano); width: 168px; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 168px; }
+.t { font-weight: 600; font-size: 13.5px; }
+.nt { width: 44px; text-align: right; font-weight: 800; color: var(--preto); }
+.nt span { display: inline-block; min-width: 24px; text-align: center; background: var(--branco); }
+.nt .q { background: var(--ambar); }
+.v { text-align: right; color: var(--verde); font-weight: 700; white-space: nowrap; }
+.k { color: var(--ambar); text-transform: uppercase; }
+.grande td { padding-top: 7px; padding-bottom: 7px; }
+.grande .v { font-size: 22px; font-stretch: 75%; color: var(--branco); }
+.rodape { display: flex; justify-content: space-between; gap: 16px; padding: 6px 16px; background: var(--preto); color: var(--ambar); text-transform: uppercase; font-weight: 600; border-top: 2px solid var(--ambar); }
+
+@media (max-width: 900px) {
+  body { font-size: 12px; }
+  .comando { flex-direction: column; gap: 0; font-size: 12.5px; padding: 6px 10px; }
+  .menu { padding: 8px 10px; gap: 4px 14px; }
+  .calor { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cel { padding: 7px 8px 8px; } .cel b { font-size: 19px; } .cel svg { display: none; } .cel span, .cel i { font-size: 11px; }
+  .corpo { grid-template-columns: minmax(0, 1fr); }
+  .top { padding: 14px 10px 16px; } .top h1 { font-size: 31px; } .top p { font-size: 13.5px; }
+  td:first-child { padding-left: 10px; } td { padding: 5px 5px; }
+  .f { width: 78px; max-width: 78px; } .h { width: 44px; } .n { display: none; }
+  .rodape { flex-direction: column; gap: 0; padding: 6px 10px; }
+}
+</style>
+</head>
+<body>
+<div class="tela">
+  <div class="comando"><span>FPM &lt;GO&gt; &nbsp;Briefing</span><span id="quando"></span></div>
+  <nav class="menu" id="menu"></nav>
+  <section class="calor" id="calor"></section>
+
+  <div class="corpo">
+    <div class="painel">
+      <div class="barra ambar"><span>Manchete do dia</span><span id="m-meta"></span></div>
+      <article class="top">
+        <div class="de" id="m-de"></div>
+        <h1 id="m-titulo"></h1>
+        <p id="m-resumo"></p>
+      </article>
+      <div class="barra"><span>Notícias por relevância</span><span id="n-meta"></span></div>
+      <table id="noticias"></table>
+    </div>
+    <div class="painel">
+      <div class="barra amarelo"><span>Deals da semana</span><span id="d-meta"></span></div>
+      <table id="deals"></table>
+      <div class="barra" style="margin-top: 2px"><span>Assembleias nos próximos dias</span><span>CVM</span></div>
+      <table id="agenda"></table>
+      <div class="barra branco" style="margin-top: 2px"><span>Portal</span><span>hoje</span></div>
+      <table class="grande" id="portal"></table>
+    </div>
+  </div>
+  <div class="rodape"><span id="r-esq"></span><span>J/K navegar · Enter abrir · ⌘K buscar · ? atalhos</span></div>
+</div>
+
+<script src="dados.js"></script>
+<script>
+const D = window.DADOS, $ = (s) => document.querySelector(s), c = D.contagem;
+const pct = (x) => (x > 0 ? "+" : "−") + Math.abs(x).toFixed(2).replace(".", ",") + "%";
+$("#quando").textContent = `${D.dataLonga} · fechada às ${D.atualizado} BRT`;
+$("#menu").innerHTML = D.abas.map(([n, q], i) => `<a href="#"${i ? "" : " aria-current"}>${i + 1}) ${n}${q != null ? ` <b>${q}</b>` : ""}</a>`).join("");
+const linha = (s) => { const lo = Math.min(...s), hi = Math.max(...s); return s.map((v, i) => `${(i / (s.length - 1)) * 54},${18 - ((v - lo) / (hi - lo || 1)) * 16}`).join(" "); };
+$("#calor").innerHTML = D.mercados.map((m) => `<div class="cel${m.chg < 0 ? " cai" : ""}"><svg viewBox="0 0 54 20"><polyline points="${linha(m.spark)}" fill="none" stroke="#000" stroke-width="2.5"/></svg><span>${m.n}</span><b>${m.v}</b><i>${pct(m.chg)}</i></div>`).join("");
+$("#m-meta").textContent = `nota ${D.noticias[0].nota} de 10`;
+$("#m-de").textContent = `${D.manchete_hora} · ${D.manchete_fonte} · ${D.manchete_cat}`;
+$("#m-titulo").textContent = D.manchete;
+$("#m-resumo").textContent = `${D.manchete_resumo} ${D.manchete_porque}`;
+$("#n-meta").textContent = `${c.noticias} de ${c.materias} matérias · ${c.fontes_ok}/${c.fontes} fontes`;
+$("#noticias").innerHTML = D.noticias.slice(1, 15).map((n, i) => `<tr><td class="n">${i + 2})</td><td class="h">${n.hora}</td><td class="f">${n.fonte}</td><td class="t">${n.t}</td><td class="nt"><span${n.nota >= 4 ? ' class="q"' : ""}>${n.nota}</span></td></tr>`).join("");
+const curto = (v) => v.replace("cerca de ", "").replace(/ \(.*/, "").replace("bilhões", "bi").replace("milhões", "mi").replace(/^Dívida de (\S+ \S+).*/, "$1");
+const vistos = new Set();
+$("#d-meta").textContent = `${c.deals_semana} novos · base ${c.base}`;
+$("#deals").innerHTML = D.deals.filter((x) => !vistos.has(x.comprador) && vistos.add(x.comprador)).slice(0, 5).map((x) => `<tr><td class="h">${x.data}</td><td class="t">${x.comprador} <span class="k">compra</span> ${x.alvo}</td><td class="v">${curto(x.valor)}</td></tr>`).join("");
+$("#agenda").innerHTML = D.agenda.map((a) => `<tr><td class="h">${a.data}</td><td class="t">${a.cia}</td><td class="f" style="width:auto;max-width:none">${a.tipo}</td></tr>`).join("");
+$("#portal").innerHTML = [["Notícias na edição", c.noticias], ["Leads em aberto", c.leads], ["Ofertas públicas", c.ofertas], ["Deals na base", c.base]].map(([k, v]) => `<tr><td class="k">${k}</td><td class="v">${v}</td></tr>`).join("");
+$("#r-esq").textContent = D.aviso;
+</script>
+</body>
+</html>
