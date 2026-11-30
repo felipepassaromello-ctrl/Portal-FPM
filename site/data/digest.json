@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T10:11:01.850743-03:00",
+ "generated_at": "2026-11-30T10:19:58.786667-03:00",
  "date": "2026-11-30",
  "window": {
   "start": "2026-11-29T08:00:00-03:00",
@@ -10,7 +10,7 @@
  "analysis": {
   "by": "rotina",
   "updated_at": "2026-11-30T08:19:30.935248-03:00",
-  "analyzed": 223
+  "analyzed": 214
  },
  "categories": {
   "mna": "M&A e Deals",
@@ -113,41 +113,42 @@
    "symbol": "^BVSP",
    "name": "Ibovespa",
    "unit": "pts",
-   "price": 176573.34,
-   "change_pct": -0.12820135746606232,
+   "price": 176885.56,
+   "change_pct": 0.17701460585706208,
    "spark": [
     164090.0,
     166685.0,
     176800.0,
-    176573.0
+    176573.0,
+    176885.5625
    ]
   },
   {
    "symbol": "BRL=X",
    "name": "Dólar",
    "unit": "R$",
-   "price": 5.5608,
-   "change_pct": -1.5839871427898666,
+   "price": 5.5578,
+   "change_pct": -1.637081668500484,
    "spark": [
     5.928299903869629,
     5.9039998054504395,
     5.821899890899658,
     5.650300025939941,
-    5.560800075531006
+    5.557799816131592
    ]
   },
   {
    "symbol": "EURBRL=X",
    "name": "Euro",
    "unit": "R$",
-   "price": 6.052,
-   "change_pct": -2.2601902127456497,
+   "price": 6.0642,
+   "change_pct": -2.0631601930158894,
    "spark": [
     6.4599480628967285,
     6.4641242027282715,
     6.38162088394165,
     6.191949844360352,
-    6.052000045776367
+    6.064199924468994
    ]
   },
   {
@@ -185,7 +186,6 @@
    "price": 4.936,
    "change_pct": 1.8151804766660007,
    "spark": [
-    4.9120001792907715,
     4.918000221252441,
     4.9039998054504395,
     4.8480000495910645,
@@ -196,40 +196,40 @@
    "symbol": "BZ=F",
    "name": "Brent",
    "unit": "US$",
-   "price": 88.96,
-   "change_pct": -6.789608419577043,
+   "price": 88.92,
+   "change_pct": -6.8315195668703925,
    "spark": [
     91.4000015258789,
     94.61000061035156,
     95.44000244140625,
-    88.95999908447266
+    88.91999816894531
    ]
   },
   {
    "symbol": "GC=F",
    "name": "Ouro",
    "unit": "US$",
-   "price": 3674.6,
-   "change_pct": 0.9616414277570984,
+   "price": 3672.2,
+   "change_pct": 0.8957001172942736,
    "spark": [
     3561.89990234375,
     3535.800048828125,
     3639.60009765625,
-    3674.60009765625
+    3672.199951171875
    ]
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "unit": "US$",
-   "price": 59566.29,
-   "change_pct": -0.6557667716768134,
+   "price": 59521.6,
+   "change_pct": -0.7303004346424613,
    "spark": [
     60494.7109375,
     59866.37109375,
     59321.421875,
     59959.484375,
-    59566.2890625
+    59521.6015625
    ]
   }
  ],
@@ -285,49 +285,6 @@
    "repeat": {
     "date": "2026-11-24"
    }
-  },
-  {
-   "id": "f1aed2e83e3f",
-   "title": "Trabuco aceita convite e será ministro da Fazenda do governo Lula 4",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQlAyVDVSOVhHbkVUOEw0Y0NuV1ByZmtuYTBrU1VtTmNiazBjT1dZNDlkR21VeEstS2p1b2prWUlpcWg5d3I5RlhrRTBPdmhEUGxIOTdBa09YV3pXdjNCWFVaTDlnY21PREF3M2o2YlNweTJUSlFYUkZoR2RoZUUyU1hB?oc=5",
-   "published": "2026-11-30T05:51:21+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQlAyVDVSOVhHbkVUOEw0Y0NuV1ByZmtuYTBrU1VtTmNiazBjT1dZNDlkR21VeEstS2p1b2prWUlpcWg5d3I5RlhrRTBPdmhEUGxIOTdBa09YV3pXdjNCWFVaTDlnY21PREF3M2o2YlNweTJUSlFYUkZoR2RoZUUyU1hB?oc=5",
-     "title": "Trabuco aceita convite e será ministro da Fazenda do governo Lula 4"
-    }
-   ],
-   "ids": [
-    "f1aed2e83e3f"
-   ],
-   "snippet": "",
-   "prescore": 3.2,
-   "headline": "Trabuco aceita convite e será ministro da Fazenda no governo Lula 4",
-   "category": "macro",
-   "importance": 9,
-   "importance_reason": "Escolha do ministro da Fazenda muda a leitura do mercado sobre o fiscal e o câmbio.",
-   "summary": "Luiz Carlos Trabuco aceitou o convite para comandar o Ministério da Fazenda no quarto governo Lula. É presidente do conselho do Bradesco, o que sinaliza aproximação com o mercado.",
-   "involves": "Luiz Carlos Trabuco, Lula, Bradesco, Ministério da Fazenda.",
-   "interpretation": "Nome de perfil pragmático e do sistema financeiro; vista como tentativa de reduzir o prêmio de risco. Falta saber a equipe e o desenho fiscal.",
-   "impact": "Pode aliviar câmbio e juros futuros e dar fôlego a bancos; risco de resistência da base do governo.",
-   "sentiment": "positivo",
-   "entities": [
-    "Luiz Carlos Trabuco",
-    "Lula",
-    "Bradesco",
-    "Ministério da Fazenda"
-   ],
-   "tags": [
-    "Fazenda",
-    "Trabuco",
-    "fiscal",
-    "Lula 4"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
   },
   {
    "id": "00c7cf98ae86",
@@ -1323,47 +1280,6 @@
    "ai": true
   },
   {
-   "id": "0a8d6cf465f8",
-   "title": "Lula deve anunciar Alckmin na Segurança e Camilo na Casa Civil",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWV5b2FEanRFOHBrWUlDU09mVXo1TUQ1V0xWNEV4VGR5OEh3Zm5KSkhGQmJ5ZW15bjl1MUNYRlJ2TVQzRDBZaHNLdkNhT0d1RWdiMEx4bUdTTk5uMVdPeVZMeVo5MnI1OGd5aFJOMjZSaTVFZlZYbC1aYW9RS044R3l5ZXdFYTZnQl9HQ09Xd2tiX3NZSms3aldjb29xRTNpcDhqcGczbjFIbjd0UHFtaUswWGlBZ1NERXlmbdIBywFBVV95cUxPUmlveUJGdXktSkNQeWNqSTh4TjN3QkVldmFBTnZESVpYdWRaRV9jRVViaDAtQlhxTzZZZjhjbkRPUm03bFVZQlU4ejlUOHR3M2tCZW9jaGJMa3dsVHZhUFpSUWZtT0Y1RFVGbXY3M3AtYjlGcmhQQWttbmhGaTVYRUZpOEFVVExwVDJZTmpTeFpWZXR0WFA4bWQxamVjZ3lXNGpETTE2aHc0X0hTcnBHZ1V3WW5VYWxkTmk1c282bWdmSVFObkh6bVVUWQ?oc=5",
-   "published": "2026-11-30T08:00:01+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWV5b2FEanRFOHBrWUlDU09mVXo1TUQ1V0xWNEV4VGR5OEh3Zm5KSkhGQmJ5ZW15bjl1MUNYRlJ2TVQzRDBZaHNLdkNhT0d1RWdiMEx4bUdTTk5uMVdPeVZMeVo5MnI1OGd5aFJOMjZSaTVFZlZYbC1aYW9RS044R3l5ZXdFYTZnQl9HQ09Xd2tiX3NZSms3aldjb29xRTNpcDhqcGczbjFIbjd0UHFtaUswWGlBZ1NERXlmbdIBywFBVV95cUxPUmlveUJGdXktSkNQeWNqSTh4TjN3QkVldmFBTnZESVpYdWRaRV9jRVViaDAtQlhxTzZZZjhjbkRPUm03bFVZQlU4ejlUOHR3M2tCZW9jaGJMa3dsVHZhUFpSUWZtT0Y1RFVGbXY3M3AtYjlGcmhQQWttbmhGaTVYRUZpOEFVVExwVDJZTmpTeFpWZXR0WFA4bWQxamVjZ3lXNGpETTE2aHc0X0hTcnBHZ1V3WW5VYWxkTmk1c282bWdmSVFObkh6bVVUWQ?oc=5",
-     "title": "Lula deve anunciar Alckmin na Segurança e Camilo na Casa Civil"
-    }
-   ],
-   "ids": [
-    "0a8d6cf465f8"
-   ],
-   "snippet": "",
-   "prescore": 3.8,
-   "headline": "Lula deve anunciar Alckmin na Segurança e Camilo na Casa Civil",
-   "category": "politica",
-   "importance": 6,
-   "importance_reason": "Reforma ministerial em ano eleitoral.",
-   "summary": "Segundo o Valor, Lula deve anunciar Geraldo Alckmin na Segurança e Camilo Santana na Casa Civil.",
-   "involves": "Lula, Alckmin, Camilo, Casa Civil",
-   "interpretation": "Mudança de equipe ligada à reorganização de governo.",
-   "impact": "Pode afetar coordenação política e andamento das pautas econômicas.",
-   "sentiment": "neutro",
-   "entities": [
-    "Lula",
-    "Alckmin",
-    "Camilo"
-   ],
-   "tags": [
-    "ministérios",
-    "governo",
-    "Lula"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "f2d5dc5e2676",
    "title": "Dólar forte enfrenta desafio de menor liquidez e mudança em carteiras em dezembro",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObUFURHdsZzFUWVZpMEtaYm9iNHlYakVsLUIyRGl3YzU0VW1WRFZsRzEzZlpUN0dCeWZLdGRyWVBWbEZRWFVEUzhxeEREX25femFGNVhOMHlMQWRqMk8yWV81S1BUVmZPTmNsam5RSS1SX0Vya1hYOU5Ib0xEWTJURjU5YWs5YUVwYVpkaUZHalJRMGhjREJEdy1GUmdnRHBhanVjazVJWVI2SU5GVFQ0X0lnSURTOEhESkE3X2NfU3RrN0HSAdcBQVVfeXFMTWhiblNJanFSRU1iMHJtdHBvR3VMbE9KSE52NzBXa0Z4VFVaS3loNS1uYTVSUXZ1OHBfdnFuMDdTSW1IYWI5dU5tZGRjNmlrN3ZTWGphRmYxT1BheHV6UGNxaUtQTEc1bmdRTF9LbGV2Nk5nak5mbHpqRnpYVmF1bmRQZ0JjZGtwT1JXN1pYWVI5OERnSTA3TWRvZFNVcU1rR2RRUVAyZ2doU0tETGJTSERBUUNOT0hTdHVUc3p2REYyRmJMNFB3V19lWS1qdUh3czZwa1FfVnc?oc=5",
@@ -1774,54 +1690,6 @@
    "ai": true
   },
   {
-   "id": "ac2c8c60fee1",
-   "title": "Tata Sons Said to Approve Listing Undeterred by Legal Overhang",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit",
-   "published": "2026-11-30T10:46:06+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit",
-     "title": "Tata Sons Said to Approve Listing Undeterred by Legal Overhang"
-    }
-   ],
-   "ids": [
-    "ac2c8c60fee1"
-   ],
-   "snippet": "The board of Tata Sons Pvt. on Monday approved the plan for listing the company, said a person familiar with the matter, despite objections from its majority shareholder who has escalated this power struggle atop the $185-billion conglomerate into a legal wrangle.",
-   "prescore": 2.8,
-   "headline": "Conselho da Tata Sons aprova abertura de capital, apesar de processo da Tata Trusts",
-   "category": "mna",
-   "importance": 6,
-   "importance_reason": "Grande IPO possível na Índia, sem empresa brasileira.",
-   "summary": "O conselho da Tata Sons aprovou o plano de listagem, segundo fonte, apesar das objeções da acionista majoritária Tata Trusts, que levou a disputa à Justiça. O conglomerado vale US$ 185 bilhões.",
-   "involves": "Tata Sons, Tata Trusts, conglomerado de US$ 185 bilhões.",
-   "interpretation": "A disputa de controle pode atrasar o IPO; prazo e valor não constam.",
-   "impact": "Se avançar, será um dos maiores IPOs da Índia.",
-   "sentiment": "misto",
-   "entities": [
-    "Tata Sons",
-    "Tata Trusts"
-   ],
-   "tags": [
-    "IPO",
-    "Tata",
-    "Índia"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "IPO",
-    "buyer": "",
-    "target": "Tata Sons",
-    "value": "Conglomerado avaliado em US$ 185 bilhões; valor do IPO não divulgado",
-    "stage": "Anunciado",
-    "sector": "Conglomerado",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
    "id": "ee3a1e592d31",
    "title": "US Deal for Lukoil Assets Raises a Panoply of Red Flags",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEF1VkY0d1lfYW5VTDB6S1R4OV9HUFdBSGlXVHRVSUxFcnE0QmtOeXBYZjlHbnBZQUcxU1p4SlAtZWhFNUUxM2MyVnh4d2dqYWJEbVQ5UlJZb1prc2pmblFKYWRUekZPZ2JtVGNYQk1RQlBwZXMzeVhycE84NmZmTjZlZzhrZ2V1NE5oTGk2bzhTbldKcFVFOGJEYl9GVEMzSm9aS0NFNFA4enVvRW5oTQ?oc=5",
@@ -2204,7 +2072,7 @@
    "id": "544e22b4607e",
    "title": "Oil Prices Rise as Traders Assess OPEC+ Decision, Supply Outlook",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDkwTDlhRmxQbU5fV3VxeFlnR0NlTEQwWlVLQ204UWNYTFlMQmY3NFB6dmJCLXZ4NFZmVjFFaTB0cFZyaWJWUVRxdUwxaHJtQWM0TmQyUDRuS1duS1FvR0lpbjJscmJtNXNhbUhfTDBwcmRRRFJ6TU1UMXJseHlSWFBqZ0RrNXhGOWlaNFFPQnQtVkt4eG5MalBlV0FiX01lSlB3eE5XUllTbHNkYUdFLQ?oc=5",
-   "published": "2026-11-30T08:41:00+00:00",
+   "published": "2026-11-30T08:43:08+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -3424,47 +3292,6 @@
    "ai": true
   },
   {
-   "id": "29ffd4073d43",
-   "title": "US Trade Team in India For Negotiations After New Trump Tariffs",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObFFKTlRNdDIwdjFqU1A5bVZKQlE0ZlV5ZXVxX3FONE9hWHNOS0dYYm5xLXRvTER1bTVjdHVtUW53Ri1zbUNWdTJDOVptWTNVTUczVDN4TWVKRHpFSVdIWHpVcWx0c3RpM0k4azI2ZVE5N0lSaGNOOGpyZWd6RDRDV0lKZ1dhYVdlbnI4aFRMM0R2MVBrd0NFNHlrTHkzWjB0S0wxcTBldnBzYy02UEZVcEVqaUU?oc=5",
-   "published": "2026-11-30T08:27:01+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObFFKTlRNdDIwdjFqU1A5bVZKQlE0ZlV5ZXVxX3FONE9hWHNOS0dYYm5xLXRvTER1bTVjdHVtUW53Ri1zbUNWdTJDOVptWTNVTUczVDN4TWVKRHpFSVdIWHpVcWx0c3RpM0k4azI2ZVE5N0lSaGNOOGpyZWd6RDRDV0lKZ1dhYVdlbnI4aFRMM0R2MVBrd0NFNHlrTHkzWjB0S0wxcTBldnBzYy02UEZVcEVqaUU?oc=5",
-     "title": "US Trade Team in India For Negotiations After New Trump Tariffs"
-    }
-   ],
-   "ids": [
-    "29ffd4073d43"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Equipe comercial dos EUA vai à Índia negociar após novas tarifas de Trump",
-   "category": "internacional",
-   "importance": 5,
-   "importance_reason": "Negociação tarifária relevante para o comércio global.",
-   "summary": "Negociadores dos EUA chegaram a Nova Délhi para avançar em acordo comercial, dias após Washington apresentar novo regime tarifário para vários países.",
-   "involves": "EUA; Índia; tarifas.",
-   "interpretation": "Mostra que as tarifas são usadas como alavanca de negociação.",
-   "impact": "Incerteza tarifária persiste e pode afetar emergentes, incluindo o Brasil.",
-   "sentiment": "neutro",
-   "entities": [
-    "EUA",
-    "Índia",
-    "Donald Trump"
-   ],
-   "tags": [
-    "tarifas",
-    "Índia",
-    "comércio"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "cb4cef16a472",
    "title": "Israel to Allow First Foreign Peacekeepers to Deploy in Gaza",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHhxUFk5V0tJZWZvYm1FSlVvTFdfTWJYcE5pdVBtbkxEX1dQYXpHRGNaOU9KNmJMTm5ZNzJhcXBKUlE5VnUtVWFTUHVobXk5UzRmRFZRTWJoRzFFVFpQVVd1M3ZHY1lxMXUyTENRSVFjUzhhNjVSdzM5bFkxb1NRcDJxVDZHMktzQ3Ftc0dMZi1zUGRtWFNZeC1GUVgwRjRpVW9XZUpFY0VjVVZ2VGR5M0dB?oc=5",
@@ -4434,39 +4261,6 @@
    "ai": true
   },
   {
-   "id": "896b98b7c4f8",
-   "title": "Bain-Backed WHI Downsizes Japan’s Biggest IPO of 2026",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUhfUXRTcGNiaDdPRndoV0plU1V4eVVYQnV3M210MTdTV0VjRGN2WGp2U1NzQkNGM0xhWVdrOVROQm54bGFacWFDUjZ5Tm5fRkJ4b3lwa2tESGFJb25sSEh0dXhWeEs1XzNMV1BPUFhQSW9XVWpKWXVZQ3dPY0Jhd3lkallSUXBVLVkwMzRWT2xRQ1U4SEY3SGxoRDRvNW9zM3RJa2tIQ2VsUm03?oc=5",
-   "published": "2026-11-30T09:22:02+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUhfUXRTcGNiaDdPRndoV0plU1V4eVVYQnV3M210MTdTV0VjRGN2WGp2U1NzQkNGM0xhWVdrOVROQm54bGFacWFDUjZ5Tm5fRkJ4b3lwa2tESGFJb25sSEh0dXhWeEs1XzNMV1BPUFhQSW9XVWpKWXVZQ3dPY0Jhd3lkallSUXBVLVkwMzRWT2xRQ1U4SEY3SGxoRDRvNW9zM3RJa2tIQ2VsUm03?oc=5",
-     "title": "Bain-Backed WHI Downsizes Japan’s Biggest IPO of 2026"
-    }
-   ],
-   "ids": [
-    "896b98b7c4f8"
-   ],
-   "snippet": "",
-   "prescore": 5.8,
-   "headline": "Bain-Backed WHI Downsizes Japan’s Biggest IPO of 2026",
-   "category": "mna",
-   "importance": 4,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "807c9935d8d2",
    "title": "Record Dangote Refinery IPO Offers Blueprint for Africa Listings",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXltdzlPU01ER29QbVJ0VzBzZFF3SnM5LXVKa3lhV3hKTFhHWFdKSC15WjRuN20zVlFneFBndUpTQThQV182c1RjNG1vVmFqM1QwT2VDR1g3Rm9Xc1pIc25EX09XODhNc282dkY1emkxWEZsVE1jZ1BCTDJDMVZ4aE5DZ3BlRmo3S29DUG9jMWFUWDhJNy1aTDIzSXltR25kbnVRbzkyZVl0T1dsMVV6ajBGWmNTQQ?oc=5",
@@ -4791,44 +4585,6 @@
    "ai": true
   },
   {
-   "id": "95fe4a0aa78a",
-   "title": "Qual é o efeito de um dólar num patamar mais alto para a economia brasileira?",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbTVoWHhuNm5NaUE2VXJjUE96NEl6ZWFkNUU4aDBtZ1FHZW9XRWlrb1NIRnhUaWxoRU5ZNGxZMkdySXZ2SW1zaV9oOWFTYlNnMEZjMGNsU3RxRE96LWZRMUtjYXlCYzU4Q1MzM09rcG56c3hIcm9yQTEzYlBmYWY1NkNNcXh4WDBDWlE?oc=5",
-   "published": "2026-11-29T13:59:50+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbTVoWHhuNm5NaUE2VXJjUE96NEl6ZWFkNUU4aDBtZ1FHZW9XRWlrb1NIRnhUaWxoRU5ZNGxZMkdySXZ2SW1zaV9oOWFTYlNnMEZjMGNsU3RxRE96LWZRMUtjYXlCYzU4Q1MzM09rcG56c3hIcm9yQTEzYlBmYWY1NkNNcXh4WDBDWlE?oc=5",
-     "title": "Qual é o efeito de um dólar num patamar mais alto para a economia brasileira?"
-    }
-   ],
-   "ids": [
-    "95fe4a0aa78a"
-   ],
-   "snippet": "",
-   "prescore": 3.2,
-   "headline": "Qual é o efeito de um dólar mais alto para a economia brasileira?",
-   "category": "macro",
-   "importance": 4,
-   "importance_reason": "Explicativo geral sobre câmbio.",
-   "summary": "O Estadão explica os efeitos de um dólar em patamar mais alto para a economia brasileira. O trecho não traz números.",
-   "involves": "Dólar, economia brasileira.",
-   "interpretation": "Texto explicativo.",
-   "impact": "Câmbio mais alto beneficia exportadores e pressiona inflação e dívida em dólar.",
-   "sentiment": "neutro",
-   "entities": [
-    "dólar"
-   ],
-   "tags": [
-    "câmbio",
-    "inflação"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "7bf08f84a878",
    "title": "OPINIÃO. Nasdaq-100 a 19x lucro; consumo básico a 24x. O que a história mostra",
    "link": "https://braziljournal.com/opiniao-nasdaq-100-a-19x-lucro-consumo-basico-a-24x-o-que-a-historia-mostra",
@@ -5106,44 +4862,6 @@
    "ai": true
   },
   {
-   "id": "8ff1a81513a2",
-   "title": "Bloco da direita vence na Espanha",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRnJaR1k4akJTOEpMMmdsdVZBS040OVlKVDN5TllFWTNiQnRpU2IzT0JGZW1CM1pYUklHeDhUcDA0Z2Z0VE93Ny1GVTd5dkozVmZJa0pZSThuN09BNF8zVVJnYmFISEVBLWFRZzNkZUwxd2ZDOExiTDBzeEVXWEpXQ1RvN3FnRU5uOVRmM0x3MUxiLWw4TkHSAaQBQVVfeXFMUDRSZjlxWXN5bE1LdHVxbk9tSnQyWkhsdFNkV25VY2FMQUtwUmJPTTAxQnZyaXd3XzVQYzRIS0xibGxSYmNReFBUQjZTY25MNFREZnVQVkU5T21iQ0JoRzI1elZaUEJ5a0F6OVl1VUJsZzBUd19iWlpkQ01nS0tRSkZCbmZrOTVXOW42R1NSaWFkSXlfcDY1Y19uNkttTWlEUU8zLUc?oc=5",
-   "published": "2026-11-30T08:00:01+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRnJaR1k4akJTOEpMMmdsdVZBS040OVlKVDN5TllFWTNiQnRpU2IzT0JGZW1CM1pYUklHeDhUcDA0Z2Z0VE93Ny1GVTd5dkozVmZJa0pZSThuN09BNF8zVVJnYmFISEVBLWFRZzNkZUwxd2ZDOExiTDBzeEVXWEpXQ1RvN3FnRU5uOVRmM0x3MUxiLWw4TkHSAaQBQVVfeXFMUDRSZjlxWXN5bE1LdHVxbk9tSnQyWkhsdFNkV25VY2FMQUtwUmJPTTAxQnZyaXd3XzVQYzRIS0xibGxSYmNReFBUQjZTY25MNFREZnVQVkU5T21iQ0JoRzI1elZaUEJ5a0F6OVl1VUJsZzBUd19iWlpkQ01nS0tRSkZCbmZrOTVXOW42R1NSaWFkSXlfcDY1Y19uNkttTWlEUU8zLUc?oc=5",
-     "title": "Bloco da direita vence na Espanha"
-    }
-   ],
-   "ids": [
-    "8ff1a81513a2"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Bloco da direita vence na Espanha",
-   "category": "internacional",
-   "importance": 4,
-   "importance_reason": "Mudança política na Espanha, com efeito limitado no Brasil.",
-   "summary": "O Valor informa que o bloco da direita venceu as eleições na Espanha.",
-   "involves": "Espanha; direita.",
-   "interpretation": "Fim de oito anos de governo socialista, segundo outra nota do Valor.",
-   "impact": "Efeito sobre a política da UE; pouco impacto direto no Brasil.",
-   "sentiment": "neutro",
-   "entities": [
-    "Espanha"
-   ],
-   "tags": [
-    "Espanha",
-    "eleições"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "6361c6cb2ef9",
    "title": "What 700,000 Russian Dead Means For Putin and His War",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQkdHNWhpaUdhTkIyM2Mtd1YzT2gzWGo0U3FkaXpFUUN6azltZ3M1U0djckJsRlNLRG93N2VKRFZsSklnQ1VQa0poZkFfaTJjazNPTnUxbXNXa1FSb3htaWVEZjA3cFFiQjd6V1BmbkQ4SUpiNXZUdm5BQ2ZXQldDT0ozRHcwSW5raGt5Tk95Zy12bWE5TV9lUm9SYnhwRGJyWDUtVFlRNTBfOXFETHJ1M0tWbnVLY0JhWWhQVA?oc=5",
@@ -5177,6 +4895,45 @@
    "tags": [
     "Rússia",
     "guerra"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "7bdeecca6184",
+   "title": "India Growth Seen Near 8% Again With More Rate Hikes Ahead",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOemxabXVUbGJfcWs4QVc0cF9mLVFjZnRjQjViZlpZcC1vc3FYM240RWUtZGFfdFhCX0hUblVITGpFUHd3X09YYmNSbUtwbWdwLXFGa3BCTEpDSnkxdHFtUzJuZzV3SmRicTAzZ2FHbS1MVXF3YXp5QjBkRURxYlF6QWtaMWs4eDVWMldZeXB2WmpVTXk5SUVaQi1Pc3VpVnl0cTZmSUtyeVY0ZWdv?oc=5",
+   "published": "2026-11-30T01:00:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOemxabXVUbGJfcWs4QVc0cF9mLVFjZnRjQjViZlpZcC1vc3FYM240RWUtZGFfdFhCX0hUblVITGpFUHd3X09YYmNSbUtwbWdwLXFGa3BCTEpDSnkxdHFtUzJuZzV3SmRicTAzZ2FHbS1MVXF3YXp5QjBkRURxYlF6QWtaMWs4eDVWMldZeXB2WmpVTXk5SUVaQi1Pc3VpVnl0cTZmSUtyeVY0ZWdv?oc=5",
+     "title": "India Growth Seen Near 8% Again With More Rate Hikes Ahead"
+    }
+   ],
+   "ids": [
+    "7bdeecca6184"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Crescimento da Índia perto de 8% de novo, com mais altas de juros à frente",
+   "category": "macro",
+   "importance": 4,
+   "importance_reason": "Macro da Índia, com viés de aperto monetário.",
+   "summary": "A Bloomberg projeta crescimento da Índia perto de 8% novamente, com mais altas de juros à frente.",
+   "involves": "Índia; banco central indiano.",
+   "interpretation": "Crescimento forte com aperto monetário.",
+   "impact": "Contexto para emergentes; efeito no Brasil indireto.",
+   "sentiment": "misto",
+   "entities": [
+    "Índia"
+   ],
+   "tags": [
+    "Índia",
+    "juros",
+    "PIB"
    ],
    "is_deal": false,
    "deal": null,
@@ -5300,6 +5057,44 @@
    "ai": true
   },
   {
+   "id": "47b74193f95e",
+   "title": "Americans Are More Exposed to the Stock Market Than Ever Before",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
+   "published": "2026-11-30T09:23:34+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
+     "title": "Americans Are More Exposed to the Stock Market Than Ever Before"
+    }
+   ],
+   "ids": [
+    "47b74193f95e"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Americanos estão mais expostos ao mercado de ações do que nunca",
+   "category": "mercados",
+   "importance": 4,
+   "importance_reason": "Aponta risco sistêmico se a correção persistir.",
+   "summary": "O WSJ mostra que os americanos têm exposição recorde ao mercado de ações.",
+   "involves": "Famílias americanas.",
+   "interpretation": "A exposição amplifica o efeito riqueza de uma correção.",
+   "impact": "Uma queda forte pode reduzir o consumo nos EUA.",
+   "sentiment": "misto",
+   "entities": [
+    "Mercado americano"
+   ],
+   "tags": [
+    "bolsa EUA",
+    "famílias"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
    "id": "99953af227fc",
    "title": "The brawny ‘man of action’ who beat Sánchez",
    "link": "https://www.ft.com/content/3e6d3316-0063-4b69-b650-56c65c59b48c?syn-25a6b1a6=1",
@@ -5374,44 +5169,6 @@
     "IA",
     "regulação",
     "estabilidade financeira"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "2fa070475218",
-   "title": "The Week That Will Show Washington’s AI Party Is Over",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbFNnRHlZbVlodFg0cUx1MmY4andVdnVUSTYwbWdEQ0R3QWxJMTV0VjRZUHpndUtHcmo2SXZVaGRVaFFwMEVNWUtQMWdoM1Z2OVl6dWk1MFRCdGJjQklLc0VER3ljd21qMTVCSTVlWG1SWGplNGJTWHJaMlhIenhYQ0F0N0k2bzA1WUFpeFdlaw?oc=5",
-   "published": "2026-11-30T01:35:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbFNnRHlZbVlodFg0cUx1MmY4andVdnVUSTYwbWdEQ0R3QWxJMTV0VjRZUHpndUtHcmo2SXZVaGRVaFFwMEVNWUtQMWdoM1Z2OVl6dWk1MFRCdGJjQklLc0VER3ljd21qMTVCSTVlWG1SWGplNGJTWHJaMlhIenhYQ0F0N0k2bzA1WUFpeFdlaw?oc=5",
-     "title": "The Week That Will Show Washington’s AI Party Is Over"
-    }
-   ],
-   "ids": [
-    "2fa070475218"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "A semana que mostrará se a festa da IA em Washington acabou",
-   "category": "tech",
-   "importance": 4,
-   "importance_reason": "Opinião/análise sobre IA, sem fato novo de mercado.",
-   "summary": "O WSJ avalia que a semana trará sinais sobre o fim do entusiasmo de Washington com a IA. O trecho não detalha.",
-   "involves": "Washington, setor de IA",
-   "interpretation": "Texto de análise sobre sentimento em torno de IA.",
-   "impact": "Pode influenciar o humor com ações de tecnologia.",
-   "sentiment": "neutro",
-   "entities": [
-    "Wall Street Journal"
-   ],
-   "tags": [
-    "IA",
-    "Washington"
    ],
    "is_deal": false,
    "deal": null,
@@ -5527,6 +5284,44 @@
    "tags": [
     "Espanha",
     "eleições"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "2fa070475218",
+   "title": "The Week That Will Show Washington’s AI Party Is Over",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbFNnRHlZbVlodFg0cUx1MmY4andVdnVUSTYwbWdEQ0R3QWxJMTV0VjRZUHpndUtHcmo2SXZVaGRVaFFwMEVNWUtQMWdoM1Z2OVl6dWk1MFRCdGJjQklLc0VER3ljd21qMTVCSTVlWG1SWGplNGJTWHJaMlhIenhYQ0F0N0k2bzA1WUFpeFdlaw?oc=5",
+   "published": "2026-11-29T22:17:02+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbFNnRHlZbVlodFg0cUx1MmY4andVdnVUSTYwbWdEQ0R3QWxJMTV0VjRZUHpndUtHcmo2SXZVaGRVaFFwMEVNWUtQMWdoM1Z2OVl6dWk1MFRCdGJjQklLc0VER3ljd21qMTVCSTVlWG1SWGplNGJTWHJaMlhIenhYQ0F0N0k2bzA1WUFpeFdlaw?oc=5",
+     "title": "The Week That Will Show Washington’s AI Party Is Over"
+    }
+   ],
+   "ids": [
+    "2fa070475218"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "A semana que mostrará se a festa da IA em Washington acabou",
+   "category": "tech",
+   "importance": 4,
+   "importance_reason": "Opinião/análise sobre IA, sem fato novo de mercado.",
+   "summary": "O WSJ avalia que a semana trará sinais sobre o fim do entusiasmo de Washington com a IA. O trecho não detalha.",
+   "involves": "Washington, setor de IA",
+   "interpretation": "Texto de análise sobre sentimento em torno de IA.",
+   "impact": "Pode influenciar o humor com ações de tecnologia.",
+   "sentiment": "neutro",
+   "entities": [
+    "Wall Street Journal"
+   ],
+   "tags": [
+    "IA",
+    "Washington"
    ],
    "is_deal": false,
    "deal": null,
@@ -5987,6 +5782,45 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "43a03bb89203",
+   "title": "Porto Saúde recebe aporte US$ 80 milhões da IFC, do Banco Mundial, e é avaliada em R$ 12,7 bi",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0U0Q1BMdTJ1Ylg5SEFZUDZBUXZYSUNMMVpic1NScjB2alluRUZjVXpPaHl1RzQ1MU1tMlN3cEdDWWJsTGx1T2VOZ1VjeHBLZWt0dlB5UXNwYWZ1c3pOUHZKQUppV2ptb0RhWnh1dGtBbHNGa1lVVU9UcVQ3WHhLTnBPeTBxNzU2OTJvVlZodlJqV3lINjNIZWNSWFJmSGZPVDBOU0gxZDVrcnlISHVuazZRSUF6dUl3YUpfdmFqZTFhZEtla1NDNEx6NDFiQ2J5ajF3SkhsOVdKd9IB6AFBVV95cUxOS1lFZVRNdnZ0Q3hGSGVMemZlVTJDb0l4QmdGMUYyNDZUNDNyUURkWHZhQnl3QWk0TjV3aFkxZEdIUHlsSTU2am5hUHFiTXgyN0J2R0JINk9QUnl2aU1nNXdUN0ZOMDJublYyQ3E3YlR5Z3JjdV9zeTdkNVhKRXNNdFNFaWxyU0hwdmZrREdQUW5vY1NtS0MyM2FYdkh4dEcyMFpUb0RCT1p0dm1PVEU5WkU0M3FDZl9tNWVyVFUxMW5SYlJDVGdPcHRDNklYRERZMFRqMm5ZWTU2NnVtMGRXdVZTWEM1dzBt?oc=5",
+   "published": "2026-11-30T10:56:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0U0Q1BMdTJ1Ylg5SEFZUDZBUXZYSUNMMVpic1NScjB2alluRUZjVXpPaHl1RzQ1MU1tMlN3cEdDWWJsTGx1T2VOZ1VjeHBLZWt0dlB5UXNwYWZ1c3pOUHZKQUppV2ptb0RhWnh1dGtBbHNGa1lVVU9UcVQ3WHhLTnBPeTBxNzU2OTJvVlZodlJqV3lINjNIZWNSWFJmSGZPVDBOU0gxZDVrcnlISHVuazZRSUF6dUl3YUpfdmFqZTFhZEtla1NDNEx6NDFiQ2J5ajF3SkhsOVdKd9IB6AFBVV95cUxOS1lFZVRNdnZ0Q3hGSGVMemZlVTJDb0l4QmdGMUYyNDZUNDNyUURkWHZhQnl3QWk0TjV3aFkxZEdIUHlsSTU2am5hUHFiTXgyN0J2R0JINk9QUnl2aU1nNXdUN0ZOMDJublYyQ3E3YlR5Z3JjdV9zeTdkNVhKRXNNdFNFaWxyU0hwdmZrREdQUW5vY1NtS0MyM2FYdkh4dEcyMFpUb0RCT1p0dm1PVEU5WkU0M3FDZl9tNWVyVFUxMW5SYlJDVGdPcHRDNklYRERZMFRqMm5ZWTU2NnVtMGRXdVZTWEM1dzBt?oc=5",
+     "title": "Porto Saúde recebe aporte US$ 80 milhões da IFC, do Banco Mundial, e é avaliada em R$ 12,7 bi"
+    },
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/porto-anuncia-acordo-com-ifc-do-banco-mundial-para-aporte-de-us-80-milhoes-na-porto-saude.shtml",
+     "title": "Porto anuncia acordo com IFC, do Banco Mundial, para aporte de US$ 80 milhões na Porto Saúde"
+    }
+   ],
+   "ids": [
+    "43a03bb89203",
+    "f6e0aab5066a"
+   ],
+   "snippet": "A Porto, antiga Porto Seguro , anunciou nesta segunda-feira (30) um acordo com a IFC (International Finance Corporation), braço do Banco Mundial, visando um investimento de US$ 80 milhões (R$ 443 milhões na cotação atual) na Porto Saúde, subsidiária do grupo voltada para assistência médica. Leia mais (11/30/2026 - 07h56)",
+   "prescore": 4.3,
+   "headline": "Porto Saúde recebe aporte US$ 80 milhões da IFC, do Banco Mundial, e é avaliada em R$ 12,7 bi",
+   "category": "empresas",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A Porto, antiga Porto Seguro , anunciou nesta segunda-feira (30) um acordo com a IFC (International Finance Corporation), braço do Banco Mundial, visando um investimento de US$ 80 milhões (R$ 443 milhões na cotação atual) na Porto Saúde, subsidiária do grupo voltada para assistência médica. Leia mais (11/30/2026 - 07h56)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -7321,6 +7155,44 @@
    "ai": true
   },
   {
+   "id": "4cbc20fd0d0a",
+   "title": "How Energy Drinks Found a $4 Billion Untapped Market in Women",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wSkc2bV8xajhDRkNVVnA2SmlvYkxpOTk4Qm5XT0p6eW9lOGIxaVAxeVJuaS01bXh3ZG9XejY2aWZFakwxYTNOYTdaUTRkZmROcC0yQkNIaDN5czg3SlhQc19Oei1XaU1sRWFBa2d3Q3RMQQ?oc=5",
+   "published": "2026-11-29T22:15:53+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wSkc2bV8xajhDRkNVVnA2SmlvYkxpOTk4Qm5XT0p6eW9lOGIxaVAxeVJuaS01bXh3ZG9XejY2aWZFakwxYTNOYTdaUTRkZmROcC0yQkNIaDN5czg3SlhQc19Oei1XaU1sRWFBa2d3Q3RMQQ?oc=5",
+     "title": "How Energy Drinks Found a $4 Billion Untapped Market in Women"
+    }
+   ],
+   "ids": [
+    "4cbc20fd0d0a"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Como bebidas energéticas encontraram mercado de US$ 4 bi entre mulheres",
+   "category": "empresas",
+   "importance": 3,
+   "importance_reason": "Tendência de consumo, periférica.",
+   "summary": "O WSJ mostra como bebidas energéticas abriram um mercado de US$ 4 bilhões entre mulheres.",
+   "involves": "Bebidas energéticas, consumidoras",
+   "interpretation": "Segmento de consumo em expansão.",
+   "impact": "Referência para o setor de bebidas.",
+   "sentiment": "positivo",
+   "entities": [
+    "Wall Street Journal"
+   ],
+   "tags": [
+    "consumo",
+    "bebidas"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
    "id": "7f5cbb4f415d",
    "title": "British official’s consultancy worked with fake C4 supplier",
    "link": "https://www.ft.com/content/6169cbc6-654f-42d5-b5a8-df132586abda?syn-25a6b1a6=1",
@@ -7555,44 +7427,6 @@
    "ai": true
   },
   {
-   "id": "4cbc20fd0d0a",
-   "title": "How Energy Drinks Found a $4 Billion Untapped Market in Women",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wSkc2bV8xajhDRkNVVnA2SmlvYkxpOTk4Qm5XT0p6eW9lOGIxaVAxeVJuaS01bXh3ZG9XejY2aWZFakwxYTNOYTdaUTRkZmROcC0yQkNIaDN5czg3SlhQc19Oei1XaU1sRWFBa2d3Q3RMQQ?oc=5",
-   "published": "2026-11-29T12:00:55+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wSkc2bV8xajhDRkNVVnA2SmlvYkxpOTk4Qm5XT0p6eW9lOGIxaVAxeVJuaS01bXh3ZG9XejY2aWZFakwxYTNOYTdaUTRkZmROcC0yQkNIaDN5czg3SlhQc19Oei1XaU1sRWFBa2d3Q3RMQQ?oc=5",
-     "title": "How Energy Drinks Found a $4 Billion Untapped Market in Women"
-    }
-   ],
-   "ids": [
-    "4cbc20fd0d0a"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Como bebidas energéticas encontraram mercado de US$ 4 bi entre mulheres",
-   "category": "empresas",
-   "importance": 3,
-   "importance_reason": "Tendência de consumo, periférica.",
-   "summary": "O WSJ mostra como bebidas energéticas abriram um mercado de US$ 4 bilhões entre mulheres.",
-   "involves": "Bebidas energéticas, consumidoras",
-   "interpretation": "Segmento de consumo em expansão.",
-   "impact": "Referência para o setor de bebidas.",
-   "sentiment": "positivo",
-   "entities": [
-    "Wall Street Journal"
-   ],
-   "tags": [
-    "consumo",
-    "bebidas"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "6e5e5aeac43f",
    "title": "Senegal’s Faye Leaves Snap Election on Table in Budget Standoff",
    "link": "https://www.bloomberg.com/news/articles/2026-11-30/senegal-s-faye-leaves-snap-election-on-table-in-budget-standoff",
@@ -7667,45 +7501,6 @@
     "Turquia",
     "eleição",
     "oposição"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "a6479538e72c",
-   "title": "Fundo de crédito de infraestrutura listado recompra cotas",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOUZYVHVpNHVoOVZzUXR0SU9Cek9WY09uNG1yQ19ETE15aDBsbHRaTEwxVVctbW1UUXR4dDFVekJDaDdnTWRkbnZCelNNbHMxTGZuLXYyWXV1QlUzNW9SN1lPMXRPRGh1bEtZRGJnQTNnUDBzWjJnOVBNSHNvUk1UYnczME1VQXdfRUhKbEFzdnRJXzVaeU9kLW9VbnVkdHdnd054RTZSVmhPdEdaM0tFSk43OGZmT29JcGxLTWNJZThGSXpX0gHEAUFVX3lxTFA5RlhUdWk0dWg5VnNRdHRJT0J6T1ZjT240bXJDX0RMTXloMGxsdFpMTDFVVy1tbVRRdHh0MVV6QkNoN2dNZGRudkJ6U01sczFMZm4tdjJZdXVCVTM1b1I3WU8xdE9EaHVsS1lEYmdBM2dQMHNaMmc5UE1Ic29STVRidzMwTVVBd19FSEpsQXN2dElfNVp5T2Qtb1VudWR0d2d3TnhFNlJWaE90R1ozS0VKTjc4ZmZPb0lwbEtNY0llOEZJelc?oc=5",
-   "published": "2026-11-30T08:00:01+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOUZYVHVpNHVoOVZzUXR0SU9Cek9WY09uNG1yQ19ETE15aDBsbHRaTEwxVVctbW1UUXR4dDFVekJDaDdnTWRkbnZCelNNbHMxTGZuLXYyWXV1QlUzNW9SN1lPMXRPRGh1bEtZRGJnQTNnUDBzWjJnOVBNSHNvUk1UYnczME1VQXdfRUhKbEFzdnRJXzVaeU9kLW9VbnVkdHdnd054RTZSVmhPdEdaM0tFSk43OGZmT29JcGxLTWNJZThGSXpX0gHEAUFVX3lxTFA5RlhUdWk0dWg5VnNRdHRJT0J6T1ZjT240bXJDX0RMTXloMGxsdFpMTDFVVy1tbVRRdHh0MVV6QkNoN2dNZGRudkJ6U01sczFMZm4tdjJZdXVCVTM1b1I3WU8xdE9EaHVsS1lEYmdBM2dQMHNaMmc5UE1Ic29STVRidzMwTVVBd19FSEpsQXN2dElfNVp5T2Qtb1VudWR0d2d3TnhFNlJWaE90R1ozS0VKTjc4ZmZPb0lwbEtNY0llOEZJelc?oc=5",
-     "title": "Fundo de crédito de infraestrutura listado recompra cotas"
-    }
-   ],
-   "ids": [
-    "a6479538e72c"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "Fundo de crédito de infraestrutura listado recompra cotas",
-   "category": "mercados",
-   "importance": 3,
-   "importance_reason": "Movimento de gestão de fundo listado, sem valores no material.",
-   "summary": "O Valor Econômico informa que um fundo de crédito de infraestrutura listado recompra cotas. O material não traz o nome do fundo nem os valores.",
-   "involves": "Fundo listado de crédito de infraestrutura.",
-   "interpretation": "Recompra costuma indicar cotas negociando com desconto ao valor patrimonial.",
-   "impact": "Sinal de pressão sobre fundos de infraestrutura de renda fixa; possível efeito em demanda por debêntures incentivadas.",
-   "sentiment": "neutro",
-   "entities": [
-    "Valor Econômico"
-   ],
-   "tags": [
-    "fundos",
-    "infraestrutura",
-    "recompra"
    ],
    "is_deal": false,
    "deal": null,
@@ -8031,6 +7826,39 @@
    "ai": false
   },
   {
+   "id": "cf6959b5dab1",
+   "title": "Lula deve anunciar Alckmin na Segurança e Camilo na Casa Civil",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUmlveUJGdXktSkNQeWNqSTh4TjN3QkVldmFBTnZESVpYdWRaRV9jRVViaDAtQlhxTzZZZjhjbkRPUm03bFVZQlU4ejlUOHR3M2tCZW9jaGJMa3dsVHZhUFpSUWZtT0Y1RFVGbXY3M3AtYjlGcmhQQWttbmhGaTVYRUZpOEFVVExwVDJZTmpTeFpWZXR0WFA4bWQxamVjZ3lXNGpETTE2aHc0X0hTcnBHZ1V3WW5VYWxkTmk1c282bWdmSVFObkh6bVVUWdIBywFBVV95cUxPUmlveUJGdXktSkNQeWNqSTh4TjN3QkVldmFBTnZESVpYdWRaRV9jRVViaDAtQlhxTzZZZjhjbkRPUm03bFVZQlU4ejlUOHR3M2tCZW9jaGJMa3dsVHZhUFpSUWZtT0Y1RFVGbXY3M3AtYjlGcmhQQWttbmhGaTVYRUZpOEFVVExwVDJZTmpTeFpWZXR0WFA4bWQxamVjZ3lXNGpETTE2aHc0X0hTcnBHZ1V3WW5VYWxkTmk1c282bWdmSVFObkh6bVVUWQ?oc=5",
+   "published": "2026-11-30T08:00:01+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUmlveUJGdXktSkNQeWNqSTh4TjN3QkVldmFBTnZESVpYdWRaRV9jRVViaDAtQlhxTzZZZjhjbkRPUm03bFVZQlU4ejlUOHR3M2tCZW9jaGJMa3dsVHZhUFpSUWZtT0Y1RFVGbXY3M3AtYjlGcmhQQWttbmhGaTVYRUZpOEFVVExwVDJZTmpTeFpWZXR0WFA4bWQxamVjZ3lXNGpETTE2aHc0X0hTcnBHZ1V3WW5VYWxkTmk1c282bWdmSVFObkh6bVVUWdIBywFBVV95cUxPUmlveUJGdXktSkNQeWNqSTh4TjN3QkVldmFBTnZESVpYdWRaRV9jRVViaDAtQlhxTzZZZjhjbkRPUm03bFVZQlU4ejlUOHR3M2tCZW9jaGJMa3dsVHZhUFpSUWZtT0Y1RFVGbXY3M3AtYjlGcmhQQWttbmhGaTVYRUZpOEFVVExwVDJZTmpTeFpWZXR0WFA4bWQxamVjZ3lXNGpETTE2aHc0X0hTcnBHZ1V3WW5VYWxkTmk1c282bWdmSVFObkh6bVVUWQ?oc=5",
+     "title": "Lula deve anunciar Alckmin na Segurança e Camilo na Casa Civil"
+    }
+   ],
+   "ids": [
+    "cf6959b5dab1"
+   ],
+   "snippet": "",
+   "prescore": 3.8,
+   "headline": "Lula deve anunciar Alckmin na Segurança e Camilo na Casa Civil",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "e3d6db868147",
    "title": "Xi Jinping’s Tightening Grip Immobilizes China’s Government Amid Economic Slump | The 10-Point for November 30",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2NmaWxMa3loUk9oUjFaeFZoSlU1dDBhM0ZoWFVieFEtUlVudEZxRjlOQnc3Q3VFa3MtWVUwT0cxQk1VSWZWTU5hdWhoT3JzRVB0bXpMR1hETk42eEZLQWJHUHpqbk1qWHBzXzhINHJaMGtYdXNMd29VcTlENXhQRzhtUllzUm1wNGdmR042T1FFUVFJeVJCaGNRUQ?oc=5",
@@ -8130,6 +7958,39 @@
    "ai": false
   },
   {
+   "id": "a23f53e3cc37",
+   "title": "Fachin diz ser inadequado que presidente do STF indique nomes para a Corte a Lula",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWmtqUzhaTERNSEo4WFhvS19FTVZRaTJHWVI2SEhuN0R0YWFQVE1TMmF5MF9rZFhkR3ZIQXQ0S0RzcGlkWElTWk9qYll1SmtVcGtwNXNobUxYTXZ0ZzNJWmFQWjRYUHZwb0VJdGV0bFdyODN3cENFOXBYMDhXNE83d080UGdPaGVQR2xZY05yc2xobmVOWjJPS1lmaUlkNFluMGVmTGpfLW1IU2swOEo5MWQ5amRZZ0lQZ0HSAb8BQVVfeXFMUERpX2JMcGc1MmhkZWxVTnRXcHBEZC1rOFdnVmlRaHpQTmJKam1EWHN3dWdXLUFYb0tTMERpRWxtVnI2eFJDMzRkUFdveFdsd0RYVTNibmR6WlBYMmQyRndlZndOaG03eDVLQ3k3MFNCTzlLTXhBdkJuSHU4VVJ3SktvWTBlczlZRExUa0QtWWhGT0VKNGV2VlVXSzJhU2NFS1FMdHN1eHpRUVdoc3NEMmh0VVVjVHBlOS1LT1lEOEk?oc=5",
+   "published": "2026-11-29T19:50:04+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWmtqUzhaTERNSEo4WFhvS19FTVZRaTJHWVI2SEhuN0R0YWFQVE1TMmF5MF9rZFhkR3ZIQXQ0S0RzcGlkWElTWk9qYll1SmtVcGtwNXNobUxYTXZ0ZzNJWmFQWjRYUHZwb0VJdGV0bFdyODN3cENFOXBYMDhXNE83d080UGdPaGVQR2xZY05yc2xobmVOWjJPS1lmaUlkNFluMGVmTGpfLW1IU2swOEo5MWQ5amRZZ0lQZ0HSAb8BQVVfeXFMUERpX2JMcGc1MmhkZWxVTnRXcHBEZC1rOFdnVmlRaHpQTmJKam1EWHN3dWdXLUFYb0tTMERpRWxtVnI2eFJDMzRkUFdveFdsd0RYVTNibmR6WlBYMmQyRndlZndOaG03eDVLQ3k3MFNCTzlLTXhBdkJuSHU4VVJ3SktvWTBlczlZRExUa0QtWWhGT0VKNGV2VlVXSzJhU2NFS1FMdHN1eHpRUVdoc3NEMmh0VVVjVHBlOS1LT1lEOEk?oc=5",
+     "title": "Fachin diz ser inadequado que presidente do STF indique nomes para a Corte a Lula"
+    }
+   ],
+   "ids": [
+    "a23f53e3cc37"
+   ],
+   "snippet": "",
+   "prescore": 3.2,
+   "headline": "Fachin diz ser inadequado que presidente do STF indique nomes para a Corte a Lula",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "fe3ce9570f7c",
    "title": "Associação critica fala de Lula sobre FHC: ‘Quem vive com demência não é morto-vivo’",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWnUydktRQWl0MkN3YlNWQ0Jmc09DQ2JhN2J3bkRjZ3FXUXRFczZtaVdVb0t4Zm50c0JQWUdWRGZZb19yTktoV3lEeTlZMkdNa25kQVVWVnRuVzdYZEhuT29ULS1EUG9BTVBBZTlrREJ6U3pHeDktMENiNDFnZEhGSTBSZ2E4dXBQVHE1Tjg0eUh2LWxfcHB6RW10ZEhpVE9yS1RKc1BEQ01PRTM5OThURWRHNFZPYzc1cXfSAb8BQVVfeXFMTW5WVG1PcVduVmRFc29yM2RKVXJScUd6U1dNVGV1YS1hWnlHRjJoUHlxZVZLQnhYZ2ZNbHV3elpTRnJINHBNLUw5SFh5SGRXdVRobmpSQ2lMRmY1UVJoVmpnaVM2QnRLRF9kNWRUNkFZUWJ0MUlxUmFpZTdZeXRqVENmczlJSEJ5aHAtSHBrR01aU05COFo4QVlKRU91TmRnR1F5cmVNU2NIS3hyNHVZNW9uNm04R3JfWk51b3hkQ1k?oc=5",
@@ -8167,6 +8028,39 @@
    "is_deal": false,
    "deal": null,
    "ai": true
+  },
+  {
+   "id": "859ed660e26b",
+   "title": "Após Valdemar confirmar visita a Lula, Edinho diz que PT não negociará anistia aos presos do 8/1",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd040MTVMejQtcGtOOHNfR1p0UlRGWU44ZDZ1SU9obG5GY1AxcjltZmNqejFTbndsVVljMk5aY0pFRF8zWTJMLUlsR0xTNlVIWEZRWTJ3Z1NFdTVxTVEzR2NucmQ0M2NOQ3p0LTZlckc2dnlZa0FXaFZ2YlFZdldrcU1OSHBXOE9aRUxhOXV4Ry12N2JSTmR4Z3dUQmI0WF81dktsZjk2aFl4Z1cwcDZTbWx0QXZqa0Z4R2NfZUlRTjV4c01HbWVhYmZWQdIB0AFBVV95cUxQZVkxMHFaZGNuNlo0NHI3blNjTGRWcng1SFNlaVBScUoyU1RtQ09oOGhxNnZUajI4OVBMd2lQSkZXOC1PNDl4bjExSkV4TDBiUjZPZHV5Zm9xRVpaaXFPYmcycENQOTAxWTRHNFRWdFk3WlZNTVBQelUtZndMOTBWdEpQWHlwMVUtRUxfbWlvYklDdGFTTU5xV09naDFpNWt3MmpKX1F0SldQVmdkQlU5QjQxZnBLb2ZlR3QtZG15dDNPVmpzaWxGMEhYN1JOM181?oc=5",
+   "published": "2026-11-29T13:52:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd040MTVMejQtcGtOOHNfR1p0UlRGWU44ZDZ1SU9obG5GY1AxcjltZmNqejFTbndsVVljMk5aY0pFRF8zWTJMLUlsR0xTNlVIWEZRWTJ3Z1NFdTVxTVEzR2NucmQ0M2NOQ3p0LTZlckc2dnlZa0FXaFZ2YlFZdldrcU1OSHBXOE9aRUxhOXV4Ry12N2JSTmR4Z3dUQmI0WF81dktsZjk2aFl4Z1cwcDZTbWx0QXZqa0Z4R2NfZUlRTjV4c01HbWVhYmZWQdIB0AFBVV95cUxQZVkxMHFaZGNuNlo0NHI3blNjTGRWcng1SFNlaVBScUoyU1RtQ09oOGhxNnZUajI4OVBMd2lQSkZXOC1PNDl4bjExSkV4TDBiUjZPZHV5Zm9xRVpaaXFPYmcycENQOTAxWTRHNFRWdFk3WlZNTVBQelUtZndMOTBWdEpQWHlwMVUtRUxfbWlvYklDdGFTTU5xV09naDFpNWt3MmpKX1F0SldQVmdkQlU5QjQxZnBLb2ZlR3QtZG15dDNPVmpzaWxGMEhYN1JOM181?oc=5",
+     "title": "Após Valdemar confirmar visita a Lula, Edinho diz que PT não negociará anistia aos presos do 8/1"
+    }
+   ],
+   "ids": [
+    "859ed660e26b"
+   ],
+   "snippet": "",
+   "prescore": 3.2,
+   "headline": "Após Valdemar confirmar visita a Lula, Edinho diz que PT não negociará anistia aos presos do 8/1",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   },
   {
    "id": "f60f596e8f95",
@@ -8421,45 +8315,6 @@
    "is_deal": false,
    "deal": null,
    "ai": false
-  },
-  {
-   "id": "9edf7d1018f0",
-   "title": "Brasileira e australiano desenvolvem material de algas marinhas para roupas impermeáveis",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQemxLcGtvM2dFUHU3REdkZXF2UGFHQWFiWjhWbkxxVk9Mb0dVMzZLX25IWmpvNlhsTEV2ZFVWSXVnUUt5VWx6TGhydUZCWGlHbmlWOVZpNmVzSTVKdzFHU2Zpc1N3Z3BkaXJPU1V4M3ZVekhBZ09Yc2pzNFAtQjVPRkV6cEVRek8xRXZWX0I3S0RreWc3Y0NSVW10SUFhRXhqZmppSlR3TlNMQzgyVW9JN0pZbEw3clNnMmJ4bTZIMlZ4bnBlWlFFdEJ1QVZhbFd2amxCMHR5Y21qSHdfdTZhTWRqRmN3MGpPWmpES0RsdXdJaktwX1luQmRpTExmTHRjMGQzcnFnONIBlgJBVV95cUxPLUdZeGJyb2sySWFyN0l2WUtJMC1lY0hVbTVGTG9uVm9OWnlTX3hWZkpvR1ZOWjBZc0dVbExNa2JMZzZDaEw4QmREXzB1VldxWHJJOFZmODVaeGoyWmp1NklncVVSR3VDb3U5MHBoVlVzbm9nZkU3ckJCVzRYMWFSNlpxbmZISDVJN0UyWEdySXAzY1NnMEJQWURCU0FmQ0djUlQ4MnAwRjhLa3dXakVqVXhHaGVFaS1oYnhPTWxhbEFUTzduQXFZUTJXSHU0ZmxleWdxVG5uLWFuNVR3Qm1QRXdFN1FZQUpCT0x6b2QxZ184dWhwUzRRY2JqMWdGY2FqT2RJcFlSb1VHWkxSR2F4ZF96eC1JUQ?oc=5",
-   "published": "2026-11-30T08:10:01+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQemxLcGtvM2dFUHU3REdkZXF2UGFHQWFiWjhWbkxxVk9Mb0dVMzZLX25IWmpvNlhsTEV2ZFVWSXVnUUt5VWx6TGhydUZCWGlHbmlWOVZpNmVzSTVKdzFHU2Zpc1N3Z3BkaXJPU1V4M3ZVekhBZ09Yc2pzNFAtQjVPRkV6cEVRek8xRXZWX0I3S0RreWc3Y0NSVW10SUFhRXhqZmppSlR3TlNMQzgyVW9JN0pZbEw3clNnMmJ4bTZIMlZ4bnBlWlFFdEJ1QVZhbFd2amxCMHR5Y21qSHdfdTZhTWRqRmN3MGpPWmpES0RsdXdJaktwX1luQmRpTExmTHRjMGQzcnFnONIBlgJBVV95cUxPLUdZeGJyb2sySWFyN0l2WUtJMC1lY0hVbTVGTG9uVm9OWnlTX3hWZkpvR1ZOWjBZc0dVbExNa2JMZzZDaEw4QmREXzB1VldxWHJJOFZmODVaeGoyWmp1NklncVVSR3VDb3U5MHBoVlVzbm9nZkU3ckJCVzRYMWFSNlpxbmZISDVJN0UyWEdySXAzY1NnMEJQWURCU0FmQ0djUlQ4MnAwRjhLa3dXakVqVXhHaGVFaS1oYnhPTWxhbEFUTzduQXFZUTJXSHU0ZmxleWdxVG5uLWFuNVR3Qm1QRXdFN1FZQUpCT0x6b2QxZ184dWhwUzRRY2JqMWdGY2FqT2RJcFlSb1VHWkxSR2F4ZF96eC1JUQ?oc=5",
-     "title": "Brasileira e australiano desenvolvem material de algas marinhas para roupas impermeáveis"
-    }
-   ],
-   "ids": [
-    "9edf7d1018f0"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Brasileira e australiano criam material de algas para roupas impermeáveis",
-   "category": "tech",
-   "importance": 2,
-   "importance_reason": "Inovação de nicho, sem relevância para deals ou mercado.",
-   "summary": "Uma brasileira e um australiano desenvolvem material de algas marinhas para roupas impermeáveis, segundo o Valor.",
-   "involves": "Pesquisadores; material de algas; setor têxtil.",
-   "interpretation": "Notícia de inovação em materiais sustentáveis.",
-   "impact": "Impacto de mercado desprezível por ora.",
-   "sentiment": "neutro",
-   "entities": [
-    "Valor Econômico"
-   ],
-   "tags": [
-    "algas",
-    "têxtil",
-    "inovação"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
   },
   {
    "id": "97eed3e633cf",
@@ -8767,6 +8622,44 @@
    "is_deal": false,
    "deal": null,
    "ai": false
+  },
+  {
+   "id": "a22aed501a1d",
+   "title": "Heir to Billionaire Clan Behind Thailand’s Central Group Dies at 37",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcWIyd3VYNk91aXlDT0N0R1d6OHdtNVFBeTdLY2J6TGlYOXhGVUV0bnVIUEhtZGxKRDR3cGlaMHk5WktvWHdpVlJpeUk0V1JWaDBUcXIzWXU3NGpuZ1RDWmJuYVBYb3RsVjYzOEVYcmZwbGRBTDBmdUc3ei00YWVtc2x3MkE5d3dJTUE2OVRfU0x1bnRUaUtzanVwUWpYMFdqUkFCYjVlWFBDUGlDVWdOWWtnbGphdGh6OUlaWVh1TU5UQQ?oc=5",
+   "published": "2026-11-30T03:39:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcWIyd3VYNk91aXlDT0N0R1d6OHdtNVFBeTdLY2J6TGlYOXhGVUV0bnVIUEhtZGxKRDR3cGlaMHk5WktvWHdpVlJpeUk0V1JWaDBUcXIzWXU3NGpuZ1RDWmJuYVBYb3RsVjYzOEVYcmZwbGRBTDBmdUc3ei00YWVtc2x3MkE5d3dJTUE2OVRfU0x1bnRUaUtzanVwUWpYMFdqUkFCYjVlWFBDUGlDVWdOWWtnbGphdGh6OUlaWVh1TU5UQQ?oc=5",
+     "title": "Heir to Billionaire Clan Behind Thailand’s Central Group Dies at 37"
+    }
+   ],
+   "ids": [
+    "a22aed501a1d"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Herdeiro da família do Central Group, da Tailândia, morre aos 37",
+   "category": "outros",
+   "importance": 2,
+   "importance_reason": "Notícia pessoal sem efeito direto no mercado.",
+   "summary": "Herdeiro do clã bilionário por trás do Central Group morreu aos 37 anos, segundo a Bloomberg.",
+   "involves": "Central Group; família controladora.",
+   "interpretation": "Pode levantar questões de sucessão, sem detalhes no material.",
+   "impact": "Sem efeito imediato.",
+   "sentiment": "neutro",
+   "entities": [
+    "Central Group"
+   ],
+   "tags": [
+    "Tailândia",
+    "sucessão"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
   },
   {
    "id": "299feca16862",
@@ -9124,6 +9017,39 @@
    "is_deal": false,
    "deal": null,
    "ai": true
+  },
+  {
+   "id": "42a1c132251a",
+   "title": "Mike Love, vocalista e um dos fundadores dos Beach Boys, morre aos 85 anos",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOemFtbkk1WHROLWVuZ196cDNwREFQVXY3NjNSU0hKdVh1MHRueEdycnVqY1RDaTN6ZDk5eVQzczFMeDBaeWY2d1lldF9YSTBnaTVDdktFNjdhMS1vcEdsU2Zpcm1udF9SMkhDV0dqY0RndGhUM3JudldueldsZzJCMGZBV25YbmNQOFlMOFRmSVdueFJTcjBJS25tSVJfQ1k3dVBhdUM0VXA0TFdyTHBkVWtoalVZWXhtbDZOOGk3VnRYcWtReVYzMXlLa2lBM21RRWl4NdIB1AFBVV95cUxOemFtbkk1WHROLWVuZ196cDNwREFQVXY3NjNSU0hKdVh1MHRueEdycnVqY1RDaTN6ZDk5eVQzczFMeDBaeWY2d1lldF9YSTBnaTVDdktFNjdhMS1vcEdsU2Zpcm1udF9SMkhDV0dqY0RndGhUM3JudldueldsZzJCMGZBV25YbmNQOFlMOFRmSVdueFJTcjBJS25tSVJfQ1k3dVBhdUM0VXA0TFdyTHBkVWtoalVZWXhtbDZOOGk3VnRYcWtReVYzMXlLa2lBM21RRWl4NQ?oc=5",
+   "published": "2026-11-29T11:59:07+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOemFtbkk1WHROLWVuZ196cDNwREFQVXY3NjNSU0hKdVh1MHRueEdycnVqY1RDaTN6ZDk5eVQzczFMeDBaeWY2d1lldF9YSTBnaTVDdktFNjdhMS1vcEdsU2Zpcm1udF9SMkhDV0dqY0RndGhUM3JudldueldsZzJCMGZBV25YbmNQOFlMOFRmSVdueFJTcjBJS25tSVJfQ1k3dVBhdUM0VXA0TFdyTHBkVWtoalVZWXhtbDZOOGk3VnRYcWtReVYzMXlLa2lBM21RRWl4NdIB1AFBVV95cUxOemFtbkk1WHROLWVuZ196cDNwREFQVXY3NjNSU0hKdVh1MHRueEdycnVqY1RDaTN6ZDk5eVQzczFMeDBaeWY2d1lldF9YSTBnaTVDdktFNjdhMS1vcEdsU2Zpcm1udF9SMkhDV0dqY0RndGhUM3JudldueldsZzJCMGZBV25YbmNQOFlMOFRmSVdueFJTcjBJS25tSVJfQ1k3dVBhdUM0VXA0TFdyTHBkVWtoalVZWXhtbDZOOGk3VnRYcWtReVYzMXlLa2lBM21RRWl4NQ?oc=5",
+     "title": "Mike Love, vocalista e um dos fundadores dos Beach Boys, morre aos 85 anos"
+    }
+   ],
+   "ids": [
+    "42a1c132251a"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Mike Love, vocalista e um dos fundadores dos Beach Boys, morre aos 85 anos",
+   "category": "empresas",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   },
   {
    "id": "96329a8c2809",
@@ -9860,118 +9786,6 @@
    "ai": true
   },
   {
-   "id": "c1927ae46f35",
-   "title": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5",
-   "published": "2026-11-29T11:05:54+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5",
-     "title": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform"
-    }
-   ],
-   "ids": [
-    "c1927ae46f35"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "91af3d8efeed",
-   "title": "Monitores de UTI com sobrepreço na pandemia: TCE-RJ cobra R$ 1 milhão de empresa e ex-integrantes da Saúde de Maricá",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTlZIR3JOUTdkbktKMFpScG1ld3cyOW5YMnhPcDRSM2VVYUY4NVFLanplbG5KM2M5OWhkenFpRkU0N0I3QWxabm9sMHd3ZlNyaUFxTHMyY3dIZE5RcUo4bUhIbk5FZkNuVkNabWxfM0RaazdUQlpZaTBseTlkcXgxdFVtdVBrYjRJY1RkZ0p6bm1LR2prOHZRQWRXa0R0QnNmZmMtem9OT20xTXhPMDRpZXVjOWxVZFJZYmJUakRGc1Q5eXlkbEZNamxxSUFSSk5nZ3B5a090VmZ0ZFBxWmtJQnhsY01uRnFV?oc=5",
-   "published": "2026-11-30T00:42:50+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Prensa Mercosur",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTlZIR3JOUTdkbktKMFpScG1ld3cyOW5YMnhPcDRSM2VVYUY4NVFLanplbG5KM2M5OWhkenFpRkU0N0I3QWxabm9sMHd3ZlNyaUFxTHMyY3dIZE5RcUo4bUhIbk5FZkNuVkNabWxfM0RaazdUQlpZaTBseTlkcXgxdFVtdVBrYjRJY1RkZ0p6bm1LR2prOHZRQWRXa0R0QnNmZmMtem9OT20xTXhPMDRpZXVjOWxVZFJZYmJUakRGc1Q5eXlkbEZNamxxSUFSSk5nZ3B5a090VmZ0ZFBxWmtJQnhsY01uRnFV?oc=5",
-     "title": "Monitores de UTI com sobrepreço na pandemia: TCE-RJ cobra R$ 1 milhão de empresa e ex-integrantes da Saúde de Maricá"
-    }
-   ],
-   "ids": [
-    "91af3d8efeed"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "TCE-RJ cobra R$ 1 milhão de empresa e ex-integrantes da Saúde de Maricá por monitores de UTI com sobrepreço",
-   "category": "politica",
-   "importance": 2,
-   "importance_reason": "Caso local de controle de contas públicas, sem efeito em mercado.",
-   "summary": "O TCE-RJ cobra R$ 1 milhão de empresa e de ex-integrantes da Saúde de Maricá por sobrepreço em monitores de UTI comprados durante a pandemia.",
-   "involves": "TCE-RJ, Prefeitura de Maricá, empresa fornecedora.",
-   "interpretation": "Caso de fiscalização retroativa de contratos da pandemia.",
-   "impact": "Sem efeito relevante em mercado.",
-   "sentiment": "negativo",
-   "entities": [
-    "TCE-RJ",
-    "Maricá"
-   ],
-   "tags": [
-    "TCE-RJ",
-    "sobrepreço",
-    "saúde"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "2f54f784fea0",
-   "title": "BlaBlaCar no Brasil muda de marcha e cobra do passageiro",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1NtcU01bjdOMlZiNU92RzRfOHNHY0FYMHdqU0ZkdlZxU2MxbGEteXpmX1VLWk41eXllbGYwanR3ajNUVHp4X2RfZTZpc1MtazJZdnZUdzFzT1VqMHRoWXJ0M0xtZTZvaDMwNlR3V2FZZlhKZ3JyNkxqb3Z2OGtRbkhJTEY1UHNFdG4tdkZjTHlxdTVxaFJsM3A4R2k2ZTQ5R1JoU040TjNmUmNGUnlv?oc=5",
-   "published": "2026-11-29T17:30:53+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "TV Sim Brasil",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1NtcU01bjdOMlZiNU92RzRfOHNHY0FYMHdqU0ZkdlZxU2MxbGEteXpmX1VLWk41eXllbGYwanR3ajNUVHp4X2RfZTZpc1MtazJZdnZUdzFzT1VqMHRoWXJ0M0xtZTZvaDMwNlR3V2FZZlhKZ3JyNkxqb3Z2OGtRbkhJTEY1UHNFdG4tdkZjTHlxdTVxaFJsM3A4R2k2ZTQ5R1JoU040TjNmUmNGUnlv?oc=5",
-     "title": "BlaBlaCar no Brasil muda de marcha e cobra do passageiro"
-    }
-   ],
-   "ids": [
-    "2f54f784fea0"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "BlaBlaCar no Brasil muda de marcha e passa a cobrar do passageiro",
-   "category": "tech",
-   "importance": 2,
-   "importance_reason": "Mudança de modelo de negócio em app de caronas.",
-   "summary": "A BlaBlaCar no Brasil passou a cobrar do passageiro, mudando seu modelo de negócio.",
-   "involves": "BlaBlaCar.",
-   "interpretation": "Monetização de plataforma de caronas.",
-   "impact": "Efeito pequeno.",
-   "sentiment": "neutro",
-   "entities": [
-    "BlaBlaCar"
-   ],
-   "tags": [
-    "BlaBlaCar",
-    "caronas",
-    "monetização"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "60d0051cc1f0",
    "title": "A receita do chef Felipe Bronze para escalar a gastronomia",
    "link": "https://neofeed.com.br/finde/a-receita-do-chef-felipe-bronze-para-escalar-a-gastronomia/",
@@ -10163,44 +9977,6 @@
    "ai": true
   },
   {
-   "id": "b496d86361dc",
-   "title": "Mike Love, vocalista e um dos fundadores dos Beach Boys, morre aos 85 anos",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc3ROVUQwdWNTeFEyY2xEcDdCdmNZYV9nTXhNb2xZM1h2bTR2OVhkS08xN3ZpcjVjQXN3UHlEZmpxSzRDNk1tMjlTSlB6RmItV2ZOTHEwTWZFd3l3UDNkanVTd290VGNCcVJnWDNIY0swSGVuQ3JPbERPdm9JTzFWMmRzZ0NuTERpaEpMdkRjcXpOaGpCUklKZVV3RUdGUnVVTWNiMUVMaW9kd1NGbl9peE5iOTAwRUNrNGotbnlZWm00ZEJRcFHSAdQBQVVfeXFMTnphbW5JNVh0Ti1lbmdfenAzcERBUFV2NzYzUlNISnVYdTB0bnhHcnJ1amNUQ2kzemQ5OXlUM3MxTHgwWnlmNndZZXRfWEkwZ2k1Q3ZLRTY3YTEtb3BHbFNmaXJtbnRfUjJIQ1dHamNEZ3RoVDNybnZXbnpXbGcyQjBmQVduWG5jUDhZTDhUZklXbnhSU3IwSUtubUlSX0NZN3VQYXVDNFVwNExXckxwZFVraGpVWVl4bWw2TjhpN1Z0WHFrUXlWMzF5S2tpQTNtUUVpeDU?oc=5",
-   "published": "2026-11-29T11:59:07+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc3ROVUQwdWNTeFEyY2xEcDdCdmNZYV9nTXhNb2xZM1h2bTR2OVhkS08xN3ZpcjVjQXN3UHlEZmpxSzRDNk1tMjlTSlB6RmItV2ZOTHEwTWZFd3l3UDNkanVTd290VGNCcVJnWDNIY0swSGVuQ3JPbERPdm9JTzFWMmRzZ0NuTERpaEpMdkRjcXpOaGpCUklKZVV3RUdGUnVVTWNiMUVMaW9kd1NGbl9peE5iOTAwRUNrNGotbnlZWm00ZEJRcFHSAdQBQVVfeXFMTnphbW5JNVh0Ti1lbmdfenAzcERBUFV2NzYzUlNISnVYdTB0bnhHcnJ1amNUQ2kzemQ5OXlUM3MxTHgwWnlmNndZZXRfWEkwZ2k1Q3ZLRTY3YTEtb3BHbFNmaXJtbnRfUjJIQ1dHamNEZ3RoVDNybnZXbnpXbGcyQjBmQVduWG5jUDhZTDhUZklXbnhSU3IwSUtubUlSX0NZN3VQYXVDNFVwNExXckxwZFVraGpVWVl4bWw2TjhpN1Z0WHFrUXlWMzF5S2tpQTNtUUVpeDU?oc=5",
-     "title": "Mike Love, vocalista e um dos fundadores dos Beach Boys, morre aos 85 anos"
-    }
-   ],
-   "ids": [
-    "b496d86361dc"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Mike Love, fundador dos Beach Boys, morre aos 85 anos",
-   "category": "outros",
-   "importance": 1,
-   "importance_reason": "Celebridade, fora do foco.",
-   "summary": "Mike Love, vocalista e um dos fundadores dos Beach Boys, morreu aos 85 anos.",
-   "involves": "Mike Love; Beach Boys.",
-   "interpretation": "Sem relevância para o mercado.",
-   "impact": "Nenhum.",
-   "sentiment": "neutro",
-   "entities": [
-    "Mike Love",
-    "Beach Boys"
-   ],
-   "tags": [
-    "música"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "6d4d4086a7b9",
    "title": "Restaurantes estrelados criam coquetéis sem álcool para acompanhar seus pratos",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQlVhVGUzdGVnVk9McUY4QVJ4Sml6WkVnMmgzbDAxWTJNXzB1bWdhWGxpeUVnYUtGOTdLeHFfOXhhaW9ZV0t4NDRQZTFFSkpIc3hURExnUUZwUGVBM3duZllYZ2twZC1ISTY0MENuTWdzaTJ0MkFhTmdneXRiY0NpS1FBU3dUMUZiMXZMM3BfTGl3Z3dNWW5Sa2tiOEFSV1EwMmFyTGJ6T2NwSzQySEhaa21lSkFLbkVUWGxnQnZoYmN2SFdhMXFacnd1UV_SAdsBQVVfeXFMTkZEcG9VVEdmbmEyTVJUTHBMZGUwYW85SUFBMGxWRy1XYWdQblRnTlF4ZUhhZ1dGYnUxX3FDOVF0QUtLNHl6Z2hWajh5a1U2aDN4NmlUUk4ySzZvR0xURjdaSkVjYkliNTRwQk5EVVEyV3dNeUdwMTZ6NUdyTVNJSkJkWkFqOHBieFlaUzd6aVpzTkE1SDJxd0NTU0tPWUc1Rl9KUFc5MnBxcFZIaHdkU1ZVZkZqVEs4enpwcG1WYjBEQmlvTnN6bGtYU0k0aDI1a1pLTXRLSWZERVZN?oc=5",
@@ -10303,43 +10079,6 @@
    "tags": [
     "turismo",
     "China"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "e85666b8c34a",
-   "title": "‘Hexed’ Review: A Disney Movie in Need of Magic",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjFIeTRFb1hmMFJ4UUdMNUxxd2MxRzdkZW03d1hVTGpfcWVTT3BaRkRMSXVHUmlvenR1WVBaUEpzNDlQRXpxTEpUb2pLZkhnVl9aTnZtT2k2LVQ3Wm0weEV5RTUtbTlaOVlaaVplWER3SGdTOV9YdGF5ZHNLc2hyUzZKTHpmb0lKQkNmLXVoMW9zT3owcEE?oc=5",
-   "published": "2026-11-30T09:16:17+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjFIeTRFb1hmMFJ4UUdMNUxxd2MxRzdkZW03d1hVTGpfcWVTT3BaRkRMSXVHUmlvenR1WVBaUEpzNDlQRXpxTEpUb2pLZkhnVl9aTnZtT2k2LVQ3Wm0weEV5RTUtbTlaOVlaaVplWER3SGdTOV9YdGF5ZHNLc2hyUzZKTHpmb0lKQkNmLXVoMW9zT3owcEE?oc=5",
-     "title": "‘Hexed’ Review: A Disney Movie in Need of Magic"
-    }
-   ],
-   "ids": [
-    "e85666b8c34a"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Crítica de 'Hexed': filme da Disney que precisa de magia",
-   "category": "outros",
-   "importance": 1,
-   "importance_reason": "Entretenimento, ruído.",
-   "summary": "O WSJ publica crítica ao filme 'Hexed', da Disney.",
-   "involves": "Disney.",
-   "interpretation": "Crítica.",
-   "impact": "Nenhum.",
-   "sentiment": "neutro",
-   "entities": [
-    "Disney"
-   ],
-   "tags": [
-    "cinema"
    ],
    "is_deal": false,
    "deal": null,
@@ -10674,6 +10413,39 @@
    "ai": false
   },
   {
+   "id": "c38e58affa1b",
+   "title": "Fundo de crédito de infraestrutura listado recompra cotas",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZUJVN29hSDdLNU9ZMEh1TWx4bElrRnlpdWJ5NEcycU43TWFzNTFFallaR013ang0YVl5LThNZTdQMFVYU2loSUR1X2hnT3Y5LXpxTURlM0drNGs4S014OGxTSVhiTzc4dzBwY1NNUFpnQnFSa3FRZkFpbVYwY1o2LWJXbmFkOW1GcW5uVmt4MGRkeEM4YUNEOEZrX1VsS3dYeTRXUnczZUdiS2RsblVnVlRWYTBUd9IBxAFBVV95cUxQOUZYVHVpNHVoOVZzUXR0SU9Cek9WY09uNG1yQ19ETE15aDBsbHRaTEwxVVctbW1UUXR4dDFVekJDaDdnTWRkbnZCelNNbHMxTGZuLXYyWXV1QlUzNW9SN1lPMXRPRGh1bEtZRGJnQTNnUDBzWjJnOVBNSHNvUk1UYnczME1VQXdfRUhKbEFzdnRJXzVaeU9kLW9VbnVkdHdnd054RTZSVmhPdEdaM0tFSk43OGZmT29JcGxLTWNJZThGSXpX?oc=5",
+   "published": "2026-11-30T08:00:01+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZUJVN29hSDdLNU9ZMEh1TWx4bElrRnlpdWJ5NEcycU43TWFzNTFFallaR013ang0YVl5LThNZTdQMFVYU2loSUR1X2hnT3Y5LXpxTURlM0drNGs4S014OGxTSVhiTzc4dzBwY1NNUFpnQnFSa3FRZkFpbVYwY1o2LWJXbmFkOW1GcW5uVmt4MGRkeEM4YUNEOEZrX1VsS3dYeTRXUnczZUdiS2RsblVnVlRWYTBUd9IBxAFBVV95cUxQOUZYVHVpNHVoOVZzUXR0SU9Cek9WY09uNG1yQ19ETE15aDBsbHRaTEwxVVctbW1UUXR4dDFVekJDaDdnTWRkbnZCelNNbHMxTGZuLXYyWXV1QlUzNW9SN1lPMXRPRGh1bEtZRGJnQTNnUDBzWjJnOVBNSHNvUk1UYnczME1VQXdfRUhKbEFzdnRJXzVaeU9kLW9VbnVkdHdnd054RTZSVmhPdEdaM0tFSk43OGZmT29JcGxLTWNJZThGSXpX?oc=5",
+     "title": "Fundo de crédito de infraestrutura listado recompra cotas"
+    }
+   ],
+   "ids": [
+    "c38e58affa1b"
+   ],
+   "snippet": "",
+   "prescore": 2.4,
+   "headline": "Fundo de crédito de infraestrutura listado recompra cotas",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "8fc2bdf9b15c",
    "title": "Compra Direta Empresas Black Friday com até 50% OFF: aproveite já",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaEhQYnVXdk9GN2pfRmRuQVFfM3V5OHhNYjkwMEUwanQ5T3hNbG1mQTJCS0kyOHZSQXBveUJzQzZvWlBGQmFOM0xMc2M5Uld3UXNMVV90dEdueFBNZzg1cU9BdENla0JlZ2xhWVRfSTVfNFFaSUkwOXpHcmR0V1dkNkdrTWM3dkxiQzRTLUhnc0hULXdlT1FCVC1NNEFUQUdOdTdJTmZxQWdESzAyeEVfNHMxZGl2ZVBOLS1valpYaFhXU25qdzRn?oc=5",
@@ -10798,6 +10570,39 @@
    "prescore": 2.2,
    "headline": "Governo precisa conciliar solução técnica com o mundo da política para avançar no ajuste, diz Pires",
    "category": "politica",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "96f86f261c63",
+   "title": "Brazil’s mining industry questions EU nickel deal review",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLXE3ZVZadFlxSldfSW1sZjJHUWVrdEViOFIwbWVjRTF4X1UybUxSTC14Umctc21ocFlEeTd4U21LMTB6LUEySzJYdEc1RXpYM0V4V2lfU0RkTmhNcFlCTHVuUlIyTEdpdTNRVHhwc1JpeTJIS2pMMjdCVnQ4djhaUHFMSDZnMjNESDBXM1BRU3d0RUxrYnMxWW5QbDk3RzhRM1JIMU1MOFR6cVRXZWdwTHJ0XzVTcGt1WmRGbVA5YUplR1UweXNsMlhvSUtRVmPSAc8BQVVfeXFMTS1xN2VWWnRZcUpXX0ltbGYyR1Fla3RFYjhSMG1lY0UxeF9VMm1MUkwteFJnLXNtaHBZRHk3eFNtSzEwei1BMksyWHRHNUV6WDNFeFdpX1NEZE5oTXBZQkx1blJSMkxHaXUzUVR4cHNSaXkySEtqTDI3QlZ0OHY4WlBxTEg2ZzIzREgwVzNQUVN3dEVMa2JzMVluUGw5N0c4UTNSSDFNTDhUenFUV2VncExydF81U3BrdVpkRm1QOWFKZUdVMHlzbDJYb0lLUVZj?oc=5",
+   "published": "2026-11-30T10:33:35+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Valor International",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLXE3ZVZadFlxSldfSW1sZjJHUWVrdEViOFIwbWVjRTF4X1UybUxSTC14Umctc21ocFlEeTd4U21LMTB6LUEySzJYdEc1RXpYM0V4V2lfU0RkTmhNcFlCTHVuUlIyTEdpdTNRVHhwc1JpeTJIS2pMMjdCVnQ4djhaUHFMSDZnMjNESDBXM1BRU3d0RUxrYnMxWW5QbDk3RzhRM1JIMU1MOFR6cVRXZWdwTHJ0XzVTcGt1WmRGbVA5YUplR1UweXNsMlhvSUtRVmPSAc8BQVVfeXFMTS1xN2VWWnRZcUpXX0ltbGYyR1Fla3RFYjhSMG1lY0UxeF9VMm1MUkwteFJnLXNtaHBZRHk3eFNtSzEwei1BMksyWHRHNUV6WDNFeFdpX1NEZE5oTXBZQkx1blJSMkxHaXUzUVR4cHNSaXkySEtqTDI3QlZ0OHY4WlBxTEg2ZzIzREgwVzNQUVN3dEVMa2JzMVluUGw5N0c4UTNSSDFNTDhUenFUV2VncExydF81U3BrdVpkRm1QOWFKZUdVMHlzbDJYb0lLUVZj?oc=5",
+     "title": "Brazil’s mining industry questions EU nickel deal review"
+    }
+   ],
+   "ids": [
+    "96f86f261c63"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Brazil’s mining industry questions EU nickel deal review",
+   "category": "mna",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -11472,39 +11277,6 @@
    "ai": false
   },
   {
-   "id": "68ac9b9e9c24",
-   "title": "Setor imobiliário reivindica adiamento da reforma tributária: ‘É inaplicável neste momento’",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTllxQ0IyeDVEdkVuT0QtVzFZS1dmWG52bUFpa3pBakdsV0p4TEU3Q2RZSlpuTV80T05mT3FHYUpwT1hPamJuSTFEV1FHNldfS1hQREE1Qnh3UjNJTGJFYTE5TGV1QUVnTHlXeEZ3ZExzb2pJVFhaTFNxbFdKVWZiM3pmTWlra3QwWUZtQ1ZYX3NMNGdEMERHS3N2dV9Mc2xmcGhLUzk3Z1RleDdFNFZtQW9MNkFIcmVzZ21QMXE1NVVQdXVJR3F0R0FGVlZyRzVaQzZhYVV3Sm5wUQ?oc=5",
-   "published": "2026-11-30T01:05:11+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTllxQ0IyeDVEdkVuT0QtVzFZS1dmWG52bUFpa3pBakdsV0p4TEU3Q2RZSlpuTV80T05mT3FHYUpwT1hPamJuSTFEV1FHNldfS1hQREE1Qnh3UjNJTGJFYTE5TGV1QUVnTHlXeEZ3ZExzb2pJVFhaTFNxbFdKVWZiM3pmTWlra3QwWUZtQ1ZYX3NMNGdEMERHS3N2dV9Mc2xmcGhLUzk3Z1RleDdFNFZtQW9MNkFIcmVzZ21QMXE1NVVQdXVJR3F0R0FGVlZyRzVaQzZhYVV3Sm5wUQ?oc=5",
-     "title": "Setor imobiliário reivindica adiamento da reforma tributária: ‘É inaplicável neste momento’"
-    }
-   ],
-   "ids": [
-    "68ac9b9e9c24"
-   ],
-   "snippet": "",
-   "prescore": 2.2,
-   "headline": "Setor imobiliário reivindica adiamento da reforma tributária: ‘É inaplicável neste momento’",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "a754f949ef14",
    "title": "Mubadala oferece prêmio de 5,8% para ampliar participação na Kepler Weber",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3VJTFpEdFd5c1FieWZaUDVGcVhPZWhKamR4WURNaGJZU0I1NlRPUUhrWHRQUGVsZUZGWUxjdjVYLVpobWJ6dnpKM1kzSTJNX2M2VEswWVNiU1pra0ZqbmVjMEVvcUVHU1ZJRDB1cmZKVlZGQVlRZE1LMFFMOFVqamFROVREWHF2dVlFcHJDUXBPUDh3el9JYnc5WjNUTklUUExzb1pmeF9YYzdRTnI1OHMteEVKel9w0gG-AUFVX3lxTE5XODJLUVlIclNPODdDekRHSG5XeVJwYVpuY2ljQ0NVSmJpc29IS2ljc2F0ZGhkLUlHd1oxbE5tS05fOUpiOUJzeHRoVU40X2FQWDhsODRLUUV3X2kyTjZzOElrc0xxdndtdVctUG9uX1A2YlVRTUl2eUFqNEotU19LUFlLMlhhalFqOGFMblRpVk95YklJRXFqMVhZaWZveUVPb0FPSVRDTk4yY214WGNRVlYzLVJFb01qdmJCcEE?oc=5",
@@ -11656,6 +11428,39 @@
    "prescore": 2.2,
    "headline": "Alerta do governo sobre emergências faz britânicos reforçarem estoque de comida e saques em dinheiro",
    "category": "politica",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "3a1315ed626a",
+   "title": "Aliados de Tarcísio projetam saída em massa de prefeitos do PSD de Kassab em São Paulo",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaUNfenRnQWdNbk5xWTQ2RmpSR3EwS2w1V3Rpcjk4QXB1d3BXcXkwSUcyYk5TZS1zWW52ZExaal91b2xkR0VuSDZJMXYyLU95bk9LUnRfcnI3QlE0dUluU2MzR1p6bU9vRlRFTzBvaGpOMEFXdG5GYXBHZ1ptQk1xNFlsczcxNzdwVFk0cjFGN2ZicGhIejdVbVkyendKYTJEUHZaNzR0VmY2RkFaZ3I0M3lCZ0dXNXBBbHpVQ0lsRTLSAcYBQVVfeXFMT1B2eW5QR3FTNkFzb1hnM2VlVVRlUmE5SG1WUGxyNEZhcHpTSnZrVDhiWFVrMkdEWGpiMEVfQXVJU0U2LVh6UVVhb2NmWFJoQ3JsR0x1b0xaMENlN3E2cm1qcm16Wm9pWktocHlORzVzOXEzU1VoZW1kTmpiSFFQUmtIVU5ScklEcWJ5ZXNYX080dHY1by04QXBDcVBjRDB6QWE0S3JYLS1wU0VTMTFXa0ZKc1Boc0phc0MxaFVCbjFVMFVJOFVR?oc=5",
+   "published": "2026-11-29T18:25:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaUNfenRnQWdNbk5xWTQ2RmpSR3EwS2w1V3Rpcjk4QXB1d3BXcXkwSUcyYk5TZS1zWW52ZExaal91b2xkR0VuSDZJMXYyLU95bk9LUnRfcnI3QlE0dUluU2MzR1p6bU9vRlRFTzBvaGpOMEFXdG5GYXBHZ1ptQk1xNFlsczcxNzdwVFk0cjFGN2ZicGhIejdVbVkyendKYTJEUHZaNzR0VmY2RkFaZ3I0M3lCZ0dXNXBBbHpVQ0lsRTLSAcYBQVVfeXFMT1B2eW5QR3FTNkFzb1hnM2VlVVRlUmE5SG1WUGxyNEZhcHpTSnZrVDhiWFVrMkdEWGpiMEVfQXVJU0U2LVh6UVVhb2NmWFJoQ3JsR0x1b0xaMENlN3E2cm1qcm16Wm9pWktocHlORzVzOXEzU1VoZW1kTmpiSFFQUmtIVU5ScklEcWJ5ZXNYX080dHY1by04QXBDcVBjRDB6QWE0S3JYLS1wU0VTMTFXa0ZKc1Boc0phc0MxaFVCbjFVMFVJOFVR?oc=5",
+     "title": "Aliados de Tarcísio projetam saída em massa de prefeitos do PSD de Kassab em São Paulo"
+    }
+   ],
+   "ids": [
+    "3a1315ed626a"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Aliados de Tarcísio projetam saída em massa de prefeitos do PSD de Kassab em São Paulo",
+   "category": "empresas",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -11886,6 +11691,138 @@
    "snippet": "",
    "prescore": 2.2,
    "headline": "Diesel cai após pico da guerra, mas riscos em Ormuz e na Rússia ameaçam trégua",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "f6753e18abca",
+   "title": "Carlos Bolsonaro quer herdar gabinete do irmão Flávio no Senado",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdlRRMldSbmpoT291RElLdDZCTGtycDc0dmsyWFZIWFc3TjdyeGtqTFZEZWlhcFFmYm04YUdLaXBTa01WMGdhZWFZVWQxckswRjNyQTMya3hTdVBVSFFWbFpkZU1MQXRFVjEwSVlEeTZtVkFqN2VoOTNMMVJYbVZqdUt2WWVzUFZCQkhTRXZzVE4yQkJlWFZLZEhXbDF2TTlQTlZJMmFzd216d0FHVTk0b1FGeE9qdllyMXfSAb8BQVVfeXFMT0pralMzbGcyVV9TWVBDalpRdUhXTXBuNmFrNnN6aGpEeVBNdmxTTjA1ZjI0UE5TRDM2N25ObGxISUpGZERxS2g1MXlNRnJPVlhSSEFyNk52d1JNbTIyWnhzcTdGMDBoNy1XdW1XUENuemt2RnJQVEdKNV9TcUR4bzFGMWZOa0IxdDRXVkhnOUdkRWg1Mmxjb1dYdVB2cVpkUlVKa1VkeHRTQmtyc045aUlMOHlDVGZWc0FzQ05kOWM?oc=5",
+   "published": "2026-11-29T15:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdlRRMldSbmpoT291RElLdDZCTGtycDc0dmsyWFZIWFc3TjdyeGtqTFZEZWlhcFFmYm04YUdLaXBTa01WMGdhZWFZVWQxckswRjNyQTMya3hTdVBVSFFWbFpkZU1MQXRFVjEwSVlEeTZtVkFqN2VoOTNMMVJYbVZqdUt2WWVzUFZCQkhTRXZzVE4yQkJlWFZLZEhXbDF2TTlQTlZJMmFzd216d0FHVTk0b1FGeE9qdllyMXfSAb8BQVVfeXFMT0pralMzbGcyVV9TWVBDalpRdUhXTXBuNmFrNnN6aGpEeVBNdmxTTjA1ZjI0UE5TRDM2N25ObGxISUpGZERxS2g1MXlNRnJPVlhSSEFyNk52d1JNbTIyWnhzcTdGMDBoNy1XdW1XUENuemt2RnJQVEdKNV9TcUR4bzFGMWZOa0IxdDRXVkhnOUdkRWg1Mmxjb1dYdVB2cVpkUlVKa1VkeHRTQmtyc045aUlMOHlDVGZWc0FzQ05kOWM?oc=5",
+     "title": "Carlos Bolsonaro quer herdar gabinete do irmão Flávio no Senado"
+    }
+   ],
+   "ids": [
+    "f6753e18abca"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Carlos Bolsonaro quer herdar gabinete do irmão Flávio no Senado",
+   "category": "politica",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "f9f08422fb9a",
+   "title": "Neve precoce do El Niño dá fôlego ao setor de esqui dos EUA após inverno difícil",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdDN5YnduUHRwOHBRMk9udnBHX1lMUWFscDFmTkhGT3ZYaXhSY1BJOFlLTjA3dmI2UHR3QmwzbXpzdkE2OGV0VVp3NDlKdDA5bHp2blRzT0Q0TDRzZ1J4M1FHakc1TjNQVlRtbGdVZHZRRWw5NjIxNFJyZmFwNDJiclVGS0RQM21NY2VSczM3NnMwdmVvc0RHRHNfbkp6YTVYeThpX0o4b3JUZFVCWC1pbEZSQjB3SF9ZbnBZY0phU3kyTXhGUE9JQ0pB0gHeAUFVX3lxTFBQektsTUpLVGwwZWlOMEFxbzkxVUs4bjY3Wk1zaE9BOEo3WmI5LTBaZUNwWHl5ZVlIN3g1Ulp0QU5DLXVGSmxkQ0lRRzc1LUNPQk5iZ1VtVXVGdko0TGprbzBELWZ4aTNHWkFHaHc4dnE4bFQ5cTYtclR1THBHXzF6QVF2UUJEU0Zwa0pEZnRhSy1lRUdsWGtrTFFxaHR3c3lhaF9VckhSazE0S2Ffdno1dGhZYWFYLXFRclhzeDZlYWhSSGtZeUVFdWxTX1pKcWJFUURiZmcwSkRVTVh1UQ?oc=5",
+   "published": "2026-11-29T14:55:26+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Bloomberg Línea",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdDN5YnduUHRwOHBRMk9udnBHX1lMUWFscDFmTkhGT3ZYaXhSY1BJOFlLTjA3dmI2UHR3QmwzbXpzdkE2OGV0VVp3NDlKdDA5bHp2blRzT0Q0TDRzZ1J4M1FHakc1TjNQVlRtbGdVZHZRRWw5NjIxNFJyZmFwNDJiclVGS0RQM21NY2VSczM3NnMwdmVvc0RHRHNfbkp6YTVYeThpX0o4b3JUZFVCWC1pbEZSQjB3SF9ZbnBZY0phU3kyTXhGUE9JQ0pB0gHeAUFVX3lxTFBQektsTUpLVGwwZWlOMEFxbzkxVUs4bjY3Wk1zaE9BOEo3WmI5LTBaZUNwWHl5ZVlIN3g1Ulp0QU5DLXVGSmxkQ0lRRzc1LUNPQk5iZ1VtVXVGdko0TGprbzBELWZ4aTNHWkFHaHc4dnE4bFQ5cTYtclR1THBHXzF6QVF2UUJEU0Zwa0pEZnRhSy1lRUdsWGtrTFFxaHR3c3lhaF9VckhSazE0S2Ffdno1dGhZYWFYLXFRclhzeDZlYWhSSGtZeUVFdWxTX1pKcWJFUURiZmcwSkRVTVh1UQ?oc=5",
+     "title": "Neve precoce do El Niño dá fôlego ao setor de esqui dos EUA após inverno difícil"
+    }
+   ],
+   "ids": [
+    "f9f08422fb9a"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Neve precoce do El Niño dá fôlego ao setor de esqui dos EUA após inverno difícil",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "68878a26ec36",
+   "title": "Eleição na Espanha abre ciclo eleitoral que ameaça redefinir a União Europeia",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcU9oRURlM2RiYk1CNmNiekxRZkFld3BxTWQ5YndjWFlGaGxGQ1p2MUlGcnhWMVNkQXF3UlIyRHNqdlMzNUdEQXctcXhPbUNla3hSb1d2dVVFUVlWeWM5cFhDZE5UUDVZSjVWbktQdnlxQmRDNHk4M0I5NDU5WTJaU1RpSXZTM0tZbk1UTy1qSWZPb0NCbEJ5MFFFeTJ2MHQ5Mm5XRGJseTUtLUV2dl96eTdiWjZQQ1NRanVCVGJYb29Qei100gHYAUFVX3lxTFBDUzZEWUNDNkZ3clItM1JMLU1wZWU1eWhqNWxNWVE4MmJTYmNLNEF1UGZ1LTdpdnBGUG9kRS1udlV0UGQ4QnVkODJVZlZVWktLWE4yS1FsUkFwWTRjbElFdDF4Yl80bU9CZjE3NXAtUWNLOWdNZ1VON0RiT2xwY0dDMHp3bGtKWjYyVXlRMVZSZWFQREtFR2duZloydDlYU1ZNQnpMdFhNZ0hZZmRpand0dC05VXZfTjBQTURXRzRZb01QSmVmWnlTck5HVXRrZGlHUEpRNmFXRQ?oc=5",
+   "published": "2026-11-29T14:12:16+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Bloomberg Línea",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcU9oRURlM2RiYk1CNmNiekxRZkFld3BxTWQ5YndjWFlGaGxGQ1p2MUlGcnhWMVNkQXF3UlIyRHNqdlMzNUdEQXctcXhPbUNla3hSb1d2dVVFUVlWeWM5cFhDZE5UUDVZSjVWbktQdnlxQmRDNHk4M0I5NDU5WTJaU1RpSXZTM0tZbk1UTy1qSWZPb0NCbEJ5MFFFeTJ2MHQ5Mm5XRGJseTUtLUV2dl96eTdiWjZQQ1NRanVCVGJYb29Qei100gHYAUFVX3lxTFBDUzZEWUNDNkZ3clItM1JMLU1wZWU1eWhqNWxNWVE4MmJTYmNLNEF1UGZ1LTdpdnBGUG9kRS1udlV0UGQ4QnVkODJVZlZVWktLWE4yS1FsUkFwWTRjbElFdDF4Yl80bU9CZjE3NXAtUWNLOWdNZ1VON0RiT2xwY0dDMHp3bGtKWjYyVXlRMVZSZWFQREtFR2duZloydDlYU1ZNQnpMdFhNZ0hZZmRpand0dC05VXZfTjBQTURXRzRZb01QSmVmWnlTck5HVXRrZGlHUEpRNmFXRQ?oc=5",
+     "title": "Eleição na Espanha abre ciclo eleitoral que ameaça redefinir a União Europeia"
+    }
+   ],
+   "ids": [
+    "68878a26ec36"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Eleição na Espanha abre ciclo eleitoral que ameaça redefinir a União Europeia",
+   "category": "politica",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "e2b9c0bec5e1",
+   "title": "What's still at stake in Brazilian football until the end of December 2026",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM2U2ZjFBUVRJcW13Z1A2SU9jX3lqeWlpSS1oaXNLN3hPVHE3X3p2SUNVMHVpeG9Vc00zYVp2LXcxVWNOa0tEMy1GQzZaM2NjS1R3Q2YtM090U1MzbTRDdDVYbDBJQmI0NGFmT1BuRDJCUjV4N1kyZEZaaGlNR0h4WkpHR0FSMnQxWlM0Qm94NzBVdlQxdDBqQ1B1a1VHT3hCUWw4M3hJNTZFQjV5NzJvQzQwSnQ?oc=5",
+   "published": "2026-11-29T13:14:06+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "OneFootball",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM2U2ZjFBUVRJcW13Z1A2SU9jX3lqeWlpSS1oaXNLN3hPVHE3X3p2SUNVMHVpeG9Vc00zYVp2LXcxVWNOa0tEMy1GQzZaM2NjS1R3Q2YtM090U1MzbTRDdDVYbDBJQmI0NGFmT1BuRDJCUjV4N1kyZEZaaGlNR0h4WkpHR0FSMnQxWlM0Qm94NzBVdlQxdDBqQ1B1a1VHT3hCUWw4M3hJNTZFQjV5NzJvQzQwSnQ?oc=5",
+     "title": "What's still at stake in Brazilian football until the end of December 2026"
+    }
+   ],
+   "ids": [
+    "e2b9c0bec5e1"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "What's still at stake in Brazilian football until the end of December 2026",
    "category": "internacional",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -12302,54 +12239,6 @@
     "value": "não divulgado",
     "stage": "Anunciado",
     "sector": "Energia",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "ac2c8c60fee1",
-   "title": "Tata Sons Said to Approve Listing Undeterred by Legal Overhang",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit",
-   "published": "2026-11-30T10:46:06+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit",
-     "title": "Tata Sons Said to Approve Listing Undeterred by Legal Overhang"
-    }
-   ],
-   "ids": [
-    "ac2c8c60fee1"
-   ],
-   "snippet": "The board of Tata Sons Pvt. on Monday approved the plan for listing the company, said a person familiar with the matter, despite objections from its majority shareholder who has escalated this power struggle atop the $185-billion conglomerate into a legal wrangle.",
-   "prescore": 2.8,
-   "headline": "Conselho da Tata Sons aprova abertura de capital, apesar de processo da Tata Trusts",
-   "category": "mna",
-   "importance": 6,
-   "importance_reason": "Grande IPO possível na Índia, sem empresa brasileira.",
-   "summary": "O conselho da Tata Sons aprovou o plano de listagem, segundo fonte, apesar das objeções da acionista majoritária Tata Trusts, que levou a disputa à Justiça. O conglomerado vale US$ 185 bilhões.",
-   "involves": "Tata Sons, Tata Trusts, conglomerado de US$ 185 bilhões.",
-   "interpretation": "A disputa de controle pode atrasar o IPO; prazo e valor não constam.",
-   "impact": "Se avançar, será um dos maiores IPOs da Índia.",
-   "sentiment": "misto",
-   "entities": [
-    "Tata Sons",
-    "Tata Trusts"
-   ],
-   "tags": [
-    "IPO",
-    "Tata",
-    "Índia"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "IPO",
-    "buyer": "",
-    "target": "Tata Sons",
-    "value": "Conglomerado avaliado em US$ 185 bilhões; valor do IPO não divulgado",
-    "stage": "Anunciado",
-    "sector": "Conglomerado",
     "advisors": "não divulgado"
    },
    "ai": true
@@ -13069,6 +12958,39 @@
    "ai": false
   },
   {
+   "id": "fe293cd9cad9",
+   "title": "Texas Stock Exchange Sets IPO Rules to Challenge NYSE and Nasdaq",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/texas-stock-exchange-sets-ipo-rules-to-challenge-nyse-and-nasdaq",
+   "published": "2026-11-30T13:00:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-11-30/texas-stock-exchange-sets-ipo-rules-to-challenge-nyse-and-nasdaq",
+     "title": "Texas Stock Exchange Sets IPO Rules to Challenge NYSE and Nasdaq"
+    }
+   ],
+   "ids": [
+    "fe293cd9cad9"
+   ],
+   "snippet": "The Texas Stock Exchange plans to give companies more freedom to set up super-voting share structures and use stock to finance acquisitions, in an effort to compete with the New York Stock Exchange and Nasdaq.",
+   "prescore": 5.8,
+   "headline": "Texas Stock Exchange Sets IPO Rules to Challenge NYSE and Nasdaq",
+   "category": "mna",
+   "importance": 4,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "The Texas Stock Exchange plans to give companies more freedom to set up super-voting share structures and use stock to finance acquisitions, in an effort to compete with the New York Stock Exchange and Nasdaq.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "8b85cfd8d07d",
    "title": "Dubai Bank Merger Revives Middle East’s Consolidation Playbook",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeHVZWDFObkhzYzVaeGlhb2Vwc29GV1NESFlaV0RRZURmQXljMEZidEZ1NTRNdVRTRExsMDg1Q09oZlZUS01QZURhTWlzakg5Z213T2VxckJXdnNKSHNWOUFneWpTa1FMY2Z5VXdxOEJKcU1HSVZKdDZCaEZIVUx3aEJ1bUVRNFBMUUtNbE12Yi1qdXB6VDB3NUtySzYzeFFoRE9LZzZBZk42cDZkUVZwQTYtc2NMM2piOTkxOEpkSEU1UQ?oc=5",
@@ -13379,7 +13301,7 @@
   },
   {
    "id": "d3ce7e8de8cf",
-   "title": "Dólar abre em alta nesta segunda-feira, com dados econômicos e exterior no foco",
+   "title": "Dólar e Ibovespa operam em alta, com foco em dados econômicos e exterior",
    "link": "https://g1.globo.com/economia/noticia/2026/11/30/dolar-ibovespa.ghtml",
    "published": "2026-11-30T12:00:26+00:00",
    "region": "BR",
@@ -13387,19 +13309,19 @@
     {
      "source": "g1",
      "link": "https://g1.globo.com/economia/noticia/2026/11/30/dolar-ibovespa.ghtml",
-     "title": "Dólar abre em alta nesta segunda-feira, com dados econômicos e exterior no foco"
+     "title": "Dólar e Ibovespa operam em alta, com foco em dados econômicos e exterior"
     }
    ],
    "ids": [
     "d3ce7e8de8cf"
    ],
-   "snippet": "Entenda o que faz o preço do dólar subir ou cair 9 O dólar abriu a sessão desta segunda-feira (30) em alta, com avanço de 0,80% perto das 9h, cotado a R$ 5,5589. Já as negociações do Ibovespa, principal índice da bolsa brasileira, começam às 10h. A moeda americana encerrou a última semana com uma queda acumulada de 7,07%, enquanto a bolsa subiu 6,13% no período. O movimento veio impulsionado pela confirmação de Luiz Carlos Trabuco como ministro da Fazenda a partir de 2027. Veja mais. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 Investidores acompanham a divulgação de uma série de indi",
+   "snippet": "Entenda o que faz o preço do dólar subir ou cair 9 O dólar abriu a sessão desta segunda-feira (30) em alta, com avanço de 0,85% perto das 10h10, cotado a R$ 5,5616. Já o Ibovespa, principal índice da bolsa brasileira, subia 0,31% no mesmo horário, aos 177.119 pontos. A moeda americana encerrou a última semana com uma queda acumulada de 7,07%, enquanto a bolsa subiu 6,13% no período. O movimento veio impulsionado pela confirmação de Luiz Carlos Trabuco como ministro da Fazenda a partir de 2027. Veja mais. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 Investidores acompanham a divulgação",
    "prescore": 4.8,
-   "headline": "Dólar abre em alta nesta segunda-feira, com dados econômicos e exterior no foco",
+   "headline": "Dólar e Ibovespa operam em alta, com foco em dados econômicos e exterior",
    "category": "mercados",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Entenda o que faz o preço do dólar subir ou cair 9 O dólar abriu a sessão desta segunda-feira (30) em alta, com avanço de 0,80% perto das 9h, cotado a R$ 5,5589. Já as negociações do Ibovespa, principal índice da bolsa brasileira, começam às 10h. A moeda americana encerrou a última semana com uma queda acumulada de 7,07%, enquanto a bolsa subiu 6,13% no período. O movimento veio impulsionado pela ",
+   "summary": "Entenda o que faz o preço do dólar subir ou cair 9 O dólar abriu a sessão desta segunda-feira (30) em alta, com avanço de 0,85% perto das 10h10, cotado a R$ 5,5616. Já o Ibovespa, principal índice da bolsa brasileira, subia 0,31% no mesmo horário, aos 177.119 pontos. A moeda americana encerrou a última semana com uma queda acumulada de 7,07%, enquanto a bolsa subiu 6,13% no período. O movimento ve",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -13466,39 +13388,6 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "b372763189cb",
-   "title": "Ibovespa Futuro sobe ainda sob “efeito Trabuco” e expectativa pelo PIB do Brasil",
-   "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-sobe-ainda-sob-efeito-trabuco-e-expectativa-pelo-pib-do-brasil/",
-   "published": "2026-11-30T12:17:19+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-sobe-ainda-sob-efeito-trabuco-e-expectativa-pelo-pib-do-brasil/",
-     "title": "Ibovespa Futuro sobe ainda sob “efeito Trabuco” e expectativa pelo PIB do Brasil"
-    }
-   ],
-   "ids": [
-    "b372763189cb"
-   ],
-   "snippet": "No exterior, as atenções se voltam para a Nvidia e para indicadores econômicos dos Estados Unidos The post Ibovespa Futuro sobe ainda sob “efeito Trabuco” e expectativa pelo PIB do Brasil appeared first on InfoMoney .",
-   "prescore": 4.2,
-   "headline": "Ibovespa Futuro sobe ainda sob “efeito Trabuco” e expectativa pelo PIB do Brasil",
-   "category": "mercados",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "No exterior, as atenções se voltam para a Nvidia e para indicadores econômicos dos Estados Unidos The post Ibovespa Futuro sobe ainda sob “efeito Trabuco” e expectativa pelo PIB do Brasil appeared first on InfoMoney .",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -13603,6 +13492,39 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "\"Starbucks estreia hoje no Brasil com café a R$ 2,80\", noticiava a Folha no dia 1º de dezembro de 2006. Ao longo dos últimos 20 anos, a operação da gigante norte-americana no Brasil enfrentou a morte repentina de sua fundadora, uma disparada histórica do preço do café e uma recuperação judicial. Leia mais (11/30/2026 - 08h00)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "414e1bb12b36",
+   "title": "Cálculo da inflação vai incluir tablets, motos usadas e energéticos a partir de 2027",
+   "link": "https://g1.globo.com/economia/noticia/2026/11/30/ipca-calculo-cesta-2027.ghtml",
+   "published": "2026-11-30T13:04:47+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/economia/noticia/2026/11/30/ipca-calculo-cesta-2027.ghtml",
+     "title": "Cálculo da inflação vai incluir tablets, motos usadas e energéticos a partir de 2027"
+    }
+   ],
+   "ids": [
+    "414e1bb12b36"
+   ],
+   "snippet": "Detalhes da POF mostram como as famílias maranhenses distribuem os gastos mensais O cálculo da inflação no Brasil vai passar a incluir tablets, motocicletas usadas e bebidas energéticas a partir de 2027. A nova cesta de produtos e serviços do Índice Nacional de Preços ao Consumidor Amplo (IPCA) e do Índice Nacional de Preços ao Consumidor (INPC), divulgada pelo Instituto Brasileiro de Geografia e Estatística (IBGE) nesta segunda-feira (30), também incorpora acessórios para celulares e bebidas isotônicas. Em contrapartida, serviços de correios, planos de telefonia fixa e artigos de armarinho de",
+   "prescore": 3.8,
+   "headline": "Cálculo da inflação vai incluir tablets, motos usadas e energéticos a partir de 2027",
+   "category": "macro",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Detalhes da POF mostram como as famílias maranhenses distribuem os gastos mensais O cálculo da inflação no Brasil vai passar a incluir tablets, motocicletas usadas e bebidas energéticas a partir de 2027. A nova cesta de produtos e serviços do Índice Nacional de Preços ao Consumidor Amplo (IPCA) e do Índice Nacional de Preços ao Consumidor (INPC), divulgada pelo Instituto Brasileiro de Geografia e ",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -13746,39 +13668,6 @@
    "ai": false
   },
   {
-   "id": "f6ed321de2b4",
-   "title": "Nvidia’s Jensen Huang To Face Congress Over China Chip Questions",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-30/the-pulse-11-30-2026-video",
-   "published": "2026-11-30T11:49:39+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-11-30/the-pulse-11-30-2026-video",
-     "title": "Nvidia’s Jensen Huang To Face Congress Over China Chip Questions"
-    }
-   ],
-   "ids": [
-    "f6ed321de2b4"
-   ],
-   "snippet": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's Guests: Conrad Keijzer, Clariant CEO; Seema Shah, Principal Asset Management Chief Global Strategist; Sandra León, Spanish National Research Council Political Scientist; John McCluskey, Alamos Gold CEO; Lisa Simon, Revelio Labs Chief Economist (Source: Bloomberg)",
-   "prescore": 3.8,
-   "headline": "Nvidia’s Jensen Huang To Face Congress Over China Chip Questions",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's Guests: Conrad Keijzer, Clariant CEO; Seema Shah, Principal Asset Management Chief Global Strategist; Sandra León, Spanish Nati",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "6b4d3c7c9412",
    "title": "Mercado eleva estimativa para inflação em 2026 e 2027, aponta Focus",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQejZQbGpIN0xJMmY2M2V4ZWRsOTEzMDVMMTZONVBKcl9ZQUJibzJVUFBlYUtXODR6VEQyemEwTXhrLWY4WXN4YV8wZU1yeVJ0V05YTWZ1YkVqRTZTMDM0VU0xbWVqMk9wLXpvY0ItM05tTGxOdXI5dHZoSnVia3BUbjl6QnRiQnVpMmZCWVd6cXNiZS1oc0tWTGFqeFZ2NHhEd2RUM0txNnNkU0c5RGdRck5sbzgzcEtlRENjRjgyY9IBzgFBVV95cUxQUm5uLU1SUHFIdUI1bjF2bWxscm15R2JnWVVpem4tMHNYZmJnOElLSlFxdXp3UDVjLXh4LU5BTDVYSlREWGdndDR6MXVTdi1fTXVFdUozYkNuTFNXQ2libFVWbUd0WnF5eHM0aHhzYWZZMXRiSnhObzJFd3NsSXFmR3RzdzBEMmNkNHdsbTVRT0h0dTVEa0g4S3R0QlI3bEl5Y0NoQ1RuZGdqZWJxaVlCR1I0ZlZsUlRMbTRpRW94NklIVXlTbHo0Vlp5YXRNQQ?oc=5",
@@ -13878,20 +13767,20 @@
    "ai": false
   },
   {
-   "id": "8d91570a610d",
+   "id": "19fdfb6466c1",
    "title": "Fundo ligado ao Mubadala Capital faz oferta para adquirir 45% Kepler Weber",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHd3OVpIY1ViSGw0T0szT0JlOVpvbzZTS2lWMkliS0U3S2dMZVBESE9UUG5rcHRfLW9rNExScHZYOGNuamlOdFBmSkVuUExRV1FhZ0h3aXd1bnZWUUpaM3F0U0piN3BmUVNFLUNZbFVKNmk2QjNBQ0JPNERuOTRwb3Zpc1VOZUhjcWpWN2dDaDNQUkpWWkpPNF9aRkhYaUxaRmJsSnh3WlQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmZsV1dwMmZWY2xIaWlDS2Z5VXVQdnRJSVpfQVNtZXZnaEZIaGdHbkhndnUwenFoLXByTUhoSDRWWV9TVVFEX1hKQ3Y0WUVqNDdRTDA0TDBJaEcwOVFCNEFoUENsSTExaGQ3UnNZUW14TnNmYno4QTdOY2E3b3BkeVdvbHRKM3dUblR2WUt2UjloUktBRXQ3djRsNVVCYVpLc1JBU1RQVQ?oc=5",
    "published": "2026-11-30T12:02:00+00:00",
    "region": "BR",
    "outlets": [
     {
      "source": "AgFeed",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHd3OVpIY1ViSGw0T0szT0JlOVpvbzZTS2lWMkliS0U3S2dMZVBESE9UUG5rcHRfLW9rNExScHZYOGNuamlOdFBmSkVuUExRV1FhZ0h3aXd1bnZWUUpaM3F0U0piN3BmUVNFLUNZbFVKNmk2QjNBQ0JPNERuOTRwb3Zpc1VOZUhjcWpWN2dDaDNQUkpWWkpPNF9aRkhYaUxaRmJsSnh3WlQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmZsV1dwMmZWY2xIaWlDS2Z5VXVQdnRJSVpfQVNtZXZnaEZIaGdHbkhndnUwenFoLXByTUhoSDRWWV9TVVFEX1hKQ3Y0WUVqNDdRTDA0TDBJaEcwOVFCNEFoUENsSTExaGQ3UnNZUW14TnNmYno4QTdOY2E3b3BkeVdvbHRKM3dUblR2WUt2UjloUktBRXQ3djRsNVVCYVpLc1JBU1RQVQ?oc=5",
      "title": "Fundo ligado ao Mubadala Capital faz oferta para adquirir 45% Kepler Weber"
     }
    ],
    "ids": [
-    "8d91570a610d"
+    "19fdfb6466c1"
    ],
    "snippet": "",
    "prescore": 3.4,
@@ -13900,6 +13789,39 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "c226e4fb6edb",
+   "title": "Quem serão os ministros de Lula em 2027? Veja os nomes definidos e os cotados",
+   "link": "https://www.infomoney.com.br/politica/quem-serao-os-ministros-de-lula-em-2027-veja-os-nomes-definidos-e-os-cotados/",
+   "published": "2026-11-30T13:17:55+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/politica/quem-serao-os-ministros-de-lula-em-2027-veja-os-nomes-definidos-e-os-cotados/",
+     "title": "Quem serão os ministros de Lula em 2027? Veja os nomes definidos e os cotados"
+    }
+   ],
+   "ids": [
+    "c226e4fb6edb"
+   ],
+   "snippet": "Trabuco é o primeiro nome confirmado para o quarto mandato; Camilo Santana e Alckmin devem assumir pastas estratégicas, enquanto o Centrão negocia espaço no governo The post Quem serão os ministros de Lula em 2027? Veja os nomes definidos e os cotados appeared first on InfoMoney .",
+   "prescore": 3.2,
+   "headline": "Quem serão os ministros de Lula em 2027? Veja os nomes definidos e os cotados",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Trabuco é o primeiro nome confirmado para o quarto mandato; Camilo Santana e Alckmin devem assumir pastas estratégicas, enquanto o Centrão negocia espaço no governo The post Quem serão os ministros de Lula em 2027? Veja os nomes definidos e os cotados appeared first on InfoMoney .",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -13999,39 +13921,6 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "799a6b998d28",
-   "title": "Dólar hoje avança com exterior, Ptax e indicação de Trabuco no radar",
-   "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-30112026/",
-   "published": "2026-11-30T12:23:41+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-30112026/",
-     "title": "Dólar hoje avança com exterior, Ptax e indicação de Trabuco no radar"
-    }
-   ],
-   "ids": [
-    "799a6b998d28"
-   ],
-   "snippet": "A definição da taxa Ptax de fim de mês ocorrerá nesta segunda-feira, o que tende a elevar a volatilidade na primeira metade da sessão The post Dólar hoje avança com exterior, Ptax e indicação de Trabuco no radar appeared first on InfoMoney .",
-   "prescore": 3.2,
-   "headline": "Dólar hoje avança com exterior, Ptax e indicação de Trabuco no radar",
-   "category": "mercados",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "A definição da taxa Ptax de fim de mês ocorrerá nesta segunda-feira, o que tende a elevar a volatilidade na primeira metade da sessão The post Dólar hoje avança com exterior, Ptax e indicação de Trabuco no radar appeared first on InfoMoney .",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14274,28 +14163,28 @@
    "ai": false
   },
   {
-   "id": "414e1bb12b36",
-   "title": "Cálculo da inflação vai incluir tablets, vacinas e motos usadas a partir de 2027",
-   "link": "https://g1.globo.com/economia/noticia/2026/11/30/ipca-calculo-cesta-2027.ghtml",
-   "published": "2026-11-30T13:04:47+00:00",
-   "region": "BR",
+   "id": "0430143773e5",
+   "title": "Robusta Gains as Roasters Buy Dip and Farmers Hold Back Supply",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/robusta-gains-as-roasters-buy-dip-and-farmers-hold-back-supply",
+   "published": "2026-11-30T13:08:37+00:00",
+   "region": "INTL",
    "outlets": [
     {
-     "source": "g1",
-     "link": "https://g1.globo.com/economia/noticia/2026/11/30/ipca-calculo-cesta-2027.ghtml",
-     "title": "Cálculo da inflação vai incluir tablets, vacinas e motos usadas a partir de 2027"
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-11-30/robusta-gains-as-roasters-buy-dip-and-farmers-hold-back-supply",
+     "title": "Robusta Gains as Roasters Buy Dip and Farmers Hold Back Supply"
     }
    ],
    "ids": [
-    "414e1bb12b36"
+    "0430143773e5"
    ],
-   "snippet": "",
+   "snippet": "Robusta futures rose on Monday as a price slump spurred dip buying from roasters and reduced selling from farmers in top-grower Vietnam.",
    "prescore": 2.8,
-   "headline": "Cálculo da inflação vai incluir tablets, vacinas e motos usadas a partir de 2027",
-   "category": "macro",
+   "headline": "Robusta Gains as Roasters Buy Dip and Farmers Hold Back Supply",
+   "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
+   "summary": "Robusta futures rose on Monday as a price slump spurred dip buying from roasters and reduced selling from farmers in top-grower Vietnam.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14446,7 +14335,7 @@
   },
   {
    "id": "ad2be8c3876d",
-   "title": "CoreWeave Kicks Off Sale of $4.3 Billion Chip Loan Tied to Meta",
+   "title": "CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta",
    "link": "https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta",
    "published": "2026-11-30T12:49:26+00:00",
    "region": "INTL",
@@ -14454,7 +14343,7 @@
     {
      "source": "Bloomberg",
      "link": "https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta",
-     "title": "CoreWeave Kicks Off Sale of $4.3 Billion Chip Loan Tied to Meta"
+     "title": "CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta"
     }
    ],
    "ids": [
@@ -14462,8 +14351,8 @@
    ],
    "snippet": "Morgan Stanley and Mitsubishi UFJ Financial Group Inc. began syndicating a $4.3 billion loan that will allow junk-rated CoreWeave Inc. to raise cash while avoiding the sky-high yields that investors are otherwise demanding to own its debt.",
    "prescore": 2.8,
-   "headline": "CoreWeave Kicks Off Sale of $4.3 Billion Chip Loan Tied to Meta",
-   "category": "tech",
+   "headline": "CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta",
+   "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Morgan Stanley and Mitsubishi UFJ Financial Group Inc. began syndicating a $4.3 billion loan that will allow junk-rated CoreWeave Inc. to raise cash while avoiding the sky-high yields that investors are otherwise demanding to own its debt.",
@@ -14643,6 +14532,72 @@
    "ai": false
   },
   {
+   "id": "d7c543699271",
+   "title": "Canada’s Kepler Raises $430 Million to Build Out Satellite Infrastructure",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/canada-s-kepler-raises-430-million-to-build-out-satellite-infrastructure",
+   "published": "2026-11-30T12:00:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-11-30/canada-s-kepler-raises-430-million-to-build-out-satellite-infrastructure",
+     "title": "Canada’s Kepler Raises $430 Million to Build Out Satellite Infrastructure"
+    }
+   ],
+   "ids": [
+    "d7c543699271"
+   ],
+   "snippet": "Kepler Communications Inc. has raised $430 million in a financing to expand its space infrastructure, including computing power, optical relay and intelligence, surveillance and reconnaissance sensors.",
+   "prescore": 2.8,
+   "headline": "Canada’s Kepler Raises $430 Million to Build Out Satellite Infrastructure",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Kepler Communications Inc. has raised $430 million in a financing to expand its space infrastructure, including computing power, optical relay and intelligence, surveillance and reconnaissance sensors.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "5720e257fd4d",
+   "title": "Alta dos juros pressiona bancos regionais do Japão após 30 anos de calmaria",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQW8xR1BNRGlib1NCak12a1NxeVNVRDhXdWNTbkhHTzlyS1gwQWVrZ1RZUkc1TUN0R0FtTkY4bmVtbjZFeGVDUlpJSF9rTEVUVkdtWktzZGN4b1ZtUlVQejVLRllvMnNnWHVKOGRUTktIYm4yVnlzUWMtaDE3NVBVNHNvdFl3aUM2Tl9WSUxRbEl3WFB4ODM5QlNGUmRINnJBZ1d6Mi1wbFhPSTBVVE1OaXZCVmVRUkVuSEhGRms1bE1seGpBMENHOGg1MNIB2gFBVV95cUxPOXIyX2xQNmJtdDhnS0NLY1hOUGpOMkkzMHY2THdMY1Nma2hNMlpsU3Z1ZnpCSEREZFVITlNxYzUzM3ZESVZlYTlCWXhRU1lHMnpTdVJ5OXlwVmFGbkt2ZmtTVWFLM1FzeGNOYWFobm5pRTBielBtanladWdjdGVXMGU2VXFraFVPYjdkUkpzcllQZ0twWUowcWIwSDRDWGdmSVN2bjVMNmNRZHU3TkpLZFJXLXZhX0hsSHIxWjM2NHZZNHdBa1BmeXVVQzlxaWFtLUd1aDd0eTNFZw?oc=5",
+   "published": "2026-11-30T11:57:44+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQW8xR1BNRGlib1NCak12a1NxeVNVRDhXdWNTbkhHTzlyS1gwQWVrZ1RZUkc1TUN0R0FtTkY4bmVtbjZFeGVDUlpJSF9rTEVUVkdtWktzZGN4b1ZtUlVQejVLRllvMnNnWHVKOGRUTktIYm4yVnlzUWMtaDE3NVBVNHNvdFl3aUM2Tl9WSUxRbEl3WFB4ODM5QlNGUmRINnJBZ1d6Mi1wbFhPSTBVVE1OaXZCVmVRUkVuSEhGRms1bE1seGpBMENHOGg1MNIB2gFBVV95cUxPOXIyX2xQNmJtdDhnS0NLY1hOUGpOMkkzMHY2THdMY1Nma2hNMlpsU3Z1ZnpCSEREZFVITlNxYzUzM3ZESVZlYTlCWXhRU1lHMnpTdVJ5OXlwVmFGbkt2ZmtTVWFLM1FzeGNOYWFobm5pRTBielBtanladWdjdGVXMGU2VXFraFVPYjdkUkpzcllQZ0twWUowcWIwSDRDWGdmSVN2bjVMNmNRZHU3TkpLZFJXLXZhX0hsSHIxWjM2NHZZNHdBa1BmeXVVQzlxaWFtLUd1aDd0eTNFZw?oc=5",
+     "title": "Alta dos juros pressiona bancos regionais do Japão após 30 anos de calmaria"
+    }
+   ],
+   "ids": [
+    "5720e257fd4d"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Alta dos juros pressiona bancos regionais do Japão após 30 anos de calmaria",
+   "category": "empresas",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "97d2a448f777",
    "title": "Congo State Gold Trader Wants to Double Purchases Next Year",
    "link": "https://www.bloomberg.com/news/articles/2026-11-30/congo-state-gold-trader-wants-to-double-purchases-next-year",
@@ -14698,39 +14653,6 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "1d6c4d424b72",
-   "title": "Spain's Sanchez Defeated; Jensen Huang to Appear Before Congress",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-30/the-opening-trade-11-30-2026-video",
-   "published": "2026-11-30T11:43:56+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-11-30/the-opening-trade-11-30-2026-video",
-     "title": "Spain's Sanchez Defeated; Jensen Huang to Appear Before Congress"
-    }
-   ],
-   "ids": [
-    "1d6c4d424b72"
-   ],
-   "snippet": "Spain is set for a change of government. Alberto Núñez Feijóo’s conservative People’s Party and the far-right Vox won enough seats for a parliamentary majority, delivering a resounding defeat to Pedro Sánchez’s Socialists. A coalition would bring the far right into Spain’s national government for the first time since the death of Francisco Franco in 1975. Jensen Huang, reinstated Chief Executive Officer of Nvidia, will face Congress members concerned about Chinese espionage and chip smuggling. Lawmakers are seeking answers about Nvidia's chips winding up in Chinese hands, a violation of US exp",
-   "prescore": 2.8,
-   "headline": "Spain's Sanchez Defeated; Jensen Huang to Appear Before Congress",
-   "category": "tech",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Spain is set for a change of government. Alberto Núñez Feijóo’s conservative People’s Party and the far-right Vox won enough seats for a parliamentary majority, delivering a resounding defeat to Pedro Sánchez’s Socialists. A coalition would bring the far right into Spain’s national government for the first time since the death of Francisco Franco in 1975. Jensen Huang, reinstated Chief Executive O",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15123,6 +15045,39 @@
    "snippet": "",
    "prescore": 2.6,
    "headline": "EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "d2f01e4c7c4d",
+   "title": "Toyflation? US holiday shoppers face rare price rises for playthings",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEt5LXZ6ZGdJZVdnbjZkanRLOVd6cGdjQlZuN3dLSEkyOFFCanNLZGhTX1Bwb3hKR1pYTklCdUxlNzM1ODFzbml1YkJ2dzN3aEpxT2hrMEVUVE93SkRlbEg2SERINjdNek8tcWdxQnBDR1oxdC1iZmNZZ0dScHNOT3liMlNwdm9PLV9pZmhPLXdFT2RIXzhIMmtWSm1nREJsRE5XN2FlQXRkX3hCOHlqektVbkVodjI3ckt0SGhpVk9NZw?oc=5",
+   "published": "2026-11-30T11:34:06+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEt5LXZ6ZGdJZVdnbjZkanRLOVd6cGdjQlZuN3dLSEkyOFFCanNLZGhTX1Bwb3hKR1pYTklCdUxlNzM1ODFzbml1YkJ2dzN3aEpxT2hrMEVUVE93SkRlbEg2SERINjdNek8tcWdxQnBDR1oxdC1iZmNZZ0dScHNOT3liMlNwdm9PLV9pZmhPLXdFT2RIXzhIMmtWSm1nREJsRE5XN2FlQXRkX3hCOHlqektVbkVodjI3ckt0SGhpVk9NZw?oc=5",
+     "title": "Toyflation? US holiday shoppers face rare price rises for playthings"
+    }
+   ],
+   "ids": [
+    "d2f01e4c7c4d"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Toyflation? US holiday shoppers face rare price rises for playthings",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -15633,6 +15588,39 @@
    "ai": false
   },
   {
+   "id": "6d7034b07f50",
+   "title": "Receita Federal paga lote da malha fina do Imposto de Renda nesta segunda-feira",
+   "link": "https://www.infomoney.com.br/minhas-financas/receita-federal-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-segunda-feira/",
+   "published": "2026-11-30T13:17:25+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/minhas-financas/receita-federal-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-segunda-feira/",
+     "title": "Receita Federal paga lote da malha fina do Imposto de Renda nesta segunda-feira"
+    }
+   ],
+   "ids": [
+    "6d7034b07f50"
+   ],
+   "snippet": "Cerca de 224 mil contribuintes recebem R$ 666,28 milhões The post Receita Federal paga lote da malha fina do Imposto de Renda nesta segunda-feira appeared first on InfoMoney .",
+   "prescore": 2.2,
+   "headline": "Receita Federal paga lote da malha fina do Imposto de Renda nesta segunda-feira",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Cerca de 224 mil contribuintes recebem R$ 666,28 milhões The post Receita Federal paga lote da malha fina do Imposto de Renda nesta segunda-feira appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "b5fadda9d7c3",
    "title": "Demanda por carga aérea cresce em outubro, mas desacelera ante alta de setembro",
    "link": "https://www.infomoney.com.br/economia/demanda-por-carga-aerea-cresce-em-outubro-mas-desacelera-ante-alta-de-setembro/",
@@ -15870,6 +15858,39 @@
    "ai": false
   },
   {
+   "id": "ce966df16555",
+   "title": "Ideologia não pode dominar a política externa do próximo governo, diz Rubens Barbosa",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZFB2X09xd1hvX0VNRFg2S2tlVGtFTFZNZXcwYlRkNERuTnVGd0JMWXJDTGdGTmU1Q2RhendYUTIyS0RFaEdEUFgwNzdDS2w0cV9vS3lXb3U4UC13dkp0a1BwekFkT0pySHYzMlFFV1BkcUUxNVA1UTJrOF9Qa1lnS2pHRjNta2lFSDhldDhaeGhmeXR1YlFtcUhwWmgwdFZJNUJ2TlM0QkcyM29XVU9lNVJNUUZtazE4N01VTmZ6d0hhaEU1TU9r?oc=5",
+   "published": "2026-11-30T11:52:19+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZFB2X09xd1hvX0VNRFg2S2tlVGtFTFZNZXcwYlRkNERuTnVGd0JMWXJDTGdGTmU1Q2RhendYUTIyS0RFaEdEUFgwNzdDS2w0cV9vS3lXb3U4UC13dkp0a1BwekFkT0pySHYzMlFFV1BkcUUxNVA1UTJrOF9Qa1lnS2pHRjNta2lFSDhldDhaeGhmeXR1YlFtcUhwWmgwdFZJNUJ2TlM0QkcyM29XVU9lNVJNUUZtazE4N01VTmZ6d0hhaEU1TU9r?oc=5",
+     "title": "Ideologia não pode dominar a política externa do próximo governo, diz Rubens Barbosa"
+    }
+   ],
+   "ids": [
+    "ce966df16555"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Ideologia não pode dominar a política externa do próximo governo, diz Rubens Barbosa",
+   "category": "politica",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "8deb58633f0f",
    "title": "Moraes autoriza a transferência do cumprimento de pena de Mauro Cid para Niterói, no RJ",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZU54Z0JzUThEX0ZyamNqU1B1SVFYTU1wc1NTTFZNbW50czZSTmpSZGhjdGFfY2d2cGpuNHVzMC1XU3Z2UkUzTktleUFyUElRbml2eklNLWlXQUM4M3ZKV1l2c0lOeW01MGFyV25BTE9nUUVJZWVSWkctMWI5eTF2WUJ1ajV3WlIzMHc1SDhOWERfWDJkV1Q1S1ZfLXlNekFyRzYwZzl4c3FyQTFxMEVQQ3k2NnVtd25WZGdPZVl4MGpqMnd5MDU00gHMAUFVX3lxTFBNN1Y2ZnNKRkFPVjNnRGlrQ3d5bTZhcGNGSHlCejhGWU44aV9VaDRWc3pUdnUtUDVHWXZDX1hzV01welpYMzQybVVkNnBsRUtkdXdqczJUVUhQcjdHN1VjVDh0bTJrWE9NQ21tczJzYjc5S0FXakdqZlZRMmdlTFlOaWxMOTBSeXlsNGZVb3FEaVNaOWF5cTJwMm5UT1E5STdKdTJRM0lYWmRYQnpINDdybWk4d2h6emRSYjNBTlpuWHlLUkRLWWtSVWlsRA?oc=5",
@@ -15925,6 +15946,39 @@
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "fdc30c22c3b7",
+   "title": "Medicare open enrollment ends Dec. 7. What to check before choosing a 2027 plan",
+   "link": "https://www.cnbc.com/2026/11/30/medicare-open-enrollment-2027-health-plans.html",
+   "published": "2026-11-30T13:15:01+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/11/30/medicare-open-enrollment-2027-health-plans.html",
+     "title": "Medicare open enrollment ends Dec. 7. What to check before choosing a 2027 plan"
+    }
+   ],
+   "ids": [
+    "fdc30c22c3b7"
+   ],
+   "snippet": "Medicare open enrollment, which lasts through Dec. 7, allows beneficiaries to shop for new coverage for 2027.",
+   "prescore": 2.0,
+   "headline": "Medicare open enrollment ends Dec. 7. What to check before choosing a 2027 plan",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Medicare open enrollment, which lasts through Dec. 7, allows beneficiaries to shop for new coverage for 2027.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16663,6 +16717,72 @@
    "ai": false
   },
   {
+   "id": "940fd6ed0769",
+   "title": "Justiça da França rejeita recurso de Sarkozy",
+   "link": "https://g1.globo.com/mundo/noticia/2026/11/30/justica-franca-rejeita-recurso-sarkozy-prisao.ghtml",
+   "published": "2026-11-30T13:08:39+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/30/justica-franca-rejeita-recurso-sarkozy-prisao.ghtml",
+     "title": "Justiça da França rejeita recurso de Sarkozy"
+    }
+   ],
+   "ids": [
+    "940fd6ed0769"
+   ],
+   "snippet": "Ex-presidente da França Nicolas Sarkozy comparece a Tribunal de Apelações de Paris para audiência que julga seu recurso em condenação por associação criminosa em 30 de novembro de 2026. REUTERS/Benoit Tessier A Justiça da França recusou nesta segunda-feira (30) um recurso do ex-presidente francês Nicolas Sarkozy. O Tribunal de Apelação de Paris confirmou em audiência nesta segunda-feira a condenação de Sarkozy por associação criminosa, relacionada a tentativas de obter financiamento para sua campanha eleitoral junto à Líbia. O tribunal ainda não se pronunciou sobre outras três acusações contra",
+   "prescore": 1.6,
+   "headline": "Justiça da França rejeita recurso de Sarkozy",
+   "category": "mercados",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Ex-presidente da França Nicolas Sarkozy comparece a Tribunal de Apelações de Paris para audiência que julga seu recurso em condenação por associação criminosa em 30 de novembro de 2026. REUTERS/Benoit Tessier A Justiça da França recusou nesta segunda-feira (30) um recurso do ex-presidente francês Nicolas Sarkozy. O Tribunal de Apelação de Paris confirmou em audiência nesta segunda-feira a condenaç",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "8728ee9d6a00",
+   "title": "Netanyahu fala em 'nova era' na Espanha após vitória da direita e possível aliança com extra direita",
+   "link": "https://g1.globo.com/mundo/noticia/2026/11/30/netanyahu-fala-em-nova-era-na-espanha-apos-vitoria-da-direita-e-possivel-alianca-com-extra-direita.ghtml",
+   "published": "2026-11-30T13:06:21+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/30/netanyahu-fala-em-nova-era-na-espanha-apos-vitoria-da-direita-e-possivel-alianca-com-extra-direita.ghtml",
+     "title": "Netanyahu fala em 'nova era' na Espanha após vitória da direita e possível aliança com extra direita"
+    }
+   ],
+   "ids": [
+    "8728ee9d6a00"
+   ],
+   "snippet": "Pedro Sanchéz reconhece derrota na Espanha O líder da extrema direita na Espanha, Santiago Abascal, disse nesta segunda-feira (30) que seu país pode esperar uma \"mudança profunda\" com o novo governo que deve ser formado após o resultado das eleições realizadas no domingo (29) no país europeu. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp ➡️ A Espanha foi às urnas no domingo (29) para escolher o novo primeiro-ministro do país, em eleições antecipadas pelo atual premiê, o socialista Pedro Sánchez, em meio à crise habitacional no país. O Partido Popular, de centro-direita, terminou ",
+   "prescore": 1.6,
+   "headline": "Netanyahu fala em 'nova era' na Espanha após vitória da direita e possível aliança com extra direita",
+   "category": "politica",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Pedro Sanchéz reconhece derrota na Espanha O líder da extrema direita na Espanha, Santiago Abascal, disse nesta segunda-feira (30) que seu país pode esperar uma \"mudança profunda\" com o novo governo que deve ser formado após o resultado das eleições realizadas no domingo (29) no país europeu. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp ➡️ A Espanha foi às urnas no domingo (29) para",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "b7621fcf1a1f",
    "title": "Próximos passos: o que acontece após a guinada à direita na Espanha; entenda a formação do novo governo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/proximos-passos-o-que-acontece-apos-a-guinada-a-direita-na-espanha-entenda-a-formacao-do-novo-governo.ghtml",
@@ -16807,7 +16927,7 @@
    "id": "pipeline",
    "name": "Pipeline (Valor)",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "error": null
   },
   {
@@ -16898,7 +17018,7 @@
    "id": "g1-mundo",
    "name": "g1",
    "ok": true,
-   "count": 48,
+   "count": 50,
    "error": null
   },
   {
@@ -16954,7 +17074,7 @@
    "id": "cnbc",
    "name": "CNBC",
    "ok": true,
-   "count": 24,
+   "count": 25,
    "error": null
   },
   {
@@ -16968,7 +17088,7 @@
    "id": "q-mna-br",
    "name": "Radar M&A Brasil",
    "ok": true,
-   "count": 31,
+   "count": 30,
    "error": null
   },
   {
@@ -16982,7 +17102,7 @@
    "id": "q-mna-latam",
    "name": "Radar M&A LatAm",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": null
   },
   {
@@ -17081,7 +17201,7 @@
   },
   "cvm_through": "2026-11-29",
   "cvm_realtime": true,
-  "fetched_at": "2026-11-30T13:11",
+  "fetched_at": "2026-11-30T13:20",
   "complete": false,
   "v": 5
  },
@@ -17109,11 +17229,11 @@
   }
  ],
  "stats": {
-  "raw": 749,
-  "unique": 381,
-  "unique_all": 710,
+  "raw": 751,
+  "unique": 376,
+  "unique_all": 709,
   "sources_ok": 27,
   "sources_total": 27,
-  "seconds": 16.9
+  "seconds": 12.1
  }
 }
