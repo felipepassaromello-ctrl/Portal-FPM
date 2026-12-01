@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:08:20.228260-03:00",
+ "generated_at": "2026-12-01T18:21:30.246310-03:00",
  "date": "2026-12-01",
  "window": {
   "start": "2026-11-30T08:00:00-03:00",
@@ -10,7 +10,7 @@
  "analysis": {
   "by": "rotina",
   "updated_at": "2026-12-01T08:20:16.769416-03:00",
-  "analyzed": 173
+  "analyzed": 169
  },
  "categories": {
   "mna": "M&A e Deals",
@@ -127,42 +127,42 @@
    "symbol": "^BVSP",
    "name": "Ibovespa",
    "unit": "pts",
-   "price": 174692.38,
-   "change_pct": -2.0497117994034086,
+   "price": 174616.4,
+   "change_pct": -2.0923139031556293,
    "spark": [
     166685.0,
     176800.0,
     176573.0,
     178348.0,
-    174692.375
+    174616.40625
    ]
   },
   {
    "symbol": "BRL=X",
    "name": "Dólar",
    "unit": "R$",
-   "price": 5.5878,
-   "change_pct": 0.5433996423206411,
+   "price": 5.5941,
+   "change_pct": 0.6567579260363665,
    "spark": [
     5.9039998054504395,
     5.821899890899658,
     5.650300025939941,
     5.557600021362305,
-    5.587800025939941
+    5.594099998474121
    ]
   },
   {
    "symbol": "EURBRL=X",
    "name": "Euro",
    "unit": "R$",
-   "price": 6.064,
-   "change_pct": -0.2471970509177246,
+   "price": 6.072,
+   "change_pct": -0.11559704702711615,
    "spark": [
     6.4641242027282715,
     6.38162088394165,
     6.191949844360352,
     6.07902717590332,
-    6.064000129699707
+    6.072000026702881
    ]
   },
   {
@@ -211,40 +211,40 @@
    "symbol": "BZ=F",
    "name": "Brent",
    "unit": "US$",
-   "price": 92.01,
-   "change_pct": -3.8156005878924315,
+   "price": 92.02,
+   "change_pct": -3.8051468981400105,
    "spark": [
     94.61000061035156,
     95.44000244140625,
     95.66000366210938,
-    92.01000213623047
+    92.0199966430664
    ]
   },
   {
    "symbol": "GC=F",
    "name": "Ouro",
    "unit": "US$",
-   "price": 3634.0,
-   "change_pct": -0.8674790879085403,
+   "price": 3633.4,
+   "change_pct": -0.8838465927371697,
    "spark": [
     3535.800048828125,
     3639.60009765625,
     3665.800048828125,
-    3634.0
+    3633.39990234375
    ]
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "unit": "US$",
-   "price": 60184.67,
-   "change_pct": 1.0901195049264345,
+   "price": 60255.44,
+   "change_pct": 1.2089894390369782,
    "spark": [
     59866.37109375,
     59321.421875,
     59959.484375,
     59535.66015625,
-    60184.671875
+    60255.44140625
    ]
   }
  ],
@@ -490,60 +490,6 @@
     "Hormuz",
     "Irã",
     "petróleo"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "c977abbda292",
-   "title": "J&F obtém registro de companhia aberta na CVM",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2wxem5reEpGUFVQYVMtLS0xUnpsTUpKRGRBRXd6d3F4b0lYVG1sZUFmT1JCbzc2ejBsdVJYX05KRkZkTXRJMnFjVDAyOTJ1Tml6SFdGZXhNVFRpOEc4bVplTEdhdzJfSWZUa0l1X1JGWHJSQzNiZDVUcHZBV3p0eUhZUG0yZUlWckE3ZFRZbWs0YUdGVi1WN1QyeGdUbjk1M1E?oc=5",
-   "published": "2026-11-30T22:43:03+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Correio do Povo Penedo",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2wxem5reEpGUFVQYVMtLS0xUnpsTUpKRGRBRXd6d3F4b0lYVG1sZUFmT1JCbzc2ejBsdVJYX05KRkZkTXRJMnFjVDAyOTJ1Tml6SFdGZXhNVFRpOEc4bVplTEdhdzJfSWZUa0l1X1JGWHJSQzNiZDVUcHZBV3p0eUhZUG0yZUlWckE3ZFRZbWs0YUdGVi1WN1QyeGdUbjk1M1E?oc=5",
-     "title": "J&F obtém registro de companhia aberta na CVM"
-    },
-    {
-     "source": "O GLOBO",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaXl6U2xEMUxJQjZjVGF4NW1UMUZqZWRROEg5VUw1bm9pVXJQVVJWcnYyLWZBOVJJRXFwT2JyLUZfOTJnNVM5UnVaVHJLaDBWVDZwcUdsZjZPY2ktMDNLb1J1cnRSaDYyc3g2TXMyeUpFX3ZWdVIxRTRocVppR19lb2JocWF2bW9kUU9MWDJhR21rLTl3VmRDemFJRnZITVYtZk1mOXpsMS1QOHpPRTF6TkZ5Q05GRFBoZ2dmakNrZDdsVWdzZnRV0gHHAUFVX3lxTE9peXpTbEQxTElCNmNUYXg1bVQxRmplZFE4SDlVTDVub2lVclBVUlZydjItZkE5UklFcXBPYnItRl85Mmc1UzlSdVpUcktoMFZUNnBxR2xmNk9jaS0wM0tvUnVydFJoNjJzeDZNczJ5SkVfdlZ1UjFFNGhxWmlHX2VvYmhxYXZtb2RRT0xYMmFHbWstOXdWZEN6YUlGdkhNVi1mTWY5emwxLVA4ek9FMXpORnlDTkZEUGhnZ2ZqQ2tkN2xVZ3NmdFU?oc=5",
-     "title": "J&F, dos Batista, obtém registro de companhia aberta na CVM"
-    },
-    {
-     "source": "Jornal Diário do Povo",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjZhVUppUHE3WmhGM000SHd6X004dHB3OFpTTUtTdjB3WE1hdDFBSUxIajZqWnFfZXdWbVBfbng2enNzV3NYOUhVNzhIVDd1QTlrYjVSSXA1QnZXQjNCMk1zNUtpbVhLT1ZGMVlHdTR2UmQ2MVMxbGV3ZVR1NU9jYzNlcXk3VXJnYWZOS0tISEhPX0gtenhNUDVBb0Q0RkRBb29DY2dhZDd1NlFCX2NnUHF6YWlFMVhQSHB5N1BzdHZjQQ?oc=5",
-     "title": "J&F obtém registro de companhia aberta na categoria B"
-    }
-   ],
-   "ids": [
-    "c977abbda292",
-    "7f73a2913a22",
-    "99510d9b33a3"
-   ],
-   "snippet": "",
-   "prescore": 7.4,
-   "headline": "J&F obtém registro de companhia aberta categoria B na CVM",
-   "category": "mna",
-   "importance": 7,
-   "importance_reason": "Holding dos Batista abre porta para captação pública; sinal relevante para o pipeline de ECM/DCM, coberta por três veículos.",
-   "summary": "A J&F, holding da família Batista, obteve da CVM o registro de companhia aberta na categoria B. O texto disponível não traz detalhes sobre uso do registro.",
-   "involves": "J&F, família Batista, CVM",
-   "interpretation": "O registro categoria B permite emitir valores mobiliários de dívida (não ações) em mercado, o que sugere intenção de acessar o mercado de capitais de dívida. Finalidade específica não foi divulgada.",
-   "impact": "Possível nova emissora de dívida de grande porte; pode alimentar pipeline de debêntures e bonds e dar à holding transparência para reorganizações societárias.",
-   "sentiment": "neutro",
-   "entities": [
-    "J&F",
-    "Família Batista",
-    "CVM"
-   ],
-   "tags": [
-    "J&F",
-    "CVM",
-    "registro",
-    "mercado de capitais"
    ],
    "is_deal": false,
    "deal": null,
@@ -1121,7 +1067,7 @@
    "id": "439caef81bfc",
    "title": "Air Liquide completes buyout of Lumiar Healthcare",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLVprWXJyRlZfdDdBTTFfSnRCTHJvbmotc3lCV0xONG4ySHRGWFZFcW1vbGFqa053QVdiTkU1VlpPWDZJb3ZOM0gwRWJjbUdOQkp5YWhWYnBCR2traDRPNUpKcm5qdmxqYnZ0UlRndFpjYm9PRWpBY3pqU1BEbW5hUlhEd0NxV2hWNGFyYXVrdnE5UnViZ0MxMDhMbHN5dw?oc=5",
-   "published": "2026-12-01T07:41:33+00:00",
+   "published": "2026-12-01T09:01:00+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -1135,11 +1081,6 @@
      "title": "Air Liquide Completes Lumiar Deal, Expands Brazil Healthcare Push"
     },
     {
-     "source": "Air Liquide",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYUsyaTh1dy1ZWmZoUTJ3VXZ0V0tvZ0ZEclFWeXYtd2NuMHk4R3AyWlVXSDMtbTN0SlJGSFh1Y0hCdjllREZ3RTdBYXVTTDRYV0dOTlpTUk5nRDdlc0JaczhxMFdrRTk4NDZOaFlIUVkzVWdwdFZuYVBzZWpzVGhiUFhlbnJDbTVraUtKZkFzcVNBcm11V1BDc3hmbXlUVzVid2o4SkVRYXhyVzBHTm9fcExKVzh0aUV5QnB4bHJzZzMyZ2JzcUxOLVJhS0RJeWJV?oc=5",
-     "title": "Air Liquide completes the acquisition of Lumiar, a major player in Healthcare in Brazil"
-    },
-    {
      "source": "Idéal Investisseur",
      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMHFQczVJQURncVcxV3dKZFJOcW9MUXpaOGkyODA3RFFkOXhfMXdmSUl0UGlEVEhjTHRpc2gxSEo4WmZHNzJyMGdhM0EwRWdHQl9ScUhiNkhZY1BGV3Y0MXFiUk41UHB1Sko0THd3NDFERWdoYUZNODJZOXRtSGRTdGU5YnBwbFAyLV9uX1A4ZkFnSUlVcjZ2VWw1elEySjV5bkR4Ykp3X3pONXdaMVJ4bEJxb2V2RUJ6RlV3dWJvRVpHVHVyazYwenBQUzEtR18yM3VOcGtNaFVKb2J1R2NwZEtYMGYyNGpNWHBZYQ?oc=5",
      "title": "Air Liquide completes the acquisition of Lumiar Healthcare, a Brazilian home healthcare specialist"
@@ -1148,11 +1089,10 @@
    "ids": [
     "439caef81bfc",
     "c98c24ae5825",
-    "8a30da250ae7",
     "d70d83b790e8"
    ],
    "snippet": "",
-   "prescore": 9.7,
+   "prescore": 8.2,
    "headline": "Air Liquide conclui aquisição da Lumiar Healthcare, especialista brasileira em saúde domiciliar",
    "category": "mna",
    "importance": 6,
@@ -1177,6 +1117,61 @@
     "type": "Aquisição",
     "buyer": "Air Liquide",
     "target": "Lumiar Healthcare",
+    "value": "não divulgado",
+    "stage": "Concluído",
+    "sector": "Saúde / home care",
+    "advisors": "não divulgado"
+   },
+   "ai": true
+  },
+  {
+   "id": "1b83261ba077",
+   "title": "Air Liquide closes healthcare acquisition in Brazil",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX2Z4c1BBYlctYnBvck5pOWdLNkdtTHJleFhfeEtRYjBCTjZiM29hQUpXZlZ3RkNpNTYtM0c1d3BlbjV4d2dfRGtsbkZVR0tLUXI3QjVpX2lfMzNmQlp6VmN3ci00Y01UZWJfQzNHRXFCTkdLeXliVXg3Zm1qTnZ6dDMtalNOQnNUUWRMaHF1cFEtWS1lUHEyTk5JTzhWMXBvTW53RkJaOA?oc=5",
+   "published": "2026-12-01T07:41:33+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX2Z4c1BBYlctYnBvck5pOWdLNkdtTHJleFhfeEtRYjBCTjZiM29hQUpXZlZ3RkNpNTYtM0c1d3BlbjV4d2dfRGtsbkZVR0tLUXI3QjVpX2lfMzNmQlp6VmN3ci00Y01UZWJfQzNHRXFCTkdLeXliVXg3Zm1qTnZ6dDMtalNOQnNUUWRMaHF1cFEtWS1lUHEyTk5JTzhWMXBvTW53RkJaOA?oc=5",
+     "title": "Air Liquide closes healthcare acquisition in Brazil"
+    },
+    {
+     "source": "Air Liquide",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYUsyaTh1dy1ZWmZoUTJ3VXZ0V0tvZ0ZEclFWeXYtd2NuMHk4R3AyWlVXSDMtbTN0SlJGSFh1Y0hCdjllREZ3RTdBYXVTTDRYV0dOTlpTUk5nRDdlc0JaczhxMFdrRTk4NDZOaFlIUVkzVWdwdFZuYVBzZWpzVGhiUFhlbnJDbTVraUtKZkFzcVNBcm11V1BDc3hmbXlUVzVid2o4SkVRYXhyVzBHTm9fcExKVzh0aUV5QnB4bHJzZzMyZ2JzcUxOLVJhS0RJeWJV?oc=5",
+     "title": "Air Liquide completes the acquisition of Lumiar, a major player in Healthcare in Brazil"
+    }
+   ],
+   "ids": [
+    "1b83261ba077",
+    "8a30da250ae7"
+   ],
+   "snippet": "",
+   "prescore": 6.7,
+   "headline": "Air Liquide conclui aquisição da Lumiar, de saúde domiciliar no Brasil",
+   "category": "mna",
+   "importance": 6,
+   "importance_reason": "Deal concluído no Brasil, em setor de saúde, mas valor não divulgado.",
+   "summary": "A Air Liquide concluiu a aquisição da Lumiar, descrita como player relevante de saúde no Brasil. Valor e termos não constam do material.",
+   "involves": "Air Liquide, Lumiar, setor de saúde",
+   "interpretation": "Fechamento confirma a estratégia da Air Liquide de ampliar o negócio de healthcare e home care no Brasil por aquisições.",
+   "impact": "Reforça o apetite de multinacionais por ativos de saúde domiciliar no país; referência para múltiplos do setor, embora o preço não tenha sido divulgado.",
+   "sentiment": "positivo",
+   "entities": [
+    "Air Liquide",
+    "Lumiar"
+   ],
+   "tags": [
+    "Air Liquide",
+    "Lumiar",
+    "home care",
+    "saúde"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Aquisição",
+    "buyer": "Air Liquide",
+    "target": "Lumiar (Lumiar Healthcare)",
     "value": "não divulgado",
     "stage": "Concluído",
     "sector": "Saúde / home care",
@@ -1233,104 +1228,6 @@
    },
    "ai": true,
    "dup_of": "9e32313ef975"
-  },
-  {
-   "id": "65bc3c7f0d98",
-   "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDduX1NBdVZGc3RsTHpvYnY5TU1uLXBwMEcyRkRLR1BHd3NuMVJHOERia1lwVEE0bFpGb1BuQm92bU9Id3JxMktfN05ta19xLTZBM2x5eE1PdGFXZF9fb0treUo4NzNJekRubmphdFNIZ0tWWlM2a0pRcXRkclZKR2N4VHFSZ1V1Zk1mM1NOVXRxX1JuSVdnZU1zYU91R3JFNVhMMnk3bmNpUXRJZnc?oc=5",
-   "published": "2026-11-30T11:38:42+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDduX1NBdVZGc3RsTHpvYnY5TU1uLXBwMEcyRkRLR1BHd3NuMVJHOERia1lwVEE0bFpGb1BuQm92bU9Id3JxMktfN05ta19xLTZBM2x5eE1PdGFXZF9fb0treUo4NzNJekRubmphdFNIZ0tWWlM2a0pRcXRkclZKR2N4VHFSZ1V1Zk1mM1NOVXRxX1JuSVdnZU1zYU91R3JFNVhMMnk3bmNpUXRJZnc?oc=5",
-     "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion"
-    }
-   ],
-   "ids": [
-    "65bc3c7f0d98"
-   ],
-   "snippet": "",
-   "prescore": 5.6,
-   "headline": "Targa Resources vai adquirir Kinetik Holdings por US$ 13,3 bilhões",
-   "category": "mna",
-   "importance": 6,
-   "importance_reason": "Megadeal de midstream nos EUA, fora do Brasil.",
-   "summary": "A Targa Resources anunciou a aquisição da Kinetik Holdings por US$ 13,3 bilhões, segundo o WSJ.",
-   "involves": "Targa Resources, Kinetik Holdings",
-   "interpretation": "Consolidação de midstream no Permiano; sem reflexo direto no Brasil.",
-   "impact": "Reforça tendência de consolidação em energia; múltiplos de referência para ativos de midstream.",
-   "sentiment": "positivo",
-   "entities": [
-    "Targa Resources",
-    "Kinetik Holdings"
-   ],
-   "tags": [
-    "Targa",
-    "Kinetik",
-    "midstream",
-    "energia"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Targa Resources",
-    "target": "Kinetik Holdings",
-    "value": "US$ 13,3 bilhões",
-    "stage": "Anunciado",
-    "sector": "Energia / midstream",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "1b83261ba077",
-   "title": "Air Liquide closes healthcare acquisition in Brazil",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX2Z4c1BBYlctYnBvck5pOWdLNkdtTHJleFhfeEtRYjBCTjZiM29hQUpXZlZ3RkNpNTYtM0c1d3BlbjV4d2dfRGtsbkZVR0tLUXI3QjVpX2lfMzNmQlp6VmN3ci00Y01UZWJfQzNHRXFCTkdLeXliVXg3Zm1qTnZ6dDMtalNOQnNUUWRMaHF1cFEtWS1lUHEyTk5JTzhWMXBvTW53RkJaOA?oc=5",
-   "published": "2026-12-01T08:29:16+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "marketscreener.com",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX2Z4c1BBYlctYnBvck5pOWdLNkdtTHJleFhfeEtRYjBCTjZiM29hQUpXZlZ3RkNpNTYtM0c1d3BlbjV4d2dfRGtsbkZVR0tLUXI3QjVpX2lfMzNmQlp6VmN3ci00Y01UZWJfQzNHRXFCTkdLeXliVXg3Zm1qTnZ6dDMtalNOQnNUUWRMaHF1cFEtWS1lUHEyTk5JTzhWMXBvTW53RkJaOA?oc=5",
-     "title": "Air Liquide closes healthcare acquisition in Brazil"
-    }
-   ],
-   "ids": [
-    "1b83261ba077"
-   ],
-   "snippet": "",
-   "prescore": 5.2,
-   "headline": "Air Liquide conclui aquisição da Lumiar, de saúde domiciliar no Brasil",
-   "category": "mna",
-   "importance": 6,
-   "importance_reason": "Deal concluído no Brasil, em setor de saúde, mas valor não divulgado.",
-   "summary": "A Air Liquide concluiu a aquisição da Lumiar, descrita como player relevante de saúde no Brasil. Valor e termos não constam do material.",
-   "involves": "Air Liquide, Lumiar, setor de saúde",
-   "interpretation": "Fechamento confirma a estratégia da Air Liquide de ampliar o negócio de healthcare e home care no Brasil por aquisições.",
-   "impact": "Reforça o apetite de multinacionais por ativos de saúde domiciliar no país; referência para múltiplos do setor, embora o preço não tenha sido divulgado.",
-   "sentiment": "positivo",
-   "entities": [
-    "Air Liquide",
-    "Lumiar"
-   ],
-   "tags": [
-    "Air Liquide",
-    "Lumiar",
-    "home care",
-    "saúde"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Air Liquide",
-    "target": "Lumiar (Lumiar Healthcare)",
-    "value": "não divulgado",
-    "stage": "Concluído",
-    "sector": "Saúde / home care",
-    "advisors": "não divulgado"
-   },
-   "ai": true
   },
   {
    "id": "6b4d3c7c9412",
@@ -2077,53 +1974,6 @@
    "ai": true
   },
   {
-   "id": "14607986f18f",
-   "title": "Tata Sons avançará com IPO, apesar da oposição de seu principal acionista",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU2xrX05KQnd3aHZoaHFMUzNnRngxWDJ6VkZIcnlRRGN6WDRtSnJUQWJNWTNXbE9Uak5YYlpTV2FSMThnZ1RROE12ajMtMEFHMlNjbHR4UjJMX01zVGlxMk8xcmwzazhkVU5iRGJjZWQyeGxORjZ5U1RPdzZFSkpSNnNLNFFwX2t3S0JzcG1iR29md2d0YWp5MndSN3pWTmZyR2NsNUUwMnpNRDBJUk1PSnE1SHpLNXV2dWxvRmY3ZFJydVhw0gHTAUFVX3lxTE5zVEtuYzF0V2UxbHU5VGxhUE5wUjAwazRqMkZnbS1JTlh4LWRmeUNWMkpKLThRLXBsYURwaGI1VHZmbVBxY09KdWhHMEk2dmpWOGx4SE5VMTNscTBrSDd0Y3hPcXNtOHFZNFc5bG1oaHZ0bzlIbG42V3VfYTFNakJQUW5VajJybXZHZUhCb00wWnVHWUxaODFpRFVmNk9lQTVUVnc3OVU4N3BlUDdScjdodlV1ZTZ5RFhLOE5mM216dmxURVppTXl6N1k1dUxIWXJDQmM?oc=5",
-   "published": "2026-12-01T05:36:15+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU2xrX05KQnd3aHZoaHFMUzNnRngxWDJ6VkZIcnlRRGN6WDRtSnJUQWJNWTNXbE9Uak5YYlpTV2FSMThnZ1RROE12ajMtMEFHMlNjbHR4UjJMX01zVGlxMk8xcmwzazhkVU5iRGJjZWQyeGxORjZ5U1RPdzZFSkpSNnNLNFFwX2t3S0JzcG1iR29md2d0YWp5MndSN3pWTmZyR2NsNUUwMnpNRDBJUk1PSnE1SHpLNXV2dWxvRmY3ZFJydVhw0gHTAUFVX3lxTE5zVEtuYzF0V2UxbHU5VGxhUE5wUjAwazRqMkZnbS1JTlh4LWRmeUNWMkpKLThRLXBsYURwaGI1VHZmbVBxY09KdWhHMEk2dmpWOGx4SE5VMTNscTBrSDd0Y3hPcXNtOHFZNFc5bG1oaHZ0bzlIbG42V3VfYTFNakJQUW5VajJybXZHZUhCb00wWnVHWUxaODFpRFVmNk9lQTVUVnc3OVU4N3BlUDdScjdodlV1ZTZ5RFhLOE5mM216dmxURVppTXl6N1k1dUxIWXJDQmM?oc=5",
-     "title": "Tata Sons avançará com IPO, apesar da oposição de seu principal acionista"
-    }
-   ],
-   "ids": [
-    "14607986f18f"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "Tata Sons avançará com IPO apesar da oposição do principal acionista",
-   "category": "mna",
-   "importance": 5,
-   "importance_reason": "IPO de grande conglomerado indiano, sem efeito direto no Brasil.",
-   "summary": "A Tata Sons avançará com o IPO mesmo com oposição de seu principal acionista, segundo o Valor.",
-   "involves": "Tata Sons, principal acionista",
-   "interpretation": "Conflito de governança entre conselho e acionista majoritário.",
-   "impact": "Pode ser um dos maiores IPOs da Índia.",
-   "sentiment": "misto",
-   "entities": [
-    "Tata Sons"
-   ],
-   "tags": [
-    "Tata",
-    "IPO",
-    "Índia"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "IPO",
-    "buyer": "Investidores no IPO",
-    "target": "Tata Sons",
-    "value": "não divulgado",
-    "stage": "Anunciado",
-    "sector": "Conglomerado",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
    "id": "45f8877fd903",
    "title": "Following acquisition, Claro advances in taking Desktop private",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbFBxeWhYbkVXUWFleDE5X0hjTUpxQjVKSVFoclNZN25oODFjdi1IOG5pZUdoS1RFTXc0ODRycktkc1BxaElXUVRlX2w3TnIzVEs1VngwWS0tVXZ3Rzc5N2o2M3RwQTljQ1pfbnd0R2ZQendvNmZWeENkX2ExMEd0Z1lNV3ExVUFWR3p5UnJEZUhhVWljMjRGMGRvaFU1Zw?oc=5",
@@ -2171,57 +2021,6 @@
     "advisors": "não divulgado"
    },
    "ai": true
-  },
-  {
-   "id": "b0d9205a832e",
-   "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
-   "link": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
-   "published": "2026-12-01T08:33:20+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
-     "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder"
-    }
-   ],
-   "ids": [
-    "b0d9205a832e"
-   ],
-   "snippet": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
-   "prescore": 5.0,
-   "headline": "Conselho da Tata Sons aprova plano de IPO e abre atrito com acionista majoritário",
-   "category": "mna",
-   "importance": 5,
-   "importance_reason": "Mesmo tema: governança e IPO.",
-   "summary": "O conselho da Tata Sons, holding do Tata Group (Jaguar Land Rover, Air India, Tata Electronics), apoia plano de IPO, o que cria choque com o acionista majoritário.",
-   "involves": "Tata Sons, Tata Group",
-   "interpretation": "Disputa de governança pode atrasar ou alterar a oferta.",
-   "impact": "Possível grande listagem na Índia.",
-   "sentiment": "misto",
-   "entities": [
-    "Tata Sons",
-    "Tata Group",
-    "Jaguar Land Rover",
-    "Air India"
-   ],
-   "tags": [
-    "Tata",
-    "IPO",
-    "governança"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "IPO",
-    "buyer": "Investidores no IPO",
-    "target": "Tata Sons",
-    "value": "não divulgado",
-    "stage": "Anunciado",
-    "sector": "Conglomerado",
-    "advisors": "não divulgado"
-   },
-   "ai": true,
-   "dup_of": "14607986f18f"
   },
   {
    "id": "7d54bc27db8e",
@@ -3464,6 +3263,47 @@
    "ai": true
   },
   {
+   "id": "cbd2323bcef6",
+   "title": "EU Warns Greer That Bill to Curb ASML Exports Would Hurt Economy",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1VWNnJ4NjJBeXJHVVl2c2tfdVVrak9PaS1Va21OUmdLbmNMd0pxTVRSV2U2NEFEQUt2VmFCSnUzRmM4THVOYTY5cURFYkNSS3FneGNtN0ZaZUU0ZGFFRFVJbmo2YXBPUFFhWjNHRWNWbGRQdDEzckF0c0dwM1ViU0ltZkw3bWJPdjJwd3ZpRW9TSGVsVEV4UHlhZk5VNnpVSlNPWnByem13ckpFa0xfRmxCTlU5dw?oc=5",
+   "published": "2026-11-30T16:50:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1VWNnJ4NjJBeXJHVVl2c2tfdVVrak9PaS1Va21OUmdLbmNMd0pxTVRSV2U2NEFEQUt2VmFCSnUzRmM4THVOYTY5cURFYkNSS3FneGNtN0ZaZUU0ZGFFRFVJbmo2YXBPUFFhWjNHRWNWbGRQdDEzckF0c0dwM1ViU0ltZkw3bWJPdjJwd3ZpRW9TSGVsVEV4UHlhZk5VNnpVSlNPWnByem13ckpFa0xfRmxCTlU5dw?oc=5",
+     "title": "EU Warns Greer That Bill to Curb ASML Exports Would Hurt Economy"
+    }
+   ],
+   "ids": [
+    "cbd2323bcef6"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "UE alerta Greer que projeto para limitar exportações da ASML prejudicaria a economia",
+   "category": "internacional",
+   "importance": 5,
+   "importance_reason": "Tensão comercial e tecnológica EUA-UE sobre semicondutores.",
+   "summary": "A União Europeia alertou o representante comercial americano Greer que um projeto de lei para limitar exportações da ASML prejudicaria a economia.",
+   "involves": "União Europeia; Jamieson Greer; ASML",
+   "interpretation": "Embate sobre controle de exportações de equipamentos de chips para a China.",
+   "impact": "Risco para receitas da ASML e atrito comercial transatlântico.",
+   "sentiment": "negativo",
+   "entities": [
+    "ASML",
+    "Greer",
+    "União Europeia"
+   ],
+   "tags": [
+    "ASML",
+    "semicondutores",
+    "comércio"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
    "id": "688839d70390",
    "title": "CEO da Anthropic detalha plano para impor 'limite de velocidade' ao aprimoramento da IA",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONG1oNW8zeUNySE9FX3YzelJ0eHF0dER3QktKQkJlMmg4T1JSbjFndy1NbVBBd1g5REVLdDJvOXpTNkZnS0xWemlsZ29QQ21vZ092UE5ybm02eGpmRl8yX3YyZHN2VjRiQnBON2t1UFJ5M1ZPdnd6akFtVzNzcEhGNDRSeFpxTTNPTmdyS0stMHY3UmRfSTFSbTdzRUFDejdIcTJwSy04VUZhZXFnWlZKZGFBZ2R1Q25FaUJkVVJWellySXdZNFZEdlhwZWwtS0QzM3VXZDF4YWJmTnfSAeoBQVVfeXFMT2xBQVhqaWVMLWFSOWN1V0hCbWxvZjNtODJOVWx0V0c2RUJxLTNwQmpHRERHZ05iT0QtMWFySkJrb3JwSHc3dDhKenJ3YVloUTRRV2t0U29zZ19RR21KNXFJYlRKT2RCTU11cmVDekZHa3F6OGtHcGd3WmdtTjhLNThOQjdwdXlTend1aE5mN016amJBdFdMS3J0bnZtUEpaVnBQTndLbnM2OGdqZnRfZ25sOURONHNEaFhveEdZeDhMVlpvaUhiLTQwTXJPTlJ5dmxfQXUyaEh2X19CQk1xX1dHanVHSF9kM05n?oc=5",
@@ -3801,84 +3641,6 @@
    "ai": true
   },
   {
-   "id": "0f75b4d64660",
-   "title": "Korean Stocks Surge After Multibillion-Dollar Capital Call to Stabilize Markets",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdU9aSU1wN0NvZ2RBN3Ixd1o4WncweUo3bF8yQjlibmtyX2swc29sbXdUV2dLck03R2RMaVdnQVpRRWRfZFc2NG1Ubl9SY29maTE4WV9VVklDWE9hMGo4dy16ZnFyZ2pON3V3R05zeEdPcjh2WmN0N01LQ0UxNDVrbXV3b2hVb3RLOGNrdDFoYUt6aXFPOW0yM3lrbENUeGRweFBkX1FfX0dNZXA5OUhOU2hGYWtXVThkdENB?oc=5",
-   "published": "2026-12-01T08:15:29+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdU9aSU1wN0NvZ2RBN3Ixd1o4WncweUo3bF8yQjlibmtyX2swc29sbXdUV2dLck03R2RMaVdnQVpRRWRfZFc2NG1Ubl9SY29maTE4WV9VVklDWE9hMGo4dy16ZnFyZ2pON3V3R05zeEdPcjh2WmN0N01LQ0UxNDVrbXV3b2hVb3RLOGNrdDFoYUt6aXFPOW0yM3lrbENUeGRweFBkX1FfX0dNZXA5OUhOU2hGYWtXVThkdENB?oc=5",
-     "title": "Korean Stocks Surge After Multibillion-Dollar Capital Call to Stabilize Markets"
-    }
-   ],
-   "ids": [
-    "0f75b4d64660"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Bolsa coreana dispara após chamada de capital de bilhões para estabilizar mercados",
-   "category": "mercados",
-   "importance": 5,
-   "importance_reason": "Intervenção na Coreia mostra estresse de mercado.",
-   "summary": "As ações coreanas subiram após uma chamada de capital de vários bilhões de dólares para estabilizar os mercados. O valor exato não foi informado.",
-   "involves": "Bolsa da Coreia do Sul.",
-   "interpretation": "Medida de estabilização sinaliza estresse local.",
-   "impact": "Sinal positivo de curto prazo para o apetite global.",
-   "sentiment": "misto",
-   "entities": [
-    "Bolsa coreana"
-   ],
-   "tags": [
-    "Coreia",
-    "bolsa"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "c932053cb9f3",
-   "title": "Treasury Yield Curve Narrows in November",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXVVVkR3US1fVkVGWlBLVzVFVE4zXy11ODBlU1RyWTVGcWRQY2hERl92SHlveDBqXzdxVmgzdWljQmdKSk5acDJTMWpUZEUxa1YycGU5b2U0T3l4UGZfcEFMbVNIU0M1RnVzWTd5aVo5c1BWcFhXcjZPMVNrZHBUcW5laGNLOHAxdFNTeHNWRGowSWFKemVjb3RVTHk?oc=5",
-   "published": "2026-12-01T00:52:33+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXVVVkR3US1fVkVGWlBLVzVFVE4zXy11ODBlU1RyWTVGcWRQY2hERl92SHlveDBqXzdxVmgzdWljQmdKSk5acDJTMWpUZEUxa1YycGU5b2U0T3l4UGZfcEFMbVNIU0M1RnVzWTd5aVo5c1BWcFhXcjZPMVNrZHBUcW5laGNLOHAxdFNTeHNWRGowSWFKemVjb3RVTHk?oc=5",
-     "title": "Treasury Yield Curve Narrows in November"
-    }
-   ],
-   "ids": [
-    "c932053cb9f3"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Yields da zona do euro sobem e títulos franceses vão pior após ação da S&P",
-   "category": "internacional",
-   "importance": 5,
-   "importance_reason": "Ação de rating sobre a França move os mercados.",
-   "summary": "Os rendimentos da zona do euro sobem e os títulos franceses têm desempenho pior após ação da S&P, segundo o WSJ. O material não detalha a decisão.",
-   "involves": "S&P, França, títulos da zona do euro",
-   "interpretation": "Ação de rating pressiona a dívida francesa.",
-   "impact": "Pode elevar prêmio de risco na Europa; efeito indireto no Brasil.",
-   "sentiment": "negativo",
-   "entities": [
-    "S&P",
-    "França"
-   ],
-   "tags": [
-    "rating",
-    "França",
-    "yields"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "23812016a9e6",
    "title": "Why Beijing is starting to worry about sliding stocks",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmtsYmhrOTdadWxVVzZ2ejlIR3M3ZGNJbk9KYkpLbWdFR3k5QzAzY212YS1pNVZXWFVKdXl1RWU0QWtud3hqeE9tMklvQTBmdmJhcmxHSFVyLWpHVTR3Zlp3eGRxNjZJOFE1UlZCTlpubzRXVnRaOUhvSHA3cVBtWlhlbzFpNS1telVjUUotWXcycE9VR2NUOTNJV3ZCRHM?oc=5",
@@ -4018,6 +3780,45 @@
    "snippet": "",
    "prescore": 6.0,
    "headline": "Na RSM, um termômetro de M&A",
+   "category": "empresas",
+   "importance": 4,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "7a7b77bac0c3",
+   "title": "J&F obtém registro de companhia aberta na CVM",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYzZSbGZGU0tRTVpxMzRHQVhZYmJBZDlFVUg0UW5XeHVESE1yOEJCbnpraEdYRmpvWlg4MEE0UjNRX2JvSnU2eFl6OFNkRVpQZUtVR1BDNU4xQXRCNTZURXhiQTJTNnQ4SHpvMmFYQ1dhLUF4a21nRkdodkp1eklnX1lwcnhTYXNFclpVeENrdmRIMzB3c0NyS1JKVHhnMzA2?oc=5",
+   "published": "2026-11-30T22:43:03+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Correio do Povo Penedo",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYzZSbGZGU0tRTVpxMzRHQVhZYmJBZDlFVUg0UW5XeHVESE1yOEJCbnpraEdYRmpvWlg4MEE0UjNRX2JvSnU2eFl6OFNkRVpQZUtVR1BDNU4xQXRCNTZURXhiQTJTNnQ4SHpvMmFYQ1dhLUF4a21nRkdodkp1eklnX1lwcnhTYXNFclpVeENrdmRIMzB3c0NyS1JKVHhnMzA2?oc=5",
+     "title": "J&F obtém registro de companhia aberta na CVM"
+    },
+    {
+     "source": "O GLOBO",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaXl6U2xEMUxJQjZjVGF4NW1UMUZqZWRROEg5VUw1bm9pVXJQVVJWcnYyLWZBOVJJRXFwT2JyLUZfOTJnNVM5UnVaVHJLaDBWVDZwcUdsZjZPY2ktMDNLb1J1cnRSaDYyc3g2TXMyeUpFX3ZWdVIxRTRocVppR19lb2JocWF2bW9kUU9MWDJhR21rLTl3VmRDemFJRnZITVYtZk1mOXpsMS1QOHpPRTF6TkZ5Q05GRFBoZ2dmakNrZDdsVWdzZnRV0gHHAUFVX3lxTE9peXpTbEQxTElCNmNUYXg1bVQxRmplZFE4SDlVTDVub2lVclBVUlZydjItZkE5UklFcXBPYnItRl85Mmc1UzlSdVpUcktoMFZUNnBxR2xmNk9jaS0wM0tvUnVydFJoNjJzeDZNczJ5SkVfdlZ1UjFFNGhxWmlHX2VvYmhxYXZtb2RRT0xYMmFHbWstOXdWZEN6YUlGdkhNVi1mTWY5emwxLVA4ek9FMXpORnlDTkZEUGhnZ2ZqQ2tkN2xVZ3NmdFU?oc=5",
+     "title": "J&F, dos Batista, obtém registro de companhia aberta na CVM"
+    }
+   ],
+   "ids": [
+    "7a7b77bac0c3",
+    "7f73a2913a22"
+   ],
+   "snippet": "",
+   "prescore": 5.9,
+   "headline": "J&F obtém registro de companhia aberta na CVM",
    "category": "empresas",
    "importance": 4,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -5121,53 +4922,6 @@
    "ai": true
   },
   {
-   "id": "2fc4df3f1ddd",
-   "title": "Core Scientific Gets $1.1 Billion Bridge Loan for Data Centers",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1hlNnlOcUFwWUFqQmVrXzVWZkkwdEpRWTR1cC1Dc0RIb2R3bkgxWGhJRmphUDZfdVViME05SzdmMFduVGFaclJIYVcxWHRnX1NfSXI1Y2pnbFlUcE1rWjZXbVp4aFpLTHBFR0NPRWRjZHFiQ01ET1NFNDBHX3pTdTlzZlcxaXd4VGhzWjFCMEdYTVBtRjBFRGR2SmhpNkwwS2F6cXZvdmxYbzR0VG5SYmhR?oc=5",
-   "published": "2026-11-30T17:11:33+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1hlNnlOcUFwWUFqQmVrXzVWZkkwdEpRWTR1cC1Dc0RIb2R3bkgxWGhJRmphUDZfdVViME05SzdmMFduVGFaclJIYVcxWHRnX1NfSXI1Y2pnbFlUcE1rWjZXbVp4aFpLTHBFR0NPRWRjZHFiQ01ET1NFNDBHX3pTdTlzZlcxaXd4VGhzWjFCMEdYTVBtRjBFRGR2SmhpNkwwS2F6cXZvdmxYbzR0VG5SYmhR?oc=5",
-     "title": "Core Scientific Gets $1.1 Billion Bridge Loan for Data Centers"
-    }
-   ],
-   "ids": [
-    "2fc4df3f1ddd"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Core Scientific obtém empréstimo-ponte de US$ 1,1 bi para data centers",
-   "category": "mna",
-   "importance": 4,
-   "importance_reason": "Financiamento de infraestrutura de IA de porte médio.",
-   "summary": "A Core Scientific obteve um empréstimo-ponte de US$ 1,1 bilhão para data centers, segundo a Bloomberg. Credores não foram divulgados.",
-   "involves": "Core Scientific; credores",
-   "interpretation": "Bridge loan indica financiamento de curto prazo até captação definitiva de longo prazo.",
-   "impact": "Reforça a tendência de dívida para data centers.",
-   "sentiment": "positivo",
-   "entities": [
-    "Core Scientific"
-   ],
-   "tags": [
-    "bridge loan",
-    "data centers",
-    "dívida"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Emissão de dívida",
-    "buyer": "credores (não divulgados)",
-    "target": "Core Scientific",
-    "value": "US$ 1,1 bilhão",
-    "stage": "Anunciado",
-    "sector": "Data centers",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
    "id": "897b7d2fc52f",
    "title": "Bolívia ordena mobilização das Forças Armadas em meio ao início de greves em todo o país",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWGRWYjVucW5peGdsRWZIaGI3cS1JZV9Qd0tLOWtHOXM5cGFUNVZnbFdOcHFOZ1c3em9PNjRjLUFwUDU0UlVOTDJCVGxPMEJKRlphVnVIUWpPZElHenM2TWFkWUkxR3RlNWdEa3ZEMHNxTDBwamItUHBMazQ0MURSS3NyQXllSTh6cmdsdW42NmhfeEdNTDJRVDNQYlhwSkFDNHJMc1lPZG9qN1FSbTRUbFNZb0ZwczZRR3ZEZy1ZMnJoV0lEeXdKMGlXSGpSS01oRDE40gHiAUFVX3lxTFBDQXJkc3pTR1RzcmFkVjVrMzlSd1hTUkNqRkxXMUV1NFpCM2Y1Y1VuSl9PMHpGQTlpZHNWZFJPZ2gwVGF3ajNqV3RDTjdndm1PRFQ2dEdwT093ZE13M3o1Q3NQb0syRXRwUG5YMFMtdXBaN1hDalVWQVl1ME9qZFdCX0ljU2VibGExYnd2cktZYVMzUmlxSmxPMUVBUWpYeVlld1haYlIxYU9kUTk3RGJnbzl6aThXeFpLTmg3TFRQdUlvdXNCa1kyeExuNkplRko2Q2FRcHdFMWl3bXlwYzFmY1E?oc=5",
@@ -5582,45 +5336,6 @@
    }
   },
   {
-   "id": "3a9ea1de0935",
-   "title": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZXNmZjBua0VVdU1wNU43dmpzelZGV0IwWmVEZTg4YWRBNzhrdUNTVHJHa2x6dDJfd3NONjRWekUyUnI2OHlTQ2pmRE8xNjBNbER6bGVVdHpsLWxHc0xkRTBHWkpnNWd1TlFjZ1FoalduYkthalJrUWNzbnNwZXhRU2tiS1dYRnlyVUJkdzBWU3FJWlJHOXpzWGM1eGp6Q0x4VDcxZnNEa2QxVy03R2o4VEh3TkJhSkRz?oc=5",
-   "published": "2026-12-01T01:14:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZXNmZjBua0VVdU1wNU43dmpzelZGV0IwWmVEZTg4YWRBNzhrdUNTVHJHa2x6dDJfd3NONjRWekUyUnI2OHlTQ2pmRE8xNjBNbER6bGVVdHpsLWxHc0xkRTBHWkpnNWd1TlFjZ1FoalduYkthalJrUWNzbnNwZXhRU2tiS1dYRnlyVUJkdzBWU3FJWlJHOXpzWGM1eGp6Q0x4VDcxZnNEa2QxVy03R2o4VEh3TkJhSkRz?oc=5",
-     "title": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge"
-    }
-   ],
-   "ids": [
-    "3a9ea1de0935"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Exportações da Coreia do Sul superam US$ 1 trilhão pela primeira vez",
-   "category": "macro",
-   "importance": 4,
-   "importance_reason": "Dado de comércio global ligado ao boom de chips.",
-   "summary": "As exportações sul-coreanas superaram US$ 1 trilhão pela primeira vez, puxadas por chips.",
-   "involves": "Coreia do Sul, setor de chips.",
-   "interpretation": "Reflete a demanda forte por semicondutores.",
-   "impact": "Positivo para a cadeia de chips.",
-   "sentiment": "positivo",
-   "entities": [
-    "Coreia do Sul"
-   ],
-   "tags": [
-    "Coreia",
-    "exportações",
-    "chips"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "07be63147619",
    "title": "South Korea November exports double to record on chip boom",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0FRR2Vqb3F3Z05IR09hNjZOYnRMM3BYZ1R4d3NhRWVVZllQYnJ2cUd2TTlVUzdHRGx6V0RtQzJtb1pyYm9MOGs2dl9KcVh1dGVOWm5LbmJLNmpHXy01aTlwRlItbjZKRWdpWlBhazdTTXVVdlY3VnJ4c0tMWHRhazJmWTZ6c3NNM1RiTnFwQTNHZmtmVW13V3VSOHp5NUc2b29zRmI2cHpyeGs?oc=5",
@@ -5654,6 +5369,45 @@
     "Coreia",
     "exportações",
     "chips"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "8d85a9c66ea2",
+   "title": "He Was Jensen Huang’s ‘Pit Bull’ in D.C. Now He’s Playing Defense.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2FYMS1ZaVlMT19lYWdnQ3dzNkVvSnVPb1d0dE1EWmRwVUJrR0JKd2pZRmItMl9qQXpIcUhZMGdfN3I1bUlfY3ZzNnhORFUxQTBXSDJJYVpiZnJiWFMwZ1dVckxWSjg5SkVub3d6aUxMRktRR1A2TmRpRFBaVXE1am11aDdweVZVSVR1NXhzSnVOcndfVkhObm5B?oc=5",
+   "published": "2026-12-01T00:10:51+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2FYMS1ZaVlMT19lYWdnQ3dzNkVvSnVPb1d0dE1EWmRwVUJrR0JKd2pZRmItMl9qQXpIcUhZMGdfN3I1bUlfY3ZzNnhORFUxQTBXSDJJYVpiZnJiWFMwZ1dVckxWSjg5SkVub3d6aUxMRktRR1A2TmRpRFBaVXE1am11aDdweVZVSVR1NXhzSnVOcndfVkhObm5B?oc=5",
+     "title": "He Was Jensen Huang’s ‘Pit Bull’ in D.C. Now He’s Playing Defense."
+    }
+   ],
+   "ids": [
+    "8d85a9c66ea2"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Lobista de Jensen Huang em Washington agora joga na defesa",
+   "category": "tech",
+   "importance": 4,
+   "importance_reason": "Perfil ligado à crise da Nvidia.",
+   "summary": "O principal articulador da Nvidia em Washington passa a atuar na defensiva.",
+   "involves": "Jensen Huang, Nvidia.",
+   "interpretation": "Reflete a pressão política sobre a Nvidia.",
+   "impact": "Risco regulatório para a empresa.",
+   "sentiment": "negativo",
+   "entities": [
+    "Jensen Huang",
+    "Nvidia"
+   ],
+   "tags": [
+    "Nvidia",
+    "lobby"
    ],
    "is_deal": false,
    "deal": null,
@@ -5939,39 +5693,6 @@
    "ai": false
   },
   {
-   "id": "b2bb12bf246b",
-   "title": "Australia approves merger between European energy contractors Saipem and Subsea7",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSnNGSHZoQzZLTTdFQ2NHbjlMYnRzRHlmUmpQR2IwdklaVnpobWFfMmpSNnQtSGtsdURvYnBqYlZNbmxBdmEwRmg3a1pUNVEzLTdYUzkxbFV1UVZxU2VvRVdmWFNOT1NDWTM5bXpfNVBkMEdxX2ItTHpJOHljMUZwbzlKcFNkSGg2Mk1tSXFZMjZZZG5CNDhTeUZaRUJ3YWFqdDA0ZkxVWkNld1psWVVvY2dyYjFFMjBLZmFzbTlSSTNqdm9wMHJ4TA?oc=5",
-   "published": "2026-12-01T00:45:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSnNGSHZoQzZLTTdFQ2NHbjlMYnRzRHlmUmpQR2IwdklaVnpobWFfMmpSNnQtSGtsdURvYnBqYlZNbmxBdmEwRmg3a1pUNVEzLTdYUzkxbFV1UVZxU2VvRVdmWFNOT1NDWTM5bXpfNVBkMEdxX2ItTHpJOHljMUZwbzlKcFNkSGg2Mk1tSXFZMjZZZG5CNDhTeUZaRUJ3YWFqdDA0ZkxVWkNld1psWVVvY2dyYjFFMjBLZmFzbTlSSTNqdm9wMHJ4TA?oc=5",
-     "title": "Australia approves merger between European energy contractors Saipem and Subsea7"
-    }
-   ],
-   "ids": [
-    "b2bb12bf246b"
-   ],
-   "snippet": "",
-   "prescore": 5.2,
-   "headline": "Australia approves merger between European energy contractors Saipem and Subsea7",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "0ee400cfefef",
    "title": "E se a criptografia acabar?",
    "link": "https://braziljournal.com/e-se-a-criptografia-acabar",
@@ -6161,6 +5882,45 @@
    ],
    "tags": [
     "Taiwan",
+    "China"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "06c65780e3f8",
+   "title": "Kim Jong Un’s First State Visit to China Signals His Growing Clout",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR1BNTnBzeW8ydG5HYWZxZnpCTm5yNmFkYWZ0aXZra1BudE01YmF6b2czU2FUS1FnWTRPZDhTdVdTbUlWVHBPM29FYkEwRlRHRmtkYk1OYkF4R1NOcHVIcjFsMlhHT0dETDhkend2YktJb1VKWEZESy1YcGtqRFZXTmdjei1laEZpTDNDeXdsYkpONkxvM3RvSUhvZ2VjWWVqSXNuS3h6VUI?oc=5",
+   "published": "2026-11-30T23:12:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR1BNTnBzeW8ydG5HYWZxZnpCTm5yNmFkYWZ0aXZra1BudE01YmF6b2czU2FUS1FnWTRPZDhTdVdTbUlWVHBPM29FYkEwRlRHRmtkYk1OYkF4R1NOcHVIcjFsMlhHT0dETDhkend2YktJb1VKWEZESy1YcGtqRFZXTmdjei1laEZpTDNDeXdsYkpONkxvM3RvSUhvZ2VjWWVqSXNuS3h6VUI?oc=5",
+     "title": "Kim Jong Un’s First State Visit to China Signals His Growing Clout"
+    }
+   ],
+   "ids": [
+    "06c65780e3f8"
+   ],
+   "snippet": "",
+   "prescore": 3.6,
+   "headline": "Primeira visita de Estado de Kim Jong Un à China indica crescente influência",
+   "category": "internacional",
+   "importance": 3,
+   "importance_reason": "Geopolítica da Ásia.",
+   "summary": "Kim Jong Un fez sua primeira visita de Estado à China, sinal de maior influência.",
+   "involves": "Kim Jong Un, China",
+   "interpretation": "Reposicionamento regional.",
+   "impact": "Efeito indireto.",
+   "sentiment": "neutro",
+   "entities": [
+    "Kim Jong Un",
+    "China"
+   ],
+   "tags": [
+    "Coreia do Norte",
     "China"
    ],
    "is_deal": false,
@@ -6447,44 +6207,6 @@
    "ai": true
   },
   {
-   "id": "0d5e5847e0e9",
-   "title": "Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFh6dUxDRVQ4NVNublAzWGE3a2U1WlBuYzM3ZjFLRGJfa3JVV3FfeHc1cjAzZVQ1WHRReEJjZGRsby1TcTM5WDhBdmY1X1hoajM0SC1tRUZ4ZzlRRmlZY0taVjlIY1VRWmNIUHBwaWVRZXMzNWNnbXdBR2dna2ZCekJwYU0wdTVlczhCUUJ3amJVaUgtRlZBUnd5cm9odDVzSDhxRkp3Q1NXUDFhZWFvRVB3?oc=5",
-   "published": "2026-11-30T22:00:06+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFh6dUxDRVQ4NVNublAzWGE3a2U1WlBuYzM3ZjFLRGJfa3JVV3FfeHc1cjAzZVQ1WHRReEJjZGRsby1TcTM5WDhBdmY1X1hoajM0SC1tRUZ4ZzlRRmlZY0taVjlIY1VRWmNIUHBwaWVRZXMzNWNnbXdBR2dna2ZCekJwYU0wdTVlczhCUUJ3amJVaUgtRlZBUnd5cm9odDVzSDhxRkp3Q1NXUDFhZWFvRVB3?oc=5",
-     "title": "Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets"
-    }
-   ],
-   "ids": [
-    "0d5e5847e0e9"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Lucros extraordinários da Exxon recompensam apostas contrárias do CEO",
-   "category": "empresas",
-   "importance": 3,
-   "importance_reason": "Perfil de empresa global.",
-   "summary": "Os lucros extraordinários da Exxon com petróleo recompensam as apostas contrárias do CEO.",
-   "involves": "Exxon.",
-   "interpretation": "Resultado ligado ao petróleo alto.",
-   "impact": "Referência para petroleiras.",
-   "sentiment": "positivo",
-   "entities": [
-    "Exxon"
-   ],
-   "tags": [
-    "Exxon",
-    "petróleo"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "e58b09d7b261",
    "title": "SpaceX to Use Bloom Energy Systems at Huge Texas Data Center",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHRnLXRNbC1Qb0hhYUNoekMxbHRabG1vcGdPMFZzSmRqNVVpcWtrdGRpUm5fb0s3MWNEazFXU19seUdmUGlkRWtDSnlUUjB0UU1rVEhJbktiazQyVXpzUF9pQTBmejdDeVRGVHlLWGFhNk9zNk04aDVva1h1RWViODlKZmdndzB6VWhmNXVpdkRhUVZSOE9MWFoyYm04aU5GZmMtNFNZbmoyMnlWUUZ2bVQ1R0I?oc=5",
@@ -6518,6 +6240,44 @@
    "tags": [
     "data center",
     "energia"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "af5569fa48a2",
+   "title": "SpaceX, Other Firms Cut From Golden Dome Space Missile Defense",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS1lxdWhWSmNRM0xCbm9pelpZZlV0ZUNIWHA2Z1ZVQUZGT0NsMEV5QUxRUXI0MGdLSm5oQWZ5eUh6eHg0bEt1ekVLbnU1c1hoMjZBNThlWnFYemlRNF9SMUxTZTNLaVl6Q2E3MEt4YmpLZEJ6ZUp4VF9UZGUxUUNLT3ZpdWVqTDhndVR6cnhxU1NxeFFZdEcxN1oyRVBfa1lYUlp4UWdDNy1QTzN4YUhZY3NB?oc=5",
+   "published": "2026-11-30T21:41:11+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS1lxdWhWSmNRM0xCbm9pelpZZlV0ZUNIWHA2Z1ZVQUZGT0NsMEV5QUxRUXI0MGdLSm5oQWZ5eUh6eHg0bEt1ekVLbnU1c1hoMjZBNThlWnFYemlRNF9SMUxTZTNLaVl6Q2E3MEt4YmpLZEJ6ZUp4VF9UZGUxUUNLT3ZpdWVqTDhndVR6cnhxU1NxeFFZdEcxN1oyRVBfa1lYUlp4UWdDNy1QTzN4YUhZY3NB?oc=5",
+     "title": "SpaceX, Other Firms Cut From Golden Dome Space Missile Defense"
+    }
+   ],
+   "ids": [
+    "af5569fa48a2"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "SpaceX e outras empresas ficam fora do Golden Dome de defesa antimíssil",
+   "category": "internacional",
+   "importance": 3,
+   "importance_reason": "Defesa dos EUA, efeito indireto.",
+   "summary": "SpaceX e outras empresas foram cortadas do programa Golden Dome de defesa antimíssil espacial.",
+   "involves": "SpaceX, Golden Dome.",
+   "interpretation": "Reorientação do programa.",
+   "impact": "Efeito limitado.",
+   "sentiment": "negativo",
+   "entities": [
+    "SpaceX"
+   ],
+   "tags": [
+    "defesa",
+    "Golden Dome"
    ],
    "is_deal": false,
    "deal": null,
@@ -7212,25 +6972,25 @@
    "ai": false
   },
   {
-   "id": "6333ba67991e",
-   "title": "The Gap Between China’s Military Spectacle and Battlefield Reality",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDN4d1ZQZ3BaZzhDMzFUN0xBa2dqbU14SFltZGdfWmR5eTFRSjRHanJoY1NETTNKWkFkVjBYNTlVLVVFcktuWllBSkdoZnJYblRuMEhVMXdvVHM3M3ZsLXV3TTVONVJjMDg4RVRVcm9kZEN2akJVQklxcXA1a1NDM1ZoeGM4ZGxKb2xZWkI1SHp4Y29zNUF5azdwNF9yNjBwZm1kQlRtT1R0QQ?oc=5",
-   "published": "2026-12-01T10:26:42+00:00",
+   "id": "10a330c87d93",
+   "title": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjNzTzlWV25QcGRHdVFYc3FVX2p1bG9yb2dPRzZpbmFTSFpEaEJkZk5Nd1ZTZVdfcnBab1RIb182c1JpT3c0eXNFbFlHMHM5V1dSTEE5TjBuVUl6NnJxVms4Y1VKaFh3UWlWNGVHbDJXdEhIM2trV1hjYkZwYWk4ZHJnQWVUbFpncTFwQnhZTU9MYlVhc2w4YkFUUFFpQ014WTBMZmhfUER6WHM?oc=5",
+   "published": "2026-12-01T10:25:00+00:00",
    "region": "INTL",
    "outlets": [
     {
      "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDN4d1ZQZ3BaZzhDMzFUN0xBa2dqbU14SFltZGdfWmR5eTFRSjRHanJoY1NETTNKWkFkVjBYNTlVLVVFcktuWllBSkdoZnJYblRuMEhVMXdvVHM3M3ZsLXV3TTVONVJjMDg4RVRVcm9kZEN2akJVQklxcXA1a1NDM1ZoeGM4ZGxKb2xZWkI1SHp4Y29zNUF5azdwNF9yNjBwZm1kQlRtT1R0QQ?oc=5",
-     "title": "The Gap Between China’s Military Spectacle and Battlefield Reality"
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjNzTzlWV25QcGRHdVFYc3FVX2p1bG9yb2dPRzZpbmFTSFpEaEJkZk5Nd1ZTZVdfcnBab1RIb182c1JpT3c0eXNFbFlHMHM5V1dSTEE5TjBuVUl6NnJxVms4Y1VKaFh3UWlWNGVHbDJXdEhIM2trV1hjYkZwYWk4ZHJnQWVUbFpncTFwQnhZTU9MYlVhc2w4YkFUUFFpQ014WTBMZmhfUER6WHM?oc=5",
+     "title": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal"
     }
    ],
    "ids": [
-    "6333ba67991e"
+    "10a330c87d93"
    ],
    "snippet": "",
    "prescore": 3.6,
-   "headline": "The Gap Between China’s Military Spectacle and Battlefield Reality",
-   "category": "internacional",
+   "headline": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
+   "category": "mna",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -7321,6 +7081,39 @@
    "is_deal": false,
    "deal": null,
    "ai": true
+  },
+  {
+   "id": "2e994885809d",
+   "title": "Lula dá choque de credibilidade na economia com a indicação de Luiz Carlos Trabuco para a Fazenda",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVWZjaWJZQUw4ZWkxYlY2N0ttakVRRFhjWnZpaEZvVWdFY1JVaVhhajRVelUtSFI3Q2Y5azFUS1Vnc19zWGtBMmRERTNRNTVnTkRXb0hnVDR1R3NlZ1Y1Q29PbERXMmtvUWVxZ0ZOV0ZJRTJ4STluR2dEdnkwcXFDQXhvaHRmOW5FM1VieWppY0xZcmhIT0tSdjRIbk1zdUJwYnVUOG91c08yVmhrNmJGRzNaR0REcVFlT1lmRFpsSEpmVE9IQlFpaktmVDljWEQ3M3ZxcUZqd01kRjZtWWhsaU9NZThURVpnV3ViVw?oc=5",
+   "published": "2026-12-01T10:54:32+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVWZjaWJZQUw4ZWkxYlY2N0ttakVRRFhjWnZpaEZvVWdFY1JVaVhhajRVelUtSFI3Q2Y5azFUS1Vnc19zWGtBMmRERTNRNTVnTkRXb0hnVDR1R3NlZ1Y1Q29PbERXMmtvUWVxZ0ZOV0ZJRTJ4STluR2dEdnkwcXFDQXhvaHRmOW5FM1VieWppY0xZcmhIT0tSdjRIbk1zdUJwYnVUOG91c08yVmhrNmJGRzNaR0REcVFlT1lmRFpsSEpmVE9IQlFpaktmVDljWEQ3M3ZxcUZqd01kRjZtWWhsaU9NZThURVpnV3ViVw?oc=5",
+     "title": "Lula dá choque de credibilidade na economia com a indicação de Luiz Carlos Trabuco para a Fazenda"
+    }
+   ],
+   "ids": [
+    "2e994885809d"
+   ],
+   "snippet": "",
+   "prescore": 3.2,
+   "headline": "Lula dá choque de credibilidade na economia com a indicação de Luiz Carlos Trabuco para a Fazenda",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   },
   {
    "id": "6b27a6d6f2af",
@@ -7837,39 +7630,6 @@
    "ai": false
   },
   {
-   "id": "a0652b52567d",
-   "title": "World’s Top E-Commerce Stock Owes Much to EU’s Small-Parcel Duty",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVEN1cS04NlhQMy1YNUdsM3oxYkx3UWtvbFlVZUR1RTdfMElYMjhKX3FxajMxVjFnWW9NYmMtVU9BcGxXQ3FRZ1NWaEZhV1ZDbG1vcGtDdER1Q1FYaEl1Y0Myd1dqdzJQZThQbUt3bmJ2SkxkN1ZXQ3Q3Y2o4UWo2Rko4dzlaMG0zVmZiaVdUSHZ1NEhENEs0aTh6anBzVzJXWlJLM0VUZ1hrUjh1LUJMWDhZeUtMdw?oc=5",
-   "published": "2026-12-01T05:30:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVEN1cS04NlhQMy1YNUdsM3oxYkx3UWtvbFlVZUR1RTdfMElYMjhKX3FxajMxVjFnWW9NYmMtVU9BcGxXQ3FRZ1NWaEZhV1ZDbG1vcGtDdER1Q1FYaEl1Y0Myd1dqdzJQZThQbUt3bmJ2SkxkN1ZXQ3Q3Y2o4UWo2Rko4dzlaMG0zVmZiaVdUSHZ1NEhENEs0aTh6anBzVzJXWlJLM0VUZ1hrUjh1LUJMWDhZeUtMdw?oc=5",
-     "title": "World’s Top E-Commerce Stock Owes Much to EU’s Small-Parcel Duty"
-    }
-   ],
-   "ids": [
-    "a0652b52567d"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "World’s Top E-Commerce Stock Owes Much to EU’s Small-Parcel Duty",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "20625531c06a",
    "title": "Copper Climbs After Posting Biggest Monthly Decline in 15 Years",
    "link": "https://www.bloomberg.com/news/articles/2026-12-01/copper-rises-after-posting-biggest-monthly-decline-in-15-years",
@@ -7921,6 +7681,39 @@
    "snippet": "",
    "prescore": 2.8,
    "headline": "Democrats Weigh Trump Tariff Clawback But Signal Some Will Stay",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "b80b33ee9b57",
+   "title": "Hillhouse Beefs Up Restructuring Expertise With Three Hires",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNFdvcnU4TGxhXzlJVE1ENTRPUmhwM2xfcGlnLUU2V3RsSjZjZXhXZDdoNGJnVkR0YmJBTml3SU4zRmNHUEo0Ukl0V1FOQWJxb0RVU1ktaHZta2c5czNmdkh6YmpTbkRoRDZCWDdHNjdnTmY2M0dieU1GRWg4M0dJSmR1OEdTUzlST1pEZkx1WXQtV0FfUWJpWlFyX091dGk1ZEJvWTAzVXF1QTRKR05R?oc=5",
+   "published": "2026-12-01T03:45:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNFdvcnU4TGxhXzlJVE1ENTRPUmhwM2xfcGlnLUU2V3RsSjZjZXhXZDdoNGJnVkR0YmJBTml3SU4zRmNHUEo0Ukl0V1FOQWJxb0RVU1ktaHZta2c5czNmdkh6YmpTbkRoRDZCWDdHNjdnTmY2M0dieU1GRWg4M0dJSmR1OEdTUzlST1pEZkx1WXQtV0FfUWJpWlFyX091dGk1ZEJvWTAzVXF1QTRKR05R?oc=5",
+     "title": "Hillhouse Beefs Up Restructuring Expertise With Three Hires"
+    }
+   ],
+   "ids": [
+    "b80b33ee9b57"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Hillhouse Beefs Up Restructuring Expertise With Three Hires",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -8074,39 +7867,6 @@
    "ai": true
   },
   {
-   "id": "e1ee91ecc4e8",
-   "title": "Edição Impressa 30/11/2026",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nTWFpV3dCOEVmODZDa05EcV8wakRXQ3huaEVuUkNWTUJ6czB4YlFrUG5OU2g1WE41S2JTd2ZNX1lJaGhwVFcyV1BuNy1nZW9iYmVhQg?oc=5",
-   "published": "2026-11-30T21:07:20+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nTWFpV3dCOEVmODZDa05EcV8wakRXQ3huaEVuUkNWTUJ6czB4YlFrUG5OU2g1WE41S2JTd2ZNX1lJaGhwVFcyV1BuNy1nZW9iYmVhQg?oc=5",
-     "title": "Edição Impressa 30/11/2026"
-    }
-   ],
-   "ids": [
-    "e1ee91ecc4e8"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Edição Impressa 30/11/2026",
-   "category": "empresas",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "a3d3c7416346",
    "title": "Em revés para Noboa, oposição conquista cidades-chave em eleições do Equador",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVkFyRVdXVFMzaGZ6a0tiWWNORDg2VGNQTGp2UTQxSlpXMGp6TmJwUjRtSy1vbXhZeFlWY0lVUzZSV3Yxd3luTWhMeXhDS2pic1lON3pYOXZKUUhNUktFRHE2UXdXTktURHhXcksxMk5NMzhNdkt5SzhoNFY0QkdyUUFqUmdCbkFQUVNoRnZMb3pZYUFsV0J2R1VTaVdRVGRBNDljM1Yyd1ZkVGlmSHlEOWFlSm8tTThrQWh2UGpobEFFN2_SAdIBQVVfeXFMTjA3S3BOalFrUWdJeFgtcmt1djJZWkVyckZkc1hldG82VEtJbHM3cHdhdFpIRzdMQndNVzFHRHdSOTgyYVZHcjE1Y1hIamdPb0lia3E1VXRMcUtQdzNFNEJNZTh6d2JTbEoweWV4Ny1LRTlJajlvYkdoN2xfMWRPN3NCVmlzME1RdjVQS0VEa2ZTQU1HM3pmczBPbWxXSzBJTENycTE4eXlXWmo1VHVfRVRzOEdRTWNPXzVRRUo0RjVyTHZwMDNjelVzRi01LWpleDRR?oc=5",
@@ -8138,6 +7898,44 @@
    "is_deal": false,
    "deal": null,
    "ai": false
+  },
+  {
+   "id": "dc6b076c8319",
+   "title": "You Can Naked Short at Night",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUDh2STFtQ1lvYlE1T3dKb3pHcDAzbmRLSEYtbUFWbmNyOGRHelZkTDNjRGRJY3VRdUpkRDlfaUM5ZWIyNEhIRlhxeVhkNG1VeFpGMXNRY3lOYVFuRVhRc0tha2szUTAwT19Cb2tCV2Z0S1FRcVVYMFdja3VQZVdnbWFkZUc1OFcwT1RVX05n?oc=5",
+   "published": "2026-11-30T19:29:52+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUDh2STFtQ1lvYlE1T3dKb3pHcDAzbmRLSEYtbUFWbmNyOGRHelZkTDNjRGRJY3VRdUpkRDlfaUM5ZWIyNEhIRlhxeVhkNG1VeFpGMXNRY3lOYVFuRVhRc0tha2szUTAwT19Cb2tCV2Z0S1FRcVVYMFdja3VQZVdnbWFkZUc1OFcwT1RVX05n?oc=5",
+     "title": "You Can Naked Short at Night"
+    }
+   ],
+   "ids": [
+    "dc6b076c8319"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Venda a descoberto 'naked' à noite: como funciona no mercado americano",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Tema de microestrutura de mercado, sem efeito direto.",
+   "summary": "A Bloomberg trata da possibilidade de venda a descoberto sem cobertura (naked short) em negociação noturna. O material não traz detalhes.",
+   "involves": "Mercado acionário americano; negociação noturna",
+   "interpretation": "Assunto técnico de microestrutura de mercado; contexto completo não disponível.",
+   "impact": "Impacto limitado para o leitor.",
+   "sentiment": "neutro",
+   "entities": [
+    "Bloomberg"
+   ],
+   "tags": [
+    "short selling",
+    "mercado"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
   },
   {
    "id": "a074f8479479",
@@ -8500,6 +8298,39 @@
    "ai": true
   },
   {
+   "id": "b3c75b8923d5",
+   "title": "Eurozone Inflation Cools Quicker Than Expected",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd3VDaExyOFdnLWNqQlhPa2JyVjhzQ18wbDRGdkdHQ0JKeXhaYk1KS1MtSXIwcjZRN0VRWUszNVREUExrQW4xQzF5b0loWktWRjJ5STVEMmtSZjJKUi00S3RwM2paTGl5X291SDNqa0owTHhnaGVEUWRLQWljSWJnM2RxajlNT3NVM3k4OWNGcWJUNjg2?oc=5",
+   "published": "2026-12-01T10:29:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd3VDaExyOFdnLWNqQlhPa2JyVjhzQ18wbDRGdkdHQ0JKeXhaYk1KS1MtSXIwcjZRN0VRWUszNVREUExrQW4xQzF5b0loWktWRjJ5STVEMmtSZjJKUi00S3RwM2paTGl5X291SDNqa0owTHhnaGVEUWRLQWljSWJnM2RxajlNT3NVM3k4OWNGcWJUNjg2?oc=5",
+     "title": "Eurozone Inflation Cools Quicker Than Expected"
+    }
+   ],
+   "ids": [
+    "b3c75b8923d5"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Eurozone Inflation Cools Quicker Than Expected",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "dd6dd12e6022",
    "title": "The Unimaginable Life of Huda Abdi, the Doctor With 215,000 Patients",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2TXBfYzJ5QjRXOXNJclpEQWM5SHVyWHNvSTZ6T240Y3dsUGFhM0NQRkN6ckZWeHEtQnJTOGtZX091cmNsUEFjRTNoUV9IX2wxd0ZxNjZ1Y0xKZXdqd3dSOE4wVzZuYjRkUVFjb044UnJxQzJjb1VFWS00b3duOGs?oc=5",
@@ -8518,6 +8349,39 @@
    "snippet": "",
    "prescore": 2.6,
    "headline": "The Unimaginable Life of Huda Abdi, the Doctor With 215,000 Patients",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "e4156da2e0f9",
+   "title": "XPeng Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVVJ6NlBjYU13dTItNWdPdE1wZGFNNXRrSlNIRk1TRXZLMDk5S0hLV2t2MkhRUWVZdGQ1Y2JNWFZ3MHpad0gtc3BVWVlhbTlwR3lVUGpQejFHTHg1WDBMX0ZwZHNTNnA5VFEyNkhjMndvbS1EWWtsNWRUcWJnNHhYbW1DRGlBUFJ2UDB6XzgwcHRCMDlrWWFXa0xiV25wdHNfUk5vd2J3a0I3SzdzbVZ0X1o2Ykl0alNnUkE?oc=5",
+   "published": "2026-12-01T09:13:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVVJ6NlBjYU13dTItNWdPdE1wZGFNNXRrSlNIRk1TRXZLMDk5S0hLV2t2MkhRUWVZdGQ1Y2JNWFZ3MHpad0gtc3BVWVlhbTlwR3lVUGpQejFHTHg1WDBMX0ZwZHNTNnA5VFEyNkhjMndvbS1EWWtsNWRUcWJnNHhYbW1DRGlBUFJ2UDB6XzgwcHRCMDlrWWFXa0xiV25wdHNfUk5vd2J3a0I3SzdzbVZ0X1o2Ykl0alNnUkE?oc=5",
+     "title": "XPeng Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships"
+    }
+   ],
+   "ids": [
+    "e4156da2e0f9"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "XPeng Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -8585,39 +8449,6 @@
    "prescore": 2.6,
    "headline": "Soybean imports by the world's largest exporter Brazil hit 23-year high",
    "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "82cd95e9936a",
-   "title": "AI Boom Continues to Drive Asia’s Factory Activity, But Confidence Weakens",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRVhFR2p1djVQajB5R0R4b0xfVVZOTXBrc2VmNUpZbHhuS0R5LWZjUDAtRC05Q2VBWDZ2c0U4emJBTjFJSkhsUmp0Q2ZxNHNJNXFESkY1NEpSYWg0cFNqaFJpbUY2RWRMNHF0ZjhKdFlFMkEwMGlKODhzMXV0YXlZMmJpWHZpRTJBWGFrWTU4MmlYSzVfVUo0VjViQUR3N3JqMFZ5VU4zSmNFOVNjaUE?oc=5",
-   "published": "2026-12-01T05:14:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRVhFR2p1djVQajB5R0R4b0xfVVZOTXBrc2VmNUpZbHhuS0R5LWZjUDAtRC05Q2VBWDZ2c0U4emJBTjFJSkhsUmp0Q2ZxNHNJNXFESkY1NEpSYWg0cFNqaFJpbUY2RWRMNHF0ZjhKdFlFMkEwMGlKODhzMXV0YXlZMmJpWHZpRTJBWGFrWTU4MmlYSzVfVUo0VjViQUR3N3JqMFZ5VU4zSmNFOVNjaUE?oc=5",
-     "title": "AI Boom Continues to Drive Asia’s Factory Activity, But Confidence Weakens"
-    }
-   ],
-   "ids": [
-    "82cd95e9936a"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "AI Boom Continues to Drive Asia’s Factory Activity, But Confidence Weakens",
-   "category": "tech",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -8716,39 +8547,6 @@
    "snippet": "",
    "prescore": 2.6,
    "headline": "Opinion | America’s Great Wealth Migration",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "8cd47593a39c",
-   "title": "The Overwhelming Reality of Caring for Your Ailing Parents While Raising Kids",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTRRMkNzbV9xeDVxSnhneUxOUTg1Z00ybUZmTVE3cUt6TGs4blh0TDl3Z3kxb042TDBSU2QwZXc3S3FWbkZRZ0lYQ3o4ZWZuQkNKUG1oU2dnSjBLUVZnRmpad1gwR2NSVUE1LTgyLVJOMTdIbE1JT1ZFaHAxWm5UV0swOXZ3ZGxD?oc=5",
-   "published": "2026-12-01T01:31:29+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTRRMkNzbV9xeDVxSnhneUxOUTg1Z00ybUZmTVE3cUt6TGs4blh0TDl3Z3kxb042TDBSU2QwZXc3S3FWbkZRZ0lYQ3o4ZWZuQkNKUG1oU2dnSjBLUVZnRmpad1gwR2NSVUE1LTgyLVJOMTdIbE1JT1ZFaHAxWm5UV0swOXZ3ZGxD?oc=5",
-     "title": "The Overwhelming Reality of Caring for Your Ailing Parents While Raising Kids"
-    }
-   ],
-   "ids": [
-    "8cd47593a39c"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "The Overwhelming Reality of Caring for Your Ailing Parents While Raising Kids",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -8901,6 +8699,84 @@
    "ai": false
   },
   {
+   "id": "1e4998c78e7d",
+   "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2QwZ1FEYWhpWEk5VmNPSGpxRTl5NWFmLTZhT2lVd3ptZ1BKZms3YTJBeUVqLWJNeXZfVktHOERZMkltaE9jTEpFbWhxZ2VaYVVFSmlFdTR1MTBCWjFjRmpzTWhKR2gtLXlZbkFheDNSNWVwU1o0TXE2OU1RVjFUenVEZFJWTFZzSGxOZk1YdUlFTjdpUV8zOHNpcUR1MWVUdzdMOXhiRmFSNWxaRFZEbnFkUGpGZm5Xd1JfLUYzeVd4QzJP?oc=5",
+   "published": "2026-11-30T22:57:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2QwZ1FEYWhpWEk5VmNPSGpxRTl5NWFmLTZhT2lVd3ptZ1BKZms3YTJBeUVqLWJNeXZfVktHOERZMkltaE9jTEpFbWhxZ2VaYVVFSmlFdTR1MTBCWjFjRmpzTWhKR2gtLXlZbkFheDNSNWVwU1o0TXE2OU1RVjFUenVEZFJWTFZzSGxOZk1YdUlFTjdpUV8zOHNpcUR1MWVUdzdMOXhiRmFSNWxaRFZEbnFkUGpGZm5Xd1JfLUYzeVd4QzJP?oc=5",
+     "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped"
+    }
+   ],
+   "ids": [
+    "1e4998c78e7d"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "a329cbd316b5",
+   "title": "Exclusive | Potential Palm Beach Teardown Fetches Full $75 Million Asking Price",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMEJacVp6aVU5S2RqR2ptUmdLaWt1Uk9LeVNVeHhHNExuSVJOYzhUcGdyYmNyV0ZJVXpPczR4NzRnUG1zbEI4WV9kaU15dHZsUlVMLUZxWThiNE5vM2s4WDFCbnl2c0VSc3I1UHhNeDNwQS1hdnpFdnQzbUNJVl9PbDBNNkQtYko1bFBpM1Zjd1Bzdw?oc=5",
+   "published": "2026-11-30T22:47:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMEJacVp6aVU5S2RqR2ptUmdLaWt1Uk9LeVNVeHhHNExuSVJOYzhUcGdyYmNyV0ZJVXpPczR4NzRnUG1zbEI4WV9kaU15dHZsUlVMLUZxWThiNE5vM2s4WDFCbnl2c0VSc3I1UHhNeDNwQS1hdnpFdnQzbUNJVl9PbDBNNkQtYko1bFBpM1Zjd1Bzdw?oc=5",
+     "title": "Exclusive | Potential Palm Beach Teardown Fetches Full $75 Million Asking Price"
+    }
+   ],
+   "ids": [
+    "a329cbd316b5"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Terreno em Palm Beach para demolição vende pelo preço pedido de US$ 75 milhões",
+   "category": "outros",
+   "importance": 2,
+   "importance_reason": "Imobiliário de luxo.",
+   "summary": "Uma propriedade em Palm Beach, que deve ser demolida, foi vendida pelo preço pedido de US$ 75 milhões.",
+   "involves": "Palm Beach, mercado imobiliário de luxo.",
+   "interpretation": "Transação residencial.",
+   "impact": "Sem impacto.",
+   "sentiment": "neutro",
+   "entities": [
+    "Palm Beach"
+   ],
+   "tags": [
+    "imóveis"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Venda de ativo",
+    "buyer": "não divulgado",
+    "target": "Propriedade em Palm Beach",
+    "value": "US$ 75 milhões",
+    "stage": "Concluído",
+    "sector": "Imobiliário",
+    "advisors": "não divulgado"
+   },
+   "ai": true
+  },
+  {
    "id": "3fd09f46c6a1",
    "title": "Russia proposes local ceasefire to repair Zaporizhzhia nuclear plant power line",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNG1JcDVjb3laTnBMMy0xc2pWbllkejNoUTRHTWNPQVNZUWRtVi12VXIydGpBRnB1aUgycEZ2WDRObFdkcUpBeWlRRXg2bE1VRnIzaWczQ3VmNVhwd0FtdVRmUUhudUlnaHRmWHo0Sm9NeHQ2ZXpSZFdVRlpSbmlSalFqUU1LS090UkpiTHhwODFMV2Jhb3M0VktwbU9OUW1jOGtzempwZTNmYTRCamNIVklXeXhFOHctdlNPOVQ3YTlvb09IZWttOQ?oc=5",
@@ -9000,6 +8876,39 @@
    "ai": false
   },
   {
+   "id": "e9f1d939dfe5",
+   "title": "What to Watch: The 14 Best Movies and TV Shows of November",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGYxQ0RGQWRZLUNiSjNtY0d5Sm9QV1NJSFNoeDRaSXFyMXVQSmJGWVRWSFg2bDZ1Y01YZ0Z2ZTQtV3pSQmU1VmxFV3hhcjZXS1RBSlM5SGptSnljU3lrVVN6LVJkMHhETnY2Q3plb083TjZOTVljLVdPWjZ0MFhZM29iWDA4SVBBdVZWdmJOeWJib0FUY1FteE5DS1J0N0ZfR1ZnSFJTMA?oc=5",
+   "published": "2026-11-30T22:15:33+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGYxQ0RGQWRZLUNiSjNtY0d5Sm9QV1NJSFNoeDRaSXFyMXVQSmJGWVRWSFg2bDZ1Y01YZ0Z2ZTQtV3pSQmU1VmxFV3hhcjZXS1RBSlM5SGptSnljU3lrVVN6LVJkMHhETnY2Q3plb083TjZOTVljLVdPWjZ0MFhZM29iWDA4SVBBdVZWdmJOeWJib0FUY1FteE5DS1J0N0ZfR1ZnSFJTMA?oc=5",
+     "title": "What to Watch: The 14 Best Movies and TV Shows of November"
+    }
+   ],
+   "ids": [
+    "e9f1d939dfe5"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "What to Watch: The 14 Best Movies and TV Shows of November",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "ba8ad7d2e526",
    "title": "COMMENTARY: Trading Day: AI trade ends bruising month on a high",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU1I0MnRMQlYxZjM1VkQ1RWlrQWozeWhoZ2FJNTlabDJFanBKdUQtRkx0ZjljS0gtMzNlcE1ueGtIenZXbHBxbXdJNmlRbjRWbmFsekNxMkdoLUh3MHNKeVhVTWF4VDN0U0pvaXFyUzB0SS1KblZ6aW5nUXd3cFZ4VG1NaWZPMTdOVUlKMmY4bV9WUlZ3UE5KU0UyRHZodWNBcTc1RkRR?oc=5",
@@ -9052,39 +8961,6 @@
    "prescore": 2.6,
    "headline": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
    "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "cb0d28066033",
-   "title": "U.S. Stocks Rise as AI Rebound Continues",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkhCVzE1TWtjbjJoR0VKYTlneTRreXNJcHhDVVpIZXFrRWhJRDNrdzlHUlBIZXNvZmVQUE9INENncEd4TWxjYlFwVlhmTDB0SUN5cVRDLUtpQ0pReHdaQTFTbURlMFZ0eEFhemFrVldxUnBRbmtFaEZPZG1sZ1MzWE5rTzV0UXJFLW9V?oc=5",
-   "published": "2026-11-30T21:53:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkhCVzE1TWtjbjJoR0VKYTlneTRreXNJcHhDVVpIZXFrRWhJRDNrdzlHUlBIZXNvZmVQUE9INENncEd4TWxjYlFwVlhmTDB0SUN5cVRDLUtpQ0pReHdaQTFTbURlMFZ0eEFhemFrVldxUnBRbmtFaEZPZG1sZ1MzWE5rTzV0UXJFLW9V?oc=5",
-     "title": "U.S. Stocks Rise as AI Rebound Continues"
-    }
-   ],
-   "ids": [
-    "cb0d28066033"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "U.S. Stocks Rise as AI Rebound Continues",
-   "category": "mercados",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -9198,6 +9074,72 @@
    "ai": false
   },
   {
+   "id": "c2115917b41f",
+   "title": "India's Dr Reddy's resumes commercial supplies of semaglutide",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnBtdlppRnFEZGM4eURSaVpaV1hMcWpnNi02eElFdXRIX0xyZDMtMm1JRWoyOHN0MTVERG1DS1E4aWlGUTNaNWk2Q2Q3R21XRnpHM0VscEUyNU4yUkpXLWZ0SmVxcnlDZ0JyeWdaQ0dKd0E1Y3UwWVZpbXE1el9yR3Fob2V4UGs4R2diYjNNQ0R1SS1jZUc1WkFiYmFSTEVabFdJYzBPc3pyeEFxMkVjX29FUXNTcmR6YlEtWUNmWHQwdVQzbXN3?oc=5",
+   "published": "2026-11-30T20:59:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnBtdlppRnFEZGM4eURSaVpaV1hMcWpnNi02eElFdXRIX0xyZDMtMm1JRWoyOHN0MTVERG1DS1E4aWlGUTNaNWk2Q2Q3R21XRnpHM0VscEUyNU4yUkpXLWZ0SmVxcnlDZ0JyeWdaQ0dKd0E1Y3UwWVZpbXE1el9yR3Fob2V4UGs4R2diYjNNQ0R1SS1jZUc1WkFiYmFSTEVabFdJYzBPc3pyeEFxMkVjX29FUXNTcmR6YlEtWUNmWHQwdVQzbXN3?oc=5",
+     "title": "India's Dr Reddy's resumes commercial supplies of semaglutide"
+    }
+   ],
+   "ids": [
+    "c2115917b41f"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "India's Dr Reddy's resumes commercial supplies of semaglutide",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "46fd0d077145",
+   "title": "Exclusive | Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZzlOQVo3N3A0SkR4QUt1VVpRQ2xQLUY5NHBOYVR3b2MtM1JicGpTU21BNGk2VkxXa19aOWNkRnVmckV5VmNpR2FYXzVKXy1QNXFKNTFSaGtuZ3ZneHhsdXVfQkgxY2JRNU5IUUpkeFIyUVpyektOSEUzSks1dU00QV92VzBST2J1Q3QxYUtnX3R3RGFnOFBWdzRrS0tMNjNQRk5STmFsN1lmbElhSnF3RHp3?oc=5",
+   "published": "2026-11-30T20:38:51+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZzlOQVo3N3A0SkR4QUt1VVpRQ2xQLUY5NHBOYVR3b2MtM1JicGpTU21BNGk2VkxXa19aOWNkRnVmckV5VmNpR2FYXzVKXy1QNXFKNTFSaGtuZ3ZneHhsdXVfQkgxY2JRNU5IUUpkeFIyUVpyektOSEUzSks1dU00QV92VzBST2J1Q3QxYUtnX3R3RGFnOFBWdzRrS0tMNjNQRk5STmFsN1lmbElhSnF3RHp3?oc=5",
+     "title": "Exclusive | Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs"
+    }
+   ],
+   "ids": [
+    "46fd0d077145"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Exclusive | Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "75e7924b194e",
    "title": "EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFJUXpwRDBWSmw1UHFPTTAtMEFPdjhNeUhIT3hvb3MyVTB6YTIzdm81Z1Q4VE10Ui1ZeHlVWkM5dzgxRjJ5ZXRfZVhGVXdLNkhwWDNFOWZfQlFVczNQR3RtT21WSkVWc2tNV3NiV3pqZ1FYZXVFX3did190QmV5MmdYa09jMkpmMkJabXhEbThlQktGMnAxMjhjMnFJMHhOU1oycnhtWFE5amR1dnhIcTZXZw?oc=5",
@@ -9249,72 +9191,6 @@
    "snippet": "",
    "prescore": 2.6,
    "headline": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "d93d4bf90d48",
-   "title": "The Accidental Blockbuster That Upended Watchmaking’s Boldest Brand",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVBxMkUyZTB6aUtoNU96XzYxR2V4UFdoR3RLMkdBUHJGa3FTaFpjU1FSS3lTNE9aVms0SGdXczAxUGtOR3BpekMtVXROWWxyLTdvTnRaSmVTclZoVjVsTXA2N0hPcHFadjZlMFFDSmVvX2dnQWdnd3ZDQk15b2xPVzNBN0luSll0V2VoRXpob1NIN25XMTk0MHBhcWEtM0JWVzVEWU14ZzlOMFllT2VoQg?oc=5",
-   "published": "2026-11-30T19:08:18+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVBxMkUyZTB6aUtoNU96XzYxR2V4UFdoR3RLMkdBUHJGa3FTaFpjU1FSS3lTNE9aVms0SGdXczAxUGtOR3BpekMtVXROWWxyLTdvTnRaSmVTclZoVjVsTXA2N0hPcHFadjZlMFFDSmVvX2dnQWdnd3ZDQk15b2xPVzNBN0luSll0V2VoRXpob1NIN25XMTk0MHBhcWEtM0JWVzVEWU14ZzlOMFllT2VoQg?oc=5",
-     "title": "The Accidental Blockbuster That Upended Watchmaking’s Boldest Brand"
-    }
-   ],
-   "ids": [
-    "d93d4bf90d48"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "The Accidental Blockbuster That Upended Watchmaking’s Boldest Brand",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "9d792ddd2c93",
-   "title": "Exclusive | The New $3 Billion Real-Estate Project Centered on the Orioles Stadium",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTGN3bk1xQXdkeG9NMXNEYVlkUFJvWGpydXZmZjBISVBxU2hGRFA0dVN0Z2VHVkQyZ2FHUDl0c0JwYmxzQm5ER1lHcHdEdElZMm44VDZfUVBfOGRhWUxndElxeWF4WUREVlBNNjFoM2VISC1MUEdYMV9xOXhTRlpscjZEaFFwZDJhLV9QOW1iaXhQSmhVbFh0VWxacmo2TVU1dnRZRFZBZlAtVklSZFNV?oc=5",
-   "published": "2026-11-30T18:30:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTGN3bk1xQXdkeG9NMXNEYVlkUFJvWGpydXZmZjBISVBxU2hGRFA0dVN0Z2VHVkQyZ2FHUDl0c0JwYmxzQm5ER1lHcHdEdElZMm44VDZfUVBfOGRhWUxndElxeWF4WUREVlBNNjFoM2VISC1MUEdYMV9xOXhTRlpscjZEaFFwZDJhLV9QOW1iaXhQSmhVbFh0VWxacmo2TVU1dnRZRFZBZlAtVklSZFNV?oc=5",
-     "title": "Exclusive | The New $3 Billion Real-Estate Project Centered on the Orioles Stadium"
-    }
-   ],
-   "ids": [
-    "9d792ddd2c93"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Exclusive | The New $3 Billion Real-Estate Project Centered on the Orioles Stadium",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -9693,39 +9569,6 @@
    "ai": false
   },
   {
-   "id": "03ec2e8b809b",
-   "title": "German Inflation Falls Again, But Price Pressures Loom",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXpNYUViLWJFdmV1UGpXU3JvdzhRNF9hX3FqWGl2ZDVfSThVaGFPZ0hqandwSDAtQndicUx2NWpNM3FiS19GblE0NkRVVTB1UXJZU2s3N19oSFd1TV85U0RMSFFtc0F6WFExYUlHcnE5THdlMkZnaGZUY2Z0VW03SVRBdFV1WUVMeG5SdGp0X3U2dGxHdURMNTFB?oc=5",
-   "published": "2026-11-30T13:35:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXpNYUViLWJFdmV1UGpXU3JvdzhRNF9hX3FqWGl2ZDVfSThVaGFPZ0hqandwSDAtQndicUx2NWpNM3FiS19GblE0NkRVVTB1UXJZU2s3N19oSFd1TV85U0RMSFFtc0F6WFExYUlHcnE5THdlMkZnaGZUY2Z0VW03SVRBdFV1WUVMeG5SdGp0X3U2dGxHdURMNTFB?oc=5",
-     "title": "German Inflation Falls Again, But Price Pressures Loom"
-    }
-   ],
-   "ids": [
-    "03ec2e8b809b"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "German Inflation Falls Again, But Price Pressures Loom",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "8243c45adde1",
    "title": "Australian housing market suffers its worst downturn in four decades",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYllROC1ZZlBkQlpSMnNtaEIteXRhcHZoUXN6bXlrMmF0RXhuWlVnTU41bkNtM3U0Z0xMajZFbTU3azgtZ1UzWDJ4MUVsN0hhbHAydkxRRkZwQlhCcXo2enk1Q3ltR1JTX3d0YWNUUThvVUVId3E3Y1dpR2RJeFFQMmlhX0wtNEJ2bjZJN0FiUGFSX2dNV0ttdVM4c0htMzFEUnNpMXFKd2ZUMGQzZjFhN1p0LWVlRWowUFh3Zw?oc=5",
@@ -9744,39 +9587,6 @@
    "snippet": "",
    "prescore": 2.6,
    "headline": "Australian housing market suffers its worst downturn in four decades",
-   "category": "mna",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "9ee54c5d175c",
-   "title": "Saudi Arabia Announces $136 Billion in Energy, Industry and Mining Deals",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOFJHQ3l4RHFDSnoyYkF4eXFRbllHSWk5anJQLTl4OGRrRkNpVXdId2FVNG9Id3prbWpyWWp1bHNLOWJTbXZ3eXJQUUdPUTJmRkZLbjRBWmRJbkJBckNoYVpKY01wYkd5VEoxV0ZpcG12UGNIcy1jLTZNVTNkQkdXRVYyOWo5U0tYY2NxeXpKOU4ySXNpWjdkQnU3WlhuVDVYaWdTZWQxcWRzcWhhREtXbDdNYmluZmJx?oc=5",
-   "published": "2026-11-30T12:25:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOFJHQ3l4RHFDSnoyYkF4eXFRbllHSWk5anJQLTl4OGRrRkNpVXdId2FVNG9Id3prbWpyWWp1bHNLOWJTbXZ3eXJQUUdPUTJmRkZLbjRBWmRJbkJBckNoYVpKY01wYkd5VEoxV0ZpcG12UGNIcy1jLTZNVTNkQkdXRVYyOWo5U0tYY2NxeXpKOU4ySXNpWjdkQnU3WlhuVDVYaWdTZWQxcWRzcWhhREtXbDdNYmluZmJx?oc=5",
-     "title": "Saudi Arabia Announces $136 Billion in Energy, Industry and Mining Deals"
-    }
-   ],
-   "ids": [
-    "9ee54c5d175c"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Saudi Arabia Announces $136 Billion in Energy, Industry and Mining Deals",
    "category": "mna",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -9825,25 +9635,25 @@
    "ai": false
   },
   {
-   "id": "d9c2945f366e",
-   "title": "Siemens Energy lands $1.5 billion Saudi power grid deal, to expand local factory",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdnUtdUdMc2plTnpZanV3bWFRaVVRc2hNZ1liS1duZXQwZmFUWWVtMlZ4d1loNXo1eEtMaFBibnpMZlNhTm9vcnFzWldwVEkxVnlpMW4xakhwbW5fd09XNXdkRUR6STFwdms4M21yb3hZVHJzWkFRTkcxSHVWZ2NGUTFHRlZ0OXBCb2NGUTEtYlR0aFlhSmF2M3piU1pvVENoZ1R0eTZwMFBfUHhRZl9YeE1tS0xyLWFUMndhVXpxbkdHd0Nj?oc=5",
-   "published": "2026-11-30T12:01:43+00:00",
+   "id": "595e2aa08ee9",
+   "title": "The Super Bowl Champions Suddenly Have a Problem. It’s Their Quarterback.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYThON0R4VERPWVFjblBkQXhrcVpYUUhTMVNiWk91cHFkOWtDaktWcDk5dnBHajZTaUluNW9lLXktaWdBOS1LSW5IMnlXLXRNNmk3WWxRR3h1N2NXSVczaDVsbldjQVhKOWtlWU1tQlMtbFpvbGhMdHNpc1o5RHRKdTFLM1dmTUFiRHlz?oc=5",
+   "published": "2026-11-30T12:00:00+00:00",
    "region": "INTL",
    "outlets": [
     {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdnUtdUdMc2plTnpZanV3bWFRaVVRc2hNZ1liS1duZXQwZmFUWWVtMlZ4d1loNXo1eEtMaFBibnpMZlNhTm9vcnFzWldwVEkxVnlpMW4xakhwbW5fd09XNXdkRUR6STFwdms4M21yb3hZVHJzWkFRTkcxSHVWZ2NGUTFHRlZ0OXBCb2NGUTEtYlR0aFlhSmF2M3piU1pvVENoZ1R0eTZwMFBfUHhRZl9YeE1tS0xyLWFUMndhVXpxbkdHd0Nj?oc=5",
-     "title": "Siemens Energy lands $1.5 billion Saudi power grid deal, to expand local factory"
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYThON0R4VERPWVFjblBkQXhrcVpYUUhTMVNiWk91cHFkOWtDaktWcDk5dnBHajZTaUluNW9lLXktaWdBOS1LSW5IMnlXLXRNNmk3WWxRR3h1N2NXSVczaDVsbldjQVhKOWtlWU1tQlMtbFpvbGhMdHNpc1o5RHRKdTFLM1dmTUFiRHlz?oc=5",
+     "title": "The Super Bowl Champions Suddenly Have a Problem. It’s Their Quarterback."
     }
    ],
    "ids": [
-    "d9c2945f366e"
+    "595e2aa08ee9"
    ],
    "snippet": "",
    "prescore": 2.6,
-   "headline": "Siemens Energy lands $1.5 billion Saudi power grid deal, to expand local factory",
-   "category": "mna",
+   "headline": "The Super Bowl Champions Suddenly Have a Problem. It’s Their Quarterback.",
+   "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -9880,39 +9690,6 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Bélgica recebe panda-gigante Ran Ran vinda da China Um zoológico da Bélgica recebeu, neste sábado (28), uma moradora vindo diretamente da China. Uma cerimônia de recepção para Ran Ran, uma panda-gigante de nove anos, foi realizada no Aeroporto de Bruxelas. A chegada marca um novo capítulo na cooperação dos dois países para a conservação e a pesquisa sobre esses animais. A viagem de Ran Ran começou",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "720174b84657",
-   "title": "Opinion | Another Ripe Moment for Welfare Reform",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFhXVVo2MnhveVhmMkRvaHUwRmliMTFwOTJUZnRzUHlLWjZ1OWRhNzNFa1I3MWM2VVZLb2NCdHVXQWsxWG9pRlh6bFB4cTExQVphbG9BTnBHNWx2OFRMSHVGb2lMQnUzLXVLbVdkV0doVXlYMHJ0aUdJMDdBa2EzVGZwNjBrMktaWnJGa2dLcWtvNmljY3c?oc=5",
-   "published": "2026-11-30T11:15:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFhXVVo2MnhveVhmMkRvaHUwRmliMTFwOTJUZnRzUHlLWjZ1OWRhNzNFa1I3MWM2VVZLb2NCdHVXQWsxWG9pRlh6bFB4cTExQVphbG9BTnBHNWx2OFRMSHVGb2lMQnUzLXVLbVdkV0doVXlYMHJ0aUdJMDdBa2EzVGZwNjBrMktaWnJGa2dLcWtvNmljY3c?oc=5",
-     "title": "Opinion | Another Ripe Moment for Welfare Reform"
-    }
-   ],
-   "ids": [
-    "720174b84657"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Opinion | Another Ripe Moment for Welfare Reform",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -10151,45 +9928,6 @@
    "ai": true
   },
   {
-   "id": "03af6288604f",
-   "title": "Beach Boys Frontman Mike Love, the Voice of California Cool, Dies at 85",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2hKaXVvWUNvNEhzd3lETFJWaWxwMzZEOTZadlVVaXN1aGV6V0dpRkNudV92RERoeUM3RlotVmpTRzNDbE5LaGE0OExmUnNnQ214OUw0QjNOX0dNTklyUlJGdEUyWEctdmpFMkxxbW8ySng4dGpOYTdtSlc2SXJwNTltaWtFMmd3LV9LVWU0VW1uRUNEWU92Qi1QOGdVcmRpbll5YklqUURVZlR5YjNnSVBsLS11MUVE?oc=5",
-   "published": "2026-11-30T16:02:19+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2hKaXVvWUNvNEhzd3lETFJWaWxwMzZEOTZadlVVaXN1aGV6V0dpRkNudV92RERoeUM3RlotVmpTRzNDbE5LaGE0OExmUnNnQ214OUw0QjNOX0dNTklyUlJGdEUyWEctdmpFMkxxbW8ySng4dGpOYTdtSlc2SXJwNTltaWtFMmd3LV9LVWU0VW1uRUNEWU92Qi1QOGdVcmRpbll5YklqUURVZlR5YjNnSVBsLS11MUVE?oc=5",
-     "title": "Beach Boys Frontman Mike Love, the Voice of California Cool, Dies at 85"
-    }
-   ],
-   "ids": [
-    "03af6288604f"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Mike Love, vocalista dos Beach Boys, morre aos 85 anos",
-   "category": "outros",
-   "importance": 1,
-   "importance_reason": "Obituário de celebridade, sem relação com o interesse do leitor.",
-   "summary": "Mike Love, vocalista dos Beach Boys, morreu aos 85 anos.",
-   "involves": "Mike Love, Beach Boys.",
-   "interpretation": "Notícia de cultura.",
-   "impact": "Sem impacto econômico relevante.",
-   "sentiment": "neutro",
-   "entities": [
-    "Mike Love",
-    "Beach Boys"
-   ],
-   "tags": [
-    "música",
-    "obituário"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "d00d23afd1d0",
    "title": "Grupo pernambucano assume 70% da Moto Morini no Brasil e mira mercado de motos premium",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5SHMxLURqNW5MYnF0eU4yUHVYd1kzanphSUZNZW53dWplSU9Hb1plSnNENjAyZ3p6S2lGOW5NR0ZlTGtxRXdHaXM0UUViSTdDZGR1N2hpUGJ5SWdtdEEzd0pRR0M4ellUc0Y0QU1KSUpmVkwwekE?oc=5",
@@ -10355,39 +10093,6 @@
    "ai": false
   },
   {
-   "id": "75dbdc8795c7",
-   "title": "Nvidia CEO Ducks US Intelligence Committee Scrutiny for Now",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-ceo-to-avoid-intelligence-committee-scrutiny-in-hearing",
-   "published": "2026-12-01T00:33:48+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-ceo-to-avoid-intelligence-committee-scrutiny-in-hearing",
-     "title": "Nvidia CEO Ducks US Intelligence Committee Scrutiny for Now"
-    }
-   ],
-   "ids": [
-    "75dbdc8795c7"
-   ],
-   "snippet": "Top US intelligence lawmakers have many questions about Jensen Huang’s relationship with a suspected Chinese intelligence asset — but they won’t get the chance to confront the Nvidia Corp. chief executive as part of a closed-door hearing in Washington on Tuesday.",
-   "prescore": 2.4,
-   "headline": "Nvidia CEO Ducks US Intelligence Committee Scrutiny for Now",
-   "category": "tech",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Top US intelligence lawmakers have many questions about Jensen Huang’s relationship with a suspected Chinese intelligence asset — but they won’t get the chance to confront the Nvidia Corp. chief executive as part of a closed-door hearing in Washington on Tuesday.",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "a76af25973f1",
    "title": "Equatorial (EQTL3) anuncia pagamento de R$ 288,9 milhões em JCP",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONEt2WDZrVktudzd6VDc4WUFWcUQ0ZnBnSzkzdnJyTGNtel9zeEpMNUdGRklnbFJPdmh0eW9wX1ZieEhSeXZ0X3NMV0JZRGdqVXdKbUNGelNlR21SLXhGbFdjZm5aVDFUSHZyeGxpempnMjRiWkRFYnljOTZ1aHpaLUxhLVB4LUE4emxZQ0FubTFVSmtUNGlLN2ZvcEtPSHV6ZzRpYlQwSHN5blBPUkHSAa4BQVVfeXFMTjRLdlg2a1ZLbnc3elQ3OFlBVnFENGZwZ0s5M3ZyckxjbXpfc3hKTDVHRkZJZ2xST3ZodHlvcF9WYnhIUnl2dF9zTFdCWURnalV3Sm1DRnpTZUdtUi14RmxXY2ZuWlQxVEh2cnhsaXpqZzI0YlpERWJ5Yzk2dWh6Wi1MYS1QeC1BOHpsWUNBbm0xVUprVDRpSzdmb3BLT0h1emc0aWJUMEhzeW5QT1JB?oc=5",
@@ -10406,39 +10111,6 @@
    "snippet": "",
    "prescore": 2.4,
    "headline": "Equatorial (EQTL3) anuncia pagamento de R$ 288,9 milhões em JCP",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "ad6ea50dab82",
-   "title": "J&F, da família Batista, vira companhia aberta e amplia acesso ao mercado de dívida",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FNU85Z3JpcUV3dVBHZUVMTTFXdzU2NXB5QlhFYXF5VlhhT05NRVZGZS1taUVFRExqTmdjN2JTSWtmYzF1ODdCQjdMUVlEZGcxcDJPWjdDaGszLTVyWmNjU1BQejBaN2tZaWtoQ21hcl92VDVCVzl2SHkyc3g0Z9IBfkFVX3lxTE5FNU85Z3JpcUV3dVBHZUVMTTFXdzU2NXB5QlhFYXF5VlhhT05NRVZGZS1taUVFRExqTmdjN2JTSWtmYzF1ODdCQjdMUVlEZGcxcDJPWjdDaGszLTVyWmNjU1BQejBaN2tZaWtoQ21hcl92VDVCVzl2SHkyc3g0Zw?oc=5",
-   "published": "2026-11-30T22:33:31+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InvestNews",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FNU85Z3JpcUV3dVBHZUVMTTFXdzU2NXB5QlhFYXF5VlhhT05NRVZGZS1taUVFRExqTmdjN2JTSWtmYzF1ODdCQjdMUVlEZGcxcDJPWjdDaGszLTVyWmNjU1BQejBaN2tZaWtoQ21hcl92VDVCVzl2SHkyc3g0Z9IBfkFVX3lxTE5FNU85Z3JpcUV3dVBHZUVMTTFXdzU2NXB5QlhFYXF5VlhhT05NRVZGZS1taUVFRExqTmdjN2JTSWtmYzF1ODdCQjdMUVlEZGcxcDJPWjdDaGszLTVyWmNjU1BQejBaN2tZaWtoQ21hcl92VDVCVzl2SHkyc3g0Zw?oc=5",
-     "title": "J&F, da família Batista, vira companhia aberta e amplia acesso ao mercado de dívida"
-    }
-   ],
-   "ids": [
-    "ad6ea50dab82"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "J&F, da família Batista, vira companhia aberta e amplia acesso ao mercado de dívida",
    "category": "empresas",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -10542,39 +10214,6 @@
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "O avanço da inteligência artificial (IA) e a crescente preocupação dos países com a segurança energética estão colocando a energia nuclear novamente no centro das discussões sobre o futuro da matriz elétrica mundial. Mas, apesar do interesse renovado por essa fonte de energia, ainda é cedo para falar em um renascimento da indústria nuclear. Essa […] O post IA reacende o interesse pela energia nucl",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "910d5c323e4c",
-   "title": "Anthropic cria espera de 14 dias para impedir que IA acelere o próprio desenvolvimento",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZVdqbzZnV3RpUVVfNzZNZW1qRF8tNE94b01GQzNGNGxwVUJoX1NJTEduTFJzbDhLbV9lOWJXc0IyWGJoWlVCbjFnLWtuM1o2a2phRTBTcE01am1iTHk2d252bWZ6eVpFVmZCWUdINk95cVRCRUdsYWppTmpJUTU5anpxTlZwMUVKYlM0YnpCVFJqejNiTDhmaXpWb0RWZw?oc=5",
-   "published": "2026-11-30T19:12:30+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "BPMoney",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZVdqbzZnV3RpUVVfNzZNZW1qRF8tNE94b01GQzNGNGxwVUJoX1NJTEduTFJzbDhLbV9lOWJXc0IyWGJoWlVCbjFnLWtuM1o2a2phRTBTcE01am1iTHk2d252bWZ6eVpFVmZCWUdINk95cVRCRUdsYWppTmpJUTU5anpxTlZwMUVKYlM0YnpCVFJqejNiTDhmaXpWb0RWZw?oc=5",
-     "title": "Anthropic cria espera de 14 dias para impedir que IA acelere o próprio desenvolvimento"
-    }
-   ],
-   "ids": [
-    "910d5c323e4c"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "Anthropic cria espera de 14 dias para impedir que IA acelere o próprio desenvolvimento",
-   "category": "tech",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -10941,39 +10580,6 @@
    "prescore": 2.2,
    "headline": "Como a vitória da direita na Espanha influência a disputa política na Europa? Entenda",
    "category": "internacional",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "f241d4574a20",
-   "title": "Bastidores: Durigan sai de cena e Trabuco muda clima do almoço dos banqueiros após anos de tensão",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbWtGeFBzLWVmYUpnaHE4UFJHWVlHWHI0azhGaDQ3ZTZZMDQxTjlDNU9xZUs2OExaNWxwQTkxZW5KOE5NNmtLV1VZRzBQcmtUWERmdGtkcHRuZDlvQklHVHIyb0YtMkU3Y1ppdXU3R3FINXhDRkN1M1Jud09qZ001VnFqY25WQ09WYmJxY19lcEZIUkdQd0NFcGg0WW5NS3dTbng4T09sZlRzVEY1Vnh0SzZYVjZsdW96M2IzZ1djWXhZV0d3X2VLdTRnOFNueTZtSUx6RDdsa0ptYWVBOEhaZ1ZXN1cyd9IB6wFBVV95cUxPVGZ5OHJZUFVEVU5zaHF5TEF1ckpGWThrMmxxNGQzX2czbklWUURhQlZCQ2pvNGwyMEtFdXBWR2FvVE01dmI4RWpzb0ZzZTZwdjNTd19LN3Axb3FWRTNXRkFqUEdXM2hsaHVoTGFVbmhQZXFuUjRsdEJQWVNRNGhxVjQzWkJEbGhieWc1ZmV2aktzZGZmWHg1enJmaUdpX25rVnZ3YmtvVHNGbnpITGEyVDRVVnpOWjExem5RVG5CN3JoeFRYQzlFX0F0U0ZsR3czTG1hNjJmcC1mT3FnNGpEcXZBMVNNQURUM3hR?oc=5",
-   "published": "2026-12-01T08:30:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbWtGeFBzLWVmYUpnaHE4UFJHWVlHWHI0azhGaDQ3ZTZZMDQxTjlDNU9xZUs2OExaNWxwQTkxZW5KOE5NNmtLV1VZRzBQcmtUWERmdGtkcHRuZDlvQklHVHIyb0YtMkU3Y1ppdXU3R3FINXhDRkN1M1Jud09qZ001VnFqY25WQ09WYmJxY19lcEZIUkdQd0NFcGg0WW5NS3dTbng4T09sZlRzVEY1Vnh0SzZYVjZsdW96M2IzZ1djWXhZV0d3X2VLdTRnOFNueTZtSUx6RDdsa0ptYWVBOEhaZ1ZXN1cyd9IB6wFBVV95cUxPVGZ5OHJZUFVEVU5zaHF5TEF1ckpGWThrMmxxNGQzX2czbklWUURhQlZCQ2pvNGwyMEtFdXBWR2FvVE01dmI4RWpzb0ZzZTZwdjNTd19LN3Axb3FWRTNXRkFqUEdXM2hsaHVoTGFVbmhQZXFuUjRsdEJQWVNRNGhxVjQzWkJEbGhieWc1ZmV2aktzZGZmWHg1enJmaUdpX25rVnZ3YmtvVHNGbnpITGEyVDRVVnpOWjExem5RVG5CN3JoeFRYQzlFX0F0U0ZsR3czTG1hNjJmcC1mT3FnNGpEcXZBMVNNQURUM3hR?oc=5",
-     "title": "Bastidores: Durigan sai de cena e Trabuco muda clima do almoço dos banqueiros após anos de tensão"
-    }
-   ],
-   "ids": [
-    "f241d4574a20"
-   ],
-   "snippet": "",
-   "prescore": 2.2,
-   "headline": "Bastidores: Durigan sai de cena e Trabuco muda clima do almoço dos banqueiros após anos de tensão",
-   "category": "tech",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -11712,6 +11318,336 @@
    "is_deal": false,
    "deal": null,
    "ai": false
+  },
+  {
+   "id": "3dbc407ae881",
+   "title": "Criação de empregos no Brasil despenca e tem pior o resultado mensal desde outubro de 2016",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGpoa05uX29vQjI0T3FlSWFpREFBdmtteDNub09ZSlh4dS1TYWQwYXRTODlsTUt6Tlp6VkMxQnpLSmVTVHh0eVpRSy1Nai1XVV8yUmRmWF85ZlEzaUJWN2lmNzZBYURtb1Zienc3V0pxY3Y4SGZoQVQ3M1JiRU5raWRmdy1qNjJQRWExUkxvVmw5US05TUZOYW9FYkZvUXJwTTJjbHZWelhEaEJVMVpqd2lEZ1ZsMl9hVG10Sm9Xb2VWOVVReUJrUm9Mc0HSAeABQVVfeXFMTk5HOUFBakhiOVo2LWtzQ1FZcEpxQ2hCanRNRDFqOXpMa0FiV0NJOWg0a1BRLTdzM1pSN2VCSGltZ0VxRzZrTEpPbFRrZFNhVFEyUHhiLUJjQU9LczRQVk5ueVJjZHJzdks0Z1RqcnlSYmtzem5hQk5iU3JSR25aRkxSNWtNZklMNEZueGM0NU5EZFZhcnB1QTVORHVIX0lOTW1tU25fYkNENUZvX3ZqdVNpbkVFaERxcHY4RWxya1hpWVJrR0xuYVhhZERuV1BPYXNFRWhZNHpJZVI3dkZLVUQ?oc=5",
+   "published": "2026-11-30T18:55:49+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Bloomberg Línea",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGpoa05uX29vQjI0T3FlSWFpREFBdmtteDNub09ZSlh4dS1TYWQwYXRTODlsTUt6Tlp6VkMxQnpLSmVTVHh0eVpRSy1Nai1XVV8yUmRmWF85ZlEzaUJWN2lmNzZBYURtb1Zienc3V0pxY3Y4SGZoQVQ3M1JiRU5raWRmdy1qNjJQRWExUkxvVmw5US05TUZOYW9FYkZvUXJwTTJjbHZWelhEaEJVMVpqd2lEZ1ZsMl9hVG10Sm9Xb2VWOVVReUJrUm9Mc0HSAeABQVVfeXFMTk5HOUFBakhiOVo2LWtzQ1FZcEpxQ2hCanRNRDFqOXpMa0FiV0NJOWg0a1BRLTdzM1pSN2VCSGltZ0VxRzZrTEpPbFRrZFNhVFEyUHhiLUJjQU9LczRQVk5ueVJjZHJzdks0Z1RqcnlSYmtzem5hQk5iU3JSR25aRkxSNWtNZklMNEZueGM0NU5EZFZhcnB1QTVORHVIX0lOTW1tU25fYkNENUZvX3ZqdVNpbkVFaERxcHY4RWxya1hpWVJrR0xuYVhhZERuV1BPYXNFRWhZNHpJZVI3dkZLVUQ?oc=5",
+     "title": "Criação de empregos no Brasil despenca e tem pior o resultado mensal desde outubro de 2016"
+    }
+   ],
+   "ids": [
+    "3dbc407ae881"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Criação de empregos no Brasil despenca e tem pior o resultado mensal desde outubro de 2016",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "ee108dc4fb77",
+   "title": "Caixa avalia quatro tipos de operações como ‘possível investidor’ do BRB; veja quais",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3JJd2wwWDBDUE9INXRSQTQ4NkpEaWJDVF8zeVZrU2NzZDZaNkM4M1RGcFBXVFRxcDdCWWVhWUJEVElSaHAxdWZfUklqbUh6QjJyQzJQYjlnd1BpdXZ6OE5xVmpLWjFCVDFVUU5pODFuN1dvamk4R05sWi1ZVjNJeFhOcGVKOXIwRDdiSkswQXJYOV9WUU1MNGR5VUtuZnkyNDl4T2hFTklaVHBLaWp4OTQ1XzhEd292dUHSAb8BQVVfeXFMTXFneXNreTJ5WXZfWVFubUN6dE1YS2hGUkV4eFNwZFlMTnl2ajkzNEoxMXlnM2w0WmJZa0dISWQ3bU15S0J1aW5qTjN0YVRJWlBfOWs5b3BoS01NUkMxU0hyMHljd1lGaUllRWJ1U2N2OE5VY19yakFRWmljTHVkTDFDdTZfVDZFREF4X2UwREV0d1F6YzY5MVRnWG42QUxKVnFoR0hiZlZKVDNNMHR3OHE4RzgwTHRRQ3poMjcxNU0?oc=5",
+   "published": "2026-11-30T18:52:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3JJd2wwWDBDUE9INXRSQTQ4NkpEaWJDVF8zeVZrU2NzZDZaNkM4M1RGcFBXVFRxcDdCWWVhWUJEVElSaHAxdWZfUklqbUh6QjJyQzJQYjlnd1BpdXZ6OE5xVmpLWjFCVDFVUU5pODFuN1dvamk4R05sWi1ZVjNJeFhOcGVKOXIwRDdiSkswQXJYOV9WUU1MNGR5VUtuZnkyNDl4T2hFTklaVHBLaWp4OTQ1XzhEd292dUHSAb8BQVVfeXFMTXFneXNreTJ5WXZfWVFubUN6dE1YS2hGUkV4eFNwZFlMTnl2ajkzNEoxMXlnM2w0WmJZa0dISWQ3bU15S0J1aW5qTjN0YVRJWlBfOWs5b3BoS01NUkMxU0hyMHljd1lGaUllRWJ1U2N2OE5VY19yakFRWmljTHVkTDFDdTZfVDZFREF4X2UwREV0d1F6YzY5MVRnWG42QUxKVnFoR0hiZlZKVDNNMHR3OHE4RzgwTHRRQ3poMjcxNU0?oc=5",
+     "title": "Caixa avalia quatro tipos de operações como ‘possível investidor’ do BRB; veja quais"
+    }
+   ],
+   "ids": [
+    "ee108dc4fb77"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Caixa avalia quatro tipos de operações como ‘possível investidor’ do BRB; veja quais",
+   "category": "mna",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "13329d1978bd",
+   "title": "Do México à Colômbia e à Argentina: os países que mais pagam 13º ou bônus em 2026",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcjdwUFhsenJWeldiRmd6UUhZcmpZbDVCLWhSZ3Rwa3lFRnVtTTluYkFwSW1iTGlad2hlTXlLaGQ5YVI3X0NpLWRkR0pfMUNoZW5FOUIxVGd3dlo3Q09UZUhXRnpFTlZ3YjgtSkpFY1B4MERCR3FieEIwNmZfZjNDQzFkdHltaWVEcks2dUZpRXBvWkN5QlBhZUt3eVdCczljSjd6c1FjdTc3VXlBaDZwU295RWQ0ejJrWHhHNzlVMl9BOUJacG1n0gHbAUFVX3lxTE50LUl5OU9jcE11N1RMdlA2UjNVNGplRlM4MWVSVWZ1ZDRuamRtTWFvdk1EWkw4X1l5YWdJMWFQRWZ3emNFRUVtZ0pWYTY3LUk4VHY0Vnl1Z3JnMDhiR0VHWmNwUmVNRnE2QTVDZUgtMUJVbTFEcFhEWmIyWm13WTJLRnhqa2xnTkdlTVE1UllkNmFER1lqczdBd29xVTdRbDVOcGdOejQ5RDhOX1EweU51MEpMc2c2bTFBNGVyaUNYdTN2bUNJbzhZd0JhV0xsRFpHbXE4Vm05YVFCbw?oc=5",
+   "published": "2026-11-30T18:36:43+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Bloomberg Línea",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcjdwUFhsenJWeldiRmd6UUhZcmpZbDVCLWhSZ3Rwa3lFRnVtTTluYkFwSW1iTGlad2hlTXlLaGQ5YVI3X0NpLWRkR0pfMUNoZW5FOUIxVGd3dlo3Q09UZUhXRnpFTlZ3YjgtSkpFY1B4MERCR3FieEIwNmZfZjNDQzFkdHltaWVEcks2dUZpRXBvWkN5QlBhZUt3eVdCczljSjd6c1FjdTc3VXlBaDZwU295RWQ0ejJrWHhHNzlVMl9BOUJacG1n0gHbAUFVX3lxTE50LUl5OU9jcE11N1RMdlA2UjNVNGplRlM4MWVSVWZ1ZDRuamRtTWFvdk1EWkw4X1l5YWdJMWFQRWZ3emNFRUVtZ0pWYTY3LUk4VHY0Vnl1Z3JnMDhiR0VHWmNwUmVNRnE2QTVDZUgtMUJVbTFEcFhEWmIyWm13WTJLRnhqa2xnTkdlTVE1UllkNmFER1lqczdBd29xVTdRbDVOcGdOejQ5RDhOX1EweU51MEpMc2c2bTFBNGVyaUNYdTN2bUNJbzhZd0JhV0xsRFpHbXE4Vm05YVFCbw?oc=5",
+     "title": "Do México à Colômbia e à Argentina: os países que mais pagam 13º ou bônus em 2026"
+    }
+   ],
+   "ids": [
+    "13329d1978bd"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Do México à Colômbia e à Argentina: os países que mais pagam 13º ou bônus em 2026",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "f2e69e01d8ce",
+   "title": "Mais alto do que EUA e Europa: os quatro países da América Latina com melhor ambiente de trabalho",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORThBUEhaeUhCejZ5cktnYnJVNUJXTEF1ZV9qMEQ2R0o0b1p5Y0Y0VDNrMnR0bDdiNlVxQjlHMHVGdnVmOXZPVWVNaHJtN2tILW5GTkp1SkprcUNVVE5lcDNSVDdwTEJuaFl1YnJPVkg5clktWGUySld5Z0prckN0ZzRCMDR3ajBTT1lHYUt2dlo2VG1XTmxLUzlCUGVQWndxYVJrQ2hjWkZlX1BNb2JvRU1QOWY4NzBzSWRIR3k5aDd1OW9RazBMNVd2SUkzdkdodk1EZG05T1M1MU5jblHSAfIBQVVfeXFMT041T0NLZnJBZzhWSG9teW9objVZcjVtRWhQTndNZlRFcUNtRjZ5S0RhT3UyeDhJckRHMUNFUjJzNkVEcnZoSTlnb2JBSnpVV1VyWXJ5NEhJWWlQZ2VWMHNFOWhKMEhoaS1mR3ZGLXNaSVNHdmlicDd3b0kyOGM1RVRMQjdHZkswMVdZTGo5YUVaV0pZMUwxb1hnRjFqUVU2ZHhna2dqMkkzNXRwWjE3NlRaVkptYzZ0cjI2Vl8tZ0FmLU5vdUlrX0xMMXRyN1dFaXJMUzh2Zk9GbXBPQjdtNXNoY2JLQ3lWX3BEb3JJbTFTZ3c?oc=5",
+   "published": "2026-11-30T18:28:14+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Bloomberg Línea",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORThBUEhaeUhCejZ5cktnYnJVNUJXTEF1ZV9qMEQ2R0o0b1p5Y0Y0VDNrMnR0bDdiNlVxQjlHMHVGdnVmOXZPVWVNaHJtN2tILW5GTkp1SkprcUNVVE5lcDNSVDdwTEJuaFl1YnJPVkg5clktWGUySld5Z0prckN0ZzRCMDR3ajBTT1lHYUt2dlo2VG1XTmxLUzlCUGVQWndxYVJrQ2hjWkZlX1BNb2JvRU1QOWY4NzBzSWRIR3k5aDd1OW9RazBMNVd2SUkzdkdodk1EZG05T1M1MU5jblHSAfIBQVVfeXFMT041T0NLZnJBZzhWSG9teW9objVZcjVtRWhQTndNZlRFcUNtRjZ5S0RhT3UyeDhJckRHMUNFUjJzNkVEcnZoSTlnb2JBSnpVV1VyWXJ5NEhJWWlQZ2VWMHNFOWhKMEhoaS1mR3ZGLXNaSVNHdmlicDd3b0kyOGM1RVRMQjdHZkswMVdZTGo5YUVaV0pZMUwxb1hnRjFqUVU2ZHhna2dqMkkzNXRwWjE3NlRaVkptYzZ0cjI2Vl8tZ0FmLU5vdUlrX0xMMXRyN1dFaXJMUzh2Zk9GbXBPQjdtNXNoY2JLQ3lWX3BEb3JJbTFTZ3c?oc=5",
+     "title": "Mais alto do que EUA e Europa: os quatro países da América Latina com melhor ambiente de trabalho"
+    }
+   ],
+   "ids": [
+    "f2e69e01d8ce"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Mais alto do que EUA e Europa: os quatro países da América Latina com melhor ambiente de trabalho",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "d81e04a4e430",
+   "title": "Patria confirma compra do prédio sede do Nubank, além de edifício butique no Rio",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTVVEYVZtZnVxVG5xWjVDYnpPUEsyNjB0bVFXTnZoYlF0dHRaX3ZaQ2JzTjhwQ2NyV1NsOVVfMkdRZFF2a25RUDJaMWtxNGtfeXhKVG1rYjFyRmI0RU1xd2dZZGxXemlQUlU0a19IRTJORUxTTGJISEtKdHQzQkhjdmpiYnpvVEdwU2tOZUxFcl9GTmFiQmtSZGZCb0tuV0ZGU1JNRS1VeXZQeVZwd1ltSEVTVXVVSzZZRXk5YzFlOTRPYUU2Y0lrNNIBzgFBVV95cUxOTmlSbThVZTkwTFFrWFJodTR3aHlfRjRBQVVRNHFJaUFGZ2VxWE9BVFB0MTlGcWN1MFZpVUhMOGhQTk1WV3g4TXZFNjBibEVMNGpqRFNTTVY5M2t6Tkt1WEQwNHdtLVhkQWJFb1AyTmF4WDZWSFUtLXBqYlFkbDNzZHRmbVNyLUdmY2pxU2hFZ2xlV3I0YU5tVXNtR3cwaHl2WlVVdHY2a3hZNmdnVWhqVkxtOUsyNUVFZF9EbjVFMkdFU0U3UkswdVlJSnlBdw?oc=5",
+   "published": "2026-11-30T18:18:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTVVEYVZtZnVxVG5xWjVDYnpPUEsyNjB0bVFXTnZoYlF0dHRaX3ZaQ2JzTjhwQ2NyV1NsOVVfMkdRZFF2a25RUDJaMWtxNGtfeXhKVG1rYjFyRmI0RU1xd2dZZGxXemlQUlU0a19IRTJORUxTTGJISEtKdHQzQkhjdmpiYnpvVEdwU2tOZUxFcl9GTmFiQmtSZGZCb0tuV0ZGU1JNRS1VeXZQeVZwd1ltSEVTVXVVSzZZRXk5YzFlOTRPYUU2Y0lrNNIBzgFBVV95cUxOTmlSbThVZTkwTFFrWFJodTR3aHlfRjRBQVVRNHFJaUFGZ2VxWE9BVFB0MTlGcWN1MFZpVUhMOGhQTk1WV3g4TXZFNjBibEVMNGpqRFNTTVY5M2t6Tkt1WEQwNHdtLVhkQWJFb1AyTmF4WDZWSFUtLXBqYlFkbDNzZHRmbVNyLUdmY2pxU2hFZ2xlV3I0YU5tVXNtR3cwaHl2WlVVdHY2a3hZNmdnVWhqVkxtOUsyNUVFZF9EbjVFMkdFU0U3UkswdVlJSnlBdw?oc=5",
+     "title": "Patria confirma compra do prédio sede do Nubank, além de edifício butique no Rio"
+    }
+   ],
+   "ids": [
+    "d81e04a4e430"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Patria confirma compra do prédio sede do Nubank, além de edifício butique no Rio",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "7534ef835af4",
+   "title": "Wall Street funcionará 23 horas por dia: como isso funcionará e o que muda para os investidores",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcjRZamFmRFJUclR0cEg3djA2WG1ZUVVUODYxTHRGa1AtSFJQWlhXSm9vR1JaUG1tX1pTV3FuRHdoNmIwUDFpWkY5LTY2R3h2YUFfOHAwU0tqS0cydGRSbHRlNU5RS05KVzdlR1k3NzdGbVhnRUZoNUphem9WUFNlOVBPUnNaY3FrdVplYl90ZWNCbkI2TWlSWmlGN0EwR1NoUi1XaHR3MUFjTkYtQkFybld6N3B3Nk5qamN5M0VEeHUzRWg3Y3JaTk9MRHAydUF4ZjltVtIB6AFBVV95cUxQSWYtRTluYThTTlg1V3FjVFJNTmN6SW1jazZfMkRtUF9DSF9MUnJqemZZaF92Z1A0TXc1aXg2MHJWVG9ZRnNoNXNKZnJPYTJuX1VNSEx5VXRCUDVFbmNHSHRna3pfRHVhYTloeW1TenlYOTNQQ0NEd0RIXy1saUNsY1pPLXJTZVlyTFdUTXdtcjFpbTROaW9scjRCOVlSMWhYR0pnNFlrMkRlbWpIM2VnYXRBbzJvdnBmdlRqSjlfbklmcDNBLUFOZ3REZnl1Z2FoSWJKd2VaQTlrbEViZU9YR2JLUWV4OC1J?oc=5",
+   "published": "2026-11-30T18:06:16+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Bloomberg Línea",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcjRZamFmRFJUclR0cEg3djA2WG1ZUVVUODYxTHRGa1AtSFJQWlhXSm9vR1JaUG1tX1pTV3FuRHdoNmIwUDFpWkY5LTY2R3h2YUFfOHAwU0tqS0cydGRSbHRlNU5RS05KVzdlR1k3NzdGbVhnRUZoNUphem9WUFNlOVBPUnNaY3FrdVplYl90ZWNCbkI2TWlSWmlGN0EwR1NoUi1XaHR3MUFjTkYtQkFybld6N3B3Nk5qamN5M0VEeHUzRWg3Y3JaTk9MRHAydUF4ZjltVtIB6AFBVV95cUxQSWYtRTluYThTTlg1V3FjVFJNTmN6SW1jazZfMkRtUF9DSF9MUnJqemZZaF92Z1A0TXc1aXg2MHJWVG9ZRnNoNXNKZnJPYTJuX1VNSEx5VXRCUDVFbmNHSHRna3pfRHVhYTloeW1TenlYOTNQQ0NEd0RIXy1saUNsY1pPLXJTZVlyTFdUTXdtcjFpbTROaW9scjRCOVlSMWhYR0pnNFlrMkRlbWpIM2VnYXRBbzJvdnBmdlRqSjlfbklmcDNBLUFOZ3REZnl1Z2FoSWJKd2VaQTlrbEViZU9YR2JLUWV4OC1J?oc=5",
+     "title": "Wall Street funcionará 23 horas por dia: como isso funcionará e o que muda para os investidores"
+    }
+   ],
+   "ids": [
+    "7534ef835af4"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Wall Street funcionará 23 horas por dia: como isso funcionará e o que muda para os investidores",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "f33bae1123d7",
+   "title": "Decolar wants to go beyond flight bookings and into hotel market",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdm94VEl3Z2RyajJwZmY4ZE9jclBsNHZmVFpmLUxVbk1XZkNZV2F4ZU4tQVVZWG5NcVQ4azBmXzdNeGtRbGNOeUlld0Z2ZnlOSWgwZUxPNTJIWHJSX21XaXBIRm96VkxyMXBLSm5fd3hXSUc4SWJEVmMtdjREaFFxUmxtcmY2ZTZ3WEthSy03dVVETjh5ckk2Y0NUZXQ0ZVNaQ2o3V2FtOFFKVDJxUUVONGNVN1FsODE4bTNrWmhRbTNtR1QwY3FwTlIwcFdtN0tjRlVOekhTdWJYWTjSAdsBQVVfeXFMTnZveFRJd2dkcmoycGZmOGRPY3JQbDR2ZlRaZi1MVW5NV2ZDWVdheGVOLUFVWVhuTXFUOGswZl83TXhrUWxjTnlJZXdGdmZ5TkloMGVMTzUySFhyUl9tV2lwSEZvelZMcjFwS0puX3d4V0lHOEliRFZjLXY0RGhRcVJsbXJmNmU2d1hLYUstN3VVRE44eXJJNmNDVGV0NGVTWkNqN1dhbThRSlQycVFFTjRjVTdRbDgxOG0za1poUW0zbUdUMGNxcE5SMHBXbTdLY0ZVTnpIU3ViWFk4?oc=5",
+   "published": "2026-11-30T18:00:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Valor International",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdm94VEl3Z2RyajJwZmY4ZE9jclBsNHZmVFpmLUxVbk1XZkNZV2F4ZU4tQVVZWG5NcVQ4azBmXzdNeGtRbGNOeUlld0Z2ZnlOSWgwZUxPNTJIWHJSX21XaXBIRm96VkxyMXBLSm5fd3hXSUc4SWJEVmMtdjREaFFxUmxtcmY2ZTZ3WEthSy03dVVETjh5ckk2Y0NUZXQ0ZVNaQ2o3V2FtOFFKVDJxUUVONGNVN1FsODE4bTNrWmhRbTNtR1QwY3FwTlIwcFdtN0tjRlVOekhTdWJYWTjSAdsBQVVfeXFMTnZveFRJd2dkcmoycGZmOGRPY3JQbDR2ZlRaZi1MVW5NV2ZDWVdheGVOLUFVWVhuTXFUOGswZl83TXhrUWxjTnlJZXdGdmZ5TkloMGVMTzUySFhyUl9tV2lwSEZvelZMcjFwS0puX3d4V0lHOEliRFZjLXY0RGhRcVJsbXJmNmU2d1hLYUstN3VVRE44eXJJNmNDVGV0NGVTWkNqN1dhbThRSlQycVFFTjRjVTdRbDgxOG0za1poUW0zbUdUMGNxcE5SMHBXbTdLY0ZVTnpIU3ViWFk4?oc=5",
+     "title": "Decolar wants to go beyond flight bookings and into hotel market"
+    }
+   ],
+   "ids": [
+    "f33bae1123d7"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Decolar wants to go beyond flight bookings and into hotel market",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "c11cfbc3d23d",
+   "title": "Interim results for the six-months to 31 August 2026",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOG1mb3M2c3k0eW95OWo4bWVMVVo1Uk1SUkRPRmpwZHlXSmRJelZ6OWhmNnJ5R3FNQnU1RFZGMjM3NWpvWGlKdzM2a25RYUlxUF9IUE9mN2VDLWlnZ0p5STNOWFJHOEY5MmwtWUQtNHdWdmZHUnhnRXZ6R3RfaGVQWmN5S2MyM05qWm5EOVpMZU1jMndfYnl2S1V1NUZYZGozOE1DNlJ4Y05CZjByS1pHQ0N2ZnViX09YZU1LQ1RmWFlvN1l6OTJyMmdSdkR0cmhWQzJXUklULVhVUQ?oc=5",
+   "published": "2026-11-30T18:00:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Finansavisen",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOG1mb3M2c3k0eW95OWo4bWVMVVo1Uk1SUkRPRmpwZHlXSmRJelZ6OWhmNnJ5R3FNQnU1RFZGMjM3NWpvWGlKdzM2a25RYUlxUF9IUE9mN2VDLWlnZ0p5STNOWFJHOEY5MmwtWUQtNHdWdmZHUnhnRXZ6R3RfaGVQWmN5S2MyM05qWm5EOVpMZU1jMndfYnl2S1V1NUZYZGozOE1DNlJ4Y05CZjByS1pHQ0N2ZnViX09YZU1LQ1RmWFlvN1l6OTJyMmdSdkR0cmhWQzJXUklULVhVUQ?oc=5",
+     "title": "Interim results for the six-months to 31 August 2026"
+    }
+   ],
+   "ids": [
+    "c11cfbc3d23d"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Interim results for the six-months to 31 August 2026",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "051652551da7",
+   "title": "Sugar Prices Pressured by the Outlook for Higher Brazil Sugar Production",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdlVpTjBubUF1dHZGWHc3Y1BWSzVrM2VTYzU2eWY2VjhnTHRWbWJfV2xlbmhjaU50dVQzSHVoampxbDEwN0RrSHFJNzZtVWNhdURza0NjM2FNRkYxdmJrc09Bd3RYMFZTRDVCdHNETG93RFhtWXNTS3h3Q3BCVGFFRGUwZnJpcmpnUHFrcmd4Nm93VEE5UW9qbDNDMUFqSVk2cDltaURtR2ozSGN6NTROMnNQQUYzeXc?oc=5",
+   "published": "2026-11-30T17:33:52+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdlVpTjBubUF1dHZGWHc3Y1BWSzVrM2VTYzU2eWY2VjhnTHRWbWJfV2xlbmhjaU50dVQzSHVoampxbDEwN0RrSHFJNzZtVWNhdURza0NjM2FNRkYxdmJrc09Bd3RYMFZTRDVCdHNETG93RFhtWXNTS3h3Q3BCVGFFRGUwZnJpcmpnUHFrcmd4Nm93VEE5UW9qbDNDMUFqSVk2cDltaURtR2ozSGN6NTROMnNQQUYzeXc?oc=5",
+     "title": "Sugar Prices Pressured by the Outlook for Higher Brazil Sugar Production"
+    }
+   ],
+   "ids": [
+    "051652551da7"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Sugar Prices Pressured by the Outlook for Higher Brazil Sugar Production",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "faf9f168970c",
+   "title": "Presidente do BRB dá novo prazo até 30 de dezembro para resolução definitiva após crise do Master",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdEpzWjVMTG1reG5WdnBXc1JwYi0wSVNjeURSR3RuWmZ3UTlhQUEwQUpPSzUzMXdmYUh2SllhdmlKaVVhRjBqeFlqSnlwdHd3SWRJbTh1emZzTnd3dEJYcVMxV0t3WlBXZTNSRUlVRThtMDJ3NFNIa3lkUTFOTTZ0N21MWFhJVW9zY2k4Rmk2MmJTc1pCNmt3cmhpaFdOcDBNM1A0dHpYVUs5UGhfd2JHYzllWEdYZ3Z5MzQwQUhRMFRIcVlTOTB5MjdZN3N6TEXSAdQBQVVfeXFMUF9taE1IelJSTXgyQlkwYkc5NFdzbDRSakxtTTNVWmFSTWxuSmdjNlBucVpPU0Y5c3pCS2tsNTNmVXRmamtQdWRROC1ROWFvak90TnJwR2RxQU85YWhObFAtSGZOSlZ2NTNYRUZqTnU4Q3JmLWNST3ZyRkN0UDFhN2wwS1o0Y0NDNE1xUExvOVA0MXpXM0dlRFFQMVJPNDFpUjlwdjJoQmdqaGR5MnZtVnotcUxvNm0wN0hTTU95TmZMeUpLVWpfZHdxRFQxRUtScTRGeUg?oc=5",
+   "published": "2026-11-30T17:33:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdEpzWjVMTG1reG5WdnBXc1JwYi0wSVNjeURSR3RuWmZ3UTlhQUEwQUpPSzUzMXdmYUh2SllhdmlKaVVhRjBqeFlqSnlwdHd3SWRJbTh1emZzTnd3dEJYcVMxV0t3WlBXZTNSRUlVRThtMDJ3NFNIa3lkUTFOTTZ0N21MWFhJVW9zY2k4Rmk2MmJTc1pCNmt3cmhpaFdOcDBNM1A0dHpYVUs5UGhfd2JHYzllWEdYZ3Z5MzQwQUhRMFRIcVlTOTB5MjdZN3N6TEXSAdQBQVVfeXFMUF9taE1IelJSTXgyQlkwYkc5NFdzbDRSakxtTTNVWmFSTWxuSmdjNlBucVpPU0Y5c3pCS2tsNTNmVXRmamtQdWRROC1ROWFvak90TnJwR2RxQU85YWhObFAtSGZOSlZ2NTNYRUZqTnU4Q3JmLWNST3ZyRkN0UDFhN2wwS1o0Y0NDNE1xUExvOVA0MXpXM0dlRFFQMVJPNDFpUjlwdjJoQmdqaGR5MnZtVnotcUxvNm0wN0hTTU95TmZMeUpLVWpfZHdxRFQxRUtScTRGeUg?oc=5",
+     "title": "Presidente do BRB dá novo prazo até 30 de dezembro para resolução definitiva após crise do Master"
+    }
+   ],
+   "ids": [
+    "faf9f168970c"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Presidente do BRB dá novo prazo até 30 de dezembro para resolução definitiva após crise do Master",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   }
  ],
  "deals": [
@@ -11977,7 +11913,7 @@
    "id": "439caef81bfc",
    "title": "Air Liquide completes buyout of Lumiar Healthcare",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLVprWXJyRlZfdDdBTTFfSnRCTHJvbmotc3lCV0xONG4ySHRGWFZFcW1vbGFqa053QVdiTkU1VlpPWDZJb3ZOM0gwRWJjbUdOQkp5YWhWYnBCR2traDRPNUpKcm5qdmxqYnZ0UlRndFpjYm9PRWpBY3pqU1BEbW5hUlhEd0NxV2hWNGFyYXVrdnE5UnViZ0MxMDhMbHN5dw?oc=5",
-   "published": "2026-12-01T07:41:33+00:00",
+   "published": "2026-12-01T09:01:00+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -11991,11 +11927,6 @@
      "title": "Air Liquide Completes Lumiar Deal, Expands Brazil Healthcare Push"
     },
     {
-     "source": "Air Liquide",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYUsyaTh1dy1ZWmZoUTJ3VXZ0V0tvZ0ZEclFWeXYtd2NuMHk4R3AyWlVXSDMtbTN0SlJGSFh1Y0hCdjllREZ3RTdBYXVTTDRYV0dOTlpTUk5nRDdlc0JaczhxMFdrRTk4NDZOaFlIUVkzVWdwdFZuYVBzZWpzVGhiUFhlbnJDbTVraUtKZkFzcVNBcm11V1BDc3hmbXlUVzVid2o4SkVRYXhyVzBHTm9fcExKVzh0aUV5QnB4bHJzZzMyZ2JzcUxOLVJhS0RJeWJV?oc=5",
-     "title": "Air Liquide completes the acquisition of Lumiar, a major player in Healthcare in Brazil"
-    },
-    {
      "source": "Idéal Investisseur",
      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMHFQczVJQURncVcxV3dKZFJOcW9MUXpaOGkyODA3RFFkOXhfMXdmSUl0UGlEVEhjTHRpc2gxSEo4WmZHNzJyMGdhM0EwRWdHQl9ScUhiNkhZY1BGV3Y0MXFiUk41UHB1Sko0THd3NDFERWdoYUZNODJZOXRtSGRTdGU5YnBwbFAyLV9uX1A4ZkFnSUlVcjZ2VWw1elEySjV5bkR4Ykp3X3pONXdaMVJ4bEJxb2V2RUJ6RlV3dWJvRVpHVHVyazYwenBQUzEtR18yM3VOcGtNaFVKb2J1R2NwZEtYMGYyNGpNWHBZYQ?oc=5",
      "title": "Air Liquide completes the acquisition of Lumiar Healthcare, a Brazilian home healthcare specialist"
@@ -12004,11 +11935,10 @@
    "ids": [
     "439caef81bfc",
     "c98c24ae5825",
-    "8a30da250ae7",
     "d70d83b790e8"
    ],
    "snippet": "",
-   "prescore": 9.7,
+   "prescore": 8.2,
    "headline": "Air Liquide conclui aquisição da Lumiar Healthcare, especialista brasileira em saúde domiciliar",
    "category": "mna",
    "importance": 6,
@@ -12041,72 +11971,29 @@
    "ai": true
   },
   {
-   "id": "65bc3c7f0d98",
-   "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDduX1NBdVZGc3RsTHpvYnY5TU1uLXBwMEcyRkRLR1BHd3NuMVJHOERia1lwVEE0bFpGb1BuQm92bU9Id3JxMktfN05ta19xLTZBM2x5eE1PdGFXZF9fb0treUo4NzNJekRubmphdFNIZ0tWWlM2a0pRcXRkclZKR2N4VHFSZ1V1Zk1mM1NOVXRxX1JuSVdnZU1zYU91R3JFNVhMMnk3bmNpUXRJZnc?oc=5",
-   "published": "2026-11-30T11:38:42+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDduX1NBdVZGc3RsTHpvYnY5TU1uLXBwMEcyRkRLR1BHd3NuMVJHOERia1lwVEE0bFpGb1BuQm92bU9Id3JxMktfN05ta19xLTZBM2x5eE1PdGFXZF9fb0treUo4NzNJekRubmphdFNIZ0tWWlM2a0pRcXRkclZKR2N4VHFSZ1V1Zk1mM1NOVXRxX1JuSVdnZU1zYU91R3JFNVhMMnk3bmNpUXRJZnc?oc=5",
-     "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion"
-    }
-   ],
-   "ids": [
-    "65bc3c7f0d98"
-   ],
-   "snippet": "",
-   "prescore": 5.6,
-   "headline": "Targa Resources vai adquirir Kinetik Holdings por US$ 13,3 bilhões",
-   "category": "mna",
-   "importance": 6,
-   "importance_reason": "Megadeal de midstream nos EUA, fora do Brasil.",
-   "summary": "A Targa Resources anunciou a aquisição da Kinetik Holdings por US$ 13,3 bilhões, segundo o WSJ.",
-   "involves": "Targa Resources, Kinetik Holdings",
-   "interpretation": "Consolidação de midstream no Permiano; sem reflexo direto no Brasil.",
-   "impact": "Reforça tendência de consolidação em energia; múltiplos de referência para ativos de midstream.",
-   "sentiment": "positivo",
-   "entities": [
-    "Targa Resources",
-    "Kinetik Holdings"
-   ],
-   "tags": [
-    "Targa",
-    "Kinetik",
-    "midstream",
-    "energia"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Targa Resources",
-    "target": "Kinetik Holdings",
-    "value": "US$ 13,3 bilhões",
-    "stage": "Anunciado",
-    "sector": "Energia / midstream",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
    "id": "1b83261ba077",
    "title": "Air Liquide closes healthcare acquisition in Brazil",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX2Z4c1BBYlctYnBvck5pOWdLNkdtTHJleFhfeEtRYjBCTjZiM29hQUpXZlZ3RkNpNTYtM0c1d3BlbjV4d2dfRGtsbkZVR0tLUXI3QjVpX2lfMzNmQlp6VmN3ci00Y01UZWJfQzNHRXFCTkdLeXliVXg3Zm1qTnZ6dDMtalNOQnNUUWRMaHF1cFEtWS1lUHEyTk5JTzhWMXBvTW53RkJaOA?oc=5",
-   "published": "2026-12-01T08:29:16+00:00",
+   "published": "2026-12-01T07:41:33+00:00",
    "region": "INTL",
    "outlets": [
     {
      "source": "marketscreener.com",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX2Z4c1BBYlctYnBvck5pOWdLNkdtTHJleFhfeEtRYjBCTjZiM29hQUpXZlZ3RkNpNTYtM0c1d3BlbjV4d2dfRGtsbkZVR0tLUXI3QjVpX2lfMzNmQlp6VmN3ci00Y01UZWJfQzNHRXFCTkdLeXliVXg3Zm1qTnZ6dDMtalNOQnNUUWRMaHF1cFEtWS1lUHEyTk5JTzhWMXBvTW53RkJaOA?oc=5",
      "title": "Air Liquide closes healthcare acquisition in Brazil"
+    },
+    {
+     "source": "Air Liquide",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYUsyaTh1dy1ZWmZoUTJ3VXZ0V0tvZ0ZEclFWeXYtd2NuMHk4R3AyWlVXSDMtbTN0SlJGSFh1Y0hCdjllREZ3RTdBYXVTTDRYV0dOTlpTUk5nRDdlc0JaczhxMFdrRTk4NDZOaFlIUVkzVWdwdFZuYVBzZWpzVGhiUFhlbnJDbTVraUtKZkFzcVNBcm11V1BDc3hmbXlUVzVid2o4SkVRYXhyVzBHTm9fcExKVzh0aUV5QnB4bHJzZzMyZ2JzcUxOLVJhS0RJeWJV?oc=5",
+     "title": "Air Liquide completes the acquisition of Lumiar, a major player in Healthcare in Brazil"
     }
    ],
    "ids": [
-    "1b83261ba077"
+    "1b83261ba077",
+    "8a30da250ae7"
    ],
    "snippet": "",
-   "prescore": 5.2,
+   "prescore": 6.7,
    "headline": "Air Liquide conclui aquisição da Lumiar, de saúde domiciliar no Brasil",
    "category": "mna",
    "importance": 6,
@@ -12230,53 +12117,6 @@
     "value": "não divulgado",
     "stage": "Em negociação",
     "sector": "Inteligência artificial",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "14607986f18f",
-   "title": "Tata Sons avançará com IPO, apesar da oposição de seu principal acionista",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU2xrX05KQnd3aHZoaHFMUzNnRngxWDJ6VkZIcnlRRGN6WDRtSnJUQWJNWTNXbE9Uak5YYlpTV2FSMThnZ1RROE12ajMtMEFHMlNjbHR4UjJMX01zVGlxMk8xcmwzazhkVU5iRGJjZWQyeGxORjZ5U1RPdzZFSkpSNnNLNFFwX2t3S0JzcG1iR29md2d0YWp5MndSN3pWTmZyR2NsNUUwMnpNRDBJUk1PSnE1SHpLNXV2dWxvRmY3ZFJydVhw0gHTAUFVX3lxTE5zVEtuYzF0V2UxbHU5VGxhUE5wUjAwazRqMkZnbS1JTlh4LWRmeUNWMkpKLThRLXBsYURwaGI1VHZmbVBxY09KdWhHMEk2dmpWOGx4SE5VMTNscTBrSDd0Y3hPcXNtOHFZNFc5bG1oaHZ0bzlIbG42V3VfYTFNakJQUW5VajJybXZHZUhCb00wWnVHWUxaODFpRFVmNk9lQTVUVnc3OVU4N3BlUDdScjdodlV1ZTZ5RFhLOE5mM216dmxURVppTXl6N1k1dUxIWXJDQmM?oc=5",
-   "published": "2026-12-01T05:36:15+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU2xrX05KQnd3aHZoaHFMUzNnRngxWDJ6VkZIcnlRRGN6WDRtSnJUQWJNWTNXbE9Uak5YYlpTV2FSMThnZ1RROE12ajMtMEFHMlNjbHR4UjJMX01zVGlxMk8xcmwzazhkVU5iRGJjZWQyeGxORjZ5U1RPdzZFSkpSNnNLNFFwX2t3S0JzcG1iR29md2d0YWp5MndSN3pWTmZyR2NsNUUwMnpNRDBJUk1PSnE1SHpLNXV2dWxvRmY3ZFJydVhw0gHTAUFVX3lxTE5zVEtuYzF0V2UxbHU5VGxhUE5wUjAwazRqMkZnbS1JTlh4LWRmeUNWMkpKLThRLXBsYURwaGI1VHZmbVBxY09KdWhHMEk2dmpWOGx4SE5VMTNscTBrSDd0Y3hPcXNtOHFZNFc5bG1oaHZ0bzlIbG42V3VfYTFNakJQUW5VajJybXZHZUhCb00wWnVHWUxaODFpRFVmNk9lQTVUVnc3OVU4N3BlUDdScjdodlV1ZTZ5RFhLOE5mM216dmxURVppTXl6N1k1dUxIWXJDQmM?oc=5",
-     "title": "Tata Sons avançará com IPO, apesar da oposição de seu principal acionista"
-    }
-   ],
-   "ids": [
-    "14607986f18f"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "Tata Sons avançará com IPO apesar da oposição do principal acionista",
-   "category": "mna",
-   "importance": 5,
-   "importance_reason": "IPO de grande conglomerado indiano, sem efeito direto no Brasil.",
-   "summary": "A Tata Sons avançará com o IPO mesmo com oposição de seu principal acionista, segundo o Valor.",
-   "involves": "Tata Sons, principal acionista",
-   "interpretation": "Conflito de governança entre conselho e acionista majoritário.",
-   "impact": "Pode ser um dos maiores IPOs da Índia.",
-   "sentiment": "misto",
-   "entities": [
-    "Tata Sons"
-   ],
-   "tags": [
-    "Tata",
-    "IPO",
-    "Índia"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "IPO",
-    "buyer": "Investidores no IPO",
-    "target": "Tata Sons",
-    "value": "não divulgado",
-    "stage": "Anunciado",
-    "sector": "Conglomerado",
     "advisors": "não divulgado"
    },
    "ai": true
@@ -12873,53 +12713,6 @@
    "ai": true
   },
   {
-   "id": "2fc4df3f1ddd",
-   "title": "Core Scientific Gets $1.1 Billion Bridge Loan for Data Centers",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1hlNnlOcUFwWUFqQmVrXzVWZkkwdEpRWTR1cC1Dc0RIb2R3bkgxWGhJRmphUDZfdVViME05SzdmMFduVGFaclJIYVcxWHRnX1NfSXI1Y2pnbFlUcE1rWjZXbVp4aFpLTHBFR0NPRWRjZHFiQ01ET1NFNDBHX3pTdTlzZlcxaXd4VGhzWjFCMEdYTVBtRjBFRGR2SmhpNkwwS2F6cXZvdmxYbzR0VG5SYmhR?oc=5",
-   "published": "2026-11-30T17:11:33+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1hlNnlOcUFwWUFqQmVrXzVWZkkwdEpRWTR1cC1Dc0RIb2R3bkgxWGhJRmphUDZfdVViME05SzdmMFduVGFaclJIYVcxWHRnX1NfSXI1Y2pnbFlUcE1rWjZXbVp4aFpLTHBFR0NPRWRjZHFiQ01ET1NFNDBHX3pTdTlzZlcxaXd4VGhzWjFCMEdYTVBtRjBFRGR2SmhpNkwwS2F6cXZvdmxYbzR0VG5SYmhR?oc=5",
-     "title": "Core Scientific Gets $1.1 Billion Bridge Loan for Data Centers"
-    }
-   ],
-   "ids": [
-    "2fc4df3f1ddd"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Core Scientific obtém empréstimo-ponte de US$ 1,1 bi para data centers",
-   "category": "mna",
-   "importance": 4,
-   "importance_reason": "Financiamento de infraestrutura de IA de porte médio.",
-   "summary": "A Core Scientific obteve um empréstimo-ponte de US$ 1,1 bilhão para data centers, segundo a Bloomberg. Credores não foram divulgados.",
-   "involves": "Core Scientific; credores",
-   "interpretation": "Bridge loan indica financiamento de curto prazo até captação definitiva de longo prazo.",
-   "impact": "Reforça a tendência de dívida para data centers.",
-   "sentiment": "positivo",
-   "entities": [
-    "Core Scientific"
-   ],
-   "tags": [
-    "bridge loan",
-    "data centers",
-    "dívida"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Emissão de dívida",
-    "buyer": "credores (não divulgados)",
-    "target": "Core Scientific",
-    "value": "US$ 1,1 bilhão",
-    "stage": "Anunciado",
-    "sector": "Data centers",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
    "id": "0cba5c628499",
    "title": "Tata Group stocks add $834 million as Tata Sons moves towards listing",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWkw0X0psanlHQTh2R0pDSlloT09FNGtGQ2ZWcDJxaVpfQ3RFRUwtT0tMQVZTd0cxbG9EcHdiZXI0MENBTUlvRXhRUHBuWnpDYlppcFd4UDY3anFNejdBUzhOTUFnemxuM2dWM1Y4emlfS3Y5a2pBSC10aDRkdG9iel9CSVZYLXEzYi1FcERUcmhMZEdQdGFMNk8tajFDZ2pqaXVGVkNVeVJPME1DS3lBZHlCYnlsNzVKSGZvMHYzRU5obFA2?oc=5",
@@ -13024,47 +12817,93 @@
     "advisors": "não divulgado"
    },
    "ai": true
+  },
+  {
+   "id": "a329cbd316b5",
+   "title": "Exclusive | Potential Palm Beach Teardown Fetches Full $75 Million Asking Price",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMEJacVp6aVU5S2RqR2ptUmdLaWt1Uk9LeVNVeHhHNExuSVJOYzhUcGdyYmNyV0ZJVXpPczR4NzRnUG1zbEI4WV9kaU15dHZsUlVMLUZxWThiNE5vM2s4WDFCbnl2c0VSc3I1UHhNeDNwQS1hdnpFdnQzbUNJVl9PbDBNNkQtYko1bFBpM1Zjd1Bzdw?oc=5",
+   "published": "2026-11-30T22:47:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMEJacVp6aVU5S2RqR2ptUmdLaWt1Uk9LeVNVeHhHNExuSVJOYzhUcGdyYmNyV0ZJVXpPczR4NzRnUG1zbEI4WV9kaU15dHZsUlVMLUZxWThiNE5vM2s4WDFCbnl2c0VSc3I1UHhNeDNwQS1hdnpFdnQzbUNJVl9PbDBNNkQtYko1bFBpM1Zjd1Bzdw?oc=5",
+     "title": "Exclusive | Potential Palm Beach Teardown Fetches Full $75 Million Asking Price"
+    }
+   ],
+   "ids": [
+    "a329cbd316b5"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Terreno em Palm Beach para demolição vende pelo preço pedido de US$ 75 milhões",
+   "category": "outros",
+   "importance": 2,
+   "importance_reason": "Imobiliário de luxo.",
+   "summary": "Uma propriedade em Palm Beach, que deve ser demolida, foi vendida pelo preço pedido de US$ 75 milhões.",
+   "involves": "Palm Beach, mercado imobiliário de luxo.",
+   "interpretation": "Transação residencial.",
+   "impact": "Sem impacto.",
+   "sentiment": "neutro",
+   "entities": [
+    "Palm Beach"
+   ],
+   "tags": [
+    "imóveis"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Venda de ativo",
+    "buyer": "não divulgado",
+    "target": "Propriedade em Palm Beach",
+    "value": "US$ 75 milhões",
+    "stage": "Concluído",
+    "sector": "Imobiliário",
+    "advisors": "não divulgado"
+   },
+   "ai": true
   }
  ],
  "upcoming": [
   {
-   "id": "1e057cc633f2",
-   "title": "Vale não trabalha em IPO para Vale Base Metals, diz CEO",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN25FeFBEQ3dFRXQtWEFzbHB6cDhhcnhLd2hmckx6bFB3U1hkRWZVcTRHQzZCRUJXaWVDald3SU5RdlVMQWxHWUE3TS1oNVF0NnZzZ09iTWxlNkRjZjg4YXVQUVY3WVA2RGE5LUNGcVFjMkhSYUt3VHhDSG5ybTJ0cUQ3UEhLb3llaFJjeThQLVhvekRuS0o0RtIBngFBVV95cUxQclVkUUFtRVVMTksxZGltQ2dteUVGSU5yQUJNNWFNeDJsZXk4SUxUVFJGamp3TEhTU1VpQmdhdThwREVFUzhUbndNVFhZTURvTWtVY0llVk93VlcwNjlDMTRrc01RR0NKcldaWk1OM0ZXQ2lLeWplTm5vX2lhYW1iTW15akJJTDRuZ3J5WmQ2Y3FRb0pMWWNUUHZGQXNvdw?oc=5",
-   "published": "2026-12-01T18:32:26+00:00",
-   "region": "BR",
+   "id": "32253e8273d3",
+   "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
+   "published": "2026-12-01T20:03:00+00:00",
+   "region": "INTL",
    "outlets": [
     {
-     "source": "InfoMoney",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN25FeFBEQ3dFRXQtWEFzbHB6cDhhcnhLd2hmckx6bFB3U1hkRWZVcTRHQzZCRUJXaWVDald3SU5RdlVMQWxHWUE3TS1oNVF0NnZzZ09iTWxlNkRjZjg4YXVQUVY3WVA2RGE5LUNGcVFjMkhSYUt3VHhDSG5ybTJ0cUQ3UEhLb3llaFJjeThQLVhvekRuS0o0RtIBngFBVV95cUxQclVkUUFtRVVMTksxZGltQ2dteUVGSU5yQUJNNWFNeDJsZXk4SUxUVFJGamp3TEhTU1VpQmdhdThwREVFUzhUbndNVFhZTURvTWtVY0llVk93VlcwNjlDMTRrc01RR0NKcldaWk1OM0ZXQ2lLeWplTm5vX2lhYW1iTW15akJJTDRuZ3J5WmQ2Y3FRb0pMWWNUUHZGQXNvdw?oc=5",
-     "title": "Vale não trabalha em IPO para Vale Base Metals, diz CEO"
-    },
-    {
-     "source": "Money Times",
-     "link": "https://www.moneytimes.com.br/vale-vale3-nao-trabalha-em-ipo-para-vale-base-metals-diz-ceo-mlem/",
-     "title": "Vale (VALE3) não trabalha em IPO para Vale Base Metals, diz CEO"
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
+     "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data"
     }
    ],
    "ids": [
-    "1e057cc633f2",
-    "06f16c9a9308"
+    "32253e8273d3"
    ],
-   "snippet": "A mineradora Vale (VALE3) não está trabalhando para a realização de uma Oferta Pública Inicial de ações (IPO, na sigla em inglês) de sua subsidiária Vale Base Metals (VBM), disse o presidente da companhia, Gustavo Pimenta, nesta terça-feira (1º). A possibilidade de realização de um IPO é frequentemente questionada por analistas à Vale, uma vez […]",
-   "prescore": 8.9,
-   "headline": "Vale não trabalha em IPO para Vale Base Metals, diz CEO",
-   "category": "mna",
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Treasuries sobem em yield com otimismo em Wall Street e apostas de alta do Fed",
+   "category": "internacional",
    "importance": 6,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "A mineradora Vale (VALE3) não está trabalhando para a realização de uma Oferta Pública Inicial de ações (IPO, na sigla em inglês) de sua subsidiária Vale Base Metals (VBM), disse o presidente da companhia, Gustavo Pimenta, nesta terça-feira (1º). A possibilidade de realização de um IPO é frequentemente questionada por analistas à Vale, uma vez […]",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
+   "importance_reason": "Apostas de alta de juros nos EUA afetam emergentes.",
+   "summary": "Os yields dos Treasuries sobem com otimismo em Wall Street e expectativas de alta de juros pelo Fed.",
+   "involves": "Treasuries, Fed",
+   "interpretation": "Mercado precifica aperto, não corte.",
+   "impact": "Pressiona emergentes e o real.",
+   "sentiment": "negativo",
+   "entities": [
+    "Fed",
+    "Treasuries"
+   ],
+   "tags": [
+    "Fed",
+    "juros",
+    "Treasuries"
+   ],
    "is_deal": false,
    "deal": null,
-   "ai": false
+   "ai": true
   },
   {
    "id": "049b67bece52",
@@ -13332,58 +13171,25 @@
    "ai": false
   },
   {
-   "id": "cd428241633d",
-   "title": "CEO da Vale (VALE3) afasta IPO da Base Metals e prefere expandir o portfólio",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZWNrcWhkdU9EWTlzSDRweW51WUxzTExjZ3JGOVdaX3dyQ0pfa01nX29tZnRsX1NyamY1TmI1M2NSb2NOaXJEclNrSjJ1RHJrOFNla3hXVkxuYzdSQnJtR1J0Sm42eDdXZnpzbTVVMFZBOXh6Nk5zbVFaWjU3d3lUS3VSRWdMeVdfczFPd0w2aFAwQmpYRWR3WDllY0Q1UVpNN29objJYVVJsbVJZbjk1U2lSaDcyNHgyZUM5VGRxdXXSAcABQVVfeXFMUGVja3FoZHVPRFk5c0g0cHludVlMc0xMY2dyRjlXWl93ckNKX2tNZ19vbWZ0bF9TcmpmNU5iNTNjUm9jTmlyRHJTa0oydURyazhTZWt4V1ZMbmM3UkJybUdSdEpuNng3V2Z6c201VTBWQTl4ejZOc21RWlo1N3d5VEt1UkVnTHlXX3MxT3dMNmhQMEJqWEVkd1g5ZWNENVFaTTdvaG4yWFVSbG1SWW45NVNpUmg3MjR4MmVDOVRkcXV1?oc=5",
-   "published": "2026-12-01T19:07:41+00:00",
+   "id": "1e057cc633f2",
+   "title": "Vale não trabalha em IPO para Vale Base Metals, diz CEO",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN25FeFBEQ3dFRXQtWEFzbHB6cDhhcnhLd2hmckx6bFB3U1hkRWZVcTRHQzZCRUJXaWVDald3SU5RdlVMQWxHWUE3TS1oNVF0NnZzZ09iTWxlNkRjZjg4YXVQUVY3WVA2RGE5LUNGcVFjMkhSYUt3VHhDSG5ybTJ0cUQ3UEhLb3llaFJjeThQLVhvekRuS0o0RtIBngFBVV95cUxQclVkUUFtRVVMTksxZGltQ2dteUVGSU5yQUJNNWFNeDJsZXk4SUxUVFJGamp3TEhTU1VpQmdhdThwREVFUzhUbndNVFhZTURvTWtVY0llVk93VlcwNjlDMTRrc01RR0NKcldaWk1OM0ZXQ2lLeWplTm5vX2lhYW1iTW15akJJTDRuZ3J5WmQ2Y3FRb0pMWWNUUHZGQXNvdw?oc=5",
+   "published": "2026-12-01T18:32:26+00:00",
    "region": "BR",
    "outlets": [
     {
-     "source": "Investidor10",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZWNrcWhkdU9EWTlzSDRweW51WUxzTExjZ3JGOVdaX3dyQ0pfa01nX29tZnRsX1NyamY1TmI1M2NSb2NOaXJEclNrSjJ1RHJrOFNla3hXVkxuYzdSQnJtR1J0Sm42eDdXZnpzbTVVMFZBOXh6Nk5zbVFaWjU3d3lUS3VSRWdMeVdfczFPd0w2aFAwQmpYRWR3WDllY0Q1UVpNN29objJYVVJsbVJZbjk1U2lSaDcyNHgyZUM5VGRxdXXSAcABQVVfeXFMUGVja3FoZHVPRFk5c0g0cHludVlMc0xMY2dyRjlXWl93ckNKX2tNZ19vbWZ0bF9TcmpmNU5iNTNjUm9jTmlyRHJTa0oydURyazhTZWt4V1ZMbmM3UkJybUdSdEpuNng3V2Z6c201VTBWQTl4ejZOc21RWlo1N3d5VEt1UkVnTHlXX3MxT3dMNmhQMEJqWEVkd1g5ZWNENVFaTTdvaG4yWFVSbG1SWW45NVNpUmg3MjR4MmVDOVRkcXV1?oc=5",
-     "title": "CEO da Vale (VALE3) afasta IPO da Base Metals e prefere expandir o portfólio"
+     "source": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN25FeFBEQ3dFRXQtWEFzbHB6cDhhcnhLd2hmckx6bFB3U1hkRWZVcTRHQzZCRUJXaWVDald3SU5RdlVMQWxHWUE3TS1oNVF0NnZzZ09iTWxlNkRjZjg4YXVQUVY3WVA2RGE5LUNGcVFjMkhSYUt3VHhDSG5ybTJ0cUQ3UEhLb3llaFJjeThQLVhvekRuS0o0RtIBngFBVV95cUxQclVkUUFtRVVMTksxZGltQ2dteUVGSU5yQUJNNWFNeDJsZXk4SUxUVFJGamp3TEhTU1VpQmdhdThwREVFUzhUbndNVFhZTURvTWtVY0llVk93VlcwNjlDMTRrc01RR0NKcldaWk1OM0ZXQ2lLeWplTm5vX2lhYW1iTW15akJJTDRuZ3J5WmQ2Y3FRb0pMWWNUUHZGQXNvdw?oc=5",
+     "title": "Vale não trabalha em IPO para Vale Base Metals, diz CEO"
     }
    ],
    "ids": [
-    "cd428241633d"
+    "1e057cc633f2"
    ],
    "snippet": "",
    "prescore": 6.4,
-   "headline": "CEO da Vale (VALE3) afasta IPO da Base Metals e prefere expandir o portfólio",
+   "headline": "Vale não trabalha em IPO para Vale Base Metals, diz CEO",
    "category": "mna",
-   "importance": 4,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "cd8ce37d07f6",
-   "title": "Tempo real: Ibovespa cai com cenário fiscal de Lula 4 no radar; dólar opera próximo da estabilidade",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HajF0cXd3aVpJQ3dVZUx5UkQwcjRxb2hzZ0Y4MEJuSTM4VXdrdGVBVFo5YUp4MzFoajVqRTFvLTRjTlFjc1l5cndOa0p0TGtBcmd5bEpMVjNvMWEyWXhseGFPVzQxbjlpQWFGaHZDQQ?oc=5",
-   "published": "2026-12-01T14:00:14+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Money Times",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HajF0cXd3aVpJQ3dVZUx5UkQwcjRxb2hzZ0Y4MEJuSTM4VXdrdGVBVFo5YUp4MzFoajVqRTFvLTRjTlFjc1l5cndOa0p0TGtBcmd5bEpMVjNvMWEyWXhseGFPVzQxbjlpQWFGaHZDQQ?oc=5",
-     "title": "Tempo real: Ibovespa cai com cenário fiscal de Lula 4 no radar; dólar opera próximo da estabilidade"
-    }
-   ],
-   "ids": [
-    "cd8ce37d07f6"
-   ],
-   "snippet": "",
-   "prescore": 6.4,
-   "headline": "Tempo real: Ibovespa cai com cenário fiscal de Lula 4 no radar; dólar opera próximo da estabilidade",
-   "category": "mercados",
    "importance": 4,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -13728,38 +13534,39 @@
    "ai": false
   },
   {
-   "id": "47b74193f95e",
-   "title": "Americans Are More Exposed to the Stock Market Than Ever Before",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
-   "published": "2026-12-01T18:54:17+00:00",
+   "id": "22d5d35390d5",
+   "title": "Anthropic Discovers Encryption Flaws Though No Immediate Threat",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5",
+   "published": "2026-12-01T19:01:33+00:00",
    "region": "INTL",
    "outlets": [
     {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
-     "title": "Americans Are More Exposed to the Stock Market Than Ever Before"
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5",
+     "title": "Anthropic Discovers Encryption Flaws Though No Immediate Threat"
     }
    ],
    "ids": [
-    "47b74193f95e"
+    "22d5d35390d5"
    ],
    "snippet": "",
-   "prescore": 2.6,
-   "headline": "Americanos estão mais expostos ao mercado de ações do que nunca",
-   "category": "mercados",
+   "prescore": 2.8,
+   "headline": "Anthropic encontra falhas em criptografia e diz que não há ameaça imediata",
+   "category": "tech",
    "importance": 4,
-   "importance_reason": "Aponta risco sistêmico se a correção persistir.",
-   "summary": "O WSJ mostra que os americanos têm exposição recorde ao mercado de ações.",
-   "involves": "Famílias americanas.",
-   "interpretation": "A exposição amplifica o efeito riqueza de uma correção.",
-   "impact": "Uma queda forte pode reduzir o consumo nos EUA.",
-   "sentiment": "misto",
+   "importance_reason": "Tema de segurança digital, sem efeito direto em deals ou mercado.",
+   "summary": "Segundo a Bloomberg, a Anthropic identificou falhas de criptografia e afirma que não há ameaça imediata. Detalhes não constam no material.",
+   "involves": "Anthropic; criptografia.",
+   "interpretation": "Mostra o uso de IA para achar vulnerabilidades; gravidade real não está clara.",
+   "impact": "Efeito indireto em segurança cibernética e em empresas de IA.",
+   "sentiment": "neutro",
    "entities": [
-    "Mercado americano"
+    "Anthropic"
    ],
    "tags": [
-    "bolsa EUA",
-    "famílias"
+    "IA",
+    "criptografia",
+    "segurança"
    ],
    "is_deal": false,
    "deal": null,
@@ -13910,39 +13717,6 @@
    "ai": false
   },
   {
-   "id": "c37630100671",
-   "title": "Anthropic estreia na Nasdaq como a maior IPO da história",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXB2SzA3UlJrdlFzS0JmSE1YVDFQejkwWXV3XzE3ZkRXM05TZE1Qc2xhV1ItTlRuOHFVREdWZ2NIV3U1SXhSNFRNUXFpN2RlRUxZZEhKZUt4dlJDclJLaU9nT2hQdmpGUkJDc1l2eXBoVFZtRHR6U3hsLUhmZElsRl9ROXV1TWk4NENUREh0SjhHM0NWeHFjUUJ0NjZDOER0Ui1lMXY2UTJJUGdRV0o5ODNNc09wZVhYREliMA?oc=5",
-   "published": "2026-12-01T15:13:07+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Jornal de Brasília",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXB2SzA3UlJrdlFzS0JmSE1YVDFQejkwWXV3XzE3ZkRXM05TZE1Qc2xhV1ItTlRuOHFVREdWZ2NIV3U1SXhSNFRNUXFpN2RlRUxZZEhKZUt4dlJDclJLaU9nT2hQdmpGUkJDc1l2eXBoVFZtRHR6U3hsLUhmZElsRl9ROXV1TWk4NENUREh0SjhHM0NWeHFjUUJ0NjZDOER0Ui1lMXY2UTJJUGdRV0o5ODNNc09wZVhYREliMA?oc=5",
-     "title": "Anthropic estreia na Nasdaq como a maior IPO da história"
-    }
-   ],
-   "ids": [
-    "c37630100671"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "Anthropic estreia na Nasdaq como a maior IPO da história",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "aa70d28dd999",
    "title": "Dangote Petroleum Refinery levanta US$ 2 bilhões na maior IPO da África",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd09zYWFPUDZRSVYzaDVvcUszQzBwN25JLVMxVUZzYWg3QWtMTkRBbnM1bndFOWk3ZjRqM2hPRG1JTWJwY043eDdLd2hrcjkxVmNVOTNYRGdtanl5dEcyZ3daZnFZS3NJQWdxWGVwalFPckpBdVN1OTRBYzZhSUJIVDln?oc=5",
@@ -13994,72 +13768,6 @@
    "snippet": "",
    "prescore": 5.4,
    "headline": "Ações da refinaria Dangote, na Nigéria, disparam 30% em seu IPO",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "bb4f200cc0d1",
-   "title": "Tudo sobre a SPCX: Cotação, Detalhes do IPO, Fundamentais e Como Comprar",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3emQ2cnplLWdXdnRwM2xqcTlWSmpSTTg5VlNRaEVzd0dKSlVGSTVMeFl1MkdHS1Y5MzJ6THF0Z1ZLa0JOU2NlQ3FMaGJ0RE16NXM2QU9ZTGgwQXhQcEpYdDVFNlo?oc=5",
-   "published": "2026-12-01T12:55:53+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Bleap",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3emQ2cnplLWdXdnRwM2xqcTlWSmpSTTg5VlNRaEVzd0dKSlVGSTVMeFl1MkdHS1Y5MzJ6THF0Z1ZLa0JOU2NlQ3FMaGJ0RE16NXM2QU9ZTGgwQXhQcEpYdDVFNlo?oc=5",
-     "title": "Tudo sobre a SPCX: Cotação, Detalhes do IPO, Fundamentais e Como Comprar"
-    }
-   ],
-   "ids": [
-    "bb4f200cc0d1"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "Tudo sobre a SPCX: Cotação, Detalhes do IPO, Fundamentais e Como Comprar",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "b88892f0caca",
-   "title": "OpenAI corta meta de captação e adia IPO para 2027",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaUJYUS1QZ0pOR25La3pwc3ZSMFU1R2JsaDNCcXVTcW1raUlmMnEtN19mVmU1Ty1hNTdpRWF0ZFpuODZ4WlhHSUozbnFUQXVsU245SUlkaWJ6N3Jsa3BzNHBzVHd2WHFCelpldi1QdTZGUV9xSFhONkE0SkRvWmdLTW1hOA?oc=5",
-   "published": "2026-12-01T12:17:26+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "SpaceMoney",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaUJYUS1QZ0pOR25La3pwc3ZSMFU1R2JsaDNCcXVTcW1raUlmMnEtN19mVmU1Ty1hNTdpRWF0ZFpuODZ4WlhHSUozbnFUQXVsU245SUlkaWJ6N3Jsa3BzNHBzVHd2WHFCelpldi1QdTZGUV9xSFhONkE0SkRvWmdLTW1hOA?oc=5",
-     "title": "OpenAI corta meta de captação e adia IPO para 2027"
-    }
-   ],
-   "ids": [
-    "b88892f0caca"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "OpenAI corta meta de captação e adia IPO para 2027",
    "category": "mna",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -14768,6 +14476,39 @@
    "ai": false
   },
   {
+   "id": "eeabe491618b",
+   "title": "Ibovespa fecha em queda e perde os 175 mil pontos após discurso de Trabuco",
+   "link": "https://www.moneytimes.com.br/ibovespa-01-12-2026-davs/",
+   "published": "2026-12-01T21:17:10+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/ibovespa-01-12-2026-davs/",
+     "title": "Ibovespa fecha em queda e perde os 175 mil pontos após discurso de Trabuco"
+    }
+   ],
+   "ids": [
+    "eeabe491618b"
+   ],
+   "snippet": "O Ibovespa fechou a sessão desta terça-feira (1) no vermelho. O movimento reflete uma combinação entre realização de lucros, após o índice acumular valorização de 6,21% em novembro, e frustração com o primeiro discurso do futuro ministro da Fazenda, Luiz Carlos Trabuco Cappi. Já o dólar à vista encerrou em alta de 0,33%, a R$ […]",
+   "prescore": 4.8,
+   "headline": "Ibovespa fecha em queda e perde os 175 mil pontos após discurso de Trabuco",
+   "category": "mercados",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O Ibovespa fechou a sessão desta terça-feira (1) no vermelho. O movimento reflete uma combinação entre realização de lucros, após o índice acumular valorização de 6,21% em novembro, e frustração com o primeiro discurso do futuro ministro da Fazenda, Luiz Carlos Trabuco Cappi. Já o dólar à vista encerrou em alta de 0,33%, a R$ […]",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "d535e817abb2",
    "title": "Stubborn Funding Costs Boost Odds Fed Will Resume Bill Purchases",
    "link": "https://www.bloomberg.com/news/articles/2026-12-01/stubborn-funding-costs-boost-odds-fed-will-resume-bill-purchases",
@@ -14849,13 +14590,13 @@
    "ids": [
     "2c7f7093d7fa"
    ],
-   "snippet": "Trabuco e Durigan devem se encontrar em SP nesta terça-feira (1) O dólar oscilou ao longo desta terça-feira (1º) e fechou em alta de 0,33%, cotado a R$ 5,5865. Já o Ibovespa, principal índice da bolsa brasileira, recuava 1,86% por volta das 17h, aos 175.032 pontos. Investidores acompanharam a participação do ministro da Fazenda, Dario Durigan, e de seu sucessor, Luiz Carlos Trabuco, em um almoço promovido pela Febraban. No exterior, dados que apontaram um mercado de trabalho ainda aquecido nos Estados Unidos reforçaram a percepção de que a economia americana segue forte e aumentaram as expecta",
+   "snippet": "Trabuco e Durigan devem se encontrar em SP nesta terça-feira (1) O dólar oscilou ao longo desta terça-feira (1º) e fechou em alta de 0,33%, cotado a R$ 5,5865. Já o Ibovespa, principal índice da bolsa brasileira, recuava 1,86% por volta das 17h, aos 175.032 pontos. Investidores acompanharam as falas do ministro da Fazenda, Dario Durigan, e de seu sucessor, Luiz Carlos Trabuco. As declarações foram bem recebidas, mas os dados dos Estados Unidos pesaram mais nas negociações. Os números reforçaram a percepção de que a economia americana segue forte e de que os juros no país podem subir. 🗒️ Tem al",
    "prescore": 4.8,
    "headline": "Dólar sobe e Ibovespa cai em dia de dados fortes de emprego nos EUA e falas de Trabuco",
    "category": "mercados",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Trabuco e Durigan devem se encontrar em SP nesta terça-feira (1) O dólar oscilou ao longo desta terça-feira (1º) e fechou em alta de 0,33%, cotado a R$ 5,5865. Já o Ibovespa, principal índice da bolsa brasileira, recuava 1,86% por volta das 17h, aos 175.032 pontos. Investidores acompanharam a participação do ministro da Fazenda, Dario Durigan, e de seu sucessor, Luiz Carlos Trabuco, em um almoço p",
+   "summary": "Trabuco e Durigan devem se encontrar em SP nesta terça-feira (1) O dólar oscilou ao longo desta terça-feira (1º) e fechou em alta de 0,33%, cotado a R$ 5,5865. Já o Ibovespa, principal índice da bolsa brasileira, recuava 1,86% por volta das 17h, aos 175.032 pontos. Investidores acompanharam as falas do ministro da Fazenda, Dario Durigan, e de seu sucessor, Luiz Carlos Trabuco. As declarações foram",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15011,57 +14752,24 @@
    "ai": false
   },
   {
-   "id": "3bb620fe40d6",
-   "title": "EUA - GDPNow do Fed de Atlanta",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OTThscERDSG1rOGJ1UVZ5OUNjQkYzd2NPRUZ2ek4xeEZFM1FONERLUUJNeVc5UlRybk9Ra05jRnExUjh6X19DUzlZOHFrSlc0S0d2c29GeEc?oc=5",
-   "published": "2026-12-01T16:33:14+00:00",
+   "id": "775aca7e894f",
+   "title": "Ibovespa fecha em queda em pregão com Trabuco sob holofote",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORnhQdFIzVlFqZEpaTG5lU1BCTDZZcFZSeVd5aU44UnJZdVc3Rjg5a1JzSWkwNU9NcVAyNXUzSjJUYTl1NFlJRXdWejJ1VGFsVXczbjZhNkIyenpJV1FaUkc4SEZXWlhRdUFVVHVBUTNBcklmUmxRdkVMa1RPTlY1dXY3RldlV3BUZFhTT2l4aXNXNHJGaDYzOEh5Rmd5V1RsTWx3ZWlrTQ?oc=5",
+   "published": "2026-12-01T17:03:00+00:00",
    "region": "BR",
    "outlets": [
     {
-     "source": "trademap.com.br",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OTThscERDSG1rOGJ1UVZ5OUNjQkYzd2NPRUZ2ek4xeEZFM1FONERLUUJNeVc5UlRybk9Ra05jRnExUjh6X19DUzlZOHFrSlc0S0d2c29GeEc?oc=5",
-     "title": "EUA - GDPNow do Fed de Atlanta"
+     "source": "Portal do Holanda",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORnhQdFIzVlFqZEpaTG5lU1BCTDZZcFZSeVd5aU44UnJZdVc3Rjg5a1JzSWkwNU9NcVAyNXUzSjJUYTl1NFlJRXdWejJ1VGFsVXczbjZhNkIyenpJV1FaUkc4SEZXWlhRdUFVVHVBUTNBcklmUmxRdkVMa1RPTlY1dXY3RldlV3BUZFhTT2l4aXNXNHJGaDYzOEh5Rmd5V1RsTWx3ZWlrTQ?oc=5",
+     "title": "Ibovespa fecha em queda em pregão com Trabuco sob holofote"
     }
    ],
    "ids": [
-    "3bb620fe40d6"
+    "775aca7e894f"
    ],
    "snippet": "",
    "prescore": 4.4,
-   "headline": "EUA - GDPNow do Fed de Atlanta",
-   "category": "internacional",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "87d1109b07ae",
-   "title": "J&F estreia na CVM sem ações: o que muda na dívida",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONFpvT2lXMTQwZ2o5SkhNZDA3UGNBQXdhbmNQZFhVaDkxYjNBeDFKVDlqX1F2Y0JDdGJtbDJxMmNyajV1ZjlXODI5akt6d2FpR0NXbnRVTUlLdUlpTHcwWGk5bXBnWlM3bkdnWHlvTUk0dndzUEs2RWJ1QTVneVRrX0VHVVJnaU40SlNONFVyZGNTSThCYzVtVlRVUQ?oc=5",
-   "published": "2026-12-01T15:14:19+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "ativovirtual.com.br",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONFpvT2lXMTQwZ2o5SkhNZDA3UGNBQXdhbmNQZFhVaDkxYjNBeDFKVDlqX1F2Y0JDdGJtbDJxMmNyajV1ZjlXODI5akt6d2FpR0NXbnRVTUlLdUlpTHcwWGk5bXBnWlM3bkdnWHlvTUk0dndzUEs2RWJ1QTVneVRrX0VHVVJnaU40SlNONFVyZGNTSThCYzVtVlRVUQ?oc=5",
-     "title": "J&F estreia na CVM sem ações: o que muda na dívida"
-    }
-   ],
-   "ids": [
-    "87d1109b07ae"
-   ],
-   "snippet": "",
-   "prescore": 4.4,
-   "headline": "J&F estreia na CVM sem ações: o que muda na dívida",
+   "headline": "Ibovespa fecha em queda em pregão com Trabuco sob holofote",
    "category": "mercados",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -15188,6 +14896,111 @@
    "ai": false
   },
   {
+   "id": "24b080ad04ae",
+   "title": "Não agradou? Ibovespa fecha com fortes perdas de 2,08% com fala de Trabuco em foco",
+   "link": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/",
+   "published": "2026-12-01T21:17:47+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/",
+     "title": "Não agradou? Ibovespa fecha com fortes perdas de 2,08% com fala de Trabuco em foco"
+    }
+   ],
+   "ids": [
+    "24b080ad04ae"
+   ],
+   "snippet": "A desvalorização ocorre após o índice fechar novembro com o melhor desempenho mensal desde janeiro, acumulando um ganho de mais de 6% The post Não agradou? Ibovespa fecha com fortes perdas de 2,08% com fala de Trabuco em foco appeared first on InfoMoney .",
+   "prescore": 4.2,
+   "headline": "Não agradou? Ibovespa fecha com fortes perdas de 2,08% com fala de Trabuco em foco",
+   "category": "mercados",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A desvalorização ocorre após o índice fechar novembro com o melhor desempenho mensal desde janeiro, acumulando um ganho de mais de 6% The post Não agradou? Ibovespa fecha com fortes perdas de 2,08% com fala de Trabuco em foco appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "2a66beab55bf",
+   "title": "Petróleo dispara com ameaças de ataques no Oriente Médio, apesar de alertas sobre excesso de oferta",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSktNYzdhQkQyZU4tcGVBY2UyOUV5Y0hOME9ldDNkaUsxYWNjMWZySU9hajVNT1o3dkh0cEtnR0lJa3JZZnhfV0FOUkpoZFlSRVRmTVExNEU1My0zSW5aVk0xa2lBdWh1U005c0Rlcm5DSFZvcjNFcl9lUjY5YXowUmRXbjRHV0VYeWZVZVVqbVZvdi0wM1UyT3RheGxXWEptOG4waWtkLTFHc0pJdzM5NTJpVGdlR1U1cldmU19ERXFqY0ZlM193SEl0QXNqUWFJWHJJZWJ5dWRHMGk0cFdSedIB9AFBVV95cUxQWlZVZkdOak8yYnRWR1hOT2Rtb3J6Y1Q4SVJUb2tkOGR4eUlXQXNJNTVqLXNRWVNESFdoN09pWVBVcVMycXhmY2tNUzBxVkoxOXlWY0ZmLVJILXFjUk03SVo4LUNmbVdDNE1ZelI1RnBXMU1ZRng5Y0tjbkFNQnI5RmJxX2ZBMTFSV3BGVjBFWGE4V041WGIwdVhZN0VlTWhRZXBQYm9samp0UDNVQ2F4Q1IzRmkwWGVrMGF2Yl9hUWlyZnRxbTl1Y05jUndfdU0wOE5lcXFXLUVCcTFna19OOGM1V0h5TVF2bjNNYzg0ZVgtT2RN?oc=5",
+   "published": "2026-12-01T21:07:54+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Bloomberg Línea",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSktNYzdhQkQyZU4tcGVBY2UyOUV5Y0hOME9ldDNkaUsxYWNjMWZySU9hajVNT1o3dkh0cEtnR0lJa3JZZnhfV0FOUkpoZFlSRVRmTVExNEU1My0zSW5aVk0xa2lBdWh1U005c0Rlcm5DSFZvcjNFcl9lUjY5YXowUmRXbjRHV0VYeWZVZVVqbVZvdi0wM1UyT3RheGxXWEptOG4waWtkLTFHc0pJdzM5NTJpVGdlR1U1cldmU19ERXFqY0ZlM193SEl0QXNqUWFJWHJJZWJ5dWRHMGk0cFdSedIB9AFBVV95cUxQWlZVZkdOak8yYnRWR1hOT2Rtb3J6Y1Q4SVJUb2tkOGR4eUlXQXNJNTVqLXNRWVNESFdoN09pWVBVcVMycXhmY2tNUzBxVkoxOXlWY0ZmLVJILXFjUk03SVo4LUNmbVdDNE1ZelI1RnBXMU1ZRng5Y0tjbkFNQnI5RmJxX2ZBMTFSV3BGVjBFWGE4V041WGIwdVhZN0VlTWhRZXBQYm9samp0UDNVQ2F4Q1IzRmkwWGVrMGF2Yl9hUWlyZnRxbTl1Y05jUndfdU0wOE5lcXFXLUVCcTFna19OOGM1V0h5TVF2bjNNYzg0ZVgtT2RN?oc=5",
+     "title": "Petróleo dispara com ameaças de ataques no Oriente Médio, apesar de alertas sobre excesso de oferta"
+    }
+   ],
+   "ids": [
+    "2a66beab55bf"
+   ],
+   "snippet": "",
+   "prescore": 4.2,
+   "headline": "Petróleo dispara com ameaças de ataques no Oriente Médio, apesar de alertas sobre excesso de oferta",
+   "category": "mercados",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "ef33acecce3d",
+   "title": "Chuck Schumer Defeats Chris Van Hollen for Senate Majority Leader",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc2M0Tm5SZHY2SzN0TzhMUE4zRzdHS0FXdTd4RzJJQW5tXy10S1BPRG1TN0pMbGlZWVN4dWNfMHV5eHdWODRUVHVxdVJNVzQxdldLaUpnRUl6M1VkRloyb3pPeDE5anQ1MVZkNDQ4b0RtRGZDX0Y1dDVzblloblotVk9sRE05aU5ZczhRMTBNTlh0OWJ6QUc3YmhjbmVYcXRKeHJHdzVwMXRkYUFRQ01z?oc=5",
+   "published": "2026-12-01T19:28:57+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc2M0Tm5SZHY2SzN0TzhMUE4zRzdHS0FXdTd4RzJJQW5tXy10S1BPRG1TN0pMbGlZWVN4dWNfMHV5eHdWODRUVHVxdVJNVzQxdldLaUpnRUl6M1VkRloyb3pPeDE5anQ1MVZkNDQ4b0RtRGZDX0Y1dDVzblloblotVk9sRE05aU5ZczhRMTBNTlh0OWJ6QUc3YmhjbmVYcXRKeHJHdzVwMXRkYUFRQ01z?oc=5",
+     "title": "Chuck Schumer Defeats Chris Van Hollen for Senate Majority Leader"
+    },
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+     "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen"
+    }
+   ],
+   "ids": [
+    "ef33acecce3d",
+    "ccd1a50762c9"
+   ],
+   "snippet": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
+   "prescore": 4.1,
+   "headline": "Chuck Schumer Defeats Chris Van Hollen for Senate Majority Leader",
+   "category": "internacional",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "ede336dc3fc0",
    "title": "Google-Tied Prepaid Energy Deal Cut by $1 Billion After Delay",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTVN3N0xMTDNZWkFZaW5TYXdCQlVocGxDb3FwYV9uTW96X1dVMUZGVnlsWGhjbVcwUmJMdXpWMlFFWXBIdmdYZW5OQ2VuT0paX1NOWEozSmdnWmc0aVpmXzFoSEdBQ2liTzVJa3hPaGtGZi1TNGhYUDRmYndYR01yY2x2XzVoN043UmVDZVk3MnYtaUoyOWhSUGtMMTdGaVJsR3ByOHRRbHJpZjlXSWNLUg?oc=5",
@@ -15257,44 +15070,6 @@
    ],
    "tags": [
     "China"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "231a273761ae",
-   "title": "A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGl5OUZtUUp6NzdlNjQwUWt2bVAtVFJVdGdYNTVfNFdoeHVGXzRiXzZIVTZheERsZkY3YlpmSTVyTlBWak1MbnhZT3duZ3NsQ3pkQ0MxbWlaTTR3S0Z4LUtQdW5ZTVZta0tXSlQzbnU1MWE4QmMtSjBEWVZPUFhkRjdoTndBem41UjhPWmlOVkd6U2JEWVl1VlBaek1mQnc?oc=5",
-   "published": "2026-12-01T19:31:06+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGl5OUZtUUp6NzdlNjQwUWt2bVAtVFJVdGdYNTVfNFdoeHVGXzRiXzZIVTZheERsZkY3YlpmSTVyTlBWak1MbnhZT3duZ3NsQ3pkQ0MxbWlaTTR3S0Z4LUtQdW5ZTVZta0tXSlQzbnU1MWE4QmMtSjBEWVZPUFhkRjdoTndBem41UjhPWmlOVkd6U2JEWVl1VlBaek1mQnc?oc=5",
-     "title": "A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater"
-    }
-   ],
-   "ids": [
-    "231a273761ae"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Novo presidente da Colômbia, de arma na cintura, transforma guerra às drogas em espetáculo",
-   "category": "internacional",
-   "importance": 3,
-   "importance_reason": "Política latino-americana, efeito indireto.",
-   "summary": "O WSJ descreve o novo presidente da Colômbia, que aparece com uma arma na cintura, usando a guerra às drogas como espetáculo.",
-   "involves": "Colômbia.",
-   "interpretation": "Estilo de governo mais ostensivo em segurança.",
-   "impact": "Risco político regional; efeito limitado no Brasil.",
-   "sentiment": "neutro",
-   "entities": [
-    "Colômbia"
-   ],
-   "tags": [
-    "Colômbia",
-    "narcotráfico"
    ],
    "is_deal": false,
    "deal": null,
@@ -15379,42 +15154,108 @@
    "ai": true
   },
   {
-   "id": "4cbc20fd0d0a",
-   "title": "How Energy Drinks Found a $4 Billion Untapped Market in Women",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wSkc2bV8xajhDRkNVVnA2SmlvYkxpOTk4Qm5XT0p6eW9lOGIxaVAxeVJuaS01bXh3ZG9XejY2aWZFakwxYTNOYTdaUTRkZmROcC0yQkNIaDN5czg3SlhQc19Oei1XaU1sRWFBa2d3Q3RMQQ?oc=5",
-   "published": "2026-12-01T11:30:50+00:00",
+   "id": "d103f0ff9632",
+   "title": "Treasury Yields Rise; 10-Year Touches 5% Again",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFFvVW40bHV2OXNYUHRDd2tjemFBanNCOEpSY2dQejgtYVMxeDVWaEgzLVh5SXZsczd6bGxGQmdjOWxFM01IWEZ5MXN5bHVfekViZkFndnY0c2l6OXFXeXJjQjFWSU5rTmZUTTVWVWR0NW5JYTBhdWV6RmRONF9zc2tXVWRtc1ZTb3c?oc=5",
+   "published": "2026-12-01T14:09:00+00:00",
    "region": "INTL",
    "outlets": [
     {
      "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wSkc2bV8xajhDRkNVVnA2SmlvYkxpOTk4Qm5XT0p6eW9lOGIxaVAxeVJuaS01bXh3ZG9XejY2aWZFakwxYTNOYTdaUTRkZmROcC0yQkNIaDN5czg3SlhQc19Oei1XaU1sRWFBa2d3Q3RMQQ?oc=5",
-     "title": "How Energy Drinks Found a $4 Billion Untapped Market in Women"
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFFvVW40bHV2OXNYUHRDd2tjemFBanNCOEpSY2dQejgtYVMxeDVWaEgzLVh5SXZsczd6bGxGQmdjOWxFM01IWEZ5MXN5bHVfekViZkFndnY0c2l6OXFXeXJjQjFWSU5rTmZUTTVWVWR0NW5JYTBhdWV6RmRONF9zc2tXVWRtc1ZTb3c?oc=5",
+     "title": "Treasury Yields Rise; 10-Year Touches 5% Again"
     }
    ],
    "ids": [
-    "4cbc20fd0d0a"
+    "d103f0ff9632"
    ],
    "snippet": "",
    "prescore": 2.6,
-   "headline": "Como bebidas energéticas encontraram mercado de US$ 4 bi entre mulheres",
-   "category": "empresas",
+   "headline": "Yields da zona do euro e euro reagem pouco a dados de inflação",
+   "category": "mercados",
    "importance": 3,
-   "importance_reason": "Tendência de consumo, periférica.",
-   "summary": "O WSJ mostra como bebidas energéticas abriram um mercado de US$ 4 bilhões entre mulheres.",
-   "involves": "Bebidas energéticas, consumidoras",
-   "interpretation": "Segmento de consumo em expansão.",
-   "impact": "Referência para o setor de bebidas.",
-   "sentiment": "positivo",
+   "importance_reason": "Reação contida a dado europeu.",
+   "summary": "Os yields de bonds da zona do euro e o euro mostraram reação contida aos dados de inflação.",
+   "involves": "Zona do euro, BCE",
+   "interpretation": "Dados em linha.",
+   "impact": "Sem efeito relevante.",
+   "sentiment": "neutro",
    "entities": [
-    "Wall Street Journal"
+    "zona do euro"
    ],
    "tags": [
-    "consumo",
-    "bebidas"
+    "euro",
+    "inflação"
    ],
    "is_deal": false,
    "deal": null,
    "ai": true
+  },
+  {
+   "id": "39129f1dd999",
+   "title": "Com o minério sob pressão, Vale mira o futuro no cobre",
+   "link": "https://braziljournal.com/com-o-minerio-sob-pressao-vale-mira-o-futuro-no-cobre",
+   "published": "2026-12-01T21:16:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Brazil Journal",
+     "link": "https://braziljournal.com/com-o-minerio-sob-pressao-vale-mira-o-futuro-no-cobre",
+     "title": "Com o minério sob pressão, Vale mira o futuro no cobre"
+    }
+   ],
+   "ids": [
+    "39129f1dd999"
+   ],
+   "snippet": "NOVA YORK – A Vale decidiu mirar seu longo prazo no cobre, num momento em que as perspectivas para o minério de ferro se tornaram mais nebulosas. Em seu investor day aqui em Nova York, a mineradora admitiu a possibilidade de produzir menos minério no ano que vem, ao mesmo tempo em que elevou suas ambições no mercado de cobre – que pode chegar a representar 35% de seu EBITDA a partir de 2040.",
+   "prescore": 4.0,
+   "headline": "Com o minério sob pressão, Vale mira o futuro no cobre",
+   "category": "empresas",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "NOVA YORK – A Vale decidiu mirar seu longo prazo no cobre, num momento em que as perspectivas para o minério de ferro se tornaram mais nebulosas. Em seu investor day aqui em Nova York, a mineradora admitiu a possibilidade de produzir menos minério no ano que vem, ao mesmo tempo em que elevou suas ambições no mercado de cobre – que pode chegar a representar 35% de seu EBITDA a partir de 2040.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "8bccc36b3113",
+   "title": "Moretti reúne líderes da base de Lula para apresentar novas medidas econômicas",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/moretti-reune-lideres-da-base-de-lula-para-apresentar-novas-medidas-economicas.shtml",
+   "published": "2026-12-01T21:10:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/moretti-reune-lideres-da-base-de-lula-para-apresentar-novas-medidas-economicas.shtml",
+     "title": "Moretti reúne líderes da base de Lula para apresentar novas medidas econômicas"
+    }
+   ],
+   "ids": [
+    "8bccc36b3113"
+   ],
+   "snippet": "O ministro do Planejamento, Bruno Moretti , convocou uma reunião com líderes da base governista no Congresso Nacional para esta quarta-feira (2), para apresentar novas medidas econômicas. Leia mais (12/01/2026 - 18h10)",
+   "prescore": 4.0,
+   "headline": "Moretti reúne líderes da base de Lula para apresentar novas medidas econômicas",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O ministro do Planejamento, Bruno Moretti , convocou uma reunião com líderes da base governista no Congresso Nacional para esta quarta-feira (2), para apresentar novas medidas econômicas. Leia mais (12/01/2026 - 18h10)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   },
   {
    "id": "9d105cfcd862",
@@ -15729,13 +15570,13 @@
    "ids": [
     "bacb53613486"
    ],
-   "snippet": "A Bolsa recuou quase 2% nesta terça-feira (1º), em meio à incerteza dos investidores sobre a composição da futura equipe econômica de Luiz Carlos Trabuco , indicado para o Ministério da Fazenda , à realização de lucros e à alta dos juros futuros. Leia mais (12/01/2026 - 09h42)",
+   "snippet": "A Bolsa recuou 2% nesta terça-feira (1º), em meio à incerteza dos investidores sobre a composição da futura equipe econômica de Luiz Carlos Trabuco , indicado para o Ministério da Fazenda , à realização de lucros e à alta dos juros futuros. Leia mais (12/01/2026 - 09h42)",
    "prescore": 4.0,
    "headline": "Bolsa recua 2% com pressão de bancos e incertezas do governo Lula; dólar fecha em alta",
    "category": "mercados",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "A Bolsa recuou quase 2% nesta terça-feira (1º), em meio à incerteza dos investidores sobre a composição da futura equipe econômica de Luiz Carlos Trabuco , indicado para o Ministério da Fazenda , à realização de lucros e à alta dos juros futuros. Leia mais (12/01/2026 - 09h42)",
+   "summary": "A Bolsa recuou 2% nesta terça-feira (1º), em meio à incerteza dos investidores sobre a composição da futura equipe econômica de Luiz Carlos Trabuco , indicado para o Ministério da Fazenda , à realização de lucros e à alta dos juros futuros. Leia mais (12/01/2026 - 09h42)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16288,39 +16129,6 @@
    "ai": false
   },
   {
-   "id": "aa4705b8c491",
-   "title": "Bolsas da Europa fecham em alta com avanço das commodities e alívio na inflação",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YTFd2OXFveVpmNW1mZkRZelQzemJfOC1Yd3FIeVFmLThfVk43QUNEcmE1RWxNTlNYaXdhTWpDTTd3SGFmM0Q2WXh3R1ZiT2dBYXpOR0NiMVU?oc=5",
-   "published": "2026-12-01T17:32:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "TradeMap",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YTFd2OXFveVpmNW1mZkRZelQzemJfOC1Yd3FIeVFmLThfVk43QUNEcmE1RWxNTlNYaXdhTWpDTTd3SGFmM0Q2WXh3R1ZiT2dBYXpOR0NiMVU?oc=5",
-     "title": "Bolsas da Europa fecham em alta com avanço das commodities e alívio na inflação"
-    }
-   ],
-   "ids": [
-    "aa4705b8c491"
-   ],
-   "snippet": "",
-   "prescore": 3.4,
-   "headline": "Bolsas da Europa fecham em alta com avanço das commodities e alívio na inflação",
-   "category": "mercados",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "011adc2a2594",
    "title": "Dólar à vista fecha em alta de 0,29%, a R$5,5865 na venda",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTzkwSW9ITGRDYk1OaEM1Rl9oS0FGSUVyRUlZb25HM29Ba3lpdnZRTnpBSTFsQkZtcWpTanNETkdkTEkwcGdqMGFSb1pORmU1QkNyZm96SlJfNUZIZUNYSVlpVnZCeDhfWnBDeXNqTXRrX05tOHdxZ2t0Yl9hVUlTakp3cjhNR1J4MG9ZZV9kMFZDQnZJWWhHNQ?oc=5",
@@ -16591,72 +16399,6 @@
    "ai": false
   },
   {
-   "id": "41818046e573",
-   "title": "Trabuco indica que pode ser o mais político ministro da Fazenda e inicia pontes perdidas por Haddad",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTDJzZzlGMlV4TUJOc1UweEZaRVNrZVVoSGJFSFpEb0pMeFVZZkU5dms3Xzkxd0RzOTRpb3oyX0VURjFlR0NUbUwwakFjdzFxNXgxa1hOV3FlRkxvMkFHNTVELTl1clNmR2JtYkdjX291bTh2c0xjNGgtMjlOSDJiMWtqTXM0MHdnWEZmTXpGMGxtOTdRaWxhOHBObFpQNTlUQmhlUEtDOVZlTXFoLXpjemlPLXZ1Y1hUaW9pTlFlY3QxM2duNjlCWFF0WjFBM09QWW1kUjBpNl8wb255enpBa3hyM1VtQ3ZYRVE?oc=5",
-   "published": "2026-12-01T18:16:26+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTDJzZzlGMlV4TUJOc1UweEZaRVNrZVVoSGJFSFpEb0pMeFVZZkU5dms3Xzkxd0RzOTRpb3oyX0VURjFlR0NUbUwwakFjdzFxNXgxa1hOV3FlRkxvMkFHNTVELTl1clNmR2JtYkdjX291bTh2c0xjNGgtMjlOSDJiMWtqTXM0MHdnWEZmTXpGMGxtOTdRaWxhOHBObFpQNTlUQmhlUEtDOVZlTXFoLXpjemlPLXZ1Y1hUaW9pTlFlY3QxM2duNjlCWFF0WjFBM09QWW1kUjBpNl8wb255enpBa3hyM1VtQ3ZYRVE?oc=5",
-     "title": "Trabuco indica que pode ser o mais político ministro da Fazenda e inicia pontes perdidas por Haddad"
-    }
-   ],
-   "ids": [
-    "41818046e573"
-   ],
-   "snippet": "",
-   "prescore": 3.2,
-   "headline": "Trabuco indica que pode ser o mais político ministro da Fazenda e inicia pontes perdidas por Haddad",
-   "category": "macro",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "7adce7e18017",
-   "title": "PSD indica Kassab para Cidades; governo Lula avalia e MDB tenta manter ministério",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1BDaFlWNUEyS012S3RQWXpTbXhCNHVONmU3UEgxM0RMZHdLZWVaVHluWDYzV0xGdVEyZklUTVd2Y013T1I1T0JlS1k2djFkRmptWmMxLVNOSFpNNkV6Z1RabDhjZ3V1ZGdrZ1NEekxXMXl2WUtQMndpRUlpeGV5Y3F6ay1qYW14ZGIzM0ZMYy1vYlplSkhPZXdQUTFqVTkySThjQmJDUGl3NTQxWTA0ZWZ5ckRrSVBD0gG-AUFVX3lxTE92RW1ZS0dWam91aGtQS2tVYVJob0t6NEhGc0kyYVJidWwxSTMyNF9FWFI5Rl9OZlJkc0dqbU5KWEFJT1gyZjlQbW9ZWUYtM2prT3JpMDJQQXJkdmYxSWJOUGdYbWNONmV5UjBCY3hBZkE1YUQ5MDBfTEgyaHYybHlfWlIxaklNVDJzbzlEeExQeWV0RHBrMXNxQ3RHMTBaNzJnenV4UUE4eVFLQkZReG9lMDROSjhYbDBzQnl3bkE?oc=5",
-   "published": "2026-12-01T18:12:37+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1BDaFlWNUEyS012S3RQWXpTbXhCNHVONmU3UEgxM0RMZHdLZWVaVHluWDYzV0xGdVEyZklUTVd2Y013T1I1T0JlS1k2djFkRmptWmMxLVNOSFpNNkV6Z1RabDhjZ3V1ZGdrZ1NEekxXMXl2WUtQMndpRUlpeGV5Y3F6ay1qYW14ZGIzM0ZMYy1vYlplSkhPZXdQUTFqVTkySThjQmJDUGl3NTQxWTA0ZWZ5ckRrSVBD0gG-AUFVX3lxTE92RW1ZS0dWam91aGtQS2tVYVJob0t6NEhGc0kyYVJidWwxSTMyNF9FWFI5Rl9OZlJkc0dqbU5KWEFJT1gyZjlQbW9ZWUYtM2prT3JpMDJQQXJkdmYxSWJOUGdYbWNONmV5UjBCY3hBZkE1YUQ5MDBfTEgyaHYybHlfWlIxaklNVDJzbzlEeExQeWV0RHBrMXNxQ3RHMTBaNzJnenV4UUE4eVFLQkZReG9lMDROSjhYbDBzQnl3bkE?oc=5",
-     "title": "PSD indica Kassab para Cidades; governo Lula avalia e MDB tenta manter ministério"
-    }
-   ],
-   "ids": [
-    "7adce7e18017"
-   ],
-   "snippet": "",
-   "prescore": 3.2,
-   "headline": "PSD indica Kassab para Cidades; governo Lula avalia e MDB tenta manter ministério",
-   "category": "politica",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "437935f50797",
    "title": "Metais básicos devem representar quase metade da geração de caixa da Vale",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU3Y2emxpNWJMeDg3S3lfM2tlSlFnU3Vqc3hFRUwyZTBWUnBwcEd3aUpodk4tM3NJcEZNMWVHbGhKZzdWQlR6emF2TE83ZjhXbGVINUxPTTd0T1JaS0dnbUgyUWNXVEV0UWhHTXpGaFVuLVR4NXJiVDNxb3liS09CT0VIVWJZQllydFc5NHk4ZHZPSVpKQ1NoRG0wRlRhd3lzUXBYSUFkOC1veEhwSm9fcF9NWWdBVVZz0gHMAUFVX3lxTE80ck5faFlrblBkdHhqQl9EaHRTSFpSdWt6MW9TeGFIWFlfRGN0RGxnalRQU2FyQXgyV0JwWm5BX1FKdUR0ajRKak9oMmphQXJlMW9GanZ5Y0E1YjRsMEVOa3p6LW1OcVBmNTF6TnJVdVlXQ3FkSEl4WTVHREg1ZXo5QnpUU2tycGdLTGNvblZmckNLTXE1VmVzV1NoVVJDbDlsZWpNdkhMZmVTX3dkLW5zRkhyTjdCVG9LSTIzZFNJNklNTEIxTGlqVE9mZA?oc=5",
@@ -16844,6 +16586,39 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "370a2186a732",
+   "title": "Votação no Senado de nome para o STF neste ano ainda é possível, mas falta indicativo de Lula, diz presidente da CCJ",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/votacao-no-senado-de-nome-para-o-stf-neste-ano-ainda-e-possivel-mas-falta-indicativo-de-lula-diz-presidente-da-ccj.shtml",
+   "published": "2026-12-01T21:11:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/votacao-no-senado-de-nome-para-o-stf-neste-ano-ainda-e-possivel-mas-falta-indicativo-de-lula-diz-presidente-da-ccj.shtml",
+     "title": "Votação no Senado de nome para o STF neste ano ainda é possível, mas falta indicativo de Lula, diz presidente da CCJ"
+    }
+   ],
+   "ids": [
+    "370a2186a732"
+   ],
+   "snippet": "O presidente da CCJ (Comissão de Constituição e Justiça) do Senado , Otto Alencar (PSD-BA), afirma que ainda há tempo hábil em 2026 para que o Senado delibere sobre próxima indicação ao STF (Supremo Tribunal Federal), mas que ainda não houve indicativo do presidente Lula (PT) quanto ao envio do nome. Leia mais (12/01/2026 - 18h11)",
+   "prescore": 3.0,
+   "headline": "Votação no Senado de nome para o STF neste ano ainda é possível, mas falta indicativo de Lula, diz presidente da CCJ",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O presidente da CCJ (Comissão de Constituição e Justiça) do Senado , Otto Alencar (PSD-BA), afirma que ainda há tempo hábil em 2026 para que o Senado delibere sobre próxima indicação ao STF (Supremo Tribunal Federal), mas que ainda não houve indicativo do presidente Lula (PT) quanto ao envio do nome. Leia mais (12/01/2026 - 18h11)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -17846,7 +17621,7 @@
   },
   {
    "id": "7583c3334a03",
-   "title": "Chile e EUA assinam acordos para reforçar segurança nas fronteiras",
+   "title": "Chile e EUA assinam acordos para reforçar segurança nas fronteiras | Mundo",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUZTMFV0VTlYaXQyVEN4ajdrUmlUSWt5YUMzSk1ZbmRSUExWOWtLa1pPQ0FCNWRnT0l0S3BhbFdINUdIZXk1bzVaZkVpZ29yNmdUMlhpaFFUcHo3aV81LTl0TU44eUp2clJvYXFnRzNTaEpyZndEazMzc1lfSHpGV0JFUDltdndMRHhkbnlvV3lESWZYMGpCSTZYODdLeTZSSmNaWWZUNTk4a2NtUG93UU84S2UxVkNUOXg4?oc=5",
    "published": "2026-12-01T20:24:53+00:00",
    "region": "BR",
@@ -17854,7 +17629,7 @@
     {
      "source": "Valor Econômico",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUZTMFV0VTlYaXQyVEN4ajdrUmlUSWt5YUMzSk1ZbmRSUExWOWtLa1pPQ0FCNWRnT0l0S3BhbFdINUdIZXk1bzVaZkVpZ29yNmdUMlhpaFFUcHo3aV81LTl0TU44eUp2clJvYXFnRzNTaEpyZndEazMzc1lfSHpGV0JFUDltdndMRHhkbnlvV3lESWZYMGpCSTZYODdLeTZSSmNaWWZUNTk4a2NtUG93UU84S2UxVkNUOXg4?oc=5",
-     "title": "Chile e EUA assinam acordos para reforçar segurança nas fronteiras"
+     "title": "Chile e EUA assinam acordos para reforçar segurança nas fronteiras | Mundo"
     }
    ],
    "ids": [
@@ -17862,7 +17637,7 @@
    ],
    "snippet": "",
    "prescore": 2.8,
-   "headline": "Chile e EUA assinam acordos para reforçar segurança nas fronteiras",
+   "headline": "Chile e EUA assinam acordos para reforçar segurança nas fronteiras | Mundo",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -18107,6 +17882,72 @@
    "is_deal": false,
    "deal": null,
    "ai": false
+  },
+  {
+   "id": "d3ff5b583c8a",
+   "title": "PSOL confirma saída de Guilherme Boulos e da deputada eleita Natália Boulos",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/01/psol-confirma-saida-de-guilherme-boulos-e-da-deputada-eleita-natalia-boulos.ghtml",
+   "published": "2026-12-01T19:50:15+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/01/psol-confirma-saida-de-guilherme-boulos-e-da-deputada-eleita-natalia-boulos.ghtml",
+     "title": "PSOL confirma saída de Guilherme Boulos e da deputada eleita Natália Boulos"
+    }
+   ],
+   "ids": [
+    "d3ff5b583c8a"
+   ],
+   "snippet": "Guilherme Boulos (PSOL) e o presidente Lula (PT) em evento em São Paulo. Leandro Paiva/Divulgação O Partido Socialismo e Liberdade (PSOL) confirmou ao g1 nesta terça-feira (1º) que o ministro da Secretaria-Geral da Presidência da República, Guilherme Boulos, vai deixar a sigla, à qual é filiado desde 2018. A deputada federal eleita por São Paulo Natália Boulos, mulher do ministro, também vai sair do partido. Ambos vão se filiar ao PT. A assessoria de imprensa do PSOL afirmou que Boulos se reuniu na semana passada, em Brasília, com a presidente nacional da legenda, Paula Coradi, para comunicar ",
+   "prescore": 2.8,
+   "headline": "PSOL confirma saída de Guilherme Boulos e da deputada eleita Natália Boulos",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Guilherme Boulos (PSOL) e o presidente Lula (PT) em evento em São Paulo. Leandro Paiva/Divulgação O Partido Socialismo e Liberdade (PSOL) confirmou ao g1 nesta terça-feira (1º) que o ministro da Secretaria-Geral da Presidência da República, Guilherme Boulos, vai deixar a sigla, à qual é filiado desde 2018. A deputada federal eleita por São Paulo Natália Boulos, mulher do ministro, também vai sair ",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "93488a92858f",
+   "title": "Delegado diz que há 'indícios concretos da participação e coautoria' de Paulo Guedes na oferta irregular de criptoativos em esquema bilionário",
+   "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/delegado-diz-que-ha-indicios-concretos-da-participacao-e-coautoria-de-paulo-guedes-na-oferta-irregular-de-criptoativos-em-esquema-bilionario.ghtml",
+   "published": "2026-12-01T19:48:03+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/delegado-diz-que-ha-indicios-concretos-da-participacao-e-coautoria-de-paulo-guedes-na-oferta-irregular-de-criptoativos-em-esquema-bilionario.ghtml",
+     "title": "Delegado diz que há 'indícios concretos da participação e coautoria' de Paulo Guedes na oferta irregular de criptoativos em esquema bilionário"
+    }
+   ],
+   "ids": [
+    "93488a92858f"
+   ],
+   "snippet": "Quadrilha suspeita de fraudes bilionárias com criptomoedas é alvo de operação O delegado da Polícia Federal Filipe Hille Pace afirma que a investigação do esquema bilionário de fraudes em investimentos em criptoativos tem indícios concretos que apontam para a participação do ex-ministro da Economia Paulo Guedes. Os investigadores identificaram um contrato de R$ 10,8 milhões entre o grupo Onil, que está no centro do esquema, e a empresa de consultoria de Guedes. A Onil é investigada pela Polícia Federal por operar um modelo de negócios semelhante a um esquema de pirâmide que causou prejuízos a ",
+   "prescore": 2.8,
+   "headline": "Delegado diz que há 'indícios concretos da participação e coautoria' de Paulo Guedes na oferta irregular de criptoativos em esquema bilionário",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Quadrilha suspeita de fraudes bilionárias com criptomoedas é alvo de operação O delegado da Polícia Federal Filipe Hille Pace afirma que a investigação do esquema bilionário de fraudes em investimentos em criptoativos tem indícios concretos que apontam para a participação do ex-ministro da Economia Paulo Guedes. Os investigadores identificaram um contrato de R$ 10,8 milhões entre o grupo Onil, que",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   }
  ],
  "sources": [
@@ -18128,7 +17969,7 @@
    "id": "braziljournal",
    "name": "Brazil Journal",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "error": null
   },
   {
@@ -18170,7 +18011,7 @@
    "id": "estadao",
    "name": "Estadão",
    "ok": true,
-   "count": 60,
+   "count": 59,
    "error": null
   },
   {
@@ -18184,7 +18025,7 @@
    "id": "folha-poder",
    "name": "Folha",
    "ok": true,
-   "count": 42,
+   "count": 44,
    "error": null
   },
   {
@@ -18205,7 +18046,7 @@
    "id": "g1-politica",
    "name": "g1",
    "ok": true,
-   "count": 41,
+   "count": 42,
    "error": null
   },
   {
@@ -18219,7 +18060,7 @@
    "id": "bloomberglinea",
    "name": "Bloomberg Línea",
    "ok": true,
-   "count": 37,
+   "count": 38,
    "error": null
   },
   {
@@ -18247,7 +18088,7 @@
    "id": "wsj",
    "name": "Wall Street Journal",
    "ok": true,
-   "count": 59,
+   "count": 60,
    "error": null
   },
   {
@@ -18289,7 +18130,7 @@
    "id": "q-ecm-br",
    "name": "Radar Mercado de Capitais",
    "ok": true,
-   "count": 39,
+   "count": 26,
    "error": null
   },
   {
@@ -18683,7 +18524,7 @@
   },
   "cvm_through": "2026-11-30",
   "cvm_realtime": true,
-  "fetched_at": "2026-12-01T21:08",
+  "fetched_at": "2026-12-01T21:21",
   "complete": false,
   "v": 5
  },
@@ -18711,11 +18552,11 @@
   }
  ],
  "stats": {
-  "raw": 937,
-  "unique": 421,
-  "unique_all": 897,
+  "raw": 929,
+  "unique": 410,
+  "unique_all": 890,
   "sources_ok": 27,
   "sources_total": 27,
-  "seconds": 22.1
+  "seconds": 17.0
  }
 }
