@@ -32,6 +32,7 @@ BRT = timezone(timedelta(hours=-3))
 SITE_URL = "https://felipepassaromello-ctrl.github.io/Portal-FPM/"
 SENT_FILE = DATA / "email_sent.json"  # evita mandar duas vezes no mesmo dia
 SEND_UNTIL = dtime(10, 30)  # depois disso o envio do dia é cancelado (horário de Brasília)
+ALERT_FROM = dtime(9, 20)  # o aviso de edição não enviada só sai depois disso
 
 WEEKDAYS = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"]
 MONTHS = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
@@ -278,8 +279,12 @@ def main() -> int:
         return 0
     if not fresh and not args.force:
         print("A análise de hoje ainda não foi publicada; e-mail não enviado.")
-        if args.alert_if_missing:
+        # o agendador do GitHub às vezes entrega a execução das 09:32 fora de hora (em 02/12, às 08:13, antes da
+        # análise da manhã): o aviso só vale depois do horário em que ela já deveria ter saído
+        if args.alert_if_missing and today.time() >= ALERT_FROM:
             send_alert(today, digest, routine)
+        elif args.alert_if_missing:
+            print(f"Antes das {ALERT_FROM:%H:%M}: sem aviso (execução adiantada do agendador).")
         return 0
     # a análise de hoje já está no repositório, mas a edição ainda não foi refeita com ela (o briefing da edição é o
     # automático): quem envia é a próxima execução, que monta a edição com a análise. Em 10/11 uma execução começou o
