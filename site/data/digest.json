@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:52:52.698428-03:00",
+ "generated_at": "2026-12-02T09:15:27.845326-03:00",
  "date": "2026-12-02",
  "window": {
   "start": "2026-12-01T08:00:00-03:00",
@@ -10,7 +10,7 @@
  "analysis": {
   "by": "rotina",
   "updated_at": "2026-12-02T08:19:07.425513-03:00",
-  "analyzed": 263
+  "analyzed": 258
  },
  "categories": {
   "mna": "M&A e Deals",
@@ -136,28 +136,28 @@
    "symbol": "BRL=X",
    "name": "Dólar",
    "unit": "R$",
-   "price": 5.5788,
-   "change_pct": 0.20476382882579358,
+   "price": 5.5669,
+   "change_pct": -0.008980469152808368,
    "spark": [
     5.821899890899658,
     5.650300025939941,
     5.557600021362305,
     5.567399978637695,
-    5.578800201416016
+    5.56689977645874
    ]
   },
   {
    "symbol": "EURBRL=X",
    "name": "Euro",
    "unit": "R$",
-   "price": 6.0697,
-   "change_pct": 0.2714416093425376,
+   "price": 6.051,
+   "change_pct": -0.03748238329214226,
    "spark": [
     6.38162088394165,
     6.191949844360352,
     6.07902717590332,
     6.053268909454346,
-    6.069699764251709
+    6.051000118255615
    ]
   },
   {
@@ -206,40 +206,40 @@
    "symbol": "BZ=F",
    "name": "Brent",
    "unit": "US$",
-   "price": 96.05,
-   "change_pct": 1.3292531620455517,
+   "price": 96.42,
+   "change_pct": 1.7195896916651021,
    "spark": [
     95.44000244140625,
     95.66000366210938,
     94.79000091552734,
-    96.05000305175781
+    96.41999816894531
    ]
   },
   {
    "symbol": "GC=F",
    "name": "Ouro",
    "unit": "US$",
-   "price": 3659.2,
-   "change_pct": 0.8683201271359131,
+   "price": 3661.3,
+   "change_pct": 0.9262080458796174,
    "spark": [
     3639.60009765625,
     3665.800048828125,
     3627.699951171875,
-    3659.199951171875
+    3661.300048828125
    ]
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "unit": "US$",
-   "price": 59989.0,
-   "change_pct": 0.6162499488145512,
+   "price": 59992.37,
+   "change_pct": 0.6219022644445404,
    "spark": [
     59321.421875,
     59959.484375,
     59535.66015625,
     59621.58203125,
-    59989.0
+    59992.37109375
    ]
   }
  ],
@@ -369,6 +369,58 @@
    "is_deal": false,
    "deal": null,
    "ai": true
+  },
+  {
+   "id": "c37630100671",
+   "title": "Anthropic estreia na Nasdaq como a maior IPO da história",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXB2SzA3UlJrdlFzS0JmSE1YVDFQejkwWXV3XzE3ZkRXM05TZE1Qc2xhV1ItTlRuOHFVREdWZ2NIV3U1SXhSNFRNUXFpN2RlRUxZZEhKZUt4dlJDclJLaU9nT2hQdmpGUkJDc1l2eXBoVFZtRHR6U3hsLUhmZElsRl9ROXV1TWk4NENUREh0SjhHM0NWeHFjUUJ0NjZDOER0Ui1lMXY2UTJJUGdRV0o5ODNNc09wZVhYREliMA?oc=5",
+   "published": "2026-12-01T15:13:07+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Jornal de Brasília",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXB2SzA3UlJrdlFzS0JmSE1YVDFQejkwWXV3XzE3ZkRXM05TZE1Qc2xhV1ItTlRuOHFVREdWZ2NIV3U1SXhSNFRNUXFpN2RlRUxZZEhKZUt4dlJDclJLaU9nT2hQdmpGUkJDc1l2eXBoVFZtRHR6U3hsLUhmZElsRl9ROXV1TWk4NENUREh0SjhHM0NWeHFjUUJ0NjZDOER0Ui1lMXY2UTJJUGdRV0o5ODNNc09wZVhYREliMA?oc=5",
+     "title": "Anthropic estreia na Nasdaq como a maior IPO da história"
+    }
+   ],
+   "ids": [
+    "c37630100671"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "Anthropic estreia na Nasdaq com o maior IPO da história",
+   "category": "mna",
+   "importance": 8,
+   "importance_reason": "Maior IPO da história muda a referência do mercado de capitais e de IA.",
+   "summary": "A Anthropic estreou na Nasdaq no maior IPO da história. Outras notícias do lote falam em mais de US$ 100 bilhões levantados.",
+   "involves": "Anthropic, Nasdaq",
+   "interpretation": "Marco para o mercado de IPOs e para a precificação de empresas de IA.",
+   "impact": "Reabre a janela de IPOs de tecnologia e pressiona rivais privados como a OpenAI.",
+   "sentiment": "positivo",
+   "entities": [
+    "Anthropic",
+    "Nasdaq"
+   ],
+   "tags": [
+    "Anthropic",
+    "IPO",
+    "IA"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "IPO",
+    "buyer": "",
+    "target": "Anthropic",
+    "value": "mais de US$ 100 bilhões (segundo outras notícias do lote)",
+    "stage": "Concluído",
+    "sector": "Tecnologia / IA",
+    "advisors": "não divulgado"
+   },
+   "ai": true,
+   "update": {
+    "date": "2026-11-24",
+    "from": "Anunciado"
+   }
   },
   {
    "id": "6baa23bba167",
@@ -730,6 +782,60 @@
    "ai": true
   },
   {
+   "id": "7c5091b4b28f",
+   "title": "Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0MtWWVvN2RzUFJ1SFF4S0x4S0NUNEtaa0V3RVgwdGotUXVYRDdZdmpKMmRMUmhaT3JNWEZLRFMzRU5ZNEtIYmRpdElMNnNSY1pqQXotY2dpamdyMThnNlJpdm83ekFlM1lidmhtSWRyemR3YXFPZkx3S3pjZklQeVBGWFRfNDZHZDZrUDVXajFVU0M3U0VQZm5qTzhqamFQWWkyX3QyR3hlSjBKZlFXbEMzTEFqUHRvcmNaaGRn0gG-AUFVX3lxTE5nQy1ZZW83ZHNQUnVIUXhLTHhLQ1Q0S1prRXdFWDB0ai1RdVhEN1l2akoyZExSaFpPck1YRktEUzNFTlk0S0hiZGl0SUw2c1JjWmpBei1jZ2lqZ3IxOGc2Uml2bzd6QWUzWWJ2aG1JZHJ6ZHdhcU9mTHdLemNmSVB5UEZYVF80NkdkNmtQNVdqMVVTQzdTRVBmbmpPOGpqYVBZaTJfdDJHeGVKMEpmUVdsQzNMQWpQdG9yY1poZGc?oc=5",
+   "published": "2026-12-01T17:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0MtWWVvN2RzUFJ1SFF4S0x4S0NUNEtaa0V3RVgwdGotUXVYRDdZdmpKMmRMUmhaT3JNWEZLRFMzRU5ZNEtIYmRpdElMNnNSY1pqQXotY2dpamdyMThnNlJpdm83ekFlM1lidmhtSWRyemR3YXFPZkx3S3pjZklQeVBGWFRfNDZHZDZrUDVXajFVU0M3U0VQZm5qTzhqamFQWWkyX3QyR3hlSjBKZlFXbEMzTEFqUHRvcmNaaGRn0gG-AUFVX3lxTE5nQy1ZZW83ZHNQUnVIUXhLTHhLQ1Q0S1prRXdFWDB0ai1RdVhEN1l2akoyZExSaFpPck1YRktEUzNFTlk0S0hiZGl0SUw2c1JjWmpBei1jZ2lqZ3IxOGc2Uml2bzd6QWUzWWJ2aG1JZHJ6ZHdhcU9mTHdLemNmSVB5UEZYVF80NkdkNmtQNVdqMVVTQzdTRVBmbmpPOGpqYVBZaTJfdDJHeGVKMEpmUVdsQzNMQWpQdG9yY1poZGc?oc=5",
+     "title": "Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B"
+    },
+    {
+     "source": "Startups",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0xWd3JPYXVYb3FzRnFVSDZqV25Nbkl5NEVnamdTaWx4QXd2V2M2NmN5T2NjQmFLWmhFSUNEZWp0d1duV25xcmNsZUV6akRrOGRVcF81dDg4S0Q3RS13ZHV2bW5hZHd3VEY0QVdiZ1JuME05dThrb01ZdE5iOUJJdkFILUR6elNRSnl0eE1KdDQ5OVZtdWkzaGthaUhaQmQ5TnZiOWZIWTg0TXI4UWNTZThCdjFrMm9uckcxclpVMnlsRzk1VkE?oc=5",
+     "title": "Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B"
+    }
+   ],
+   "ids": [
+    "7c5091b4b28f",
+    "0485967b4236"
+   ],
+   "snippet": "",
+   "prescore": 6.9,
+   "headline": "Após IPO da Anthropic, OpenAI enfrenta dificuldade para captar US$ 20 bilhões",
+   "category": "mna",
+   "importance": 7,
+   "importance_reason": "Mostra a janela de capital para IA se diferenciando após o maior IPO da história.",
+   "summary": "Segundo InfoMoney e outros veículos, a OpenAI tem dificuldade para levantar US$ 20 bilhões depois do IPO da Anthropic. O texto não traz detalhes adicionais sobre investidores ou prazos.",
+   "involves": "OpenAI, Anthropic, investidores de IA",
+   "interpretation": "Sinal de que o mercado passou a discriminar entre players de IA e a questionar avaliações após a abertura de capital da concorrente.",
+   "impact": "Pode reduzir avaliações de private de IA e deslocar capital para ativos listados; relevante para teses de VC e para o pipeline global de IPOs de tecnologia.",
+   "sentiment": "negativo",
+   "entities": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "tags": [
+    "IA",
+    "captação",
+    "IPO"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Captação",
+    "buyer": "OpenAI",
+    "target": "OpenAI",
+    "value": "US$ 20 bilhões (alvo)",
+    "stage": "Em negociação",
+    "sector": "Tecnologia / IA",
+    "advisors": "não divulgado"
+   },
+   "ai": true
+  },
+  {
    "id": "131be843063a",
    "title": "QI Tech compra a Finaxis para crescer em administração e custódia",
    "link": "https://braziljournal.com/qi-tech-compra-a-finaxis-para-crescer-em-administracao-e-custodia",
@@ -774,102 +880,6 @@
     "value": "não divulgado",
     "stage": "Anunciado",
     "sector": "Serviços financeiros / administração fiduciária e custódia",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "d73d369829c8",
-   "title": "Northern Star Said to Mull Rejecting $28 Billion Gold Fields Bid",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/northern-star-is-said-to-mull-rejecting-gold-fields-new-offer",
-   "published": "2026-12-02T09:42:35+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/northern-star-is-said-to-mull-rejecting-gold-fields-new-offer",
-     "title": "Northern Star Said to Mull Rejecting $28 Billion Gold Fields Bid"
-    }
-   ],
-   "ids": [
-    "d73d369829c8"
-   ],
-   "snippet": "Northern Star Resources Ltd. is considering rejecting a sweetened takeover offer from Gold Fields Ltd., according to people familiar with the matter.",
-   "prescore": 5.8,
-   "headline": "Northern Star avalia rejeitar oferta de US$ 28 bilhões da Gold Fields",
-   "category": "mna",
-   "importance": 7,
-   "importance_reason": "Disputa hostil de grande porte em mineração de ouro.",
-   "summary": "A Bloomberg diz, citando pessoas familiarizadas, que a Northern Star Resources avalia rejeitar a oferta melhorada de aquisição feita pela Gold Fields, de cerca de US$ 28 bilhões.",
-   "involves": "Northern Star Resources, Gold Fields",
-   "interpretation": "Segunda recusa em perspectiva sugere que a alvo quer prêmio maior ou resiste à combinação.",
-   "impact": "Pode levar a nova melhora de oferta ou ao abandono; referência de múltiplos para ouro, com ouro em preços altos.",
-   "sentiment": "misto",
-   "entities": [
-    "Northern Star",
-    "Gold Fields"
-   ],
-   "tags": [
-    "ouro",
-    "mineração",
-    "oferta hostil"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Gold Fields",
-    "target": "Northern Star Resources",
-    "value": "US$ 28 bilhões",
-    "stage": "Em negociação",
-    "sector": "Mineração de ouro",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "7c5091b4b28f",
-   "title": "Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0MtWWVvN2RzUFJ1SFF4S0x4S0NUNEtaa0V3RVgwdGotUXVYRDdZdmpKMmRMUmhaT3JNWEZLRFMzRU5ZNEtIYmRpdElMNnNSY1pqQXotY2dpamdyMThnNlJpdm83ekFlM1lidmhtSWRyemR3YXFPZkx3S3pjZklQeVBGWFRfNDZHZDZrUDVXajFVU0M3U0VQZm5qTzhqamFQWWkyX3QyR3hlSjBKZlFXbEMzTEFqUHRvcmNaaGRn0gG-AUFVX3lxTE5nQy1ZZW83ZHNQUnVIUXhLTHhLQ1Q0S1prRXdFWDB0ai1RdVhEN1l2akoyZExSaFpPck1YRktEUzNFTlk0S0hiZGl0SUw2c1JjWmpBei1jZ2lqZ3IxOGc2Uml2bzd6QWUzWWJ2aG1JZHJ6ZHdhcU9mTHdLemNmSVB5UEZYVF80NkdkNmtQNVdqMVVTQzdTRVBmbmpPOGpqYVBZaTJfdDJHeGVKMEpmUVdsQzNMQWpQdG9yY1poZGc?oc=5",
-   "published": "2026-12-01T21:08:13+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0MtWWVvN2RzUFJ1SFF4S0x4S0NUNEtaa0V3RVgwdGotUXVYRDdZdmpKMmRMUmhaT3JNWEZLRFMzRU5ZNEtIYmRpdElMNnNSY1pqQXotY2dpamdyMThnNlJpdm83ekFlM1lidmhtSWRyemR3YXFPZkx3S3pjZklQeVBGWFRfNDZHZDZrUDVXajFVU0M3U0VQZm5qTzhqamFQWWkyX3QyR3hlSjBKZlFXbEMzTEFqUHRvcmNaaGRn0gG-AUFVX3lxTE5nQy1ZZW83ZHNQUnVIUXhLTHhLQ1Q0S1prRXdFWDB0ai1RdVhEN1l2akoyZExSaFpPck1YRktEUzNFTlk0S0hiZGl0SUw2c1JjWmpBei1jZ2lqZ3IxOGc2Uml2bzd6QWUzWWJ2aG1JZHJ6ZHdhcU9mTHdLemNmSVB5UEZYVF80NkdkNmtQNVdqMVVTQzdTRVBmbmpPOGpqYVBZaTJfdDJHeGVKMEpmUVdsQzNMQWpQdG9yY1poZGc?oc=5",
-     "title": "Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B"
-    }
-   ],
-   "ids": [
-    "7c5091b4b28f"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "Após IPO da Anthropic, OpenAI enfrenta dificuldade para captar US$ 20 bilhões",
-   "category": "mna",
-   "importance": 7,
-   "importance_reason": "Mostra a janela de capital para IA se diferenciando após o maior IPO da história.",
-   "summary": "Segundo InfoMoney e outros veículos, a OpenAI tem dificuldade para levantar US$ 20 bilhões depois do IPO da Anthropic. O texto não traz detalhes adicionais sobre investidores ou prazos.",
-   "involves": "OpenAI, Anthropic, investidores de IA",
-   "interpretation": "Sinal de que o mercado passou a discriminar entre players de IA e a questionar avaliações após a abertura de capital da concorrente.",
-   "impact": "Pode reduzir avaliações de private de IA e deslocar capital para ativos listados; relevante para teses de VC e para o pipeline global de IPOs de tecnologia.",
-   "sentiment": "negativo",
-   "entities": [
-    "OpenAI",
-    "Anthropic"
-   ],
-   "tags": [
-    "IA",
-    "captação",
-    "IPO"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Captação",
-    "buyer": "OpenAI",
-    "target": "OpenAI",
-    "value": "US$ 20 bilhões (alvo)",
-    "stage": "Em negociação",
-    "sector": "Tecnologia / IA",
     "advisors": "não divulgado"
    },
    "ai": true
@@ -1595,6 +1605,53 @@
    "ai": true
   },
   {
+   "id": "b88892f0caca",
+   "title": "OpenAI corta meta de captação e adia IPO para 2027",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaUJYUS1QZ0pOR25La3pwc3ZSMFU1R2JsaDNCcXVTcW1raUlmMnEtN19mVmU1Ty1hNTdpRWF0ZFpuODZ4WlhHSUozbnFUQXVsU245SUlkaWJ6N3Jsa3BzNHBzVHd2WHFCelpldi1QdTZGUV9xSFhONkE0SkRvWmdLTW1hOA?oc=5",
+   "published": "2026-12-01T12:17:26+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "SpaceMoney",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaUJYUS1QZ0pOR25La3pwc3ZSMFU1R2JsaDNCcXVTcW1raUlmMnEtN19mVmU1Ty1hNTdpRWF0ZFpuODZ4WlhHSUozbnFUQXVsU245SUlkaWJ6N3Jsa3BzNHBzVHd2WHFCelpldi1QdTZGUV9xSFhONkE0SkRvWmdLTW1hOA?oc=5",
+     "title": "OpenAI corta meta de captação e adia IPO para 2027"
+    }
+   ],
+   "ids": [
+    "b88892f0caca"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "OpenAI corta meta de captação e adia IPO para 2027",
+   "category": "mna",
+   "importance": 6,
+   "importance_reason": "Adiamento de IPO de grande referência global.",
+   "summary": "A OpenAI reduziu a meta de captação e adiou seu IPO para 2027, segundo a SpaceMoney.",
+   "involves": "OpenAI",
+   "interpretation": "Reflete as dificuldades de captação após o IPO da Anthropic.",
+   "impact": "Menos oferta de IA no curto prazo; pressão sobre avaliações privadas.",
+   "sentiment": "negativo",
+   "entities": [
+    "OpenAI"
+   ],
+   "tags": [
+    "OpenAI",
+    "IPO",
+    "captação"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "IPO",
+    "buyer": "",
+    "target": "OpenAI",
+    "value": "não divulgado",
+    "stage": "Anunciado",
+    "sector": "Tecnologia / IA",
+    "advisors": "não divulgado"
+   },
+   "ai": true
+  },
+  {
    "id": "b50b117c9c7d",
    "title": "Hapag-Lloyd’s ZIM acquisition cleared in Brazil",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQkpyS0tsLUhYZzVhMjFoMmIydkVRMTNMUXZTNFlqaVl5c3I2NnhBTjRFMnVkZnBxZFNxSW10NzM4UlBPenllMzNYRHU1R2U2UmRDMEdjT2JUZWRId2xtSW5UWnhzWVhTVkdmVUpfQUctWjdrX1pTcWJydGUzeTNhcnFXZGtHaU1Kbi1nWVFFeFJ6eXZVRnlYUVhkeFZiR0Q2MXhNaVdJM3VpR1RpSFV5a9IBWkFVX3lxTE4yTHR1S2RiQXpFbGh0a0ZicGhCNE90Z3c3bVVZa2Ric1pLdnY4TnRLTjhiRFQwWTBEZGRabXM1Z0JIS1JnMDVYQXBFT3hzU1F5b3B3M0NBM3M3dw?oc=5",
@@ -2031,46 +2088,6 @@
     "Galípolo",
     "BC",
     "fiscal"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "24145728dd67",
-   "title": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quarta-feira (2)",
-   "link": "https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-quarta-feira-mlem-4/",
-   "published": "2026-12-02T09:30:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Money Times",
-     "link": "https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-quarta-feira-mlem-4/",
-     "title": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quarta-feira (2)"
-    }
-   ],
-   "ids": [
-    "24145728dd67"
-   ],
-   "snippet": "A agenda econômica desta quarta-feira (2) tem como destaque a divulgação do Produto Interno Bruto (PIB) brasileiro do terceiro trimestre e do relatório ADP de empregos privados nos Estados Unidos. Por aqui, o mercado acompanha a nova leitura do PIB do Brasil, indicador que pode influenciar as expectativas para juros, inflação e para o crescimento […]",
-   "prescore": 3.8,
-   "headline": "Agenda: PIB do 3º trimestre do Brasil e ADP dos EUA mexem com Bolsa e dólar nesta quarta",
-   "category": "macro",
-   "importance": 6,
-   "importance_reason": "Dia com PIB brasileiro e dado de emprego dos EUA.",
-   "summary": "A agenda de quarta (2) destaca o PIB do terceiro trimestre do Brasil e o relatório ADP de empregos privados dos EUA.",
-   "involves": "PIB do Brasil, ADP, Bolsa, dólar.",
-   "interpretation": "O PIB pode influenciar as expectativas para juros e inflação.",
-   "impact": "Surpresa no PIB e no ADP movimenta juros e câmbio.",
-   "sentiment": "neutro",
-   "entities": [
-    "IBGE",
-    "ADP"
-   ],
-   "tags": [
-    "PIB",
-    "agenda",
-    "ADP"
    ],
    "is_deal": false,
    "deal": null,
@@ -3046,7 +3063,7 @@
    "id": "3c186628a84b",
    "title": "Yen Crumbles Past 160, Putting Markets on Intervention Watch",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5",
-   "published": "2026-12-02T09:56:00+00:00",
+   "published": "2026-12-02T10:07:41+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -3342,6 +3359,7 @@
     }
    ],
    "ids": [
+    "63e2ce909d68",
     "63e2ce909d68"
    ],
    "snippet": "",
@@ -3664,47 +3682,40 @@
    "ai": true
   },
   {
-   "id": "9d2e9e1c6cf0",
-   "title": "Nvidia apresenta supercomputador para levar data centers ao espaço em parceria com a SpaceX",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTWJOWmlmVjlDLUw0Q3lGaWlFZ2I0YV9vck9RWDlGOVRXUXRvRko3VjE4cUFtOXRYeVRaU2pxaER5YlNpN3RlZFVMM0FqUkJ1VWQzSFd5d041R1BQd0Z3N3l0blQ1NDJ4OV9VUEF6RnpxeDdaNXlaNU82TlJPbzFVSk5MbVFrSG9pdTRqMmNTYVNVSkVOb3o5V25pWnZFNnU1eGlVY3FDZWFGQ0U4aVRHWTF2cmQ0dWtYZEdyLTRyMGJfYS1FQ1ZEbFRvYm_SAdsBQVVfeXFMT0t2OGdsTGFlc2lxaUxvbFpKSTh1LTkwdGlEeXpWYkJBVU9ES1hjYUZKaFhWLTFya2pFYmtxQmFnRUZQdFRQQ0JvX0tQOVVQWmpjNVFiTHdRMUV3Ymc1VkRRZ2t5eTE2dmlJVTVKTEZwX01hS3l0SUZpMWxmYklNRl9GVFl5N1MyWDRpRXJpUXhFdWM5NnVPZGxwdVJUdDRWTWVVdm4wRkcxZVFWWGVoRXRNdERldEhfUlh5WkN1a0oxdkVOTGk5b2xlM2t6M0x3aTN4T2xuTjhYclkw?oc=5",
-   "published": "2026-12-01T18:29:00+00:00",
+   "id": "89b4f68a94c1",
+   "title": "Ibovespa fecha em queda em pregão com Trabuco sob holofote",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUENLV19uZFFSanMwSS11WWNidDZCcTB4cjRxWEVuUnc0ZGFudjFrMGstdlNHRlFablRwTUVuZER1aVFnWFJqSDQtb1N6bDZFQWJSMnRvT21BdXNqd2hzVGNpcllVeGxUWXFtRGdZQlc1Yk1xVjR1U1l5NWlRcTVFSXNvTGJyMzNUVllrWjhqLVB0Y0dYbjdNVW5XNFhSZ3pOdVMxem9sN1NxTG1ESVE?oc=5",
+   "published": "2026-12-01T16:03:00+00:00",
    "region": "BR",
    "outlets": [
     {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTWJOWmlmVjlDLUw0Q3lGaWlFZ2I0YV9vck9RWDlGOVRXUXRvRko3VjE4cUFtOXRYeVRaU2pxaER5YlNpN3RlZFVMM0FqUkJ1VWQzSFd5d041R1BQd0Z3N3l0blQ1NDJ4OV9VUEF6RnpxeDdaNXlaNU82TlJPbzFVSk5MbVFrSG9pdTRqMmNTYVNVSkVOb3o5V25pWnZFNnU1eGlVY3FDZWFGQ0U4aVRHWTF2cmQ0dWtYZEdyLTRyMGJfYS1FQ1ZEbFRvYm_SAdsBQVVfeXFMT0t2OGdsTGFlc2lxaUxvbFpKSTh1LTkwdGlEeXpWYkJBVU9ES1hjYUZKaFhWLTFya2pFYmtxQmFnRUZQdFRQQ0JvX0tQOVVQWmpjNVFiTHdRMUV3Ymc1VkRRZ2t5eTE2dmlJVTVKTEZwX01hS3l0SUZpMWxmYklNRl9GVFl5N1MyWDRpRXJpUXhFdWM5NnVPZGxwdVJUdDRWTWVVdm4wRkcxZVFWWGVoRXRNdERldEhfUlh5WkN1a0oxdkVOTGk5b2xlM2t6M0x3aTN4T2xuTjhYclkw?oc=5",
-     "title": "Nvidia apresenta supercomputador para levar data centers ao espaço em parceria com a SpaceX"
-    },
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/nvidia-anuncia-supercomputador-para-data-centers-no-espaco.shtml",
-     "title": "Nvidia anuncia supercomputador para data centers no espaço"
+     "source": "Portal do Holanda",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUENLV19uZFFSanMwSS11WWNidDZCcTB4cjRxWEVuUnc0ZGFudjFrMGstdlNHRlFablRwTUVuZER1aVFnWFJqSDQtb1N6bDZFQWJSMnRvT21BdXNqd2hzVGNpcllVeGxUWXFtRGdZQlc1Yk1xVjR1U1l5NWlRcTVFSXNvTGJyMzNUVllrWjhqLVB0Y0dYbjdNVW5XNFhSZ3pOdVMxem9sN1NxTG1ESVE?oc=5",
+     "title": "Ibovespa fecha em queda em pregão com Trabuco sob holofote"
     }
    ],
    "ids": [
-    "9d2e9e1c6cf0",
-    "6e372171294d"
+    "89b4f68a94c1"
    ],
-   "snippet": "A Nvidia revelou um supercomputador compacto para data centers espaciais antes de sua conferência de desenvolvedores GTC, em Washington, nesta terça-feira (1) -no mesmo dia em que o presidente-executivo Jensen Huang prestará depoimento a parlamentares dos Estados Unidos que investigam se ele pode ter colocado em risco a segurança nacional dos EUA. Leia mais (12/01/2026 - 15h29)",
-   "prescore": 4.3,
-   "headline": "Nvidia apresenta supercomputador para data centers no espaço, em parceria com a SpaceX",
-   "category": "tech",
+   "snippet": "",
+   "prescore": 4.4,
+   "headline": "Ibovespa fecha em queda em pregão com Trabuco sob holofote",
+   "category": "mercados",
    "importance": 5,
-   "importance_reason": "Anúncio tecnológico da Nvidia no mesmo dia do depoimento de Huang no Congresso.",
-   "summary": "A Nvidia revelou um supercomputador compacto para data centers espaciais antes de sua conferência GTC, em Washington. O anúncio saiu no dia do depoimento de Jensen Huang ao Congresso dos EUA.",
-   "involves": "Nvidia, SpaceX, Jensen Huang, GTC.",
-   "interpretation": "Anúncio de visibilidade em meio à pressão política sobre a empresa.",
-   "impact": "Reforça a narrativa de infraestrutura de IA e computação em órbita.",
-   "sentiment": "positivo",
+   "importance_reason": "Cobertura de rotina do fechamento da bolsa.",
+   "summary": "O Ibovespa fechou em queda em um pregão marcado pela atenção às falas de Trabuco. Sem números no material.",
+   "involves": "Ibovespa, Luiz Carlos Trabuco.",
+   "interpretation": "Rotina; mesma história de outras coberturas do dia.",
+   "impact": "Sem efeito adicional.",
+   "sentiment": "negativo",
    "entities": [
-    "Nvidia",
-    "SpaceX",
-    "Jensen Huang"
+    "Ibovespa",
+    "Luiz Carlos Trabuco"
    ],
    "tags": [
-    "Nvidia",
-    "SpaceX",
-    "data centers"
+    "Ibovespa",
+    "bolsa",
+    "Trabuco"
    ],
    "is_deal": false,
    "deal": null,
@@ -3956,7 +3967,7 @@
    "id": "0cafd118e92d",
    "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
-   "published": "2026-12-02T10:32:43+00:00",
+   "published": "2026-12-02T09:54:00+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -4035,7 +4046,7 @@
    "id": "5e951df45a35",
    "title": "Copper Trade Flow Flips to China From U.S.",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ?oc=5",
-   "published": "2026-12-01T12:10:00+00:00",
+   "published": "2026-12-01T12:13:06+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -4891,42 +4902,50 @@
    "ai": true
   },
   {
-   "id": "6597f60bd8c5",
-   "title": "Tereos Scales Back Sugar Trading Amid Slump in Europe",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-01/tereos-scales-back-sugar-trading-amid-slump-in-europe",
-   "published": "2026-12-01T16:12:43+00:00",
+   "id": "6ed08906b7ef",
+   "title": "Thames Water Creditors Submit New Plan With 40% Debt Writedown",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTFFQQUdYa211UGVxT3ZnSkxxTnRhSm5TaHZPUnlBZWNPNDBoYzlMWUJMZE9XNFNMRDRQaXZSSklCQXZRMXhZXzlERE00cWo2RG1JYV9fRmxKQ2h6ck4xQVo0aXo5TWlZR29pSVYyZGlOSUJLY29UYlFXWFI1WjMzTnRYalVBc3JPLWxhMDRQdzJ4RGU0X1l3YVllUXVQc1dIbnZvR2JsZWxjdFdUWEotSlhR?oc=5",
+   "published": "2026-12-01T14:02:52+00:00",
    "region": "INTL",
    "outlets": [
     {
      "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-01/tereos-scales-back-sugar-trading-amid-slump-in-europe",
-     "title": "Tereos Scales Back Sugar Trading Amid Slump in Europe"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTFFQQUdYa211UGVxT3ZnSkxxTnRhSm5TaHZPUnlBZWNPNDBoYzlMWUJMZE9XNFNMRDRQaXZSSklCQXZRMXhZXzlERE00cWo2RG1JYV9fRmxKQ2h6ck4xQVo0aXo5TWlZR29pSVYyZGlOSUJLY29UYlFXWFI1WjMzTnRYalVBc3JPLWxhMDRQdzJ4RGU0X1l3YVllUXVQc1dIbnZvR2JsZWxjdFdUWEotSlhR?oc=5",
+     "title": "Thames Water Creditors Submit New Plan With 40% Debt Writedown"
     }
    ],
    "ids": [
-    "6597f60bd8c5"
+    "6ed08906b7ef"
    ],
-   "snippet": "French sugar giant Tereos is scaling back its European sugar trading operations and shifting some activities to Brazil as it seeks to cut costs amid a prolonged industry downturn.",
+   "snippet": "",
    "prescore": 2.8,
-   "headline": "Tereos reduz operação de trading de açúcar na Europa e move atividades para o Brasil",
-   "category": "empresas",
+   "headline": "Credores da Thames Water apresentam novo plano com perda de 40% da dívida",
+   "category": "mna",
    "importance": 5,
-   "importance_reason": "Rearranjo de grupo com expansão de atividades no Brasil.",
-   "summary": "A francesa Tereos reduz a operação europeia de trading de açúcar e transfere parte das atividades ao Brasil para cortar custos em meio a queda prolongada do setor.",
-   "involves": "Tereos, setor de açúcar, Brasil",
-   "interpretation": "Reflete o sufoco de margens na Europa e a centralidade do Brasil no negócio.",
-   "impact": "Mais volume de trading no Brasil; sinal de consolidação do setor.",
-   "sentiment": "misto",
+   "importance_reason": "Reestruturação relevante, sem Brasil.",
+   "summary": "Credores da Thames Water apresentaram novo plano com redução de 40% da dívida.",
+   "involves": "Thames Water, credores",
+   "interpretation": "Indica avanço das negociações de reestruturação.",
+   "impact": "Referência para reestruturações de utilities alavancadas.",
+   "sentiment": "negativo",
    "entities": [
-    "Tereos"
+    "Thames Water"
    ],
    "tags": [
-    "açúcar",
-    "Tereos",
-    "trading"
+    "Thames Water",
+    "reestruturação",
+    "dívida"
    ],
-   "is_deal": false,
-   "deal": null,
+   "is_deal": true,
+   "deal": {
+    "type": "Reestruturação",
+    "buyer": "Credores",
+    "target": "Thames Water",
+    "value": "Redução de 40% da dívida",
+    "stage": "Em negociação",
+    "sector": "Saneamento",
+    "advisors": "não divulgado"
+   },
    "ai": true
   },
   {
@@ -5099,7 +5118,7 @@
   },
   {
    "id": "671f9a969477",
-   "title": "China diz se opor à corrida armamentista e à militarização do espaço sideral",
+   "title": "Pentágono confirma que China testou armas espaciais; Pequim diz se opor à corrida armamentista",
    "link": "https://g1.globo.com/mundo/noticia/2026/12/02/china-diz-se-opor-a-corrida-armamentista-militarizacao-espaco-sideral.ghtml",
    "published": "2026-12-02T09:58:39+00:00",
    "region": "BR",
@@ -5107,13 +5126,13 @@
     {
      "source": "g1",
      "link": "https://g1.globo.com/mundo/noticia/2026/12/02/china-diz-se-opor-a-corrida-armamentista-militarizacao-espaco-sideral.ghtml",
-     "title": "China diz se opor à corrida armamentista e à militarização do espaço sideral"
+     "title": "Pentágono confirma que China testou armas espaciais; Pequim diz se opor à corrida armamentista"
     }
    ],
    "ids": [
     "671f9a969477"
    ],
-   "snippet": "China e Rússia apelam aos EUA que parem de 'se preparar para guerra' no espaço A China afirmou nesta quarta-feira (2) que se opõe a uma corrida armamentista e à militarização do espaço sideral, após a Reuters ter revelado nesta semana que Pequim testou recentemente uma nova arma espacial em órbita. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A Reuters informou na terça-feira (1º), com fontes anônimas, que a China testou em outubro uma arma espacial na órbita da Terra, o que alarmou os EUA (leia mais abaixo). Essa foi a mais recente demonstração militar no espaço em meio a uma a",
+   "snippet": "China e Rússia apelam aos EUA que parem de 'se preparar para guerra' no espaço O Pentágono confirmou que a China testou recentemente uma arma espacial, já Pequim afirmou nesta quarta-feira (2) que se opõe a uma corrida armamentista e à militarização do espaço sideral. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp \"Esse episódio demonstra que o espaço é amplamente reconhecido e tratado como um domínio de guerra e ressalta que a China está desenvolvendo ativamente capacidades bélicas que ameaçam os interesses de segurança nacional dos Estados Unidos\", afirmou o Pentágono em comunic",
    "prescore": 2.6,
    "headline": "China diz ser contra corrida armamentista e militarização do espaço",
    "category": "internacional",
@@ -5918,6 +5937,53 @@
    "ai": true
   },
   {
+   "id": "aa70d28dd999",
+   "title": "Dangote Petroleum Refinery levanta US$ 2 bilhões na maior IPO da África",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd09zYWFPUDZRSVYzaDVvcUszQzBwN25JLVMxVUZzYWg3QWtMTkRBbnM1bndFOWk3ZjRqM2hPRG1JTWJwY043eDdLd2hrcjkxVmNVOTNYRGdtanl5dEcyZ3daZnFZS3NJQWdxWGVwalFPckpBdVN1OTRBYzZhSUJIVDln?oc=5",
+   "published": "2026-12-01T14:29:33+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "boca.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd09zYWFPUDZRSVYzaDVvcUszQzBwN25JLVMxVUZzYWg3QWtMTkRBbnM1bndFOWk3ZjRqM2hPRG1JTWJwY043eDdLd2hrcjkxVmNVOTNYRGdtanl5dEcyZ3daZnFZS3NJQWdxWGVwalFPckpBdVN1OTRBYzZhSUJIVDln?oc=5",
+     "title": "Dangote Petroleum Refinery levanta US$ 2 bilhões na maior IPO da África"
+    }
+   ],
+   "ids": [
+    "aa70d28dd999"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "Dangote Petroleum Refinery levanta US$ 2 bilhões na maior IPO da África",
+   "category": "mna",
+   "importance": 4,
+   "importance_reason": "Grande IPO emergente, periférico para o Brasil.",
+   "summary": "A Dangote Petroleum Refinery levantou US$ 2 bilhões no maior IPO da África, segundo a boca.com.br.",
+   "involves": "Dangote Petroleum Refinery",
+   "interpretation": "IPO simbólico para os mercados africanos.",
+   "impact": "Sinaliza apetite por ofertas em emergentes.",
+   "sentiment": "positivo",
+   "entities": [
+    "Dangote"
+   ],
+   "tags": [
+    "Dangote",
+    "IPO",
+    "África"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "IPO",
+    "buyer": "",
+    "target": "Dangote Petroleum Refinery",
+    "value": "US$ 2 bilhões",
+    "stage": "Concluído",
+    "sector": "Petróleo e refino",
+    "advisors": "não divulgado"
+   },
+   "ai": true
+  },
+  {
    "id": "e15989d56e04",
    "title": "Ações da refinaria Dangote, na Nigéria, disparam 30% em seu IPO",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWF1R3h3cFRFdHhyb0x1cHhYdDQtV09zM1RHZFpJOFpXbmtDejQ4ZkdDOUdxRmIxaFRmXzRCNUk1YjBEZWMzdjhOZFFwdHkxaVZkanlheEZqX3FlRHRBR1ZzS1RoVFpuUVNJb2VMZ2lObUlfOVVpUW5lWUhVU3JBUmpDWjdBM0xwZ1lxX3Y4MDJiTERuc19zdVZWV2UtY2hSZUlucUJvVXFhQXNNdGZIbDhTRQ?oc=5",
@@ -6103,55 +6169,6 @@
    "ai": true
   },
   {
-   "id": "eded1fb3e120",
-   "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
-   "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
-   "published": "2026-12-01T23:14:34+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
-     "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans"
-    }
-   ],
-   "ids": [
-    "eded1fb3e120"
-   ],
-   "snippet": "Ukrainian-American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S.",
-   "prescore": 5.0,
-   "headline": "Plano de Musk para adquirir espectro da Starlink Mobile enfrenta oposição",
-   "category": "internacional",
-   "importance": 4,
-   "importance_reason": "Disputa regulatória nos EUA sobre ativos de espectro da SpaceX.",
-   "summary": "Grupos ucraniano-americanos pedem que a FCC negue o plano da SpaceX de adquirir licenças de espectro valiosas para a Starlink Mobile nos EUA.",
-   "involves": "SpaceX, Elon Musk, FCC, Starlink Mobile",
-   "interpretation": "A oposição cria risco regulatório para a aquisição.",
-   "impact": "Resultado define a expansão da Starlink em telefonia móvel.",
-   "sentiment": "misto",
-   "entities": [
-    "SpaceX",
-    "Elon Musk",
-    "FCC"
-   ],
-   "tags": [
-    "Starlink",
-    "espectro",
-    "FCC"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "SpaceX",
-    "target": "Licenças de espectro",
-    "value": "não divulgado",
-    "stage": "Em negociação",
-    "sector": "Telecomunicações",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
    "id": "838460b10393",
    "title": "BWXT Medical and Kinectrics' Stable Medical Isotopes Business Come Together as Altevum, Powering the Growth of Nuclear Medicine",
    "link": "https://www.prnewswire.com/news-releases/bwxt-medical-and-kinectrics-stable-medical-isotopes-business-come-together-as-altevum-powering-the-growth-of-nuclear-medicine-302954547.html",
@@ -6202,55 +6219,6 @@
     "value": "não divulgado",
     "stage": "Concluído",
     "sector": "Medicina nuclear",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "28821fa2caca",
-   "title": "Prada rebrands as 1913 Group after Versace acquisition",
-   "link": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
-   "published": "2026-12-01T14:14:37+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
-     "title": "Prada rebrands as 1913 Group after Versace acquisition"
-    }
-   ],
-   "ids": [
-    "28821fa2caca"
-   ],
-   "snippet": "Prada Group is rebranding as 1913 Group after its Versace acquisition, separating the parent company from its expanding luxury brand portfolio.",
-   "prescore": 5.0,
-   "headline": "Prada Group passa a se chamar 1913 Group após a aquisição da Versace",
-   "category": "mna",
-   "importance": 4,
-   "importance_reason": "Rebranding corporativo no exterior, sem empresa brasileira envolvida.",
-   "summary": "O Prada Group vai se rebatizar como 1913 Group após a aquisição da Versace, separando a holding do portfólio de marcas de luxo em expansão.",
-   "involves": "Prada Group, 1913 Group, Versace.",
-   "interpretation": "A mudança de nome sinaliza a lógica de holding multimarcas, com a Prada como uma marca entre outras do grupo.",
-   "impact": "Efeito limitado no mercado brasileiro; relevante como referência de consolidação no setor de luxo.",
-   "sentiment": "neutro",
-   "entities": [
-    "Prada Group",
-    "1913 Group",
-    "Versace"
-   ],
-   "tags": [
-    "luxo",
-    "Prada",
-    "Versace"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Prada Group (1913 Group)",
-    "target": "Versace",
-    "value": "não divulgado",
-    "stage": "Concluído",
-    "sector": "Luxo e moda",
     "advisors": "não divulgado"
    },
    "ai": true
@@ -7876,7 +7844,7 @@
    "id": "c4daa6257e80",
    "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2hmSGM0dDNNNDU4bUtTZjAzcTlNVFNTWGRaQUVrUlNNMXJoaGtOcjJnY0pJZnY1Q3YtM1drTHRQRjVMODU2XzAyUWpUS1F5X2lVRGpJOVVzV1kzSXFUbmVLN3VhZElGUjJJRV9VWE1WbnE5OXFpb09HenF1WVlVbmdaMml5OUlUXzZHN2pTOFhvaWpHR1NvbHhBdWJPZmRFNl85MVdNX3c5REVkS055QXMyUnAzWFN1VEpXcU9kWllQN204QlR6X3ZKYw?oc=5",
-   "published": "2026-12-02T02:20:00+00:00",
+   "published": "2026-12-02T02:28:12+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -7956,7 +7924,7 @@
    "id": "e91d17c17e95",
    "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmlUdWxDVVpFRkh4aWRiOF9xU2JyWXFuemZPYmFraEZsZTRQRC0zaFY4ZFdRRHk4akhsUl9nUXdJS1hnNFFvV1ptVjhCb2NVOUh2cFdPcFZCZkdMLTJrTnNEYnoxNjI5bGVsSEprZF9RM2tPbGgyRlpZS1IzZEZidzRHbHVZTFVNQ0ZUTXZuZTFZZmwzeGpZ?oc=5",
-   "published": "2026-12-02T00:04:00+00:00",
+   "published": "2026-12-02T00:06:16+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -8070,6 +8038,39 @@
    "ai": true
   },
   {
+   "id": "bb4f200cc0d1",
+   "title": "Tudo sobre a SPCX: Cotação, Detalhes do IPO, Fundamentais e Como Comprar",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3emQ2cnplLWdXdnRwM2xqcTlWSmpSTTg5VlNRaEVzd0dKSlVGSTVMeFl1MkdHS1Y5MzJ6THF0Z1ZLa0JOU2NlQ3FMaGJ0RE16NXM2QU9ZTGgwQXhQcEpYdDVFNlo?oc=5",
+   "published": "2026-12-01T12:55:53+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Bleap",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3emQ2cnplLWdXdnRwM2xqcTlWSmpSTTg5VlNRaEVzd0dKSlVGSTVMeFl1MkdHS1Y5MzJ6THF0Z1ZLa0JOU2NlQ3FMaGJ0RE16NXM2QU9ZTGgwQXhQcEpYdDVFNlo?oc=5",
+     "title": "Tudo sobre a SPCX: Cotação, Detalhes do IPO, Fundamentais e Como Comprar"
+    }
+   ],
+   "ids": [
+    "bb4f200cc0d1"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "Tudo sobre a SPCX: Cotação, Detalhes do IPO, Fundamentais e Como Comprar",
+   "category": "mna",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "55969f1039e6",
    "title": "Bolsa do Texas pede à SEC piso de US$ 8 por ação no IPO",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWJlUDI1MVBqZFd2LWxPNTFKUlFxelZrOUFLelk5LU1ybWRYRHhMZUZQMXh4MDJsSXEwU2pmUG5mOXRRQjhaWFR6THktOXZsRWZuVWtNN0V0TC0tMTlKMHJkcXhPMU9nREVibmtDblFubVVKdGpsdV9YOXAzbGlOeldyZE1qVTdaQngwbw?oc=5",
@@ -8107,53 +8108,6 @@
    ],
    "is_deal": false,
    "deal": null,
-   "ai": true
-  },
-  {
-   "id": "86116e093cd5",
-   "title": "Portofino expands wealth management business with Est merger",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZl9YUWZqS2RZM1BQSW5mRE1rYm9DVDl1RWZhUmtDd2N2VkRGTTNpOUpOZmE3UDl2dHV4Q1A5LVBKRm5DXzE0VTJEeDlCYXNyR0o0OWp5TVFXMmN6SzZ2NmppYk9RcDl4aWxETy1sWkhBRE5lNXJzTWpEczNFaTJpOTBHZlVaYWRUYkFrWktkbFdGcm5QVFJoYThCVWFkM2IyWDZDVVN1bw?oc=5",
-   "published": "2026-12-01T15:08:29+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Citywire",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZl9YUWZqS2RZM1BQSW5mRE1rYm9DVDl1RWZhUmtDd2N2VkRGTTNpOUpOZmE3UDl2dHV4Q1A5LVBKRm5DXzE0VTJEeDlCYXNyR0o0OWp5TVFXMmN6SzZ2NmppYk9RcDl4aWxETy1sWkhBRE5lNXJzTWpEczNFaTJpOTBHZlVaYWRUYkFrWktkbFdGcm5QVFJoYThCVWFkM2IyWDZDVVN1bw?oc=5",
-     "title": "Portofino expands wealth management business with Est merger"
-    }
-   ],
-   "ids": [
-    "86116e093cd5"
-   ],
-   "snippet": "",
-   "prescore": 5.2,
-   "headline": "Portofino amplia gestão de patrimônio com fusão com a Est",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Deal pequeno de wealth no exterior.",
-   "summary": "A Portofino expande seu negócio de gestão de patrimônio com a fusão com a Est, segundo a Citywire.",
-   "involves": "Portofino, Est",
-   "interpretation": "Consolidação de wealth management.",
-   "impact": "Sem efeito direto no Brasil.",
-   "sentiment": "positivo",
-   "entities": [
-    "Portofino",
-    "Est"
-   ],
-   "tags": [
-    "wealth",
-    "fusão"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Fusão",
-    "buyer": "Portofino",
-    "target": "Est",
-    "value": "não divulgado",
-    "stage": "Anunciado",
-    "sector": "Gestão de patrimônio",
-    "advisors": "não divulgado"
-   },
    "ai": true
   },
   {
@@ -8453,6 +8407,39 @@
    "ai": true
   },
   {
+   "id": "0ab57365a91d",
+   "title": "Traders Place Big Options Bet on Fed Cuts as Soon as 2027",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/traders-place-big-options-bet-on-fed-cuts-as-soon-as-late-2027",
+   "published": "2026-12-01T21:45:25+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-01/traders-place-big-options-bet-on-fed-cuts-as-soon-as-late-2027",
+     "title": "Traders Place Big Options Bet on Fed Cuts as Soon as 2027"
+    }
+   ],
+   "ids": [
+    "0ab57365a91d"
+   ],
+   "snippet": "A massive position is building in the options market that will pay off handsomely if the Federal Reserve pivots to cutting interest rates as soon as a year from now, even as traders lock in expectations for rate increases in the months ahead.",
+   "prescore": 4.8,
+   "headline": "Traders Place Big Options Bet on Fed Cuts as Soon as 2027",
+   "category": "internacional",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A massive position is building in the options market that will pay off handsomely if the Federal Reserve pivots to cutting interest rates as soon as a year from now, even as traders lock in expectations for rate increases in the months ahead.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "d354f84b2562",
    "title": "Ibovespa abre em alta em meio à agenda fiscal, ao PMI industrial do Brasil e a eventos corporativos",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81ZU1uMlh3RnVXZEJ0NjAzR3dDbkE0MWFQNVZnVGFlLWpyVUVkekNDVWxrRFFwc3g5clNMbjgzejBqdl9jc2dtdE9XX0FmdFRJWFhGaE1TV3c?oc=5",
@@ -8486,44 +8473,6 @@
     "Ibovespa",
     "PMI",
     "abertura"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "79569e6849f1",
-   "title": "How Warren Buffett Influenced Chinese Investing",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-02/how-warren-buffett-influenced-chinese-investing-video",
-   "published": "2026-12-02T07:24:32+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-02/how-warren-buffett-influenced-chinese-investing-video",
-     "title": "How Warren Buffett Influenced Chinese Investing"
-    }
-   ],
-   "ids": [
-    "79569e6849f1"
-   ],
-   "snippet": "If there’s one thing Chinese and American investors can agree on, it’s the greatness of Warren Buffett. Here’s a look back at the billionaire’s investments in China. (Source: Bloomberg)",
-   "prescore": 3.8,
-   "headline": "Como Warren Buffett influenciou o investimento na China",
-   "category": "internacional",
-   "importance": 3,
-   "importance_reason": "Retrospectiva sem fato novo.",
-   "summary": "A Bloomberg faz uma retrospectiva dos investimentos de Warren Buffett na China, destacando a admiração entre investidores chineses e americanos.",
-   "involves": "Warren Buffett, China.",
-   "interpretation": "Conteúdo de memória.",
-   "impact": "Sem efeito em mercado.",
-   "sentiment": "neutro",
-   "entities": [
-    "Warren Buffett"
-   ],
-   "tags": [
-    "Buffett",
-    "China"
    ],
    "is_deal": false,
    "deal": null,
@@ -9202,46 +9151,6 @@
     "Buffett",
     "Berkshire",
     "investidores"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "07f677c94c6c",
-   "title": "Real Yields Near 5.5% an Attractive Starting Point for Portfolios: M&G",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-02/real-yields-near-5-5-attractive-for-portfolios-m-g-video",
-   "published": "2026-12-02T08:58:48+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-02/real-yields-near-5-5-attractive-for-portfolios-m-g-video",
-     "title": "Real Yields Near 5.5% an Attractive Starting Point for Portfolios: M&G"
-    }
-   ],
-   "ids": [
-    "07f677c94c6c"
-   ],
-   "snippet": "Maria Municchi, multi-asset fund manager at M&G Investments, says real yields close to 5.5% provide an attractive starting point for balanced portfolios in 2027. Speaking on Bloomberg Television, she also weighs the outlook for US stocks and the AI trade. (Source: Bloomberg)",
-   "prescore": 2.8,
-   "headline": "Juros reais perto de 5,5% são ponto de partida atrativo, diz M&G",
-   "category": "mercados",
-   "importance": 3,
-   "importance_reason": "Opinião de gestora sobre alocação, sem decisão de mercado.",
-   "summary": "Maria Municchi, da M&G Investments, diz que juros reais próximos de 5,5% são um ponto de partida atrativo para carteiras balanceadas em 2027 e comenta as perspectivas para ações americanas e para o tema de IA.",
-   "involves": "M&G Investments; Maria Municchi.",
-   "interpretation": "Visão de uma gestora global sobre renda fixa. O trecho não esclarece de qual mercado são os 5,5%.",
-   "impact": "Reforça o argumento a favor de renda fixa; efeito direto no Brasil não detalhado.",
-   "sentiment": "neutro",
-   "entities": [
-    "M&G Investments",
-    "Maria Municchi"
-   ],
-   "tags": [
-    "juros reais",
-    "alocação",
-    "renda fixa"
    ],
    "is_deal": false,
    "deal": null,
@@ -10466,6 +10375,77 @@
    "ai": true
   },
   {
+   "id": "2d653a871493",
+   "title": "Quanto vale sua empresa em 2027?",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb1Z5My1TM2tVUTBwMjBnTjlrSHJDbHhMMnVDc0JwMWJrM2ZYWnRRQmhrbnZxRnU2NGczaWg1RVRzYnliOGJIM2ZEYmxvXzkyU1QyVW5ORHEwZEJBeWcyZmdRZXluaGZXOG5mNmcwd1UxVUlpR1RUNk10dmwzd3Awa0NOSWY5WDRw?oc=5",
+   "published": "2026-12-02T10:59:44+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Fator Brasil",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb1Z5My1TM2tVUTBwMjBnTjlrSHJDbHhMMnVDc0JwMWJrM2ZYWnRRQmhrbnZxRnU2NGczaWg1RVRzYnliOGJIM2ZEYmxvXzkyU1QyVW5ORHEwZEJBeWcyZmdRZXluaGZXOG5mNmcwd1UxVUlpR1RUNk10dmwzd3Awa0NOSWY5WDRw?oc=5",
+     "title": "Quanto vale sua empresa em 2027?"
+    }
+   ],
+   "ids": [
+    "2d653a871493"
+   ],
+   "snippet": "",
+   "prescore": 3.4,
+   "headline": "Quanto vale sua empresa em 2027?",
+   "category": "empresas",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "cbcbe976de08",
+   "title": "Boletim Cambial (01/12): Euro e Dólar PTAX",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IRWh1UFVwZGpkclZHTWVwZFFPLUdOYWJNalRuZ01oSnVGQVJkOW9FNndBa3RxQlNuaFRqYXQ1Z0dDQzd5WC16SnBrWGMtbG1iTktFRW0zd1M?oc=5",
+   "published": "2026-12-01T16:26:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "TradeMap",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IRWh1UFVwZGpkclZHTWVwZFFPLUdOYWJNalRuZ01oSnVGQVJkOW9FNndBa3RxQlNuaFRqYXQ1Z0dDQzd5WC16SnBrWGMtbG1iTktFRW0zd1M?oc=5",
+     "title": "Boletim Cambial (01/12): Euro e Dólar PTAX"
+    }
+   ],
+   "ids": [
+    "cbcbe976de08"
+   ],
+   "snippet": "",
+   "prescore": 3.4,
+   "headline": "Boletim cambial de 01/12: PTAX de euro e dólar",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Dado de rotina sem valores no material.",
+   "summary": "Boletim cambial de 1º de dezembro com as taxas PTAX de euro e dólar. Os valores não constam do material disponível.",
+   "involves": "PTAX; dólar; euro",
+   "interpretation": "Rotina de mercado.",
+   "impact": "Sem efeito relevante por si só.",
+   "sentiment": "neutro",
+   "entities": [
+    "PTAX"
+   ],
+   "tags": [
+    "câmbio",
+    "PTAX"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
    "id": "8575dc467fce",
    "title": "O advento é o calendário",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONHlhZEp4R3NWVjZkX2RKb1ZWZUFZNWZ3VGpKeDItNURBc0hRVnQtWVI0cHpEbEJnX3BYWjJjeW9vZVBNMUs1Z1puOURsb3YwNEpnMU5EZGNORGVKX3AzLU51dU56TzdYNW1xZ3Y2alNoNVhtcG1WeXdoUF9yLUFoMkZCRWLSAZMBQVVfeXFMUDhxb0pudTk1VTV5NFNIeFdsTkVjdVNnM3g2NFNXRnJzcTRRQXU3bDdPbTdnYTZVYWZhRWIyd3VUMUNHNFY4eTFtTFZJN2xFRmh4ZEN4bFh3OEdIODd3VWdxamJnVktpTURqZUNYcGZveXNDZzNOcjZibzZlVjA0ZWdwa3ZDZXVnYmY2Ri1RZG02QzFN?oc=5",
@@ -10497,45 +10477,6 @@
    ],
    "tags": [
     "coluna"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "3e07ddf19477",
-   "title": "Medtronic recommends rejection of below-market mini-tender offer by New York Stock and Bond LLC",
-   "link": "https://www.prnewswire.com/news-releases/medtronic-recommends-rejection-of-below-market-mini-tender-offer-by-new-york-stock-and-bond-llc-302954511.html",
-   "published": "2026-12-01T21:05:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "PR Newswire (M&A)",
-     "link": "https://www.prnewswire.com/news-releases/medtronic-recommends-rejection-of-below-market-mini-tender-offer-by-new-york-stock-and-bond-llc-302954511.html",
-     "title": "Medtronic recommends rejection of below-market mini-tender offer by New York Stock and Bond LLC"
-    }
-   ],
-   "ids": [
-    "3e07ddf19477"
-   ],
-   "snippet": "GALWAY, Ireland, Dec. 1, 2026 /PRNewswire/ -- Medtronic plc (NYSE: MDT) recently became aware that New York Stock and Bond LLC has made an unsolicited mini-tender offer to purchase up to 50,000 Medtronic ordinary shares, representing approximately 0.004% of the company's outstanding...",
-   "prescore": 3.0,
-   "headline": "Medtronic recomenda rejeitar mini-tender da New York Stock and Bond",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Oferta ínfima (0,004%) abaixo do mercado, sem efeito.",
-   "summary": "A Medtronic recomenda rejeitar oferta não solicitada de mini-tender da New York Stock and Bond LLC por até 50 mil ações, cerca de 0,004% do capital, abaixo do mercado.",
-   "involves": "Medtronic; New York Stock and Bond LLC",
-   "interpretation": "Prática comum e sem relevância.",
-   "impact": "Sem efeito relevante.",
-   "sentiment": "neutro",
-   "entities": [
-    "Medtronic",
-    "New York Stock and Bond LLC"
-   ],
-   "tags": [
-    "Medtronic",
-    "mini-tender"
    ],
    "is_deal": false,
    "deal": null,
@@ -10619,43 +10560,37 @@
    "ai": true
   },
   {
-   "id": "488f95a7583d",
-   "title": "UK Homebuilder Slump Sends Sector Toward Worst Year in Decades",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/uk-homebuilder-slump-sends-sector-toward-worst-year-in-decades",
-   "published": "2026-12-02T09:42:12+00:00",
+   "id": "4e2406c185f2",
+   "title": "Northern Star Is Said to Mull Rejecting Gold Fields’ New Offer",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlNxd2F2VGI4UWZscWFvY204LUxiMGVfRGFxNlI5c3BlNGdGVGlHQnFBUk9UcnFNNXJFc2p2VUtIN1kzQ3h4aEk1X3M3SFZUTFEtZjZaT3BMUm10eUlmQ2lRdDBfMTA3WlJKMTA0TzlFQ2pOdzVGT0hYN1d3X0FCVE5ZOENFNzFlMDZzQ1EzT1BWSmhoeUl5bnNpWC13UDNjdW1XUXhtS253RDdlbzdWVEZB?oc=5",
+   "published": "2026-12-02T10:04:52+00:00",
    "region": "INTL",
    "outlets": [
     {
      "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/uk-homebuilder-slump-sends-sector-toward-worst-year-in-decades",
-     "title": "UK Homebuilder Slump Sends Sector Toward Worst Year in Decades"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlNxd2F2VGI4UWZscWFvY204LUxiMGVfRGFxNlI5c3BlNGdGVGlHQnFBUk9UcnFNNXJFc2p2VUtIN1kzQ3h4aEk1X3M3SFZUTFEtZjZaT3BMUm10eUlmQ2lRdDBfMTA3WlJKMTA0TzlFQ2pOdzVGT0hYN1d3X0FCVE5ZOENFNzFlMDZzQ1EzT1BWSmhoeUl5bnNpWC13UDNjdW1XUXhtS253RDdlbzdWVEZB?oc=5",
+     "title": "Northern Star Is Said to Mull Rejecting Gold Fields’ New Offer"
     }
    ],
    "ids": [
-    "488f95a7583d"
+    "4e2406c185f2"
    ],
-   "snippet": "British homebuilder shares are headed for one of the worst years in decades after a punishing few days that’s demonstrated the consequences of a weakening housing market.",
+   "snippet": "",
    "prescore": 2.8,
-   "headline": "Construtoras do Reino Unido caminham para um dos piores anos em décadas",
+   "headline": "Northern Star Is Said to Mull Rejecting Gold Fields’ New Offer",
    "category": "internacional",
    "importance": 2,
-   "importance_reason": "Queda setorial no Reino Unido sem ligação com o Brasil.",
-   "summary": "As ações das construtoras britânicas caminham para um dos piores anos em décadas, após dias de queda que mostram o enfraquecimento do mercado imobiliário.",
-   "involves": "Construtoras do Reino Unido.",
-   "interpretation": "Reflete pressão de juros e demanda no mercado britânico.",
-   "impact": "Pode abrir espaço para consolidação no setor, sem efeito direto no Brasil.",
-   "sentiment": "negativo",
-   "entities": [
-    "Reino Unido"
-   ],
-   "tags": [
-    "construtoras",
-    "imobiliário",
-    "Reino Unido"
-   ],
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
    "is_deal": false,
    "deal": null,
-   "ai": true
+   "ai": false
   },
   {
    "id": "75058a3d038f",
@@ -10838,45 +10773,6 @@
    "ai": true
   },
   {
-   "id": "c40192b3dbfb",
-   "title": "South Africa Central Bank Moves to Unlock Billions for Short-Term Funding",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-to-free-up-billions-to-boost-short-term-funding",
-   "published": "2026-12-01T20:02:27+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-to-free-up-billions-to-boost-short-term-funding",
-     "title": "South Africa Central Bank Moves to Unlock Billions for Short-Term Funding"
-    }
-   ],
-   "ids": [
-    "c40192b3dbfb"
-   ],
-   "snippet": "South Africa’s central bank plans to speed up repurchase agreement reforms to free up hundreds of billions of rand in assets, making it easier for financial institutions to access short-term funding.",
-   "prescore": 2.8,
-   "headline": "Banco central da África do Sul acelera reforma de repos para liberar financiamento de curto prazo",
-   "category": "mercados",
-   "importance": 2,
-   "importance_reason": "Tema local, sem relevância direta para o Brasil.",
-   "summary": "O banco central sul-africano planeja acelerar reformas do mercado de recompra para liberar centenas de bilhões de rands em ativos e facilitar o acesso das instituições a financiamento de curto prazo.",
-   "involves": "Banco central da África do Sul, instituições financeiras",
-   "interpretation": "Mudança técnica de liquidez que melhora o funcionamento do mercado monetário local.",
-   "impact": "Efeito restrito ao mercado sul-africano.",
-   "sentiment": "positivo",
-   "entities": [
-    "Banco central da África do Sul"
-   ],
-   "tags": [
-    "repo",
-    "liquidez",
-    "África do Sul"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "93af64c5ce68",
    "title": "Paraguai determina prisão de ex-primeira-dama em investigação sobre lavagem de dinheiro",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLTAzeTZlVmx6VU1DZGVZNGlOUDlJcWplbDlaTnNNZThacV9hWTB5bkp5aVBzN0JraFJRR0RHQlY4RnNEeXRnX0xHeGV5bVZTOHF3TC13dDlEVHRaWGNqbzR1cjVuVk5SZ1RhdThRS0hCZHdsUXVmdjBaUV9NaUY0bnBnTHhvMThTTGduRFZPRmRqcXVvcDI4LVJmRl80R1RqUmk5THBTNVF3RUFGc1QwRktyM2NJYVNaaU1QRm1FUGNXZTVyZk9hQlZTMERHNUx2VUtGdi1B0gHkAUFVX3lxTE1yRmdKaEZDRFBpdjRoM3luTGdyYlc1eVQ5bmVHQWt1UDBrd1pEMlJJYU92b0w1NTFvMUNhQnFpMm1KY0FoNjFqZDNnbTVhYm01TWhyLWkwT25xcUhoT0hPUzF2bU93VG9YZXhkMlhGYllwMEN2YXZTRVc5RjVrRkQtTnJIY1kyMTRlZHRUOFBUTHNkYmRDX0J1YmZxamFxSi1HYmdjOU9sTTQ1OGFzODFDbmdVNEVVU2h3d3ZZdG1lVXAxWXJOM0pRMmJLZk5JMkJLenBSSDc4QVUtYi1GamdoSS1FTQ?oc=5",
@@ -10934,6 +10830,39 @@
    "prescore": 2.8,
    "headline": "Waymo Taps AMD Chips to Power Its Autonomous Driving System",
    "category": "tech",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "281b5ce0ffc5",
+   "title": "Mãe de Isabella Nardoni, Ana Carolina Oliveira deve ser secretária da Pessoa com Deficiência do governo de SP",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV184ZDM1elVueGVxMXRBcnVaUVVUdjYwRU13TVpOejN4b2dCN3ZrQlByU0JLdXdKSjl4a0NOMG5sNXBzRnF4anJZdVdoOHJTdUc1eE5yZV92SjhFWE5lWEtvSUpla1EwdUhHZktBczJyMDdSOGhxWUNMWFZpcS1HS0hxQTJvZG9DSkNMUmRObWlVSFlnVjdMcC1aVUwtVGJJeEZTTDBnbkdzeG02UGNrSmxwM1p4ekpVZ1RyTUc2LXdiLXlBYUhqMU5pb18xWjZ2QkdOMjFqMThsZ9IB6AFBVV95cUxPUU1UdXZ3cUs5NUJlRENWU1JGckV1bktRdHduelhsWHQ4UEMzSzhuaFR3UWJFNlkwVXpwOVE0UWRvWFNLSHJnV2tESVhQZ2pvQ1Q1bUlIb2N3bEk1SkVXSFFtQ19hckNHZUN3R21kb3lVVW9BS3dacXl5YVJXTUV2bVAxUWRZMW9McUpjSlZ2SWhCUW9BSnlxUWNXYi16TVZIWlhBYlNvcW83blNqMC0wNmlRa2VIT05PSnVWQ1huMm1sRFE0YnFsUTNQdkJrbGZHQU5VT0ZaWDV1cHF4WDRMTUJkcDJYQjZr?oc=5",
+   "published": "2026-12-01T14:16:23+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV184ZDM1elVueGVxMXRBcnVaUVVUdjYwRU13TVpOejN4b2dCN3ZrQlByU0JLdXdKSjl4a0NOMG5sNXBzRnF4anJZdVdoOHJTdUc1eE5yZV92SjhFWE5lWEtvSUpla1EwdUhHZktBczJyMDdSOGhxWUNMWFZpcS1HS0hxQTJvZG9DSkNMUmRObWlVSFlnVjdMcC1aVUwtVGJJeEZTTDBnbkdzeG02UGNrSmxwM1p4ekpVZ1RyTUc2LXdiLXlBYUhqMU5pb18xWjZ2QkdOMjFqMThsZ9IB6AFBVV95cUxPUU1UdXZ3cUs5NUJlRENWU1JGckV1bktRdHduelhsWHQ4UEMzSzhuaFR3UWJFNlkwVXpwOVE0UWRvWFNLSHJnV2tESVhQZ2pvQ1Q1bUlIb2N3bEk1SkVXSFFtQ19hckNHZUN3R21kb3lVVW9BS3dacXl5YVJXTUV2bVAxUWRZMW9McUpjSlZ2SWhCUW9BSnlxUWNXYi16TVZIWlhBYlNvcW83blNqMC0wNmlRa2VIT05PSnVWQ1huMm1sRFE0YnFsUTNQdkJrbGZHQU5VT0ZaWDV1cHF4WDRMTUJkcDJYQjZr?oc=5",
+     "title": "Mãe de Isabella Nardoni, Ana Carolina Oliveira deve ser secretária da Pessoa com Deficiência do governo de SP"
+    }
+   ],
+   "ids": [
+    "281b5ce0ffc5"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Mãe de Isabella Nardoni, Ana Carolina Oliveira deve ser secretária da Pessoa com Deficiência do governo de SP",
+   "category": "politica",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -11234,6 +11163,39 @@
    "is_deal": false,
    "deal": null,
    "ai": true
+  },
+  {
+   "id": "4445b5db31bc",
+   "title": "Whole world confused by handball controversy, says Man City's Maresca",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNajFqaVNaMlZPci1Nek10TGZ4b1NYSHJVbVAyZ0lCXzU4OFVGd3I0b0p4aC1pclpfczMtaVJXOVhFbGNPazM2VVl2Ylh2VHMtWGNNZ3dZV3lScTJ5blgzdHFEdGM1QkVPLVhyYkUwRXhWbTB0a05nUGpGUTUwcm0yclNJdjRLaW1fbGktSUZyQm1Ed0M3aWJfUlYtNzRheU8tbmNvTktOR0VPaXUtQlRLZlV0akpncmNu?oc=5",
+   "published": "2026-12-01T22:04:09+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNajFqaVNaMlZPci1Nek10TGZ4b1NYSHJVbVAyZ0lCXzU4OFVGd3I0b0p4aC1pclpfczMtaVJXOVhFbGNPazM2VVl2Ylh2VHMtWGNNZ3dZV3lScTJ5blgzdHFEdGM1QkVPLVhyYkUwRXhWbTB0a05nUGpGUTUwcm0yclNJdjRLaW1fbGktSUZyQm1Ed0M3aWJfUlYtNzRheU8tbmNvTktOR0VPaXUtQlRLZlV0akpncmNu?oc=5",
+     "title": "Whole world confused by handball controversy, says Man City's Maresca"
+    }
+   ],
+   "ids": [
+    "4445b5db31bc"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Whole world confused by handball controversy, says Man City's Maresca",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   },
   {
    "id": "41fb551bc6ce",
@@ -12127,6 +12089,39 @@
    "ai": false
   },
   {
+   "id": "a6321f12c3ff",
+   "title": "Explainer: Why has Modi's push to redraw India's electoral map faced opposition?",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMDM0MGNwTTZTTkpmdzR5RHNJOGZwel9GZDY3Qkp5eXptaVF2Zk9RNkR3N3ByLWcwUGxTVi0yRnpkSFVIQVZhbEtKMXA4dERSQWs4bldiZTFlbDdGY0pOM0NWa19tdzMwVVNMUVVicE9TZWRoYm1tQkNJX2JsbUZXaGNLR1JkRFNjbzlQWDhVcTJuS3ZjaWxwTDFmNEQ0ZXBUVUlKeG9tYWtWRFRyRTBhbw?oc=5",
+   "published": "2026-12-01T13:34:55+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMDM0MGNwTTZTTkpmdzR5RHNJOGZwel9GZDY3Qkp5eXptaVF2Zk9RNkR3N3ByLWcwUGxTVi0yRnpkSFVIQVZhbEtKMXA4dERSQWs4bldiZTFlbDdGY0pOM0NWa19tdzMwVVNMUVVicE9TZWRoYm1tQkNJX2JsbUZXaGNLR1JkRFNjbzlQWDhVcTJuS3ZjaWxwTDFmNEQ0ZXBUVUlKeG9tYWtWRFRyRTBhbw?oc=5",
+     "title": "Explainer: Why has Modi's push to redraw India's electoral map faced opposition?"
+    }
+   ],
+   "ids": [
+    "a6321f12c3ff"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Explainer: Why has Modi's push to redraw India's electoral map faced opposition?",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "b812c98a1748",
    "title": "Amazon to shut India Kindle store, move e-book sales to US site",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzFvRm9KM19IakxoNWpQZm91ejctNzAwbkV5Q3lwUUg3Qm5ScDVyUGptTDF4dUFrREhHMEZ2aUh3MGh4OWFSOHpKZ0V3STVqaXpVY01LRTBacFZjQ2NJU21Uc29pc1RVVXRReFFCWmxBSlktVDMzZ3B3ZFRKNzRrb3Vmc2ZHWURJbVBTWS1hZndhVjVYNHlNN2JtTHVqN2JmTGJ2ZGpObXdGUVN5Z0FPQ0IxeEJVdw?oc=5",
@@ -12226,39 +12221,6 @@
    "ai": false
   },
   {
-   "id": "36eb36cba2fa",
-   "title": "Startup Bets on DNA Computing for Faster Diagnostics",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcEpOMnBPRC1rcWt1YU9CNG1HS1l0cjY1OVZBWGd5ZmYtSkhYRURLZ2xhejRzZHh2QXE1SFByTm5nOWRZOEx0ZjRaNkc1bmh2c2Y5dThsRXBZV2lOa3I4R0xUTjhPajVDYUJmRlgtd3JidTh1Z0NKeGNVZFV3NVpyQUFLVm5qVWpqODNEekRjZGhDb3RMTVk3LWZzdkVzU1hOOXFr?oc=5",
-   "published": "2026-12-01T13:00:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcEpOMnBPRC1rcWt1YU9CNG1HS1l0cjY1OVZBWGd5ZmYtSkhYRURLZ2xhejRzZHh2QXE1SFByTm5nOWRZOEx0ZjRaNkc1bmh2c2Y5dThsRXBZV2lOa3I4R0xUTjhPajVDYUJmRlgtd3JidTh1Z0NKeGNVZFV3NVpyQUFLVm5qVWpqODNEekRjZGhDb3RMTVk3LWZzdkVzU1hOOXFr?oc=5",
-     "title": "Startup Bets on DNA Computing for Faster Diagnostics"
-    }
-   ],
-   "ids": [
-    "36eb36cba2fa"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Startup Bets on DNA Computing for Faster Diagnostics",
-   "category": "tech",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "5779f9ea1574",
    "title": "Kim Jong Un Rolls Into Beijing With More Leverage Than Ever",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORTVOeUNILXU5WDlMZ2pGRzRWNWk1bUFWZUY4eml3TXhqNlNFcF9fdloya3dFV3lQWVFpY3J2aG01X0M2NEdwUUFBYklJb29lYS1UdnRleXRiMDViWnhsajg0OC12aTFDbjVnZ29lQm0tN3gyWjIxd1ZRWWR5Mi03dGNvSGdnQW5YWTVzdTA3OHF3NzhYZ1lxc3ZPLXFaZXBx?oc=5",
@@ -12328,7 +12290,7 @@
    "id": "ebe7b680dd0d",
    "title": "Beijing Thinks It Has Trump Handled. It’s About to Learn His Limits.",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNE9MeDRLZXVqM1dqdDdLR1FPYnBSZWxlX2xQU2JxVmU1MDZUSzU2RHFEdmhCdHZiVUdrRjhmNEV2ZGVKeGlFQjRNZGNyQ1F0NWlzbkdNalZ2dnpCY3g2UHJlOEZzTXVfSnZlNVpJcE52WUJxWTFiOWJfNG15SEFGLWNQZTJFZW1LYjNFdGlBSUpWUXJYak90clpLY2pTa1l2RVNJVHVGZlp2UQ?oc=5",
-   "published": "2026-12-01T11:56:51+00:00",
+   "published": "2026-12-01T11:55:00+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -12426,6 +12388,58 @@
  ],
  "deals": [
   {
+   "id": "c37630100671",
+   "title": "Anthropic estreia na Nasdaq como a maior IPO da história",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXB2SzA3UlJrdlFzS0JmSE1YVDFQejkwWXV3XzE3ZkRXM05TZE1Qc2xhV1ItTlRuOHFVREdWZ2NIV3U1SXhSNFRNUXFpN2RlRUxZZEhKZUt4dlJDclJLaU9nT2hQdmpGUkJDc1l2eXBoVFZtRHR6U3hsLUhmZElsRl9ROXV1TWk4NENUREh0SjhHM0NWeHFjUUJ0NjZDOER0Ui1lMXY2UTJJUGdRV0o5ODNNc09wZVhYREliMA?oc=5",
+   "published": "2026-12-01T15:13:07+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Jornal de Brasília",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXB2SzA3UlJrdlFzS0JmSE1YVDFQejkwWXV3XzE3ZkRXM05TZE1Qc2xhV1ItTlRuOHFVREdWZ2NIV3U1SXhSNFRNUXFpN2RlRUxZZEhKZUt4dlJDclJLaU9nT2hQdmpGUkJDc1l2eXBoVFZtRHR6U3hsLUhmZElsRl9ROXV1TWk4NENUREh0SjhHM0NWeHFjUUJ0NjZDOER0Ui1lMXY2UTJJUGdRV0o5ODNNc09wZVhYREliMA?oc=5",
+     "title": "Anthropic estreia na Nasdaq como a maior IPO da história"
+    }
+   ],
+   "ids": [
+    "c37630100671"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "Anthropic estreia na Nasdaq com o maior IPO da história",
+   "category": "mna",
+   "importance": 8,
+   "importance_reason": "Maior IPO da história muda a referência do mercado de capitais e de IA.",
+   "summary": "A Anthropic estreou na Nasdaq no maior IPO da história. Outras notícias do lote falam em mais de US$ 100 bilhões levantados.",
+   "involves": "Anthropic, Nasdaq",
+   "interpretation": "Marco para o mercado de IPOs e para a precificação de empresas de IA.",
+   "impact": "Reabre a janela de IPOs de tecnologia e pressiona rivais privados como a OpenAI.",
+   "sentiment": "positivo",
+   "entities": [
+    "Anthropic",
+    "Nasdaq"
+   ],
+   "tags": [
+    "Anthropic",
+    "IPO",
+    "IA"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "IPO",
+    "buyer": "",
+    "target": "Anthropic",
+    "value": "mais de US$ 100 bilhões (segundo outras notícias do lote)",
+    "stage": "Concluído",
+    "sector": "Tecnologia / IA",
+    "advisors": "não divulgado"
+   },
+   "ai": true,
+   "update": {
+    "date": "2026-11-24",
+    "from": "Anunciado"
+   }
+  },
+  {
    "id": "6baa23bba167",
    "title": "Captação para comprar BRB custaria R$ 4,1 bi por ano à Caixa em encargos financeiros",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/captacao-para-comprar-brb-custaria-r-41-bi-por-ano-a-caixa-em-encargos-financeiros.shtml",
@@ -12483,6 +12497,60 @@
    "ai": true
   },
   {
+   "id": "7c5091b4b28f",
+   "title": "Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0MtWWVvN2RzUFJ1SFF4S0x4S0NUNEtaa0V3RVgwdGotUXVYRDdZdmpKMmRMUmhaT3JNWEZLRFMzRU5ZNEtIYmRpdElMNnNSY1pqQXotY2dpamdyMThnNlJpdm83ekFlM1lidmhtSWRyemR3YXFPZkx3S3pjZklQeVBGWFRfNDZHZDZrUDVXajFVU0M3U0VQZm5qTzhqamFQWWkyX3QyR3hlSjBKZlFXbEMzTEFqUHRvcmNaaGRn0gG-AUFVX3lxTE5nQy1ZZW83ZHNQUnVIUXhLTHhLQ1Q0S1prRXdFWDB0ai1RdVhEN1l2akoyZExSaFpPck1YRktEUzNFTlk0S0hiZGl0SUw2c1JjWmpBei1jZ2lqZ3IxOGc2Uml2bzd6QWUzWWJ2aG1JZHJ6ZHdhcU9mTHdLemNmSVB5UEZYVF80NkdkNmtQNVdqMVVTQzdTRVBmbmpPOGpqYVBZaTJfdDJHeGVKMEpmUVdsQzNMQWpQdG9yY1poZGc?oc=5",
+   "published": "2026-12-01T17:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0MtWWVvN2RzUFJ1SFF4S0x4S0NUNEtaa0V3RVgwdGotUXVYRDdZdmpKMmRMUmhaT3JNWEZLRFMzRU5ZNEtIYmRpdElMNnNSY1pqQXotY2dpamdyMThnNlJpdm83ekFlM1lidmhtSWRyemR3YXFPZkx3S3pjZklQeVBGWFRfNDZHZDZrUDVXajFVU0M3U0VQZm5qTzhqamFQWWkyX3QyR3hlSjBKZlFXbEMzTEFqUHRvcmNaaGRn0gG-AUFVX3lxTE5nQy1ZZW83ZHNQUnVIUXhLTHhLQ1Q0S1prRXdFWDB0ai1RdVhEN1l2akoyZExSaFpPck1YRktEUzNFTlk0S0hiZGl0SUw2c1JjWmpBei1jZ2lqZ3IxOGc2Uml2bzd6QWUzWWJ2aG1JZHJ6ZHdhcU9mTHdLemNmSVB5UEZYVF80NkdkNmtQNVdqMVVTQzdTRVBmbmpPOGpqYVBZaTJfdDJHeGVKMEpmUVdsQzNMQWpQdG9yY1poZGc?oc=5",
+     "title": "Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B"
+    },
+    {
+     "source": "Startups",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0xWd3JPYXVYb3FzRnFVSDZqV25Nbkl5NEVnamdTaWx4QXd2V2M2NmN5T2NjQmFLWmhFSUNEZWp0d1duV25xcmNsZUV6akRrOGRVcF81dDg4S0Q3RS13ZHV2bW5hZHd3VEY0QVdiZ1JuME05dThrb01ZdE5iOUJJdkFILUR6elNRSnl0eE1KdDQ5OVZtdWkzaGthaUhaQmQ5TnZiOWZIWTg0TXI4UWNTZThCdjFrMm9uckcxclpVMnlsRzk1VkE?oc=5",
+     "title": "Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B"
+    }
+   ],
+   "ids": [
+    "7c5091b4b28f",
+    "0485967b4236"
+   ],
+   "snippet": "",
+   "prescore": 6.9,
+   "headline": "Após IPO da Anthropic, OpenAI enfrenta dificuldade para captar US$ 20 bilhões",
+   "category": "mna",
+   "importance": 7,
+   "importance_reason": "Mostra a janela de capital para IA se diferenciando após o maior IPO da história.",
+   "summary": "Segundo InfoMoney e outros veículos, a OpenAI tem dificuldade para levantar US$ 20 bilhões depois do IPO da Anthropic. O texto não traz detalhes adicionais sobre investidores ou prazos.",
+   "involves": "OpenAI, Anthropic, investidores de IA",
+   "interpretation": "Sinal de que o mercado passou a discriminar entre players de IA e a questionar avaliações após a abertura de capital da concorrente.",
+   "impact": "Pode reduzir avaliações de private de IA e deslocar capital para ativos listados; relevante para teses de VC e para o pipeline global de IPOs de tecnologia.",
+   "sentiment": "negativo",
+   "entities": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "tags": [
+    "IA",
+    "captação",
+    "IPO"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Captação",
+    "buyer": "OpenAI",
+    "target": "OpenAI",
+    "value": "US$ 20 bilhões (alvo)",
+    "stage": "Em negociação",
+    "sector": "Tecnologia / IA",
+    "advisors": "não divulgado"
+   },
+   "ai": true
+  },
+  {
    "id": "131be843063a",
    "title": "QI Tech compra a Finaxis para crescer em administração e custódia",
    "link": "https://braziljournal.com/qi-tech-compra-a-finaxis-para-crescer-em-administracao-e-custodia",
@@ -12527,102 +12595,6 @@
     "value": "não divulgado",
     "stage": "Anunciado",
     "sector": "Serviços financeiros / administração fiduciária e custódia",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "d73d369829c8",
-   "title": "Northern Star Said to Mull Rejecting $28 Billion Gold Fields Bid",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/northern-star-is-said-to-mull-rejecting-gold-fields-new-offer",
-   "published": "2026-12-02T09:42:35+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/northern-star-is-said-to-mull-rejecting-gold-fields-new-offer",
-     "title": "Northern Star Said to Mull Rejecting $28 Billion Gold Fields Bid"
-    }
-   ],
-   "ids": [
-    "d73d369829c8"
-   ],
-   "snippet": "Northern Star Resources Ltd. is considering rejecting a sweetened takeover offer from Gold Fields Ltd., according to people familiar with the matter.",
-   "prescore": 5.8,
-   "headline": "Northern Star avalia rejeitar oferta de US$ 28 bilhões da Gold Fields",
-   "category": "mna",
-   "importance": 7,
-   "importance_reason": "Disputa hostil de grande porte em mineração de ouro.",
-   "summary": "A Bloomberg diz, citando pessoas familiarizadas, que a Northern Star Resources avalia rejeitar a oferta melhorada de aquisição feita pela Gold Fields, de cerca de US$ 28 bilhões.",
-   "involves": "Northern Star Resources, Gold Fields",
-   "interpretation": "Segunda recusa em perspectiva sugere que a alvo quer prêmio maior ou resiste à combinação.",
-   "impact": "Pode levar a nova melhora de oferta ou ao abandono; referência de múltiplos para ouro, com ouro em preços altos.",
-   "sentiment": "misto",
-   "entities": [
-    "Northern Star",
-    "Gold Fields"
-   ],
-   "tags": [
-    "ouro",
-    "mineração",
-    "oferta hostil"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Gold Fields",
-    "target": "Northern Star Resources",
-    "value": "US$ 28 bilhões",
-    "stage": "Em negociação",
-    "sector": "Mineração de ouro",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "7c5091b4b28f",
-   "title": "Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0MtWWVvN2RzUFJ1SFF4S0x4S0NUNEtaa0V3RVgwdGotUXVYRDdZdmpKMmRMUmhaT3JNWEZLRFMzRU5ZNEtIYmRpdElMNnNSY1pqQXotY2dpamdyMThnNlJpdm83ekFlM1lidmhtSWRyemR3YXFPZkx3S3pjZklQeVBGWFRfNDZHZDZrUDVXajFVU0M3U0VQZm5qTzhqamFQWWkyX3QyR3hlSjBKZlFXbEMzTEFqUHRvcmNaaGRn0gG-AUFVX3lxTE5nQy1ZZW83ZHNQUnVIUXhLTHhLQ1Q0S1prRXdFWDB0ai1RdVhEN1l2akoyZExSaFpPck1YRktEUzNFTlk0S0hiZGl0SUw2c1JjWmpBei1jZ2lqZ3IxOGc2Uml2bzd6QWUzWWJ2aG1JZHJ6ZHdhcU9mTHdLemNmSVB5UEZYVF80NkdkNmtQNVdqMVVTQzdTRVBmbmpPOGpqYVBZaTJfdDJHeGVKMEpmUVdsQzNMQWpQdG9yY1poZGc?oc=5",
-   "published": "2026-12-01T21:08:13+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0MtWWVvN2RzUFJ1SFF4S0x4S0NUNEtaa0V3RVgwdGotUXVYRDdZdmpKMmRMUmhaT3JNWEZLRFMzRU5ZNEtIYmRpdElMNnNSY1pqQXotY2dpamdyMThnNlJpdm83ekFlM1lidmhtSWRyemR3YXFPZkx3S3pjZklQeVBGWFRfNDZHZDZrUDVXajFVU0M3U0VQZm5qTzhqamFQWWkyX3QyR3hlSjBKZlFXbEMzTEFqUHRvcmNaaGRn0gG-AUFVX3lxTE5nQy1ZZW83ZHNQUnVIUXhLTHhLQ1Q0S1prRXdFWDB0ai1RdVhEN1l2akoyZExSaFpPck1YRktEUzNFTlk0S0hiZGl0SUw2c1JjWmpBei1jZ2lqZ3IxOGc2Uml2bzd6QWUzWWJ2aG1JZHJ6ZHdhcU9mTHdLemNmSVB5UEZYVF80NkdkNmtQNVdqMVVTQzdTRVBmbmpPOGpqYVBZaTJfdDJHeGVKMEpmUVdsQzNMQWpQdG9yY1poZGc?oc=5",
-     "title": "Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B"
-    }
-   ],
-   "ids": [
-    "7c5091b4b28f"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "Após IPO da Anthropic, OpenAI enfrenta dificuldade para captar US$ 20 bilhões",
-   "category": "mna",
-   "importance": 7,
-   "importance_reason": "Mostra a janela de capital para IA se diferenciando após o maior IPO da história.",
-   "summary": "Segundo InfoMoney e outros veículos, a OpenAI tem dificuldade para levantar US$ 20 bilhões depois do IPO da Anthropic. O texto não traz detalhes adicionais sobre investidores ou prazos.",
-   "involves": "OpenAI, Anthropic, investidores de IA",
-   "interpretation": "Sinal de que o mercado passou a discriminar entre players de IA e a questionar avaliações após a abertura de capital da concorrente.",
-   "impact": "Pode reduzir avaliações de private de IA e deslocar capital para ativos listados; relevante para teses de VC e para o pipeline global de IPOs de tecnologia.",
-   "sentiment": "negativo",
-   "entities": [
-    "OpenAI",
-    "Anthropic"
-   ],
-   "tags": [
-    "IA",
-    "captação",
-    "IPO"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Captação",
-    "buyer": "OpenAI",
-    "target": "OpenAI",
-    "value": "US$ 20 bilhões (alvo)",
-    "stage": "Em negociação",
-    "sector": "Tecnologia / IA",
     "advisors": "não divulgado"
    },
    "ai": true
@@ -12730,6 +12702,53 @@
     "value": "não divulgado",
     "stage": "Concluído",
     "sector": "Petróleo e gás / perfuração offshore",
+    "advisors": "não divulgado"
+   },
+   "ai": true
+  },
+  {
+   "id": "b88892f0caca",
+   "title": "OpenAI corta meta de captação e adia IPO para 2027",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaUJYUS1QZ0pOR25La3pwc3ZSMFU1R2JsaDNCcXVTcW1raUlmMnEtN19mVmU1Ty1hNTdpRWF0ZFpuODZ4WlhHSUozbnFUQXVsU245SUlkaWJ6N3Jsa3BzNHBzVHd2WHFCelpldi1QdTZGUV9xSFhONkE0SkRvWmdLTW1hOA?oc=5",
+   "published": "2026-12-01T12:17:26+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "SpaceMoney",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaUJYUS1QZ0pOR25La3pwc3ZSMFU1R2JsaDNCcXVTcW1raUlmMnEtN19mVmU1Ty1hNTdpRWF0ZFpuODZ4WlhHSUozbnFUQXVsU245SUlkaWJ6N3Jsa3BzNHBzVHd2WHFCelpldi1QdTZGUV9xSFhONkE0SkRvWmdLTW1hOA?oc=5",
+     "title": "OpenAI corta meta de captação e adia IPO para 2027"
+    }
+   ],
+   "ids": [
+    "b88892f0caca"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "OpenAI corta meta de captação e adia IPO para 2027",
+   "category": "mna",
+   "importance": 6,
+   "importance_reason": "Adiamento de IPO de grande referência global.",
+   "summary": "A OpenAI reduziu a meta de captação e adiou seu IPO para 2027, segundo a SpaceMoney.",
+   "involves": "OpenAI",
+   "interpretation": "Reflete as dificuldades de captação após o IPO da Anthropic.",
+   "impact": "Menos oferta de IA no curto prazo; pressão sobre avaliações privadas.",
+   "sentiment": "negativo",
+   "entities": [
+    "OpenAI"
+   ],
+   "tags": [
+    "OpenAI",
+    "IPO",
+    "captação"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "IPO",
+    "buyer": "",
+    "target": "OpenAI",
+    "value": "não divulgado",
+    "stage": "Anunciado",
+    "sector": "Tecnologia / IA",
     "advisors": "não divulgado"
    },
    "ai": true
@@ -13421,6 +13440,53 @@
    "ai": true
   },
   {
+   "id": "6ed08906b7ef",
+   "title": "Thames Water Creditors Submit New Plan With 40% Debt Writedown",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTFFQQUdYa211UGVxT3ZnSkxxTnRhSm5TaHZPUnlBZWNPNDBoYzlMWUJMZE9XNFNMRDRQaXZSSklCQXZRMXhZXzlERE00cWo2RG1JYV9fRmxKQ2h6ck4xQVo0aXo5TWlZR29pSVYyZGlOSUJLY29UYlFXWFI1WjMzTnRYalVBc3JPLWxhMDRQdzJ4RGU0X1l3YVllUXVQc1dIbnZvR2JsZWxjdFdUWEotSlhR?oc=5",
+   "published": "2026-12-01T14:02:52+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTFFQQUdYa211UGVxT3ZnSkxxTnRhSm5TaHZPUnlBZWNPNDBoYzlMWUJMZE9XNFNMRDRQaXZSSklCQXZRMXhZXzlERE00cWo2RG1JYV9fRmxKQ2h6ck4xQVo0aXo5TWlZR29pSVYyZGlOSUJLY29UYlFXWFI1WjMzTnRYalVBc3JPLWxhMDRQdzJ4RGU0X1l3YVllUXVQc1dIbnZvR2JsZWxjdFdUWEotSlhR?oc=5",
+     "title": "Thames Water Creditors Submit New Plan With 40% Debt Writedown"
+    }
+   ],
+   "ids": [
+    "6ed08906b7ef"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Credores da Thames Water apresentam novo plano com perda de 40% da dívida",
+   "category": "mna",
+   "importance": 5,
+   "importance_reason": "Reestruturação relevante, sem Brasil.",
+   "summary": "Credores da Thames Water apresentaram novo plano com redução de 40% da dívida.",
+   "involves": "Thames Water, credores",
+   "interpretation": "Indica avanço das negociações de reestruturação.",
+   "impact": "Referência para reestruturações de utilities alavancadas.",
+   "sentiment": "negativo",
+   "entities": [
+    "Thames Water"
+   ],
+   "tags": [
+    "Thames Water",
+    "reestruturação",
+    "dívida"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Reestruturação",
+    "buyer": "Credores",
+    "target": "Thames Water",
+    "value": "Redução de 40% da dívida",
+    "stage": "Em negociação",
+    "sector": "Saneamento",
+    "advisors": "não divulgado"
+   },
+   "ai": true
+  },
+  {
    "id": "3d86f2669fda",
    "title": "Tata Steel to Rework APL Deal to Ease Debt Burden After Backlash",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTFhwSERlSGNJOW12bGpJZnpwTkhuUWNzOE4xSjFjSlJNZkRYM20zSFpDNjg1QmxsZHZGMzd2WHJBRzBXTmRFYTFQOFFtdWcyRDhLZUlvZHg3eWRieGVud0hqaHgxOEdzLTN3QWROdmZpSGt3WmZuMFNyWExlZzBpbTRXV2lndVhneUItMGJibTVwX1ktUzlPT3lYcTNmM1F2bmVRTkdQcW5GUEI0VThPbWdmc2VNZw?oc=5",
@@ -13611,6 +13677,53 @@
    "ai": true
   },
   {
+   "id": "aa70d28dd999",
+   "title": "Dangote Petroleum Refinery levanta US$ 2 bilhões na maior IPO da África",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd09zYWFPUDZRSVYzaDVvcUszQzBwN25JLVMxVUZzYWg3QWtMTkRBbnM1bndFOWk3ZjRqM2hPRG1JTWJwY043eDdLd2hrcjkxVmNVOTNYRGdtanl5dEcyZ3daZnFZS3NJQWdxWGVwalFPckpBdVN1OTRBYzZhSUJIVDln?oc=5",
+   "published": "2026-12-01T14:29:33+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "boca.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd09zYWFPUDZRSVYzaDVvcUszQzBwN25JLVMxVUZzYWg3QWtMTkRBbnM1bndFOWk3ZjRqM2hPRG1JTWJwY043eDdLd2hrcjkxVmNVOTNYRGdtanl5dEcyZ3daZnFZS3NJQWdxWGVwalFPckpBdVN1OTRBYzZhSUJIVDln?oc=5",
+     "title": "Dangote Petroleum Refinery levanta US$ 2 bilhões na maior IPO da África"
+    }
+   ],
+   "ids": [
+    "aa70d28dd999"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "Dangote Petroleum Refinery levanta US$ 2 bilhões na maior IPO da África",
+   "category": "mna",
+   "importance": 4,
+   "importance_reason": "Grande IPO emergente, periférico para o Brasil.",
+   "summary": "A Dangote Petroleum Refinery levantou US$ 2 bilhões no maior IPO da África, segundo a boca.com.br.",
+   "involves": "Dangote Petroleum Refinery",
+   "interpretation": "IPO simbólico para os mercados africanos.",
+   "impact": "Sinaliza apetite por ofertas em emergentes.",
+   "sentiment": "positivo",
+   "entities": [
+    "Dangote"
+   ],
+   "tags": [
+    "Dangote",
+    "IPO",
+    "África"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "IPO",
+    "buyer": "",
+    "target": "Dangote Petroleum Refinery",
+    "value": "US$ 2 bilhões",
+    "stage": "Concluído",
+    "sector": "Petróleo e refino",
+    "advisors": "não divulgado"
+   },
+   "ai": true
+  },
+  {
    "id": "36e7353f5f67",
    "title": "Air Liquide stock: Company completes Lumiar Healthcare acquisition - ad-hoc-news.de",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVGhWNS1keGlKc2swbC1EOGNhd2lfRzJvLU5PS1pRSEpoVU9UaFpGZ1k4eGU2M2pCWWZVOEhhSW9JeFBaVHhwcnhCMFNEYWNTMGlrN2xRUDUwdTF6ZTlBNjNyaVlWR3NSc19lZHA3VFlmRVk2UzdrRHlCZVNCd2NibklqOFFfSDFIWmlUUm5FYk82ZnFENXgzQUZxRThicEhId2RBTDFNd1VWVnVpdmlBSVUwZS1BdUhDY2J5cEI5QjBCUDF2LWhr?oc=5",
@@ -13653,55 +13766,6 @@
     "value": "não divulgado",
     "stage": "Concluído",
     "sector": "Saúde",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "eded1fb3e120",
-   "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
-   "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
-   "published": "2026-12-01T23:14:34+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
-     "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans"
-    }
-   ],
-   "ids": [
-    "eded1fb3e120"
-   ],
-   "snippet": "Ukrainian-American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S.",
-   "prescore": 5.0,
-   "headline": "Plano de Musk para adquirir espectro da Starlink Mobile enfrenta oposição",
-   "category": "internacional",
-   "importance": 4,
-   "importance_reason": "Disputa regulatória nos EUA sobre ativos de espectro da SpaceX.",
-   "summary": "Grupos ucraniano-americanos pedem que a FCC negue o plano da SpaceX de adquirir licenças de espectro valiosas para a Starlink Mobile nos EUA.",
-   "involves": "SpaceX, Elon Musk, FCC, Starlink Mobile",
-   "interpretation": "A oposição cria risco regulatório para a aquisição.",
-   "impact": "Resultado define a expansão da Starlink em telefonia móvel.",
-   "sentiment": "misto",
-   "entities": [
-    "SpaceX",
-    "Elon Musk",
-    "FCC"
-   ],
-   "tags": [
-    "Starlink",
-    "espectro",
-    "FCC"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "SpaceX",
-    "target": "Licenças de espectro",
-    "value": "não divulgado",
-    "stage": "Em negociação",
-    "sector": "Telecomunicações",
     "advisors": "não divulgado"
    },
    "ai": true
@@ -13757,55 +13821,6 @@
     "value": "não divulgado",
     "stage": "Concluído",
     "sector": "Medicina nuclear",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "28821fa2caca",
-   "title": "Prada rebrands as 1913 Group after Versace acquisition",
-   "link": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
-   "published": "2026-12-01T14:14:37+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
-     "title": "Prada rebrands as 1913 Group after Versace acquisition"
-    }
-   ],
-   "ids": [
-    "28821fa2caca"
-   ],
-   "snippet": "Prada Group is rebranding as 1913 Group after its Versace acquisition, separating the parent company from its expanding luxury brand portfolio.",
-   "prescore": 5.0,
-   "headline": "Prada Group passa a se chamar 1913 Group após a aquisição da Versace",
-   "category": "mna",
-   "importance": 4,
-   "importance_reason": "Rebranding corporativo no exterior, sem empresa brasileira envolvida.",
-   "summary": "O Prada Group vai se rebatizar como 1913 Group após a aquisição da Versace, separando a holding do portfólio de marcas de luxo em expansão.",
-   "involves": "Prada Group, 1913 Group, Versace.",
-   "interpretation": "A mudança de nome sinaliza a lógica de holding multimarcas, com a Prada como uma marca entre outras do grupo.",
-   "impact": "Efeito limitado no mercado brasileiro; relevante como referência de consolidação no setor de luxo.",
-   "sentiment": "neutro",
-   "entities": [
-    "Prada Group",
-    "1913 Group",
-    "Versace"
-   ],
-   "tags": [
-    "luxo",
-    "Prada",
-    "Versace"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Prada Group (1913 Group)",
-    "target": "Versace",
-    "value": "não divulgado",
-    "stage": "Concluído",
-    "sector": "Luxo e moda",
     "advisors": "não divulgado"
    },
    "ai": true
@@ -14096,53 +14111,6 @@
     "value": "não divulgado",
     "stage": "Em negociação",
     "sector": "Mineração",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "86116e093cd5",
-   "title": "Portofino expands wealth management business with Est merger",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZl9YUWZqS2RZM1BQSW5mRE1rYm9DVDl1RWZhUmtDd2N2VkRGTTNpOUpOZmE3UDl2dHV4Q1A5LVBKRm5DXzE0VTJEeDlCYXNyR0o0OWp5TVFXMmN6SzZ2NmppYk9RcDl4aWxETy1sWkhBRE5lNXJzTWpEczNFaTJpOTBHZlVaYWRUYkFrWktkbFdGcm5QVFJoYThCVWFkM2IyWDZDVVN1bw?oc=5",
-   "published": "2026-12-01T15:08:29+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Citywire",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZl9YUWZqS2RZM1BQSW5mRE1rYm9DVDl1RWZhUmtDd2N2VkRGTTNpOUpOZmE3UDl2dHV4Q1A5LVBKRm5DXzE0VTJEeDlCYXNyR0o0OWp5TVFXMmN6SzZ2NmppYk9RcDl4aWxETy1sWkhBRE5lNXJzTWpEczNFaTJpOTBHZlVaYWRUYkFrWktkbFdGcm5QVFJoYThCVWFkM2IyWDZDVVN1bw?oc=5",
-     "title": "Portofino expands wealth management business with Est merger"
-    }
-   ],
-   "ids": [
-    "86116e093cd5"
-   ],
-   "snippet": "",
-   "prescore": 5.2,
-   "headline": "Portofino amplia gestão de patrimônio com fusão com a Est",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Deal pequeno de wealth no exterior.",
-   "summary": "A Portofino expande seu negócio de gestão de patrimônio com a fusão com a Est, segundo a Citywire.",
-   "involves": "Portofino, Est",
-   "interpretation": "Consolidação de wealth management.",
-   "impact": "Sem efeito direto no Brasil.",
-   "sentiment": "positivo",
-   "entities": [
-    "Portofino",
-    "Est"
-   ],
-   "tags": [
-    "wealth",
-    "fusão"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Fusão",
-    "buyer": "Portofino",
-    "target": "Est",
-    "value": "não divulgado",
-    "stage": "Anunciado",
-    "sector": "Gestão de patrimônio",
     "advisors": "não divulgado"
    },
    "ai": true
@@ -14632,6 +14600,39 @@
    "ai": true
   },
   {
+   "id": "64b6b2c802f6",
+   "title": "Yellow Wood Partners Completes Acquisition of Nestlé's Holistic Health Platform",
+   "link": "https://www.prnewswire.com/news-releases/yellow-wood-partners-completes-acquisition-of-nestles-holistic-health-platform-302954677.html",
+   "published": "2026-12-02T12:00:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "PR Newswire (M&A)",
+     "link": "https://www.prnewswire.com/news-releases/yellow-wood-partners-completes-acquisition-of-nestles-holistic-health-platform-302954677.html",
+     "title": "Yellow Wood Partners Completes Acquisition of Nestlé's Holistic Health Platform"
+    }
+   ],
+   "ids": [
+    "64b6b2c802f6"
+   ],
+   "snippet": "Introduces New Corporate Identity, 71 Wellness 71 Wellness Comprises Leading VMS Brands, acquired from Nestlé for $1.0 Billion, including Nature's Bounty, the #2 VMS Brand BOSTON, Dec. 2, 2026 /PRNewswire/ -- Yellow Wood Partners (\"Yellow Wood\"), a private equity firm focused exclusively...",
+   "prescore": 8.0,
+   "headline": "Yellow Wood Partners Completes Acquisition of Nestlé's Holistic Health Platform",
+   "category": "mna",
+   "importance": 5,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Introduces New Corporate Identity, 71 Wellness 71 Wellness Comprises Leading VMS Brands, acquired from Nestlé for $1.0 Billion, including Nature's Bounty, the #2 VMS Brand BOSTON, Dec. 2, 2026 /PRNewswire/ -- Yellow Wood Partners (\"Yellow Wood\"), a private equity firm focused exclusively...",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "a49ce77d2188",
    "title": "Safran in Talks to Acquire Night Vision Firm Theon",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDhEdGNKYl81d1JCZVI3UHVQVTM0RGRYajdCU1VGZ2h3NlpFekJJdXZxdThuTUl0d0ozQU5fMXZ2R3lmQ1BmM1NiRFd0UzBzN3B0bzR2MTFOQW1jMmljV1NyLTBNaWNoWTljQUpnTG16cGhPUGxwSWpUMjJMMnUtdTdLdUVtRDB0dWx4QkZjZzVSWVFPVzdWTE92MGdIc0hsdnp3?oc=5",
@@ -14679,6 +14680,140 @@
    "ai": true
   },
   {
+   "id": "eded1fb3e120",
+   "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
+   "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
+   "published": "2026-12-02T12:06:01+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
+     "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans"
+    }
+   ],
+   "ids": [
+    "eded1fb3e120"
+   ],
+   "snippet": "Ukrainian American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S.",
+   "prescore": 5.0,
+   "headline": "Plano de Musk para adquirir espectro da Starlink Mobile enfrenta oposição",
+   "category": "internacional",
+   "importance": 4,
+   "importance_reason": "Disputa regulatória nos EUA sobre ativos de espectro da SpaceX.",
+   "summary": "Grupos ucraniano-americanos pedem que a FCC negue o plano da SpaceX de adquirir licenças de espectro valiosas para a Starlink Mobile nos EUA.",
+   "involves": "SpaceX, Elon Musk, FCC, Starlink Mobile",
+   "interpretation": "A oposição cria risco regulatório para a aquisição.",
+   "impact": "Resultado define a expansão da Starlink em telefonia móvel.",
+   "sentiment": "misto",
+   "entities": [
+    "SpaceX",
+    "Elon Musk",
+    "FCC"
+   ],
+   "tags": [
+    "Starlink",
+    "espectro",
+    "FCC"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Aquisição",
+    "buyer": "SpaceX",
+    "target": "Licenças de espectro",
+    "value": "não divulgado",
+    "stage": "Em negociação",
+    "sector": "Telecomunicações",
+    "advisors": "não divulgado"
+   },
+   "ai": true
+  },
+  {
+   "id": "92df5796ebfe",
+   "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
+   "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/",
+   "published": "2026-12-02T12:07:03+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/",
+     "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta"
+    }
+   ],
+   "ids": [
+    "92df5796ebfe"
+   ],
+   "snippet": "Índices futuros dos EUA operam mistos The post Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta appeared first on InfoMoney .",
+   "prescore": 5.2,
+   "headline": "Ibovespa hoje ao vivo: o que movimenta bolsa, dólar e juros nesta quarta",
+   "category": "mercados",
+   "importance": 3,
+   "importance_reason": "Cobertura ao vivo de rotina.",
+   "summary": "A InfoMoney acompanha ao vivo bolsa, dólar e juros nesta quarta. Os índices futuros dos EUA operam mistos.",
+   "involves": "Ibovespa, dólar, juros",
+   "interpretation": "Sem fato novo além do pano de fundo do dia.",
+   "impact": "Sem efeito direto.",
+   "sentiment": "neutro",
+   "entities": [
+    "InfoMoney",
+    "Ibovespa"
+   ],
+   "tags": [
+    "Ibovespa",
+    "dólar",
+    "juros"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "1544c8c155f2",
+   "title": "PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021",
+   "link": "https://www.infomoney.com.br/economia/pib-brasil-terceiro-trimestre-2026-ibge/",
+   "published": "2026-12-02T12:00:24+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/economia/pib-brasil-terceiro-trimestre-2026-ibge/",
+     "title": "PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021"
+    },
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pib-do-brasil-tem-queda-de-04-no-terceiro-trimestre.shtml",
+     "title": "PIB do Brasil tem queda de 0,4% no terceiro trimestre, a primeira desde 2021"
+    },
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/02/pib-3o-trimestre-2026.ghtml",
+     "title": "PIB cai 0,4% no 3º trimestre, na primeira queda desde 2021"
+    }
+   ],
+   "ids": [
+    "1544c8c155f2",
+    "e1a9f2465f2c",
+    "26c0bc3ee578"
+   ],
+   "snippet": "A expectativa em pesquisa da Reuters era de queda de 0,3% sobre o segundo trimestre e de alta de 1,2% sobre o mesmo período do ano anterior The post PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021 appeared first on InfoMoney .",
+   "prescore": 5.2,
+   "headline": "PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021",
+   "category": "macro",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A expectativa em pesquisa da Reuters era de queda de 0,3% sobre o segundo trimestre e de alta de 1,2% sobre o mesmo período do ano anterior The post PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021 appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "c7d8f9831dbe",
    "title": "Cognizant Acquires illumifin, Extending its AI Builder Strategy into Agentic Operations for Long-Term Care and Insurance Administration",
    "link": "https://www.prnewswire.com/news-releases/cognizant-acquires-illumifin-extending-its-ai-builder-strategy-into-agentic-operations-for-long-term-care-and-insurance-administration-302954828.html",
@@ -14701,6 +14836,39 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Acquisition of a leading dedicated U.S. third-party administrator of long-term care insurance adding a multi-line provider of insurance technology and administration services with approximately 2.5 million policies under management Combination is expected to bring together illumifin's...",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "b385fe99c78b",
+   "title": "Dólar abre sessão desta quarta-feira, com PIB do Brasil no radar",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/02/dolar-ibovespa.ghtml",
+   "published": "2026-12-02T12:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/02/dolar-ibovespa.ghtml",
+     "title": "Dólar abre sessão desta quarta-feira, com PIB do Brasil no radar"
+    }
+   ],
+   "ids": [
+    "b385fe99c78b"
+   ],
+   "snippet": "Entenda o que faz o preço do dólar subir ou cair a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país. O dólar abriu a sessão desta quarta-feira (2). Já as negociações do Ibovespa, principal índice da bolsa brasileira, começam às 10h. O Produto Interno Bruto (PIB) do Brasil é o principal destaque da sessão. Investidores também continuam a repercutir as primeiras falas ",
+   "prescore": 4.8,
+   "headline": "Dólar abre sessão desta quarta-feira, com PIB do Brasil no radar",
+   "category": "mercados",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Entenda o que faz o preço do dólar subir ou cair a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país. O dólar abriu a sessão desta quarta-feira (2). Já as negociações do ",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14811,6 +14979,39 @@
    "ai": false
   },
   {
+   "id": "3bda615f99d3",
+   "title": "Copper Extends Rebound as Analysts Eye Buying Opportunities",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/copper-extends-rebound-as-analysts-eye-buying-opportunities",
+   "published": "2026-12-02T11:50:29+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-02/copper-extends-rebound-as-analysts-eye-buying-opportunities",
+     "title": "Copper Extends Rebound as Analysts Eye Buying Opportunities"
+    }
+   ],
+   "ids": [
+    "3bda615f99d3"
+   ],
+   "snippet": "Copper climbed for a second day as signs of tight market conditions continued in China and analysts eyed buying opportunities after last month’s heavy selloff.",
+   "prescore": 3.8,
+   "headline": "Copper Extends Rebound as Analysts Eye Buying Opportunities",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Copper climbed for a second day as signs of tight market conditions continued in China and analysts eyed buying opportunities after last month’s heavy selloff.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "6a5985e9b6fb",
    "title": "Futuro ministro da Fazenda, Luiz Trabuco se reúne com Dario Durigan nesta quarta",
    "link": "https://g1.globo.com/economia/noticia/2026/12/02/futuro-ministro-da-fazenda-luiz-trabuco-se-reune-com-atual-ministro-dario-durigan-nesta-terca.ghtml",
@@ -14878,28 +15079,28 @@
    "ai": false
   },
   {
-   "id": "4d0a900c1da7",
-   "title": "TSE vota a analisar ação de Flávio contra Lula por fala sobre justiça eleitoral",
-   "link": "https://www.infomoney.com.br/politica/tse-vota-a-analisar-acao-de-flavio-contra-lula-por-fala-sobre-justica-eleitoral/",
-   "published": "2026-12-02T11:32:56+00:00",
+   "id": "00e2e73a8696",
+   "title": "Erika Hilton contraria anúncio do PT e diz que ainda não decidiu deixar o PSOL",
+   "link": "https://www.infomoney.com.br/politica/erika-hilton-contraria-anuncio-do-pt-e-diz-que-ainda-nao-decidiu-deixar-o-psol/",
+   "published": "2026-12-02T11:59:19+00:00",
    "region": "BR",
    "outlets": [
     {
      "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/politica/tse-vota-a-analisar-acao-de-flavio-contra-lula-por-fala-sobre-justica-eleitoral/",
-     "title": "TSE vota a analisar ação de Flávio contra Lula por fala sobre justiça eleitoral"
+     "link": "https://www.infomoney.com.br/politica/erika-hilton-contraria-anuncio-do-pt-e-diz-que-ainda-nao-decidiu-deixar-o-psol/",
+     "title": "Erika Hilton contraria anúncio do PT e diz que ainda não decidiu deixar o PSOL"
     }
    ],
    "ids": [
-    "4d0a900c1da7"
+    "00e2e73a8696"
    ],
-   "snippet": "A análise será feita em sessão virtual e está sob relatoria do ministro do TSE Kassio Nunes Marques The post TSE vota a analisar ação de Flávio contra Lula por fala sobre justiça eleitoral appeared first on InfoMoney .",
+   "snippet": "Deputada afirma que segue negociando com as duas legendas, enquanto Guilherme Boulos confirma transferência para o partido de Lula The post Erika Hilton contraria anúncio do PT e diz que ainda não decidiu deixar o PSOL appeared first on InfoMoney .",
    "prescore": 3.2,
-   "headline": "TSE vota a analisar ação de Flávio contra Lula por fala sobre justiça eleitoral",
+   "headline": "Erika Hilton contraria anúncio do PT e diz que ainda não decidiu deixar o PSOL",
    "category": "politica",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "A análise será feita em sessão virtual e está sob relatoria do ministro do TSE Kassio Nunes Marques The post TSE vota a analisar ação de Flávio contra Lula por fala sobre justiça eleitoral appeared first on InfoMoney .",
+   "summary": "Deputada afirma que segue negociando com as duas legendas, enquanto Guilherme Boulos confirma transferência para o partido de Lula The post Erika Hilton contraria anúncio do PT e diz que ainda não decidiu deixar o PSOL appeared first on InfoMoney .",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14933,6 +15134,138 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "9f5370a18fa7",
+   "title": "Warren Buffett On His Legacy And Living A Successful Life",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-on-his-legacy-living-a-successful-life-video",
+   "published": "2026-12-02T12:05:43+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-on-his-legacy-living-a-successful-life-video",
+     "title": "Warren Buffett On His Legacy And Living A Successful Life"
+    }
+   ],
+   "ids": [
+    "9f5370a18fa7"
+   ],
+   "snippet": "“Find something that you would do if you didn’t need the money.” In a 2016 interview, Warren Buffett reflected on his legacy with Bloomberg’s David Rubenstein — and offered his tips on how to avoid “sleepwalking through life.” (Source: Bloomberg)",
+   "prescore": 2.8,
+   "headline": "Warren Buffett On His Legacy And Living A Successful Life",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "“Find something that you would do if you didn’t need the money.” In a 2016 interview, Warren Buffett reflected on his legacy with Bloomberg’s David Rubenstein — and offered his tips on how to avoid “sleepwalking through life.” (Source: Bloomberg)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "c1cdd2219245",
+   "title": "VinFast’s Third-Quarter Loss Widens Amid Overseas Cost Pressures",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/vinfast-s-third-quarter-loss-widens-amid-overseas-cost-pressures",
+   "published": "2026-12-02T11:55:46+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-02/vinfast-s-third-quarter-loss-widens-amid-overseas-cost-pressures",
+     "title": "VinFast’s Third-Quarter Loss Widens Amid Overseas Cost Pressures"
+    }
+   ],
+   "ids": [
+    "c1cdd2219245"
+   ],
+   "snippet": "Vietnamese electric vehicle maker VinFast Auto Ltd.’s loss widened in the third quarter as it faces financial strain from a costly international expansion strategy and fierce competition from established global brands.",
+   "prescore": 2.8,
+   "headline": "VinFast’s Third-Quarter Loss Widens Amid Overseas Cost Pressures",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Vietnamese electric vehicle maker VinFast Auto Ltd.’s loss widened in the third quarter as it faces financial strain from a costly international expansion strategy and fierce competition from established global brands.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "16800a980977",
+   "title": "Depois de 12 horas depondo, Jensen Huang deixa parlamentares frustrados; veja saldo de CEO da Nvidia no Congresso",
+   "link": "https://www.moneytimes.com.br/jensen-huang-ceo-da-nvidia-depoe-por-12-horas-no-congresso-dos-eua-mas-deixa-parlamentares-frustrados-mlem/",
+   "published": "2026-12-02T11:54:28+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/jensen-huang-ceo-da-nvidia-depoe-por-12-horas-no-congresso-dos-eua-mas-deixa-parlamentares-frustrados-mlem/",
+     "title": "Depois de 12 horas depondo, Jensen Huang deixa parlamentares frustrados; veja saldo de CEO da Nvidia no Congresso"
+    }
+   ],
+   "ids": [
+    "16800a980977"
+   ],
+   "snippet": "O CEO da Nvidia, Jensen Huang, prestou depoimento durante 12 horas, a portas fechadas, no Congresso dos Estados Unidos na terça-feira (1º) afirmando não acreditar que a chinesa com quem manteve um relacionamento fosse uma espiã, mas demonstrando o que um parlamentar classificou como “cegueira deliberada” diante de potenciais ameaças à segurança nacional. Embora tenha […]",
+   "prescore": 2.8,
+   "headline": "Depois de 12 horas depondo, Jensen Huang deixa parlamentares frustrados; veja saldo de CEO da Nvidia no Congresso",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O CEO da Nvidia, Jensen Huang, prestou depoimento durante 12 horas, a portas fechadas, no Congresso dos Estados Unidos na terça-feira (1º) afirmando não acreditar que a chinesa com quem manteve um relacionamento fosse uma espiã, mas demonstrando o que um parlamentar classificou como “cegueira deliberada” diante de potenciais ameaças à segurança nacional. Embora tenha […]",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "66518309b263",
+   "title": "Goldman’s Kaplan Says Credit Spreads Widening Is Healthy Sign",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/goldman-s-kaplan-says-credit-spreads-widening-is-healthy-sign",
+   "published": "2026-12-02T11:42:11+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-02/goldman-s-kaplan-says-credit-spreads-widening-is-healthy-sign",
+     "title": "Goldman’s Kaplan Says Credit Spreads Widening Is Healthy Sign"
+    }
+   ],
+   "ids": [
+    "66518309b263"
+   ],
+   "snippet": "Widening credit spreads, particularly in junk debt, are “a good thing” as investors weigh risks from artificial intelligence disruption and rising leverage, according to Goldman Sachs Group Inc.’s Rob Kaplan.",
+   "prescore": 2.8,
+   "headline": "Goldman’s Kaplan Says Credit Spreads Widening Is Healthy Sign",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Widening credit spreads, particularly in junk debt, are “a good thing” as investors weigh risks from artificial intelligence disruption and rising leverage, according to Goldman Sachs Group Inc.’s Rob Kaplan.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15010,28 +15343,28 @@
    "ai": false
   },
   {
-   "id": "7301e3636219",
-   "title": "All the Bonds Are for AI",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbXdCWUpLX3kzanUwTGxBNHZ3OXZDV1RpZDhpbVVfUmVETlRwSGs2LTUtY2pqcVJCLTRzT0pCQkQtM0E5YlpaNjdqMkp6ak5lVXVFRFFZdWFTY3NEdFRVWTZVV2lGVDVpcHhnQkFxZWNGazQyU0hzaUprbWtVTkpLSVdYcWhSZ1lo?oc=5",
-   "published": "2026-12-02T11:17:13+00:00",
+   "id": "822bf7a581d3",
+   "title": "Warren Buffett Dies at 96, Nvidia’s Huang Accused of ‘Willful Blindness’",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/the-opening-trade-12-02-2026-video",
+   "published": "2026-12-02T11:17:03+00:00",
    "region": "INTL",
    "outlets": [
     {
      "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbXdCWUpLX3kzanUwTGxBNHZ3OXZDV1RpZDhpbVVfUmVETlRwSGs2LTUtY2pqcVJCLTRzT0pCQkQtM0E5YlpaNjdqMkp6ak5lVXVFRFFZdWFTY3NEdFRVWTZVV2lGVDVpcHhnQkFxZWNGazQyU0hzaUprbWtVTkpLSVdYcWhSZ1lo?oc=5",
-     "title": "All the Bonds Are for AI"
+     "link": "https://www.bloomberg.com/news/videos/2026-12-02/the-opening-trade-12-02-2026-video",
+     "title": "Warren Buffett Dies at 96, Nvidia’s Huang Accused of ‘Willful Blindness’"
     }
    ],
    "ids": [
-    "7301e3636219"
+    "822bf7a581d3"
    ],
-   "snippet": "",
+   "snippet": "Warren Buffett, the masterful investor whose eye for underappreciated companies made him a billionaire many times over and a folk hero to stock pickers everywhere, has died. He was 96. Nvidia Chief Executive Officer Jensen Huang demonstrated a “willful blindness” toward national security, US lawmakers said, revealing that he left his phone and computer unattended around a suspected Chinese spy with whom he was having an affair. The Opening Trade has everything you need to know as markets open across Europe. With analysis you won't find anywhere else, we break down the biggest stories of the da",
    "prescore": 2.8,
-   "headline": "All the Bonds Are for AI",
-   "category": "tech",
+   "headline": "Warren Buffett Dies at 96, Nvidia’s Huang Accused of ‘Willful Blindness’",
+   "category": "mercados",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
+   "summary": "Warren Buffett, the masterful investor whose eye for underappreciated companies made him a billionaire many times over and a folk hero to stock pickers everywhere, has died. He was 96. Nvidia Chief Executive Officer Jensen Huang demonstrated a “willful blindness” toward national security, US lawmakers said, revealing that he left his phone and computer unattended around a suspected Chinese spy wit",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15307,6 +15640,72 @@
    "ai": false
   },
   {
+   "id": "e2239f20442f",
+   "title": "How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV1FYTXM5dzVjV3pVWUY3UW1zVXMxRlJuUk9wMWlFb0xGRkcxTGVNdW5UTzlENEJOMTk5dEdIazk3cUVUZmxSR3d6b0YyeTNadUthZTZBMW1RT01xNHZjZUZYRWJRWXRVajRmTHZjRlFXR01CUDIzUDFNMWZMUnY0el9fOWtBeHJPdGNfT2toa0NHNldzQ2NDVmFZVjRmeTdESjBfRDEweW8?oc=5",
+   "published": "2026-12-02T11:02:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV1FYTXM5dzVjV3pVWUY3UW1zVXMxRlJuUk9wMWlFb0xGRkcxTGVNdW5UTzlENEJOMTk5dEdIazk3cUVUZmxSR3d6b0YyeTNadUthZTZBMW1RT01xNHZjZUZYRWJRWXRVajRmTHZjRlFXR01CUDIzUDFNMWZMUnY0el9fOWtBeHJPdGNfT2toa0NHNldzQ2NDVmFZVjRmeTdESjBfRDEweW8?oc=5",
+     "title": "How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter"
+    }
+   ],
+   "ids": [
+    "e2239f20442f"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "66a2c14d1f6f",
+   "title": "Brasil - PIB",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ua2dfckx3ZnVsZl92cThVNDlRbkFjd2NVTkZtZkRQQXlUWExrLWduYWdiRGxGZHNDQXE5TEdiTGNRRlJwbEZlYm5TdkctRVlOVHBTNXhBQmQ?oc=5",
+   "published": "2026-12-02T12:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "TradeMap",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ua2dfckx3ZnVsZl92cThVNDlRbkFjd2NVTkZtZkRQQXlUWExrLWduYWdiRGxGZHNDQXE5TEdiTGNRRlJwbEZlYm5TdkctRVlOVHBTNXhBQmQ?oc=5",
+     "title": "Brasil - PIB"
+    }
+   ],
+   "ids": [
+    "66a2c14d1f6f"
+   ],
+   "snippet": "",
+   "prescore": 2.4,
+   "headline": "Brasil - PIB",
+   "category": "macro",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "5da124a77e38",
    "title": "Raia Drogasil aprova emissão de R$ 500 milhões em debêntures",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdWpYUDdwN0VpeUhUQkc1ZllhMUYtRVNFcDNHTVlkaUxXWnpQQ2RIRWdJVXBRZDFOQXI0Q1MxNXkxMDJRak9vQVV4NXQ0ZW9xRTNmdG81bFg2MThWby11Qy1ZX09JSlZaVEJ5ajNWY21BT0dtX3FUUks4R2M0UkVZQmVkbjFVZ0RZRVhlWEF2OWZLb1NUQ1IwalNZUmxTNm0tVHQ5Slhjc1NfcjhvQlVWODM4OTJBU3I1VTFraw?oc=5",
@@ -15472,6 +15871,171 @@
    "ai": false
   },
   {
+   "id": "e9cc7282a0fb",
+   "title": "Economia brasileira recua 0,4% no terceiro trimestre, primeira queda em mais de cinco anos",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTTJYYm0yWXltUTRITDUwOFhlbHBKQzZTc1dvbkF6Vk1KZk1ob1lVSmh6akRJXy1DUkhiMEQ1RG0xRGVsbFBtMzFhNFNEOHB2VVlVdnFvTzR1UVhqQUd5R1dNZW1LcW9qdnhuT2ZzUEE2aWlSR3BFQkU4dDE2M0gwRzF2TEpYeU51UWdfTGFqV2xnU2dXYnNtQjZLZW9CRWhJVHV4dlMtb0tvVlVTVHFOR1oyTDNSaXFybFdRNEdvSkxFYlZiMGlacXZmeEY?oc=5",
+   "published": "2026-12-02T12:05:44+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTTJYYm0yWXltUTRITDUwOFhlbHBKQzZTc1dvbkF6Vk1KZk1ob1lVSmh6akRJXy1DUkhiMEQ1RG0xRGVsbFBtMzFhNFNEOHB2VVlVdnFvTzR1UVhqQUd5R1dNZW1LcW9qdnhuT2ZzUEE2aWlSR3BFQkU4dDE2M0gwRzF2TEpYeU51UWdfTGFqV2xnU2dXYnNtQjZLZW9CRWhJVHV4dlMtb0tvVlVTVHFOR1oyTDNSaXFybFdRNEdvSkxFYlZiMGlacXZmeEY?oc=5",
+     "title": "Economia brasileira recua 0,4% no terceiro trimestre, primeira queda em mais de cinco anos"
+    }
+   ],
+   "ids": [
+    "e9cc7282a0fb"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Economia brasileira recua 0,4% no terceiro trimestre, primeira queda em mais de cinco anos",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "d6bb35befe5d",
+   "title": "MMG Seeks Minority Stake Sale in Brazilian Nickel Mine for EU Approval",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZWRUeFZJaXlWbHpTU0hmZS1pSEtxODVIMmxxVWhZV3NTWXZkR1JkanFlTFo0U1QtQmR3VUt3WS0xcE5GaGJSMUhtSEpUVVlPMmt4ZHVpOGNGOFczZ1ZqUlE0OW5tUVAwQ01yUUprRHJkWmlUb21wRjZHNFhrV21mMTEzZG82R3hFX1JwOEpDNlpSa1p4dWlFbm1OYzZSUmI5?oc=5",
+   "published": "2026-12-02T12:00:26+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Global Banking & Finance Review",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZWRUeFZJaXlWbHpTU0hmZS1pSEtxODVIMmxxVWhZV3NTWXZkR1JkanFlTFo0U1QtQmR3VUt3WS0xcE5GaGJSMUhtSEpUVVlPMmt4ZHVpOGNGOFczZ1ZqUlE0OW5tUVAwQ01yUUprRHJkWmlUb21wRjZHNFhrV21mMTEzZG82R3hFX1JwOEpDNlpSa1p4dWlFbm1OYzZSUmI5?oc=5",
+     "title": "MMG Seeks Minority Stake Sale in Brazilian Nickel Mine for EU Approval"
+    }
+   ],
+   "ids": [
+    "d6bb35befe5d"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "MMG Seeks Minority Stake Sale in Brazilian Nickel Mine for EU Approval",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "c0354bf1d4ab",
+   "title": "Relógios de luxo, pequenos artesãos e um negócio milionário: a estratégia do The Club",
+   "link": "https://www.infomoney.com.br/business/relogios-de-luxo-the-club-estrategia-negocios/",
+   "published": "2026-12-02T12:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/business/relogios-de-luxo-the-club-estrategia-negocios/",
+     "title": "Relógios de luxo, pequenos artesãos e um negócio milionário: a estratégia do The Club"
+    }
+   ],
+   "ids": [
+    "c0354bf1d4ab"
+   ],
+   "snippet": "Criado por Cassiano Scarambone, o grupo mira colecionadores que buscam exclusividade e valorizam o trabalho artesanal The post Relógios de luxo, pequenos artesãos e um negócio milionário: a estratégia do The Club appeared first on InfoMoney .",
+   "prescore": 2.2,
+   "headline": "Relógios de luxo, pequenos artesãos e um negócio milionário: a estratégia do The Club",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Criado por Cassiano Scarambone, o grupo mira colecionadores que buscam exclusividade e valorizam o trabalho artesanal The post Relógios de luxo, pequenos artesãos e um negócio milionário: a estratégia do The Club appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "98ca3300180d",
+   "title": "EXCLUSIVE: MMG eyes sale of equity stake in Brazilian nickel mine to get EU approval for Anglo American deal",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWVrNmQ5aG1jNGYyQnhCaVRJQWRSZ3p4cjNVa2ZIN3NyOEVzaEVhemFYUDhwMXFJcWY1ODNNZHpIYUttZnktZnlGWXdaQzczVV9fVzNOYnVka0JzZXZuZ3hzRE9GN2U5RW5uZnltc3E0aWhGNndpdmJkNHBRNTAxM2Fvak9Ja1IyR1dLYkV2Rnhwbl9oN01WQ1pvRkY3OE1NZHlHSFhWSDI4U0pCWDlIdWFBS3RKQk1uaVMxYlhB?oc=5",
+   "published": "2026-12-02T11:54:53+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWVrNmQ5aG1jNGYyQnhCaVRJQWRSZ3p4cjNVa2ZIN3NyOEVzaEVhemFYUDhwMXFJcWY1ODNNZHpIYUttZnktZnlGWXdaQzczVV9fVzNOYnVka0JzZXZuZ3hzRE9GN2U5RW5uZnltc3E0aWhGNndpdmJkNHBRNTAxM2Fvak9Ja1IyR1dLYkV2Rnhwbl9oN01WQ1pvRkY3OE1NZHlHSFhWSDI4U0pCWDlIdWFBS3RKQk1uaVMxYlhB?oc=5",
+     "title": "EXCLUSIVE: MMG eyes sale of equity stake in Brazilian nickel mine to get EU approval for Anglo American deal"
+    }
+   ],
+   "ids": [
+    "98ca3300180d"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "EXCLUSIVE: MMG eyes sale of equity stake in Brazilian nickel mine to get EU approval for Anglo American deal",
+   "category": "mna",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "0a08f7a71070",
+   "title": "Da Coca-Cola à Apple: veja as apostas que construíram o legado de Buffett",
+   "link": "https://www.infomoney.com.br/onde-investir/da-coca-cola-a-apple-veja-as-apostas-que-construiram-o-legado-de-buffett/",
+   "published": "2026-12-02T11:54:26+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/onde-investir/da-coca-cola-a-apple-veja-as-apostas-que-construiram-o-legado-de-buffett/",
+     "title": "Da Coca-Cola à Apple: veja as apostas que construíram o legado de Buffett"
+    }
+   ],
+   "ids": [
+    "0a08f7a71070"
+   ],
+   "snippet": "Das posições mantidas por mais de três décadas à virada para a tecnologia, veja os investimentos que marcaram a carreira do investidor e o que já mudou na Berkshire sob Greg Abel The post Da Coca-Cola à Apple: veja as apostas que construíram o legado de Buffett appeared first on InfoMoney .",
+   "prescore": 2.2,
+   "headline": "Da Coca-Cola à Apple: veja as apostas que construíram o legado de Buffett",
+   "category": "tech",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Das posições mantidas por mais de três décadas à virada para a tecnologia, veja os investimentos que marcaram a carreira do investidor e o que já mudou na Berkshire sob Greg Abel The post Da Coca-Cola à Apple: veja as apostas que construíram o legado de Buffett appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "4e196b380847",
    "title": "PF investiga diretor da Anvisa por favorecer empresas de canetas emagrecedoras",
    "link": "https://www.infomoney.com.br/brasil/pf-investiga-diretor-da-anvisa-por-favorecer-empresas-de-canetas-emagrecedoras/",
@@ -15604,138 +16168,6 @@
    "ai": false
   },
   {
-   "id": "d156c7d11c0a",
-   "title": "Mendonça mantém prisão preventiva de dois alvos das investigações sobre INSS",
-   "link": "https://www.infomoney.com.br/brasil/mendonca-mantem-prisao-preventiva-de-dois-alvos-das-investigacoes-sobre-inss/",
-   "published": "2026-12-02T11:39:05+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/brasil/mendonca-mantem-prisao-preventiva-de-dois-alvos-das-investigacoes-sobre-inss/",
-     "title": "Mendonça mantém prisão preventiva de dois alvos das investigações sobre INSS"
-    }
-   ],
-   "ids": [
-    "d156c7d11c0a"
-   ],
-   "snippet": "Alexandre Caetano dos Reis é contador e apontado como sócio do Careca do INSS The post Mendonça mantém prisão preventiva de dois alvos das investigações sobre INSS appeared first on InfoMoney .",
-   "prescore": 2.2,
-   "headline": "Mendonça mantém prisão preventiva de dois alvos das investigações sobre INSS",
-   "category": "mercados",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Alexandre Caetano dos Reis é contador e apontado como sócio do Careca do INSS The post Mendonça mantém prisão preventiva de dois alvos das investigações sobre INSS appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "02fee0f7e0b6",
-   "title": "Estapar informa incidente de segurança que expôs dados de cartões de pagamento",
-   "link": "https://www.infomoney.com.br/brasil/estapar-informa-incidente-de-seguranca-que-expos-dados-de-cartoes-de-pagamento/",
-   "published": "2026-12-02T11:36:16+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/brasil/estapar-informa-incidente-de-seguranca-que-expos-dados-de-cartoes-de-pagamento/",
-     "title": "Estapar informa incidente de segurança que expôs dados de cartões de pagamento"
-    }
-   ],
-   "ids": [
-    "02fee0f7e0b6"
-   ],
-   "snippet": "O caso foi comunicado à Agência Nacional de Proteção de Dados (ANPD) e aos emissores dos cartões The post Estapar informa incidente de segurança que expôs dados de cartões de pagamento appeared first on InfoMoney .",
-   "prescore": 2.2,
-   "headline": "Estapar informa incidente de segurança que expôs dados de cartões de pagamento",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "O caso foi comunicado à Agência Nacional de Proteção de Dados (ANPD) e aos emissores dos cartões The post Estapar informa incidente de segurança que expôs dados de cartões de pagamento appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "776fa4e95c60",
-   "title": "PF aponta ‘perfil violento’ de ex-Master e diz que banqueiro mantinha milícia privada",
-   "link": "https://www.infomoney.com.br/brasil/pf-aponta-perfil-violento-de-ex-master-e-diz-que-banqueiro-mantinha-milicia-privada/",
-   "published": "2026-12-02T11:33:20+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/brasil/pf-aponta-perfil-violento-de-ex-master-e-diz-que-banqueiro-mantinha-milicia-privada/",
-     "title": "PF aponta ‘perfil violento’ de ex-Master e diz que banqueiro mantinha milícia privada"
-    }
-   ],
-   "ids": [
-    "776fa4e95c60"
-   ],
-   "snippet": "Preso no sábado, Augusto Lima é suspeito de mobilizar policiais militares para ações de intimidação e de descumprir medidas cautelares impostas pela Justiça The post PF aponta ‘perfil violento’ de ex-Master e diz que banqueiro mantinha milícia privada appeared first on InfoMoney .",
-   "prescore": 2.2,
-   "headline": "PF aponta ‘perfil violento’ de ex-Master e diz que banqueiro mantinha milícia privada",
-   "category": "mercados",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Preso no sábado, Augusto Lima é suspeito de mobilizar policiais militares para ações de intimidação e de descumprir medidas cautelares impostas pela Justiça The post PF aponta ‘perfil violento’ de ex-Master e diz que banqueiro mantinha milícia privada appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "1d37eca03c28",
-   "title": "Planalto avalia nomes de carreira para comandar o Banco do Brasil",
-   "link": "https://www.infomoney.com.br/politica/planalto-avalia-nomes-de-carreira-para-comandar-o-banco-do-brasil/",
-   "published": "2026-12-02T11:30:31+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/politica/planalto-avalia-nomes-de-carreira-para-comandar-o-banco-do-brasil/",
-     "title": "Planalto avalia nomes de carreira para comandar o Banco do Brasil"
-    }
-   ],
-   "ids": [
-    "1d37eca03c28"
-   ],
-   "snippet": "Entre os citados estão Paulo Caffarelli e Marcelo Labuto, que já presidiram a instituição The post Planalto avalia nomes de carreira para comandar o Banco do Brasil appeared first on InfoMoney .",
-   "prescore": 2.2,
-   "headline": "Planalto avalia nomes de carreira para comandar o Banco do Brasil",
-   "category": "politica",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Entre os citados estão Paulo Caffarelli e Marcelo Labuto, que já presidiram a instituição The post Planalto avalia nomes de carreira para comandar o Banco do Brasil appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "80453eb1bc30",
    "title": "Leilão de baterias promete competição, mesmo com ausências e incertezas sobre custos",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTng0d2ZuY09wU0FmNEtTRzlXY3o4dFVFR1MtaXZ1bk1zSHplVVo5bTBrWmc2RE9QLU95UmlxMjBMSWxzeElDUG1sMHd2cWxRbll3alItOXZpd2Z5VHdJanZERzlGaVlBWjVnb3I1bnNJalV3ZWVaS1l6VWZhYjFEUTlqcXVSZ2ExS1M2NEFGeDFTcjFNbExr0gGcAUFVX3lxTE1MVW9FVm04bFV6bXA3UTJhclJKcHAzM05KaXM3SDdxaFVtbW5vMzlXeEYzV2Y1Y212MEN5N0Y4SFpXNUprN0RpbHkybC0xZ04xdURnd0RISm9KY3lnZWdDSWNacGJJOTFtaEVJVWlzLUdCMkh4dU9la1lyWHloYVo5Wm5ra3NqdHltMnhlLWw3aGlqTHlsdGtRc2VYOA?oc=5",
@@ -15802,34 +16234,166 @@
    "ai": false
   },
   {
-   "id": "b55273fbac49",
+   "id": "7ebe8a9d127e",
+   "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+   "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+   "published": "2026-12-02T12:10:29+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+     "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says"
+    }
+   ],
+   "ids": [
+    "7ebe8a9d127e"
+   ],
+   "snippet": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
+   "prescore": 2.0,
+   "headline": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+   "category": "tech",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "0ac41c875ab2",
+   "title": "Conselho da Azzas 2154 inicia divisão da companhia em Arezzo&Co e Soma",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/conselho-da-azzas-2154-inicia-divisao-da-companhia-em-arezzoco-e-soma.shtml",
+   "published": "2026-12-02T12:03:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/conselho-da-azzas-2154-inicia-divisao-da-companhia-em-arezzoco-e-soma.shtml",
+     "title": "Conselho da Azzas 2154 inicia divisão da companhia em Arezzo&Co e Soma"
+    }
+   ],
+   "ids": [
+    "0ac41c875ab2"
+   ],
+   "snippet": "O conselho de administração da Azzas 2154 autorizou na última segunda-feira (30) o início da reorganização interna da companhia, cujo objetivo é dividi-la em duas empresas: Arezzo&Co e Soma. Leia mais (12/02/2026 - 09h03)",
+   "prescore": 2.0,
+   "headline": "Conselho da Azzas 2154 inicia divisão da companhia em Arezzo&Co e Soma",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O conselho de administração da Azzas 2154 autorizou na última segunda-feira (30) o início da reorganização interna da companhia, cujo objetivo é dividi-la em duas empresas: Arezzo&Co e Soma. Leia mais (12/02/2026 - 09h03)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "2d78682ad20c",
+   "title": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
+   "link": "https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html",
+   "published": "2026-12-02T12:00:01+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html",
+     "title": "Mortgage refinance demand plunges 13%, even as rates briefly fall back"
+    }
+   ],
+   "ids": [
+    "2d78682ad20c"
+   ],
+   "snippet": "Mortgage rates fell last week, but it wasn't enough to spur demand, especially in refinances. Borrowers continue to seek savings in adjustable-rate loans.",
+   "prescore": 2.0,
+   "headline": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Mortgage rates fell last week, but it wasn't enough to spur demand, especially in refinances. Borrowers continue to seek savings in adjustable-rate loans.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "5eff824d7bad",
+   "title": "Macy's posts sixth straight quarter of comparable sales growth",
+   "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+   "published": "2026-12-02T11:59:12+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+     "title": "Macy's posts sixth straight quarter of comparable sales growth"
+    }
+   ],
+   "ids": [
+    "5eff824d7bad"
+   ],
+   "snippet": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+   "prescore": 2.0,
+   "headline": "Macy's posts sixth straight quarter of comparable sales growth",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "8cdf6af344e9",
    "title": "TELUS announces agreement to sell TELUS Health's Retirement and Benefits Solutions business to Birch Hill",
-   "link": "https://www.prnewswire.com/news-releases/telus-announces-agreement-to-sell-telus-health-s-retirement-and-benefits-solutions-business-to-birch-hill-825598290.html",
+   "link": "https://www.prnewswire.com/news-releases/telus-announces-agreement-to-sell-telus-healths-retirement-and-benefits-solutions-business-to-birch-hill-302955284.html",
    "published": "2026-12-02T11:45:00+00:00",
    "region": "INTL",
    "outlets": [
     {
      "source": "PR Newswire (M&A)",
-     "link": "https://www.prnewswire.com/news-releases/telus-announces-agreement-to-sell-telus-health-s-retirement-and-benefits-solutions-business-to-birch-hill-825598290.html",
+     "link": "https://www.prnewswire.com/news-releases/telus-announces-agreement-to-sell-telus-healths-retirement-and-benefits-solutions-business-to-birch-hill-302955284.html",
      "title": "TELUS announces agreement to sell TELUS Health's Retirement and Benefits Solutions business to Birch Hill"
     },
     {
      "source": "PR Newswire (M&A)",
-     "link": "https://www.prnewswire.com/news-releases/telus-announces-agreement-to-sell-telus-healths-retirement-and-benefits-solutions-business-to-birch-hill-302955284.html",
+     "link": "https://www.prnewswire.com/news-releases/telus-announces-agreement-to-sell-telus-health-s-retirement-and-benefits-solutions-business-to-birch-hill-825598290.html",
      "title": "TELUS announces agreement to sell TELUS Health's Retirement and Benefits Solutions business to Birch Hill"
     }
    ],
    "ids": [
-    "b55273fbac49",
-    "8cdf6af344e9"
+    "8cdf6af344e9",
+    "b55273fbac49"
    ],
-   "snippet": "Transaction supports TELUS' transformation strategy to strengthen core focus in telecom and digital infrastructure Deal gives Birch Hill a scaled platform for accelerated growth in retirement and benefits administration business VANCOUVER, BC, Dec. 2, 2026 /CNW/ -- TELUS Corporation...",
+   "snippet": "Transaction supports TELUS' transformation strategy to strengthen core focus in telecom and digital infrastructure Deal gives Birch Hill a scaled platform for accelerated growth in retirement and benefits administration business VANCOUVER, BC, Dec. 2, 2026 /PRNewswire/ -- TELUS...",
    "prescore": 2.0,
    "headline": "TELUS announces agreement to sell TELUS Health's Retirement and Benefits Solutions business to Birch Hill",
    "category": "mna",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Transaction supports TELUS' transformation strategy to strengthen core focus in telecom and digital infrastructure Deal gives Birch Hill a scaled platform for accelerated growth in retirement and benefits administration business VANCOUVER, BC, Dec. 2, 2026 /CNW/ -- TELUS Corporation...",
+   "summary": "Transaction supports TELUS' transformation strategy to strengthen core focus in telecom and digital infrastructure Deal gives Birch Hill a scaled platform for accelerated growth in retirement and benefits administration business VANCOUVER, BC, Dec. 2, 2026 /PRNewswire/ -- TELUS...",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15856,13 +16420,13 @@
    "ids": [
     "c91121da2244"
    ],
-   "snippet": "O ministro da Fazenda, Dario Durigan , e o futuro titular da pasta, Luiz Carlos Trabuco , se reúnem nesta quarta-feira (2) em Brasília. Leia mais (12/02/2026 - 08h39)",
+   "snippet": "O ministro da Fazenda , Dario Durigan , e o futuro titular da pasta, Luiz Carlos Trabuco , se reúnem nesta quarta-feira (2) em Brasília. A expectativa é que ele inicie com Durigan as discussões sobre a transição de equipes na pasta e sobre medidas adicionais de ajuste fiscal. Leia mais (12/02/2026 - 08h39)",
    "prescore": 2.0,
    "headline": "Trabuco e Durigan se reúnem em Brasília, em meio à transição na Fazenda e discussão de novo ajuste",
-   "category": "politica",
+   "category": "macro",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "O ministro da Fazenda, Dario Durigan , e o futuro titular da pasta, Luiz Carlos Trabuco , se reúnem nesta quarta-feira (2) em Brasília. Leia mais (12/02/2026 - 08h39)",
+   "summary": "O ministro da Fazenda , Dario Durigan , e o futuro titular da pasta, Luiz Carlos Trabuco , se reúnem nesta quarta-feira (2) em Brasília. A expectativa é que ele inicie com Durigan as discussões sobre a transição de equipes na pasta e sobre medidas adicionais de ajuste fiscal. Leia mais (12/02/2026 - 08h39)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16072,138 +16636,6 @@
    "ai": false
   },
   {
-   "id": "05da4c07a151",
-   "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-   "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-   "published": "2026-12-02T11:17:47+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders"
-    }
-   ],
-   "ids": [
-    "05da4c07a151"
-   ],
-   "snippet": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
-   "prescore": 2.0,
-   "headline": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-   "category": "internacional",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "a1cab459ae8d",
-   "title": "PF prende duas pessoas em operação sobre desvios de emendas para hospitais do RS",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pf-prende-duas-pessoas-em-operacao-sobre-desvios-de-emendas-para-hospitais-do-rs.shtml",
-   "published": "2026-12-02T11:17:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pf-prende-duas-pessoas-em-operacao-sobre-desvios-de-emendas-para-hospitais-do-rs.shtml",
-     "title": "PF prende duas pessoas em operação sobre desvios de emendas para hospitais do RS"
-    }
-   ],
-   "ids": [
-    "a1cab459ae8d"
-   ],
-   "snippet": "A Polícia Federal cumpriu dois mandados de prisão preventiva (sem tempo determinado) e 14 de busca e apreensão nesta quarta-feira (2) na operação EmendaFest 2, sobre suspeitas de um esquema de desvio de recursos públicos oriundos de emendas parlamentares destinadas a hospitais do Rio Grande do Sul. Leia mais (12/02/2026 - 08h17)",
-   "prescore": 2.0,
-   "headline": "PF prende duas pessoas em operação sobre desvios de emendas para hospitais do RS",
-   "category": "internacional",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "A Polícia Federal cumpriu dois mandados de prisão preventiva (sem tempo determinado) e 14 de busca e apreensão nesta quarta-feira (2) na operação EmendaFest 2, sobre suspeitas de um esquema de desvio de recursos públicos oriundos de emendas parlamentares destinadas a hospitais do Rio Grande do Sul. Leia mais (12/02/2026 - 08h17)",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "c7f78ffb6eca",
-   "title": "May River Capital Completes Sale of Parameter to Acuity",
-   "link": "https://www.prnewswire.com/news-releases/may-river-capital-completes-sale-of-parameter-to-acuity-302952779.html",
-   "published": "2026-12-02T11:05:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "PR Newswire (M&A)",
-     "link": "https://www.prnewswire.com/news-releases/may-river-capital-completes-sale-of-parameter-to-acuity-302952779.html",
-     "title": "May River Capital Completes Sale of Parameter to Acuity"
-    }
-   ],
-   "ids": [
-    "c7f78ffb6eca"
-   ],
-   "snippet": "CHICAGO, Dec. 2, 2026 /PRNewswire/ -- May River Capital today announced that its portfolio company Parameter has been acquired by Acuity (NYSE: AYI) for a purchase price of $675 million. Acuity is a market-leading industrial technology company with businesses spanning lighting, building...",
-   "prescore": 2.0,
-   "headline": "May River Capital Completes Sale of Parameter to Acuity",
-   "category": "mna",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "CHICAGO, Dec. 2, 2026 /PRNewswire/ -- May River Capital today announced that its portfolio company Parameter has been acquired by Acuity (NYSE: AYI) for a purchase price of $675 million. Acuity is a market-leading industrial technology company with businesses spanning lighting, building...",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "0682879fa38b",
-   "title": "Althaia projeta incremento na receita de R$ 300 mi com aprovação de caneta emagrecedora",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/althaia-projeta-incremento-na-receita-de-r-300-mi-com-aprovacao-de-caneta-emagrecedora.shtml",
-   "published": "2026-12-02T11:00:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/althaia-projeta-incremento-na-receita-de-r-300-mi-com-aprovacao-de-caneta-emagrecedora.shtml",
-     "title": "Althaia projeta incremento na receita de R$ 300 mi com aprovação de caneta emagrecedora"
-    }
-   ],
-   "ids": [
-    "0682879fa38b"
-   ],
-   "snippet": "A indústria farmacêutica Althaia, com sede em Atibaia (67 km de São Paulo), projeta um incremento de R$ 300 milhões no faturamento para 2027 com o início das vendas do Moduclick, medicamento para diabetes tipo 2, esteatose hepática e para perda de peso. Leia mais (12/02/2026 - 08h00)",
-   "prescore": 2.0,
-   "headline": "Althaia projeta incremento na receita de R$ 300 mi com aprovação de caneta emagrecedora",
-   "category": "mna",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "A indústria farmacêutica Althaia, com sede em Atibaia (67 km de São Paulo), projeta um incremento de R$ 300 milhões no faturamento para 2027 com o início das vendas do Moduclick, medicamento para diabetes tipo 2, esteatose hepática e para perda de peso. Leia mais (12/02/2026 - 08h00)",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "754ba165d60f",
    "title": "Blue Moon Completes Sale of Blue Moon Norway to ACG Metals Limited and Sale of Nye Sulitjelma Gruver AS to VMS Explorations AS",
    "link": "https://www.prnewswire.com/news-releases/blue-moon-completes-sale-of-blue-moon-norway-to-acg-metals-limited-and-sale-of-nye-sulitjelma-gruver-as-to-vms-explorations-as-302954691.html",
@@ -16226,6 +16658,171 @@
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "TORONTO, Dec. 2, 2026 /PRNewswire/ -- Blue Moon Metals Inc. (\"Blue Moon\" or the \"Company\") (TSXV: MOON) (NASDAQ: BMM) is pleased to announce that it has completed the previously announced sale of 100% of the outstanding equity securities of Blue Moon Norway AS (\"Blue Moon Norway\"), which...",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "11c43ff7f2c8",
+   "title": "Economia brasileira contrai mais do que o esperado no 3º trimestre de 2026",
+   "link": "https://www.moneytimes.com.br/economia-brasileira-contrai-mais-do-que-o-esperado-no-3o-trimestre-de-2026/",
+   "published": "2026-12-02T12:09:31+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/economia-brasileira-contrai-mais-do-que-o-esperado-no-3o-trimestre-de-2026/",
+     "title": "Economia brasileira contrai mais do que o esperado no 3º trimestre de 2026"
+    }
+   ],
+   "ids": [
+    "11c43ff7f2c8"
+   ],
+   "snippet": "O Produto Interno Bruto (PIB) brasileiro recuou 0,4% no terceiro trimestre de 2026 (3T26), segundo dados divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE) nesta quarta-feira (2). Na comparação anual, o PIB avançou 1,1%. A mediana das projeções do Broadcast apontava para uma contração de 0,2%, o primeiro recuo desde a época da pandemia. […]",
+   "prescore": 1.8,
+   "headline": "Economia brasileira contrai mais do que o esperado no 3º trimestre de 2026",
+   "category": "macro",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O Produto Interno Bruto (PIB) brasileiro recuou 0,4% no terceiro trimestre de 2026 (3T26), segundo dados divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE) nesta quarta-feira (2). Na comparação anual, o PIB avançou 1,1%. A mediana das projeções do Broadcast apontava para uma contração de 0,2%, o primeiro recuo desde a época da pandemia. […]",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "07409e51f87f",
+   "title": "Bradesco é condenado a pagar R$ 800 mil por exigir trabalho após bater ponto",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/02/bradesco-e-condenado-por-exigir-trabalho-apos-bater-ponto.ghtml",
+   "published": "2026-12-02T12:02:19+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/02/bradesco-e-condenado-por-exigir-trabalho-apos-bater-ponto.ghtml",
+     "title": "Bradesco é condenado a pagar R$ 800 mil por exigir trabalho após bater ponto"
+    }
+   ],
+   "ids": [
+    "07409e51f87f"
+   ],
+   "snippet": "Ilustração de logo do Bradesco. Reuters O Tribunal Superior do Trabalho (TST) manteve a condenação do Bradesco por exigir que funcionários de uma agência no Rio de Janeiro continuassem trabalhando mesmo após registrar o fim do expediente. A prática fazia com que parte das horas extras não fosse registrada e nem paga. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 A decisão foi tomada pela 2ª Turma do tribunal, que reconheceu a ocorrência de dano moral coletivo. Esse tipo de indenização é aplicado quando uma conduta prejudica um grupo de pessoas, e não apenas uma vítima individualmente. ",
+   "prescore": 1.8,
+   "headline": "Bradesco é condenado a pagar R$ 800 mil por exigir trabalho após bater ponto",
+   "category": "mna",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Ilustração de logo do Bradesco. Reuters O Tribunal Superior do Trabalho (TST) manteve a condenação do Bradesco por exigir que funcionários de uma agência no Rio de Janeiro continuassem trabalhando mesmo após registrar o fim do expediente. A prática fazia com que parte das horas extras não fosse registrada e nem paga. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 A decisão foi tomada pela 2",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "b53a800a8e9f",
+   "title": "Começar a investir: Conheça simulador que pode auxiliar nos primeiros passos para sair da poupança",
+   "link": "https://www.moneytimes.com.br/comecar-a-investir-conheca-simulador-que-pode-auxiliar-nos-primeiros-passos-para-sair-da-poupanca-lbrdbb114/",
+   "published": "2026-12-02T12:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/comecar-a-investir-conheca-simulador-que-pode-auxiliar-nos-primeiros-passos-para-sair-da-poupanca-lbrdbb114/",
+     "title": "Começar a investir: Conheça simulador que pode auxiliar nos primeiros passos para sair da poupança"
+    }
+   ],
+   "ids": [
+    "b53a800a8e9f"
+   ],
+   "snippet": "No mercado financeiro, a decisão de sair da poupança para buscar ganhos em outros ativos pode parecer o primeiro passo para “começar a investir” de fato. Isso se dá porque, geralmente, a poupança é escolhida por brasileiros que possuem menos familiaridade com o mundo dos investimentos, sem saber que, apesar de segura, a modalidade conta […]",
+   "prescore": 1.8,
+   "headline": "Começar a investir: Conheça simulador que pode auxiliar nos primeiros passos para sair da poupança",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "No mercado financeiro, a decisão de sair da poupança para buscar ganhos em outros ativos pode parecer o primeiro passo para “começar a investir” de fato. Isso se dá porque, geralmente, a poupança é escolhida por brasileiros que possuem menos familiaridade com o mundo dos investimentos, sem saber que, apesar de segura, a modalidade conta […]",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "a886c39f4635",
+   "title": "Arábia Saudita abre investigação contra frango do Brasil; país é o segundo maior comprador do produto nacional",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/02/arabia-saudita-abre-investigacao-contra-frango-do-brasil.ghtml",
+   "published": "2026-12-02T11:58:01+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/02/arabia-saudita-abre-investigacao-contra-frango-do-brasil.ghtml",
+     "title": "Arábia Saudita abre investigação contra frango do Brasil; país é o segundo maior comprador do produto nacional"
+    }
+   ],
+   "ids": [
+    "a886c39f4635"
+   ],
+   "snippet": "Frango Ministério da Agricultura A Arábia Saudita abriu uma investigação antidumping contra as importações de frango congelado do Brasil, da França, da Rússia e da Ucrânia. O anúncio foi publicado pela Autoridade Geral de Comércio Exterior (GAFT, na sigla em inglês) do país, em 1º de dezembro. ➡️Dumping é a prática de exportar um produto por um preço abaixo do cobrado no mercado de origem. A investigação começou com uma queixa da Al-Watania Poultry, uma das produtoras sauditas de frango. O pedido teve o apoio de outras cinco empresas do setor: Golden Chicken Farms, Almarai, Fakieh Poultry Farm",
+   "prescore": 1.8,
+   "headline": "Arábia Saudita abre investigação contra frango do Brasil; país é o segundo maior comprador do produto nacional",
+   "category": "mercados",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Frango Ministério da Agricultura A Arábia Saudita abriu uma investigação antidumping contra as importações de frango congelado do Brasil, da França, da Rússia e da Ucrânia. O anúncio foi publicado pela Autoridade Geral de Comércio Exterior (GAFT, na sigla em inglês) do país, em 1º de dezembro. ➡️Dumping é a prática de exportar um produto por um preço abaixo do cobrado no mercado de origem. A inves",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "d199dd55f2b9",
+   "title": "As 7 lições de Warren Buffett, o bilionário que começou a investir aos 11 anos e se aposentou com US$ 144 bilhões",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/02/as-7-licoes-de-warren-buffett-o-bilionario-que-comecou-a-investir-aos-11-anos-e-se-aposentou-com-us-144-bilhoes.ghtml",
+   "published": "2026-12-02T11:56:12+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/02/as-7-licoes-de-warren-buffett-o-bilionario-que-comecou-a-investir-aos-11-anos-e-se-aposentou-com-us-144-bilhoes.ghtml",
+     "title": "As 7 lições de Warren Buffett, o bilionário que começou a investir aos 11 anos e se aposentou com US$ 144 bilhões"
+    }
+   ],
+   "ids": [
+    "d199dd55f2b9"
+   ],
+   "snippet": "Warren Buffett começou a investir com 11 anos — e, ao se aposentar, tinha fortuna de mais de US$ 140 bilhões REUTERS O bilionário americano e filantropo Warren Buffett, que morreu na terça-feira (1º/12), aos 96 anos, era considerado por muitos o maior criador de riqueza do mundo. Ele foi um dos investidores mais bem-sucedidos de todos os tempos e uma das pessoas mais ricas do planeta. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 Nascido em 1930, Warren Buffett começou sua trajetória como investidor ainda muito jovem. Ele comprou suas primeiras ações aos 11 anos e fez sua primeira decl",
+   "prescore": 1.8,
+   "headline": "As 7 lições de Warren Buffett, o bilionário que começou a investir aos 11 anos e se aposentou com US$ 144 bilhões",
+   "category": "mercados",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Warren Buffett começou a investir com 11 anos — e, ao se aposentar, tinha fortuna de mais de US$ 140 bilhões REUTERS O bilionário americano e filantropo Warren Buffett, que morreu na terça-feira (1º/12), aos 96 anos, era considerado por muitos o maior criador de riqueza do mundo. Ele foi um dos investidores mais bem-sucedidos de todos os tempos e uma das pessoas mais ricas do planeta. 🗒️ Tem algum",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16402,6 +16999,39 @@
    "ai": false
   },
   {
+   "id": "983e2cfb07a1",
+   "title": "Bombardeio russo contra estação de ônibus na Ucrânia deixa 6 mortos e 13 feridos",
+   "link": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/02/bombardeio-russo-estacao-onibus-kharkiv-ucrania-mortos-feridos.ghtml",
+   "published": "2026-12-02T11:59:08+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/02/bombardeio-russo-estacao-onibus-kharkiv-ucrania-mortos-feridos.ghtml",
+     "title": "Bombardeio russo contra estação de ônibus na Ucrânia deixa 6 mortos e 13 feridos"
+    }
+   ],
+   "ids": [
+    "983e2cfb07a1"
+   ],
+   "snippet": "Equipes de emergência inspecionam cadáveres após bombardeio russo em estação de ônibus em Kharkiv, na Ucrânia, em 2 de dezembro de 2026. REUTERS/Vyacheslav Madiyevskyy Um bombardeio russo atingiu uma estação de ônibus em Kharkiv, na Ucrânia, e deixou seis mortos e 13 feridos, segundo autoridades ucranianas. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O presidente ucraniano, Volodymyr Zelensky, afirmou que o ataque foi \"deliberado\" e enquanto civis aguardavam pelo transporte. \"Um ataque russo horrível à rodoviária no centro de Kharkiv. O ataque foi realizado deliberadamente pela",
+   "prescore": 1.6,
+   "headline": "Bombardeio russo contra estação de ônibus na Ucrânia deixa 6 mortos e 13 feridos",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Equipes de emergência inspecionam cadáveres após bombardeio russo em estação de ônibus em Kharkiv, na Ucrânia, em 2 de dezembro de 2026. REUTERS/Vyacheslav Madiyevskyy Um bombardeio russo atingiu uma estação de ônibus em Kharkiv, na Ucrânia, e deixou seis mortos e 13 feridos, segundo autoridades ucranianas. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O presidente ucraniano, Volodym",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "fd656bf696f9",
    "title": "Brasil tem 7 restaurantes entre os 50 melhores da América Latina; veja ranking",
    "link": "https://g1.globo.com/turismo-e-viagem/noticia/2026/12/02/brasil-tem-7-restaurantes-entre-os-50-melhores-da-america-latina-veja-ranking.ghtml",
@@ -16417,7 +17047,7 @@
    "ids": [
     "fd656bf696f9"
    ],
-   "snippet": "Prato do restaurante Tuju, de São Paulo, que ficou em 3º lugar no ranking de 2026 da premiação 50 Best, da revista Restaurant. Divulgação/ 50 Best O Brasil emplacou sete nomes na lista dos 50 melhores restaurantes da América Latina, segundo o ranking realizado anualmente pela premiação \"50 Best\" e divulgado na noite de terça-feira (1º). O Tuju, de São Paulo, conquistou o 3º lugar, a melhor posição de um restaurante brasileiro no ranking. 👉 O \"50 Best\" é um ranking feito pela revista \"Restaurant\" desde 2002 para premiar os 50 melhores restaurantes do mundo, anunciados anualmente em uma cerimôni",
+   "snippet": "Prato do restaurante Tuju, de São Paulo, que ficou em 3º lugar no ranking de 2026 da premiação 50 Best, da revista Restaurant. Divulgação/ 50 Best O Brasil emplacou sete nomes na lista dos 50 melhores restaurantes da América Latina, segundo o ranking realizado anualmente pela premiação \"50 Best\" e divulgado na noite de terça-feira (1º). O Tuju, de São Paulo, conquistou o 3º lugar, a melhor posição de um restaurante brasileiro no ranking e uma escalada de cinco posições — na lista do ano passado, o Tuju ficou na 8ª posição. Apareceram na lista os seguintes brasileiros: Tuji, São Paulo; Nelita, ",
    "prescore": 1.6,
    "headline": "Brasil tem 7 restaurantes entre os 50 melhores da América Latina; veja ranking",
    "category": "empresas",
@@ -16524,14 +17154,14 @@
    "id": "g1-economia",
    "name": "g1",
    "ok": true,
-   "count": 54,
+   "count": 57,
    "error": null
   },
   {
    "id": "g1-politica",
    "name": "g1",
    "ok": true,
-   "count": 50,
+   "count": 49,
    "error": null
   },
   {
@@ -16559,7 +17189,7 @@
    "id": "bloomberg-deals",
    "name": "Bloomberg",
    "ok": true,
-   "count": 59,
+   "count": 60,
    "error": null
   },
   {
@@ -16608,21 +17238,21 @@
    "id": "q-mna-br",
    "name": "Radar M&A Brasil",
    "ok": true,
-   "count": 29,
+   "count": 57,
    "error": null
   },
   {
    "id": "q-ecm-br",
    "name": "Radar Mercado de Capitais",
    "ok": true,
-   "count": 25,
+   "count": 45,
    "error": null
   },
   {
    "id": "q-mna-latam",
    "name": "Radar M&A LatAm",
    "ok": true,
-   "count": 28,
+   "count": 25,
    "error": null
   },
   {
@@ -16642,9 +17272,9 @@
   {
    "id": "bcb",
    "name": "Banco Central (Selic, IPCA, Focus)",
-   "ok": false,
+   "ok": true,
    "count": 3,
-   "error": "SGS 13522: HTTPError"
+   "error": null
   }
  ],
  "official": {
@@ -16824,6 +17454,10 @@
     "value": 13.75,
     "date": "09/12/2026"
    },
+   "ipca_12m": {
+    "value": 4.63,
+    "date": "01/10/2026"
+   },
    "focus": {
     "years": [
      "2026",
@@ -16849,15 +17483,11 @@
      "2026": 5.6,
      "2027": 5.5
     }
-   },
-   "ipca_12m": {
-    "value": 4.63,
-    "date": "01/10/2026"
    }
   },
   "cvm_through": "2026-12-01",
   "cvm_realtime": true,
-  "fetched_at": "2026-12-02T11:53",
+  "fetched_at": "2026-12-02T12:15",
   "complete": false,
   "v": 5
  },
@@ -16879,17 +17509,17 @@
   {
    "id": "bcb",
    "name": "Banco Central (Selic, IPCA, Focus)",
-   "ok": false,
+   "ok": true,
    "count": 3,
-   "error": "SGS 13522: HTTPError"
+   "error": null
   }
  ],
  "stats": {
-  "raw": 933,
-  "unique": 549,
-  "unique_all": 896,
+  "raw": 982,
+  "unique": 561,
+  "unique_all": 942,
   "sources_ok": 27,
   "sources_total": 27,
-  "seconds": 15.1
+  "seconds": 9.6
  }
 }
