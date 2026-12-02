@@ -740,6 +740,16 @@ def same_deal_lead(a: dict, b: dict) -> bool:
     return bool(lead_words(a.get("company", "")) & lead_words(b.get("company", "")))
 
 
+def same_company_lead(a: dict, b: dict) -> bool:
+    """A mesma empresa com o nome mais curto ou mais longo ("Fictor" x "Grupo Fictor (RJ) e braço de consignado fora da
+    RJ"; "Vivo" x "Vivo / operadora de fibra alvo"): mesmo sinal, e todas as palavras de um nome estão no outro."""
+    if not a.get("signal") or a.get("signal") != b.get("signal"):
+        return False
+    wa, wb = lead_words(a.get("company", "")), lead_words(b.get("company", ""))
+    small = min(wa, wb, key=len)
+    return bool(small) and any(len(w) >= 4 for w in small) and (wa <= wb or wb <= wa)
+
+
 def dedupe_leads(leads: dict) -> int:
     """Junta os leads da base que são o mesmo com nomes escritos de outro jeito. Devolve quantos foram juntados."""
     first: dict[str, str] = {}
@@ -752,7 +762,7 @@ def dedupe_leads(leads: dict) -> int:
             _merge_lead(leads[first[n]], leads.pop(k))
             merged += 1
             continue
-        older = next((x for x in first.values() if x in leads and same_deal_lead(leads[x], leads[k])), None)
+        older = next((x for x in first.values() if x in leads and (same_deal_lead(leads[x], leads[k]) or same_company_lead(leads[x], leads[k]))), None)
         if older:
             _merge_lead(leads[older], leads.pop(k))
             merged += 1
