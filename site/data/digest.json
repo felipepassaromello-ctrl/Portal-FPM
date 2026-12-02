@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:15:27.845326-03:00",
+ "generated_at": "2026-12-02T09:38:09.452398-03:00",
  "date": "2026-12-02",
  "window": {
   "start": "2026-12-01T08:00:00-03:00",
@@ -10,7 +10,7 @@
  "analysis": {
   "by": "rotina",
   "updated_at": "2026-12-02T08:19:07.425513-03:00",
-  "analyzed": 258
+  "analyzed": 246
  },
  "categories": {
   "mna": "M&A e Deals",
@@ -136,28 +136,28 @@
    "symbol": "BRL=X",
    "name": "Dólar",
    "unit": "R$",
-   "price": 5.5669,
-   "change_pct": -0.008980469152808368,
+   "price": 5.5724,
+   "change_pct": 0.08980891226586518,
    "spark": [
     5.821899890899658,
     5.650300025939941,
     5.557600021362305,
     5.567399978637695,
-    5.56689977645874
+    5.572400093078613
    ]
   },
   {
    "symbol": "EURBRL=X",
    "name": "Euro",
    "unit": "R$",
-   "price": 6.051,
-   "change_pct": -0.03748238329214226,
+   "price": 6.0548,
+   "change_pct": 0.025293615211174902,
    "spark": [
     6.38162088394165,
     6.191949844360352,
     6.07902717590332,
     6.053268909454346,
-    6.051000118255615
+    6.054800033569336
    ]
   },
   {
@@ -206,40 +206,40 @@
    "symbol": "BZ=F",
    "name": "Brent",
    "unit": "US$",
-   "price": 96.42,
-   "change_pct": 1.7195896916651021,
+   "price": 96.21,
+   "change_pct": 1.4980473370161507,
    "spark": [
     95.44000244140625,
     95.66000366210938,
     94.79000091552734,
-    96.41999816894531
+    96.20999908447266
    ]
   },
   {
    "symbol": "GC=F",
    "name": "Ouro",
    "unit": "US$",
-   "price": 3661.3,
-   "change_pct": 0.9262080458796174,
+   "price": 3663.4,
+   "change_pct": 0.9840959646233438,
    "spark": [
     3639.60009765625,
     3665.800048828125,
     3627.699951171875,
-    3661.300048828125
+    3663.39990234375
    ]
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "unit": "US$",
-   "price": 59992.37,
-   "change_pct": 0.6219022644445404,
+   "price": 59956.47,
+   "change_pct": 0.5616891691576864,
    "spark": [
     59321.421875,
     59959.484375,
     59535.66015625,
     59621.58203125,
-    59992.37109375
+    59956.46875
    ]
   }
  ],
@@ -281,48 +281,6 @@
     "Fazenda",
     "fiscal",
     "Trabuco"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "6ee5503c10b3",
-   "title": "Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)",
-   "link": "https://www.moneytimes.com.br/contracao-do-pib-no-brasil-e-mercado-de-trabalho-nos-eua-mexem-com-dia-ibovespa-em-dolar-cai-nesta-terca-feira-1o-rens/",
-   "published": "2026-12-02T10:13:03+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Money Times",
-     "link": "https://www.moneytimes.com.br/contracao-do-pib-no-brasil-e-mercado-de-trabalho-nos-eua-mexem-com-dia-ibovespa-em-dolar-cai-nesta-terca-feira-1o-rens/",
-     "title": "Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)"
-    }
-   ],
-   "ids": [
-    "6ee5503c10b3"
-   ],
-   "snippet": "Os investidores locais aguardam a publicação do PIB do terceiro trimestre na manhã desta quarta-feira (2). A mediana das projeções do Broadcast aponta para uma contração de 0,2%, o primeiro recuo desde a época da pandemia. A desaceleração econômica em meio a uma inflação acima do teto da meta estipulada pelo Banco Central coloca a […]",
-   "prescore": 7.8,
-   "headline": "PIB do 3º tri e emprego nos EUA dominam a quarta; consenso aponta contração de 0,2%",
-   "category": "macro",
-   "importance": 8,
-   "importance_reason": "PIB negativo com inflação acima do teto altera a leitura sobre juros e Copom.",
-   "summary": "Investidores aguardam o PIB do 3º trimestre nesta quarta (2). A mediana do Broadcast é de contração de 0,2%, o primeiro recuo desde a pandemia. A desaceleração ocorre com inflação acima do teto da meta do BC.",
-   "involves": "PIB do 3T, Broadcast, Banco Central, mercado de trabalho dos EUA, Ibovespa",
-   "interpretation": "Estagflação leve é o pano de fundo: atividade fraca com inflação alta limita o espaço do BC para cortar juros. Resultado abaixo do consenso reforçaria a tese de desaceleração mais forte.",
-   "impact": "Dado fraco tende a abrir a curva de juros e pressionar setores domésticos cíclicos; surpresa positiva favoreceria a bolsa. Ambiente de crescimento fraco também afeta apetite por IPOs e follow-ons.",
-   "sentiment": "negativo",
-   "entities": [
-    "Broadcast",
-    "Banco Central",
-    "IBGE"
-   ],
-   "tags": [
-    "PIB",
-    "Ibovespa",
-    "juros",
-    "macro"
    ],
    "is_deal": false,
    "deal": null,
@@ -1605,6 +1563,55 @@
    "ai": true
   },
   {
+   "id": "6b863513073b",
+   "title": "Transocean conclui aquisição da Valaris e cria frota de perfuração offshore de 68 unidades",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUNSZDBMcFlmb0NiNC1yVlFrX0ZCbWI4Y0FYbzV2bUdmVEdKNU5zdFg5TWc2eVJTZTc0ODNSMzdOcDZ0Q2RXTk9USjVRUl8wc1BFUXlNRndzZ1ZIZ2V0ZDhXcWNYaW8ya2lXWFZjOG5DNUdWNWpnaWpvSXVoWFAySklLTkwtNXhBYzZOdzFBdjhBNGxzMjRXTUVwTWNfTDNIM3M2STU3WVh1RWd5dFlIOUs5M0RGSW9G?oc=5",
+   "published": "2026-12-01T17:40:50+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "IndexBox",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUNSZDBMcFlmb0NiNC1yVlFrX0ZCbWI4Y0FYbzV2bUdmVEdKNU5zdFg5TWc2eVJTZTc0ODNSMzdOcDZ0Q2RXTk9USjVRUl8wc1BFUXlNRndzZ1ZIZ2V0ZDhXcWNYaW8ya2lXWFZjOG5DNUdWNWpnaWpvSXVoWFAySklLTkwtNXhBYzZOdzFBdjhBNGxzMjRXTUVwTWNfTDNIM3M2STU3WVh1RWd5dFlIOUs5M0RGSW9G?oc=5",
+     "title": "Transocean conclui aquisição da Valaris e cria frota de perfuração offshore de 68 unidades"
+    }
+   ],
+   "ids": [
+    "6b863513073b"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "Transocean conclui a compra da Valaris e cria frota offshore de 68 unidades",
+   "category": "mna",
+   "importance": 6,
+   "importance_reason": "Fusão de grande porte no offshore, com reflexo para operadoras no Brasil.",
+   "summary": "A Transocean concluiu a aquisição da Valaris e passa a ter uma frota de perfuração offshore de 68 unidades, segundo a IndexBox.",
+   "involves": "Transocean, Valaris",
+   "interpretation": "A frota combinada de 68 unidades forma a maior operadora de perfuração offshore.",
+   "impact": "Maior concentração pode aumentar o poder de preço frente a Petrobras e outras operadoras.",
+   "sentiment": "positivo",
+   "entities": [
+    "Transocean",
+    "Valaris"
+   ],
+   "tags": [
+    "offshore",
+    "fusão",
+    "perfuração"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Aquisição",
+    "buyer": "Transocean",
+    "target": "Valaris",
+    "value": "não divulgado",
+    "stage": "Concluído",
+    "sector": "Petróleo e gás / perfuração offshore",
+    "advisors": "não divulgado"
+   },
+   "ai": true,
+   "dup_of": "3de54866436f"
+  },
+  {
    "id": "b88892f0caca",
    "title": "OpenAI corta meta de captação e adia IPO para 2027",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaUJYUS1QZ0pOR25La3pwc3ZSMFU1R2JsaDNCcXVTcW1raUlmMnEtN19mVmU1Ty1hNTdpRWF0ZFpuODZ4WlhHSUozbnFUQXVsU245SUlkaWJ6N3Jsa3BzNHBzVHd2WHFCelpldi1QdTZGUV9xSFhONkE0SkRvWmdLTW1hOA?oc=5",
@@ -2179,51 +2186,6 @@
     "sector": "Farmacêutico",
     "advisors": "não divulgado"
    },
-   "ai": true
-  },
-  {
-   "id": "55f3d31f6698",
-   "title": "Warren Buffett, o ‘Oráculo’ para gerações de investidores, morre aos 96 anos",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlZsLUpNc2lMMjQyWHNUbGtIeks5aDJ1VWN6TjRGNmk5cmNuMFpNbGhSZklucm0xNFdvckxlallkV1dBR2J5ejRpckdaZkFUQ3RRb1plZTRXako4ZU9CYlgybVZRQktjcFFJUnJ4VXBqZkxQcWtRV2FKSHNZX1NJR1hWT2FJTVpjYURKWDRJLXBQSjZ4OEN4ZFZXTWpubEVaSHYtSHNwbkwwOGlFNUJudDZTa1I2S3gw0gHMAUFVX3lxTE9XdlNQYWZtVmdWNFNPS3pieGRXRGJ3MEQxOEFndjkzbm9lT2Rvd1ZvNGVKWnVvTWgyWGNKVndvWFFmQVYtUnY5UGMtb3QweHkwOWRKRHNTcDQ5cXJQMnk2ME5yTkpwcllsNlVMSU1JR0RLcUUxM2p3RklsQk1IVk4wZVM4M2JvQVktRmo1RXdkNk1OR19pT3ZsWS03SW40UFAxc29QSkR1emg4a1FUM19KQ1N4SjctZjVNd084MDJtZHJnRW9RWW1KaDY1LQ?oc=5",
-   "published": "2026-12-01T20:04:36+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Bloomberg Línea",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlZsLUpNc2lMMjQyWHNUbGtIeks5aDJ1VWN6TjRGNmk5cmNuMFpNbGhSZklucm0xNFdvckxlallkV1dBR2J5ejRpckdaZkFUQ3RRb1plZTRXako4ZU9CYlgybVZRQktjcFFJUnJ4VXBqZkxQcWtRV2FKSHNZX1NJR1hWT2FJTVpjYURKWDRJLXBQSjZ4OEN4ZFZXTWpubEVaSHYtSHNwbkwwOGlFNUJudDZTa1I2S3gw0gHMAUFVX3lxTE9XdlNQYWZtVmdWNFNPS3pieGRXRGJ3MEQxOEFndjkzbm9lT2Rvd1ZvNGVKWnVvTWgyWGNKVndvWFFmQVYtUnY5UGMtb3QweHkwOWRKRHNTcDQ5cXJQMnk2ME5yTkpwcllsNlVMSU1JR0RLcUUxM2p3RklsQk1IVk4wZVM4M2JvQVktRmo1RXdkNk1OR19pT3ZsWS03SW40UFAxc29QSkR1emg4a1FUM19KQ1N4SjctZjVNd084MDJtZHJnRW9RWW1KaDY1LQ?oc=5",
-     "title": "Warren Buffett, o ‘Oráculo’ para gerações de investidores, morre aos 96 anos"
-    },
-    {
-     "source": "Exame",
-     "link": "https://exame.com/invest/mercados/oraculo-de-omaha-warren-buffett-morre-aos-96-anos/",
-     "title": "'Oráculo de Omaha', Warren Buffett morre aos 96 anos"
-    }
-   ],
-   "ids": [
-    "55f3d31f6698",
-    "1e5ab1c1f068"
-   ],
-   "snippet": "Warren Buffett morreu aos 96 anos após transformar a Berkshire Hathaway de uma fabricante têxtil em um conglomerado e se tornar um dos investidores mais influentes do mundo",
-   "prescore": 3.7,
-   "headline": "Warren Buffett, o \"Oráculo\", morre aos 96 anos",
-   "category": "internacional",
-   "importance": 6,
-   "importance_reason": "Morte do maior investidor do mundo; efeito sobre a Berkshire a acompanhar.",
-   "summary": "Warren Buffett morreu aos 96 anos, depois de transformar a Berkshire Hathaway de fabricante têxtil em um conglomerado.",
-   "involves": "Warren Buffett, Berkshire Hathaway.",
-   "interpretation": "Ponto simbólico para o mercado global.",
-   "impact": "Possível volatilidade em Berkshire; atenção à sucessão.",
-   "sentiment": "neutro",
-   "entities": [
-    "Warren Buffett",
-    "Berkshire Hathaway"
-   ],
-   "tags": [
-    "Buffett",
-    "Berkshire"
-   ],
-   "is_deal": false,
-   "deal": null,
    "ai": true
   },
   {
@@ -3306,46 +3268,6 @@
    "ai": true
   },
   {
-   "id": "32253e8273d3",
-   "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
-   "published": "2026-12-01T20:03:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
-     "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data"
-    }
-   ],
-   "ids": [
-    "32253e8273d3"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Treasuries sobem em yield com otimismo em Wall Street e apostas de alta do Fed",
-   "category": "internacional",
-   "importance": 6,
-   "importance_reason": "Apostas de alta de juros nos EUA afetam emergentes.",
-   "summary": "Os yields dos Treasuries sobem com otimismo em Wall Street e expectativas de alta de juros pelo Fed.",
-   "involves": "Treasuries, Fed",
-   "interpretation": "Mercado precifica aperto, não corte.",
-   "impact": "Pressiona emergentes e o real.",
-   "sentiment": "negativo",
-   "entities": [
-    "Fed",
-    "Treasuries"
-   ],
-   "tags": [
-    "Fed",
-    "juros",
-    "Treasuries"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "63e2ce909d68",
    "title": "Não estamos trabalhando em nenhum IPO, diz CEO da Vale",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQk1LTDJZWkhkRi1mZ3NGYlFiZE9ZanVxSnFvWlg2QlNfczRGa05iTHdpbVF6bF9JY2NwanJrREN5ZnBUUGhQYy1pLXpSTDVKSUNXLW5UbFNjUFI0MHNpRzA3anNPZ1JxekxrWUNHWjlqSTJDVGFpaElpSW8xLUlfRWN6U1YtaGx4b2VrM25laW9udm5USHgwSGtZalB5dy1CQnpFV2V6UTltN1RLSlpFa9IBvwFBVV95cUxNc2VQSEJreU1QR2g2S3dndUJwUXhLNDFSM0dGS01FSVNLdDVqbG90bzg1TXJhRGxpMmtRdnlsOHFkX0JkTUg0Z012LVVWRS1XTFZBY1lxN2xNMTBCTXhBLUZpSTVpWjNJbVhRWXV3S2V4clJDVHNLRUtnTnpfcE9Mc0otTHJWSTVkZ0V2YTZzOVJzNmN1TzZBSm5za283MVFWVWQ4c1dXeWc2U05ELUZlbzhXNy1oTmxIV0RiSUYxOA?oc=5",
@@ -3466,47 +3388,6 @@
    "ai": true
   },
   {
-   "id": "5e6d1dff6bbd",
-   "title": "Tempo real: Ibovespa acompanha PIB e ADP nesta quarta-feira (2)",
-   "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-acompanha-pib-e-adp-nesta-quarta-feira-2-rens/",
-   "published": "2026-12-02T09:55:21+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Money Times",
-     "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-acompanha-pib-e-adp-nesta-quarta-feira-2-rens/",
-     "title": "Tempo real: Ibovespa acompanha PIB e ADP nesta quarta-feira (2)"
-    }
-   ],
-   "ids": [
-    "5e6d1dff6bbd"
-   ],
-   "snippet": "Resumo: O Ibovespa acompanha a divulgação do PIB do terceiro trimestre e dados do fluxo cambial semanal do Banco Central nesta quarta-feira (2). Além disso, lá fora, o mercado acompanha o relatório ADP de empregos privados dos Estados Unidos. Acompanhe os mercados nesta quarta-feira:",
-   "prescore": 5.8,
-   "headline": "Ibovespa acompanha PIB, fluxo cambial e ADP nesta quarta (2)",
-   "category": "mercados",
-   "importance": 5,
-   "importance_reason": "Cobertura de rotina do dia, com PIB como principal gatilho.",
-   "summary": "O Ibovespa acompanha o PIB do 3º trimestre e o fluxo cambial semanal do BC, enquanto lá fora o mercado observa o relatório ADP de empregos privados dos EUA.",
-   "involves": "Ibovespa, PIB, Banco Central, ADP",
-   "interpretation": "Agenda carregada que concentra a volatilidade na manhã.",
-   "impact": "Dados fortes ou fracos de PIB e emprego dos EUA tendem a mexer em juros futuros e câmbio.",
-   "sentiment": "neutro",
-   "entities": [
-    "Ibovespa",
-    "Banco Central",
-    "ADP"
-   ],
-   "tags": [
-    "agenda",
-    "Ibovespa",
-    "PIB"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "1f40b61f627f",
    "title": "Germany Said to Delay €12 Billion Uniper IPO to Allow Stake Bids",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOejQyR2cybGxBUDY3dXV2RFNRN0Nxc1J2U3BoRllvQ3ZXVGowWTNiQXNxSG1mTFY0Y1V4TzFUUFFmVzBYcTN3dk51MTJfbzVfUHFGcG9HVXZ5T3dNV19uS1VIcERuTk9ZZkxRUHBOcFZQZkdRZXNpdnhCV29hVUx3OElIWElicUJ0VVFzLXBjSFdtSkpyX0ZzX185N1lPdnUyQXFWNzkwb29tLUc1NmJ3WmVSWDg?oc=5",
@@ -3550,54 +3431,6 @@
     "value": "€ 12 bilhões",
     "stage": "Em negociação",
     "sector": "Energia",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "cb1ea9102522",
-   "title": "MDS Brasil adquire a Makelaar e reforça sua liderança em seguro de crédito",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFZEU1VKVGExeE9idlZIWm41cUJYMGlGRFZzNVJaUHJ3aFNDcVZuRnhYeTRZdlNDbGJRYVlrTTlfLXFrdWpBeURtTzJXX0dOcWdUaFJ0TmZBVjdteG5LY2xIdE9ldUxzMzJNTHUyWndzMU1KREdHcGhUQnVuQmNTNkVGUzVNTmNlUEFDQkNhQ01PckZXRVA0VzhDejhQd0UxUjVJazlZd1VTeVdhbmVvU0Q3M1o?oc=5",
-   "published": "2026-12-01T18:33:23+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Sonho Seguro",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFZEU1VKVGExeE9idlZIWm41cUJYMGlGRFZzNVJaUHJ3aFNDcVZuRnhYeTRZdlNDbGJRYVlrTTlfLXFrdWpBeURtTzJXX0dOcWdUaFJ0TmZBVjdteG5LY2xIdE9ldUxzMzJNTHUyWndzMU1KREdHcGhUQnVuQmNTNkVGUzVNTmNlUEFDQkNhQ01PckZXRVA0VzhDejhQd0UxUjVJazlZd1VTeVdhbmVvU0Q3M1o?oc=5",
-     "title": "MDS Brasil adquire a Makelaar e reforça sua liderança em seguro de crédito"
-    }
-   ],
-   "ids": [
-    "cb1ea9102522"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "MDS Brasil adquire a Makelaar e reforça liderança em seguro de crédito",
-   "category": "mna",
-   "importance": 5,
-   "importance_reason": "Deal de corretagem de seguros no Brasil, com consolidação do segmento.",
-   "summary": "A MDS Brasil adquiriu a Makelaar, reforçando sua liderança em seguro de crédito. O valor não foi divulgado no material.",
-   "involves": "MDS Brasil, Makelaar",
-   "interpretation": "Consolidação de corretoras de seguros especializadas.",
-   "impact": "Concorrentes de corretagem de seguro de crédito podem virar alvos.",
-   "sentiment": "positivo",
-   "entities": [
-    "MDS Brasil",
-    "Makelaar"
-   ],
-   "tags": [
-    "seguros",
-    "corretagem",
-    "aquisição"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "MDS Brasil",
-    "target": "Makelaar",
-    "value": "não divulgado",
-    "stage": "Anunciado",
-    "sector": "Seguros / corretagem de seguro de crédito",
     "advisors": "não divulgado"
    },
    "ai": true
@@ -3757,47 +3590,6 @@
     "Haddad",
     "Trabuco",
     "Fazenda"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "04146894a619",
-   "title": "Jensen Huang diz ao Congresso dos EUA que não sabia que Alice Huang era espiã chinesa",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/jensen-huang-diz-que-nao-passou-informacoes-sigilosas-a-suposta-espia-chinesa.shtml",
-   "published": "2026-12-01T15:44:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/jensen-huang-diz-que-nao-passou-informacoes-sigilosas-a-suposta-espia-chinesa.shtml",
-     "title": "Jensen Huang diz ao Congresso dos EUA que não sabia que Alice Huang era espiã chinesa"
-    }
-   ],
-   "ids": [
-    "04146894a619"
-   ],
-   "snippet": "O presidente-executivo da Nvidia , Jensen Huang, afirmou que não sabia que sua amante, Alice Huang , era espiã da China. O CEO da big tech também disse que não forneceu informações sigilosas a Alice, com quem teve um caso extraconjugal , segundo declarações preparadas para uma audiência de alto risco no Congresso americano. Leia mais (12/01/2026 - 12h44)",
-   "prescore": 4.0,
-   "headline": "Huang diz ao Congresso dos EUA que não sabia que Alice Huang era espiã chinesa",
-   "category": "tech",
-   "importance": 5,
-   "importance_reason": "Caso de risco regulatório e reputacional para a Nvidia.",
-   "summary": "Jensen Huang afirmou, segundo declarações preparadas, que não sabia que Alice Huang era espiã da China e que não passou informações sigilosas a ela.",
-   "involves": "Jensen Huang, Alice Huang, Nvidia, Congresso dos EUA.",
-   "interpretation": "É a mesma história da cobertura do dia.",
-   "impact": "Pressão regulatória sobre a Nvidia e seu acesso ao mercado chinês.",
-   "sentiment": "negativo",
-   "entities": [
-    "Jensen Huang",
-    "Alice Huang",
-    "Nvidia"
-   ],
-   "tags": [
-    "Nvidia",
-    "Congresso",
-    "China"
    ],
    "is_deal": false,
    "deal": null,
@@ -4693,45 +4485,6 @@
     "sector": "Data centers / imobiliário",
     "advisors": "não divulgado"
    },
-   "ai": true
-  },
-  {
-   "id": "4ac4dc57dede",
-   "title": "Marvell Gives Sales Forecast That Fails to Hit High Expectations",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdlkyeG5wMU5yV1c1dXZ4a0RzdUhhZUVONFFrT1NyVnlEUFRFZEZnNlpEUjhfQlhDOFMwdk84enlkSnVlcVJzSFNub0pLaEh0a3FuTFdYTHRqckhMcG9MakptZzhVMWRWYlBSTm1qTXFOa1E0c3I5SlBRTk1CN2dWNXMtbFJIMUlxMlNMQWVJeG1iV3lxVzRkV3pJdUkxdlRyZU9ZemJvb0FMelBSeThaTFo0bV8zQQ?oc=5",
-   "published": "2026-12-01T23:52:43+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdlkyeG5wMU5yV1c1dXZ4a0RzdUhhZUVONFFrT1NyVnlEUFRFZEZnNlpEUjhfQlhDOFMwdk84enlkSnVlcVJzSFNub0pLaEh0a3FuTFdYTHRqckhMcG9MakptZzhVMWRWYlBSTm1qTXFOa1E0c3I5SlBRTk1CN2dWNXMtbFJIMUlxMlNMQWVJeG1iV3lxVzRkV3pJdUkxdlRyZU9ZemJvb0FMelBSeThaTFo0bV8zQQ?oc=5",
-     "title": "Marvell Gives Sales Forecast That Fails to Hit High Expectations"
-    }
-   ],
-   "ids": [
-    "4ac4dc57dede"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Marvell dá projeção de vendas que não atinge altas expectativas",
-   "category": "tech",
-   "importance": 5,
-   "importance_reason": "Sinal sobre o ciclo de semicondutores e IA, com efeito em techs globais.",
-   "summary": "A Marvell divulgou projeção de vendas abaixo das altas expectativas do mercado. O trecho não traz números.",
-   "involves": "Marvell; semicondutores.",
-   "interpretation": "Reflete o grau de exigência com empresas ligadas a IA, na mesma linha do recuo da Nvidia.",
-   "impact": "Pressão sobre o setor de chips e techs globais; efeito indireto sobre fluxo para risco.",
-   "sentiment": "negativo",
-   "entities": [
-    "Marvell"
-   ],
-   "tags": [
-    "semicondutores",
-    "IA",
-    "guidance"
-   ],
-   "is_deal": false,
-   "deal": null,
    "ai": true
   },
   {
@@ -5715,47 +5468,6 @@
    "ai": false
   },
   {
-   "id": "59b187b3d422",
-   "title": "Nigeria Finance Minister Cheers Dangote IPO, Plans Eurobond Sale",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-02/nigeria-finance-minister-cheers-dangote-ipo-video",
-   "published": "2026-12-02T10:10:22+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-02/nigeria-finance-minister-cheers-dangote-ipo-video",
-     "title": "Nigeria Finance Minister Cheers Dangote IPO, Plans Eurobond Sale"
-    }
-   ],
-   "ids": [
-    "59b187b3d422"
-   ],
-   "snippet": "Nigeria's Finance Minister Taiwo Oyedele talks to Bloomberg about Africa's largest ever IPO and says he plans to tap the eurobond market by January. The Minister spoke with Bloomberg’s Jennifer Zabasajja in Nigeria on Bloomberg's \"The Opening Trade.\" (Source: Bloomberg)",
-   "prescore": 5.8,
-   "headline": "Ministro das Finanças da Nigéria celebra IPO da Dangote e planeja eurobond",
-   "category": "internacional",
-   "importance": 4,
-   "importance_reason": "Contexto do maior IPO da África, com interesse limitado para o Brasil.",
-   "summary": "O ministro das Finanças da Nigéria, Taiwo Oyedele, comentou o maior IPO da história da África e disse que pretende emitir eurobonds até janeiro, em entrevista à Bloomberg.",
-   "involves": "Nigéria, Taiwo Oyedele, Dangote",
-   "interpretation": "O governo usa o sucesso do IPO como vitrine para voltar ao mercado de dívida externa.",
-   "impact": "Pode abrir janela de emissões soberanas e corporativas africanas; efeito marginal para o Brasil.",
-   "sentiment": "positivo",
-   "entities": [
-    "Taiwo Oyedele",
-    "Dangote",
-    "Nigéria"
-   ],
-   "tags": [
-    "Nigéria",
-    "eurobond",
-    "IPO"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "806209ced879",
    "title": "Dangote Refinery to Pay $1.5 Billion of Dividends on IPO",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPekJWZ1dpOU9SZXFXRllQdmNab1hzMFBEejQ2YlIzSHNQQXpXYVJnSkswekt5ZGVMdFBFQ3ZfcnlhdmtiNkItMkp5Y2tkeTlYZ004VDJNM085SDFjeHE5SUZaeUczYkJEYUZweGNyX1dBQ2JlZ2czSmlkUUl6dmhGUVNFc3BIM3Mtd2NoYndYMW53SmMzSm90WWFkaXAwdVI4bGJBQU1tdGluMS1ndURxeDBLQVI?oc=5",
@@ -6221,45 +5933,6 @@
     "sector": "Medicina nuclear",
     "advisors": "não divulgado"
    },
-   "ai": true
-  },
-  {
-   "id": "300f02c91ea1",
-   "title": "Gold Edges Higher as Traders Weigh Fed Rate Path, Stock Market",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high",
-   "published": "2026-12-02T00:06:09+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high",
-     "title": "Gold Edges Higher as Traders Weigh Fed Rate Path, Stock Market"
-    }
-   ],
-   "ids": [
-    "300f02c91ea1"
-   ],
-   "snippet": "Gold edged higher ahead of further US jobs data that could offer clues on the Federal Reserve’s interest-rate path beyond December.",
-   "prescore": 4.8,
-   "headline": "Ouro sobe levemente à espera de dados de emprego dos EUA e do rumo dos juros do Fed",
-   "category": "internacional",
-   "importance": 4,
-   "importance_reason": "Movimento diário de commodity ligado à expectativa pelo Fed.",
-   "summary": "O ouro avançou levemente antes de novos dados de emprego dos EUA, que podem dar pistas sobre a trajetória de juros do Fed além de dezembro.",
-   "involves": "Ouro, Federal Reserve, dados de emprego dos EUA.",
-   "interpretation": "Rotina de mercado: o ouro reage à expectativa sobre juros americanos.",
-   "impact": "Dados fortes de emprego tendem a limitar o ouro via juros mais altos; sinal fraco ajudaria o metal.",
-   "sentiment": "neutro",
-   "entities": [
-    "Federal Reserve"
-   ],
-   "tags": [
-    "ouro",
-    "Fed",
-    "juros"
-   ],
-   "is_deal": false,
-   "deal": null,
    "ai": true
   },
   {
@@ -7007,92 +6680,6 @@
    "ai": true
   },
   {
-   "id": "9acbd62b18e7",
-   "title": "Dangote Refinery Falls After Africa’s Biggest Trading Debut",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/dangote-refinery-falls-after-africa-s-biggest-trading-debut",
-   "published": "2026-12-02T10:29:04+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/dangote-refinery-falls-after-africa-s-biggest-trading-debut",
-     "title": "Dangote Refinery Falls After Africa’s Biggest Trading Debut"
-    }
-   ],
-   "ids": [
-    "9acbd62b18e7"
-   ],
-   "snippet": "Dangote Petroleum Refinery and Petrochemicals FZE fell on its second day of trading after a debut rally in shares of Africa’s biggest company with a primary local listing.",
-   "prescore": 2.8,
-   "headline": "Dangote Refinery cai no segundo dia após estreia na bolsa, a maior da África",
-   "category": "mna",
-   "importance": 4,
-   "importance_reason": "Grande listagem em mercado emergente, referência para IPOs.",
-   "summary": "A Dangote Petroleum Refinery and Petrochemicals FZE caiu no segundo dia de negociação, após alta na estreia. É a maior empresa da África com listagem primária local.",
-   "involves": "Dangote Petroleum Refinery and Petrochemicals; bolsa nigeriana.",
-   "interpretation": "A realização após o rali de estreia é comum. A operação reforça a janela de IPOs em emergentes.",
-   "impact": "Referência de apetite por IPOs de grande porte em emergentes; sem efeito direto no Brasil.",
-   "sentiment": "misto",
-   "entities": [
-    "Dangote Petroleum Refinery and Petrochemicals"
-   ],
-   "tags": [
-    "IPO",
-    "África",
-    "petróleo"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "IPO",
-    "buyer": "Investidores em bolsa",
-    "target": "Dangote Petroleum Refinery and Petrochemicals",
-    "value": "não divulgado",
-    "stage": "Concluído",
-    "sector": "Refino e petroquímica",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "b6aee304f60b",
-   "title": "Vibra (VBBR3) aprova R$ 557 milhões em JCP; veja qual o valor por ação",
-   "link": "https://www.moneytimes.com.br/vibra-vbbr3-aprova-r-557-milhoes-em-jcp-veja-qual-o-valor-por-acao-fets/",
-   "published": "2026-12-02T09:38:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Money Times",
-     "link": "https://www.moneytimes.com.br/vibra-vbbr3-aprova-r-557-milhoes-em-jcp-veja-qual-o-valor-por-acao-fets/",
-     "title": "Vibra (VBBR3) aprova R$ 557 milhões em JCP; veja qual o valor por ação"
-    }
-   ],
-   "ids": [
-    "b6aee304f60b"
-   ],
-   "snippet": "O conselho de administração da Vibra Energia (VBBR3) aprovou nesta terça-feira (1º) a distribuição de R$ 557,048 milhões em juros sobre capital próprio (JCP) referentes ao exercício social de 2026. O montante corresponde a R$ 0,46553629754 por ação. Terão direito ao provento os acionistas posicionados no fechamento do pregão da B3 em 30 de dezembro […]",
-   "prescore": 2.8,
-   "headline": "Vibra aprova R$ 557 milhões em JCP, ou R$ 0,4655 por ação",
-   "category": "empresas",
-   "importance": 4,
-   "importance_reason": "Provento de grande companhia listada da B3.",
-   "summary": "O conselho da Vibra Energia (VBBR3) aprovou R$ 557,048 milhões em juros sobre capital próprio referentes a 2026, ou R$ 0,46553629754 por ação. Terão direito os acionistas posicionados no fechamento de 30 de dezembro.",
-   "involves": "Vibra Energia (VBBR3); acionistas.",
-   "interpretation": "Distribuição de rotina de fim de ano, com data de corte em 30 de dezembro.",
-   "impact": "Positivo marginal para o papel e para o fluxo de dividendos do setor de distribuição.",
-   "sentiment": "positivo",
-   "entities": [
-    "Vibra Energia"
-   ],
-   "tags": [
-    "JCP",
-    "VBBR3",
-    "proventos"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "27bad4a3baf0",
    "title": "Singapore Airlines Provides S$1.21 Billion Funding to Air India",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT09GeXhXWjc1U20zQ0ljd21jTlBnSUU3V2hjT0xUUDkwaWNBNE45OTBkczl2Y3VnbGV5OW93Tll0MEwxM3Yta2RlR3RQdUFDMktLejFjQXEtank0WE5qUVNYZjRFeUdSM1lIVnFZdE5Zdk1uRXByQ0N0VlgyYjNRREZUeU85MGJrdm0tZFZRR0Q4VldKOEc0NU54ZGU2OElXVnl4dTZYVGJycWVwOHhJSmNQSms?oc=5",
@@ -7471,6 +7058,45 @@
    "ai": true
   },
   {
+   "id": "22d5d35390d5",
+   "title": "Anthropic Finds Encryption Flaws Though No Immediate Threat",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5",
+   "published": "2026-12-01T19:01:33+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5",
+     "title": "Anthropic Finds Encryption Flaws Though No Immediate Threat"
+    }
+   ],
+   "ids": [
+    "22d5d35390d5"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Anthropic encontra falhas em criptografia e diz que não há ameaça imediata",
+   "category": "tech",
+   "importance": 4,
+   "importance_reason": "Tema de segurança digital, sem efeito direto em deals ou mercado.",
+   "summary": "Segundo a Bloomberg, a Anthropic identificou falhas de criptografia e afirma que não há ameaça imediata. Detalhes não constam no material.",
+   "involves": "Anthropic; criptografia.",
+   "interpretation": "Mostra o uso de IA para achar vulnerabilidades; gravidade real não está clara.",
+   "impact": "Efeito indireto em segurança cibernética e em empresas de IA.",
+   "sentiment": "neutro",
+   "entities": [
+    "Anthropic"
+   ],
+   "tags": [
+    "IA",
+    "criptografia",
+    "segurança"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
    "id": "59bcfbdb9214",
    "title": "Google espera fechar mais parcerias para vender seus chips TPU, diz executivo de infraestrutura",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNWIyUzQ1czJwVGdFUWktYmw1a0UtV2N3T3h6aU0tbjJsLW1nQXFxaFZ5ZG81TmZscjlhdDJXb3RwQnEzMkV4dTBzeFJ5MU1oNW1lZnFBYnJ2dFM1YjBpVFMtVVFQaEFBQTJ5RTRSblFfRklha2FuaG9mXzNJX1VjeUJ4Nm1ucUg5NG42QzAwVWhib1JHaFF0MzY1dFJtUGoyWi1STnFpMXh2YlNRTkJNTWVtSWF1bV81ME5mSFR3d2sxemMzY0ZzdXZSbldNSGZmNmNoWkZrMGFIbkgzbFVicTczNy1CeknSAfYBQVVfeXFMT19vS3F6ZTdHMGFueEpMUFJEQUNrUldLazIwbWppMzFBdFBZbXhBYUFBbHpIUGxwaGM4a2E4dUxVT1R6RGcxajFPdGNDaWRNMWUySUYtWGh3d3EyRUZYT1NqXzUtTVJrNmludUlZUk5VOHhHcEN1MXBSNGtFY1d3aVRnRU9mS3RRZnB3M3dKNlQ3R0NERG9oNWhCXzBXTi01VkdUaVByZFg1S3dNZF9aZno3YzlvOTBtaDJaa0ZmYnVudXI0OXBZUU0tR3NYNWdoLWdoaGVmVkd2U3kwNlpScXhpSkxKc0k3MFRQYVRacFNSN1VIT1l3?oc=5",
@@ -7592,53 +7218,6 @@
     "target": "não divulgado",
     "value": "US$ 15 bilhões",
     "stage": "Anunciado",
-    "sector": "Mineração",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "5a9e68176714",
-   "title": "Venezuela’s Largest Nickel Mine Draws Competing Foreign Buyers",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbWtmRjl5aDctNTZZSVVuZFhRTjhrM2xSSVhaMzlsNlYzOXhCT0szQ296bmVEbEtsQUFBWXMxcDNTbld6Yzdmb29mSFhfYnRsUUcyWHFHZVVJa3dDUnA3Tnptd0J5d2U1cFJxMklianQ2dTVnY3g5ei14NDBsQV9CZVp2b3k1RnNsb3BTeTYxeEQ4Qy1zVlE2UHpydUNmekd5ZlN6ajIwWFFudTR6UEVtbGdkSEtONlJKbkx2WQ?oc=5",
-   "published": "2026-12-01T15:26:05+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbWtmRjl5aDctNTZZSVVuZFhRTjhrM2xSSVhaMzlsNlYzOXhCT0szQ296bmVEbEtsQUFBWXMxcDNTbld6Yzdmb29mSFhfYnRsUUcyWHFHZVVJa3dDUnA3Tnptd0J5d2U1cFJxMklianQ2dTVnY3g5ei14NDBsQV9CZVp2b3k1RnNsb3BTeTYxeEQ4Qy1zVlE2UHpydUNmekd5ZlN6ajIwWFFudTR6UEVtbGdkSEtONlJKbkx2WQ?oc=5",
-     "title": "Venezuela’s Largest Nickel Mine Draws Competing Foreign Buyers"
-    }
-   ],
-   "ids": [
-    "5a9e68176714"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Maior mina de níquel da Venezuela atrai compradores estrangeiros concorrentes",
-   "category": "mna",
-   "importance": 4,
-   "importance_reason": "Disputa por ativo, sem Brasil.",
-   "summary": "A maior mina de níquel da Venezuela atrai compradores estrangeiros concorrentes, segundo a Bloomberg. Nomes e valores não divulgados.",
-   "involves": "Mina de níquel da Venezuela",
-   "interpretation": "Interesse de vários players por ativos de metais.",
-   "impact": "Concorrência por níquel e risco político.",
-   "sentiment": "neutro",
-   "entities": [
-    "Venezuela"
-   ],
-   "tags": [
-    "níquel",
-    "mineração",
-    "Venezuela"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Compradores estrangeiros",
-    "target": "Mina de níquel da Venezuela",
-    "value": "não divulgado",
-    "stage": "Em negociação",
     "sector": "Mineração",
     "advisors": "não divulgado"
    },
@@ -7924,7 +7503,7 @@
    "id": "e91d17c17e95",
    "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmlUdWxDVVpFRkh4aWRiOF9xU2JyWXFuemZPYmFraEZsZTRQRC0zaFY4ZFdRRHk4akhsUl9nUXdJS1hnNFFvV1ptVjhCb2NVOUh2cFdPcFZCZkdMLTJrTnNEYnoxNjI5bGVsSEprZF9RM2tPbGgyRlpZS1IzZEZidzRHbHVZTFVNQ0ZUTXZuZTFZZmwzeGpZ?oc=5",
-   "published": "2026-12-02T00:06:16+00:00",
+   "published": "2026-12-02T00:04:00+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -8036,6 +7615,39 @@
    "is_deal": false,
    "deal": null,
    "ai": true
+  },
+  {
+   "id": "858335c1c4e3",
+   "title": "MDS Brasil adquire a Makelaar e reforça sua liderança em seguro de crédito",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORzd4WFNyTWZYTW9ZaVNsYkdtbTUyWG16TXhpdXVTVktGZy1qQUo3ZjJEcGx4ZV83MHFaNm42cnhQQ0VnYXhsQTNxalRTengydTJKNkp5YlJUdjZKY2FWM21QWlpGSS14Tlh2elVWZjZwcHBKeTRLNmRIMmpHU2VYdHRUZ3BaN3htY1dadk8wZ3F6Q0lBbXZHOWRuUXFUNGRObjhsTlZYMjJPdzcxLU9RdFgtOVlZTmdXdGZ6Ry1QMl9Ed01vcHZV?oc=5",
+   "published": "2026-12-02T06:00:44+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Sala da Notícia",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORzd4WFNyTWZYTW9ZaVNsYkdtbTUyWG16TXhpdXVTVktGZy1qQUo3ZjJEcGx4ZV83MHFaNm42cnhQQ0VnYXhsQTNxalRTengydTJKNkp5YlJUdjZKY2FWM21QWlpGSS14Tlh2elVWZjZwcHBKeTRLNmRIMmpHU2VYdHRUZ3BaN3htY1dadk8wZ3F6Q0lBbXZHOWRuUXFUNGRObjhsTlZYMjJPdzcxLU9RdFgtOVlZTmdXdGZ6Ry1QMl9Ed01vcHZV?oc=5",
+     "title": "MDS Brasil adquire a Makelaar e reforça sua liderança em seguro de crédito"
+    }
+   ],
+   "ids": [
+    "858335c1c4e3"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "MDS Brasil adquire a Makelaar e reforça sua liderança em seguro de crédito",
+   "category": "mna",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   },
   {
    "id": "bb4f200cc0d1",
@@ -8473,47 +8085,6 @@
     "Ibovespa",
     "PMI",
     "abertura"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "213f719d6f38",
-   "title": "Kim Jong Un Leaves Beijing After Vowing to Prioritize China Ties",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-01/kim-jong-un-says-china-ties-are-top-foreign-policy-priority",
-   "published": "2026-12-01T22:50:40+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-01/kim-jong-un-says-china-ties-are-top-foreign-policy-priority",
-     "title": "Kim Jong Un Leaves Beijing After Vowing to Prioritize China Ties"
-    }
-   ],
-   "ids": [
-    "213f719d6f38"
-   ],
-   "snippet": "North Korean leader Kim Jong Un departed Beijing by train on Wednesday after telling President Xi Jinping that strengthening ties with China was his top foreign policy priority during his first state visit to the country.",
-   "prescore": 3.4,
-   "headline": "Kim Jong Un deixa Pequim após prometer priorizar laços com a China",
-   "category": "internacional",
-   "importance": 3,
-   "importance_reason": "Geopolítica asiática, sem efeito direto no mercado brasileiro.",
-   "summary": "O líder norte-coreano Kim Jong Un deixou Pequim de trem após dizer a Xi Jinping que fortalecer os laços com a China é sua prioridade de política externa, em sua primeira visita de Estado ao país.",
-   "involves": "Kim Jong Un; Xi Jinping; Coreia do Norte; China",
-   "interpretation": "Aproximação reforça o papel de Pequim na península coreana e na disputa com os EUA.",
-   "impact": "Efeito limitado em ativos; relevância geopolítica de médio prazo.",
-   "sentiment": "neutro",
-   "entities": [
-    "Kim Jong Un",
-    "Xi Jinping",
-    "China"
-   ],
-   "tags": [
-    "Coreia do Norte",
-    "China",
-    "geopolítica"
    ],
    "is_deal": false,
    "deal": null,
@@ -9062,95 +8633,6 @@
     "editorial",
     "Estado",
     "Congresso"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "813b10be5fba",
-   "title": "AA Kenya Plans Nairobi Bourse Trading as Local Listings Pick Up",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/aa-kenya-plans-nairobi-bourse-trading-as-local-listings-pick-up",
-   "published": "2026-12-02T10:47:47+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/aa-kenya-plans-nairobi-bourse-trading-as-local-listings-pick-up",
-     "title": "AA Kenya Plans Nairobi Bourse Trading as Local Listings Pick Up"
-    }
-   ],
-   "ids": [
-    "813b10be5fba"
-   ],
-   "snippet": "AA Kenya plans to list on the Nairobi Securities Exchange after the motoring club sells shares to a limited group of investors, the bourse’s chief said.",
-   "prescore": 2.8,
-   "headline": "AA Kenya planeja listar na bolsa de Nairóbi após venda a investidores restritos",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Listagem pequena em mercado distante do foco do leitor.",
-   "summary": "A AA Kenya, clube automobilístico, planeja listar na Nairobi Securities Exchange depois de vender ações a um grupo limitado de investidores, segundo o presidente da bolsa.",
-   "involves": "AA Kenya; Nairobi Securities Exchange.",
-   "interpretation": "Indica retomada de listagens locais no Quênia. Escala pequena.",
-   "impact": "Sem efeito para o Brasil.",
-   "sentiment": "positivo",
-   "entities": [
-    "AA Kenya",
-    "Nairobi Securities Exchange"
-   ],
-   "tags": [
-    "listagem",
-    "Quênia",
-    "IPO"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Listagem em bolsa",
-    "buyer": "Investidores restritos",
-    "target": "AA Kenya",
-    "value": "não divulgado",
-    "stage": "Anunciado",
-    "sector": "Serviços / automobilismo",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "c5fbac72359d",
-   "title": "How Buffett’s European Advisor Helped Him Dodge Enron",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-02/how-buffett-s-european-advisor-helped-him-dodge-enron-video",
-   "published": "2026-12-02T10:08:13+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-02/how-buffett-s-european-advisor-helped-him-dodge-enron-video",
-     "title": "How Buffett’s European Advisor Helped Him Dodge Enron"
-    }
-   ],
-   "ids": [
-    "c5fbac72359d"
-   ],
-   "snippet": "Angelo Moratti, chairman of Angel Capital Management, was Warren Buffett’s informal “eyes and ears” in Europe for over two decades. Speaking on Bloomberg Television, he reflects on his relationship with the legendary Berkshire Hathaway Inc. investing legend, recounting their first meeting in Milan and sharing behind-the-scenes details of how he helped Buffett evaluate major international deals. Buffett died Tuesday at 96. (Source: Bloomberg)",
-   "prescore": 2.8,
-   "headline": "Como o conselheiro europeu de Buffett o ajudou a evitar a Enron",
-   "category": "outros",
-   "importance": 3,
-   "importance_reason": "Entrevista de contexto histórico sobre Buffett, sem impacto de mercado.",
-   "summary": "Angelo Moratti, da Angel Capital Management, foi por mais de duas décadas os 'olhos e ouvidos' de Warren Buffett na Europa e relata à Bloomberg TV como o ajudou a avaliar grandes negócios internacionais. O texto afirma que Buffett morreu na terça-feira, aos 96 anos.",
-   "involves": "Angelo Moratti; Warren Buffett; Berkshire Hathaway.",
-   "interpretation": "O trecho informa a morte de Buffett, fato de grande simbolismo para o mercado, mas a peça em si é uma entrevista de memória.",
-   "impact": "A sucessão e a estratégia da Berkshire são pontos a acompanhar; efeito de mercado não detalhado no trecho.",
-   "sentiment": "neutro",
-   "entities": [
-    "Warren Buffett",
-    "Angelo Moratti",
-    "Berkshire Hathaway"
-   ],
-   "tags": [
-    "Buffett",
-    "Berkshire",
-    "investidores"
    ],
    "is_deal": false,
    "deal": null,
@@ -10375,6 +9857,45 @@
    "ai": true
   },
   {
+   "id": "4ffbb57c2365",
+   "title": "Warren Buffett, o “Oráculo” para gerações de investidores, falece aos 96 anos",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV3ZTUGFmbVZnVjRTT0t6YnhkV0RidzBEMThBZ3Y5M25vZU9kb3dWbzRlSlp1b01oMlhjSlZ3b1hRZkFWLVJ2OVBjLW90MHh5MDlkSkRzU3A0OXFyUDJ5NjBOck5KcHJZbDZVTElNSUdES3FFMTNqd0ZJbEJNSFZOMGVTODNib0FZLUZqNUV3ZDZNTkdfaU92bFktN0luNFBQMXNvUEpEdXpoOGtRVDNfSkNTeEo3LWY1TXdPODAybWRyZ0VvUVltSmg2NS3SAcwBQVVfeXFMT1d2U1BhZm1WZ1Y0U09LemJ4ZFdEYncwRDE4QWd2OTNub2VPZG93Vm80ZUpadW9NaDJYY0pWd29YUWZBVi1SdjlQYy1vdDB4eTA5ZEpEc1NwNDlxclAyeTYwTnJOSnByWWw2VUxJTUlHREtxRTEzandGSWxCTUhWTjBlUzgzYm9BWS1GajVFd2Q2TU5HX2lPdmxZLTdJbjRQUDFzb1BKRHV6aDhrUVQzX0pDU3hKNy1mNU13TzgwMm1kcmdFb1FZbUpoNjUt?oc=5",
+   "published": "2026-12-01T18:38:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Bloomberg Línea",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV3ZTUGFmbVZnVjRTT0t6YnhkV0RidzBEMThBZ3Y5M25vZU9kb3dWbzRlSlp1b01oMlhjSlZ3b1hRZkFWLVJ2OVBjLW90MHh5MDlkSkRzU3A0OXFyUDJ5NjBOck5KcHJZbDZVTElNSUdES3FFMTNqd0ZJbEJNSFZOMGVTODNib0FZLUZqNUV3ZDZNTkdfaU92bFktN0luNFBQMXNvUEpEdXpoOGtRVDNfSkNTeEo3LWY1TXdPODAybWRyZ0VvUVltSmg2NS3SAcwBQVVfeXFMT1d2U1BhZm1WZ1Y0U09LemJ4ZFdEYncwRDE4QWd2OTNub2VPZG93Vm80ZUpadW9NaDJYY0pWd29YUWZBVi1SdjlQYy1vdDB4eTA5ZEpEc1NwNDlxclAyeTYwTnJOSnByWWw2VUxJTUlHREtxRTEzandGSWxCTUhWTjBlUzgzYm9BWS1GajVFd2Q2TU5HX2lPdmxZLTdJbjRQUDFzb1BKRHV6aDhrUVQzX0pDU3hKNy1mNU13TzgwMm1kcmdFb1FZbUpoNjUt?oc=5",
+     "title": "Warren Buffett, o “Oráculo” para gerações de investidores, falece aos 96 anos"
+    },
+    {
+     "source": "Exame",
+     "link": "https://exame.com/invest/mercados/oraculo-de-omaha-warren-buffett-morre-aos-96-anos/",
+     "title": "'Oráculo de Omaha', Warren Buffett morre aos 96 anos"
+    }
+   ],
+   "ids": [
+    "4ffbb57c2365",
+    "1e5ab1c1f068"
+   ],
+   "snippet": "Warren Buffett morreu aos 96 anos após transformar a Berkshire Hathaway de uma fabricante têxtil em um conglomerado e se tornar um dos investidores mais influentes do mundo",
+   "prescore": 3.7,
+   "headline": "Warren Buffett, o “Oráculo” para gerações de investidores, falece aos 96 anos",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Warren Buffett morreu aos 96 anos após transformar a Berkshire Hathaway de uma fabricante têxtil em um conglomerado e se tornar um dos investidores mais influentes do mundo",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "2d653a871493",
    "title": "Quanto vale sua empresa em 2027?",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb1Z5My1TM2tVUTBwMjBnTjlrSHJDbHhMMnVDc0JwMWJrM2ZYWnRRQmhrbnZxRnU2NGczaWg1RVRzYnliOGJIM2ZEYmxvXzkyU1QyVW5ORHEwZEJBeWcyZmdRZXluaGZXOG5mNmcwd1UxVUlpR1RUNk10dmwzd3Awa0NOSWY5WDRw?oc=5",
@@ -10521,45 +10042,6 @@
    "ai": true
   },
   {
-   "id": "88f45bbb45bc",
-   "title": "South Africa Business Mood Slips to More Than Two-Year Low",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/south-africa-business-mood-slips-to-more-than-two-year-low",
-   "published": "2026-12-02T10:29:51+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/south-africa-business-mood-slips-to-more-than-two-year-low",
-     "title": "South Africa Business Mood Slips to More Than Two-Year Low"
-    }
-   ],
-   "ids": [
-    "88f45bbb45bc"
-   ],
-   "snippet": "A gauge of South African business sentiment dropped to a more than two-year low in the fourth quarter, as firms grew more pessimistic and consumers faced renewed strain amid high fuel prices and borrowing costs.",
-   "prescore": 2.8,
-   "headline": "Confiança empresarial na África do Sul cai à mínima em mais de dois anos",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Indicador regional com pouca relevância para o leitor.",
-   "summary": "O índice de confiança empresarial sul-africano caiu ao menor nível em mais de dois anos no quarto trimestre, com empresas mais pessimistas e consumidores pressionados por combustíveis e juros altos.",
-   "involves": "África do Sul; empresas; consumidores.",
-   "interpretation": "Reflete pressão de custos e juros em um emergente comparável. Sem conexão direta com o Brasil.",
-   "impact": "Negativo para ativos sul-africanos; efeito marginal sobre emergentes.",
-   "sentiment": "negativo",
-   "entities": [
-    "África do Sul"
-   ],
-   "tags": [
-    "confiança",
-    "emergentes",
-    "juros"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "4e2406c185f2",
    "title": "Northern Star Is Said to Mull Rejecting Gold Fields’ New Offer",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlNxd2F2VGI4UWZscWFvY204LUxiMGVfRGFxNlI5c3BlNGdGVGlHQnFBUk9UcnFNNXJFc2p2VUtIN1kzQ3h4aEk1X3M3SFZUTFEtZjZaT3BMUm10eUlmQ2lRdDBfMTA3WlJKMTA0TzlFQ2pOdzVGT0hYN1d3X0FCVE5ZOENFNzFlMDZzQ1EzT1BWSmhoeUl5bnNpWC13UDNjdW1XUXhtS253RDdlbzdWVEZB?oc=5",
@@ -10582,6 +10064,78 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "488f95a7583d",
+   "title": "UK Homebuilder Slump Deepens as Bad News Piles Up for Sector",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/uk-homebuilder-slump-sends-sector-toward-worst-year-in-decades",
+   "published": "2026-12-02T09:42:12+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-02/uk-homebuilder-slump-sends-sector-toward-worst-year-in-decades",
+     "title": "UK Homebuilder Slump Deepens as Bad News Piles Up for Sector"
+    }
+   ],
+   "ids": [
+    "488f95a7583d"
+   ],
+   "snippet": "British homebuilder shares are headed for one of the worst years in decades after a punishing few days that’s demonstrated the consequences of a weakening housing market.",
+   "prescore": 2.8,
+   "headline": "Construtoras do Reino Unido caminham para um dos piores anos em décadas",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Queda setorial no Reino Unido sem ligação com o Brasil.",
+   "summary": "As ações das construtoras britânicas caminham para um dos piores anos em décadas, após dias de queda que mostram o enfraquecimento do mercado imobiliário.",
+   "involves": "Construtoras do Reino Unido.",
+   "interpretation": "Reflete pressão de juros e demanda no mercado britânico.",
+   "impact": "Pode abrir espaço para consolidação no setor, sem efeito direto no Brasil.",
+   "sentiment": "negativo",
+   "entities": [
+    "Reino Unido"
+   ],
+   "tags": [
+    "construtoras",
+    "imobiliário",
+    "Reino Unido"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "c0a1ad56fb98",
+   "title": "Europe Gas Buffers Are Plunging at Fastest Pace in a Decade",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/europe-s-gas-buffers-are-plunging-at-fastest-pace-in-a-decade",
+   "published": "2026-12-02T07:37:59+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-02/europe-s-gas-buffers-are-plunging-at-fastest-pace-in-a-decade",
+     "title": "Europe Gas Buffers Are Plunging at Fastest Pace in a Decade"
+    }
+   ],
+   "ids": [
+    "c0a1ad56fb98"
+   ],
+   "snippet": "Europe is burning through its natural gas inventories at the fastest pace in a decade, leaving the region exposed to potential price shocks later this winter and adding strain to already struggling economies and consumers.",
+   "prescore": 2.8,
+   "headline": "Europe Gas Buffers Are Plunging at Fastest Pace in a Decade",
+   "category": "mna",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Europe is burning through its natural gas inventories at the fastest pace in a decade, leaving the region exposed to potential price shocks later this winter and adding strain to already struggling economies and consumers.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -10665,39 +10219,6 @@
    "is_deal": false,
    "deal": null,
    "ai": true
-  },
-  {
-   "id": "066d6526f506",
-   "title": "Buffett’s Foresight, Big Wins and Rare Flops Built His Legacy",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaFFNWDdqNHYyZzlaaXhUeG1MZldRSDhFUXNxZm1EZkFzVnBpckJoTjJUay1yR2NlVk5yYTlTSU1IRFVUd0xKZzhWaVBoZjhnWVg2aU9objc4UmNraDBRNThOVXE5MzhlOGFJWlpacGdraUpKdk1xeE5wTmQ4WGFrSXZOclAtOV83bHFFT3pjUHlDWlhLWmp1OXFZWUpXYldqMWZoVTRMblpOVjkyaDEtTnJwX0E?oc=5",
-   "published": "2026-12-02T06:16:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaFFNWDdqNHYyZzlaaXhUeG1MZldRSDhFUXNxZm1EZkFzVnBpckJoTjJUay1yR2NlVk5yYTlTSU1IRFVUd0xKZzhWaVBoZjhnWVg2aU9objc4UmNraDBRNThOVXE5MzhlOGFJWlpacGdraUpKdk1xeE5wTmQ4WGFrSXZOclAtOV83bHFFT3pjUHlDWlhLWmp1OXFZWUpXYldqMWZoVTRMblpOVjkyaDEtTnJwX0E?oc=5",
-     "title": "Buffett’s Foresight, Big Wins and Rare Flops Built His Legacy"
-    }
-   ],
-   "ids": [
-    "066d6526f506"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Buffett’s Foresight, Big Wins and Rare Flops Built His Legacy",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
   },
   {
    "id": "f03db0064415",
@@ -10918,7 +10439,7 @@
    "id": "cc82bb5ee6a1",
    "title": "How Warren Buffett’s Annual Meeting Turned Into the Woodstock of Capitalism",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmtXUzZUdU1seFhJYnQtYkxlQ3pHUFdUMXlvRHlPZjlrYWlXczlxWlZfbTVNcEZ0VFlLbXh1RHVLU3UxaC1IdE5Sb2poS2J5bldodE1EQTZaMTVrM3BWRVZJWWZweEwwTFBWTUxnNDVHdXpsSUZkVEEyYUZraDZDU21nMmtXSktRZk9DbVJ5TWItWGxjOG9CM21lWWJRZ2J0WlNoMVBMLWV1blhoN1gzSg?oc=5",
-   "published": "2026-12-02T10:30:00+00:00",
+   "published": "2026-12-02T10:32:30+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -11023,7 +10544,7 @@
    "id": "65bf31437c3b",
    "title": "Warren Buffett’s Advice for Living a Financially Savvy Life",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDlXQzNucDJKVE5RVGdndi1tUzlvLU9OU0plMGFoYkRzUlF1aEZJeTZ3V1VxWHkyUWp6UG1uaG1lMUFJaDN5NjFHcGVCb0RyTW03R1ZSblRNdjctQllMZ2tHUF9ta1JuYXl6V0ZDbk9VdmJzSFdzZ1ZkNkNocjJMVGVLQnhsdl9RNWlieGF2SzBaaEMxSWhxM3ZDNkxrdjBhUmdtbm9mN3U?oc=5",
-   "published": "2026-12-02T04:59:00+00:00",
+   "published": "2026-12-02T04:59:36+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -12257,7 +11778,7 @@
    "id": "a66b1e143241",
    "title": "Why Companies Are Racing to Build Smaller, Custom AI",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaG1SUUI2bzlMSG0yaFFQNm1Hd0NPSm1OVHI3YktSa001SndrNWk2a1dLdVdxdHdZQVZrWTRBN080d0xMZnVpaWRaV1ptNHBfMHJ0TUQwSW1JZlhUZHplU0NrM2pWX19BanNsMjRwRlFHdEVCUXBHNDQtbXpjMm13aFdXYkh3OVd3bV9PQ2NmaHN1LVFINjQ4?oc=5",
-   "published": "2026-12-01T12:30:11+00:00",
+   "published": "2026-12-01T12:30:00+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -12384,6 +11905,415 @@
    "is_deal": false,
    "deal": null,
    "ai": false
+  },
+  {
+   "id": "0556ccca084d",
+   "title": "US lawmakers say Nvidia's Huang was evasive after denying sharing secrets",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
+   "published": "2026-12-01T11:01:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
+     "title": "US lawmakers say Nvidia's Huang was evasive after denying sharing secrets"
+    }
+   ],
+   "ids": [
+    "0556ccca084d"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "US lawmakers say Nvidia's Huang was evasive after denying sharing secrets",
+   "category": "tech",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "8644231c914a",
+   "title": "B-index Etf Connect China Amc Chinext Fdo De Índic (TECX11)",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3VUMmpXS1VfMzdjTVE2cktWajN1NERZT1Z3QTR4MlJLZld1ZWhzN1NLWGlzVURxX3d5WUpvdkRBRnBFY2tHampTSWtaa3VFSUQ2VFNGTEdUYUpZTTZENVJBZDU1R1FqVGJVWVhWbnlXRnlDQ1hGRXFGN1Y4RGN1bEhubw?oc=5",
+   "published": "2026-12-01T15:14:56+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "trademap.com.br",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3VUMmpXS1VfMzdjTVE2cktWajN1NERZT1Z3QTR4MlJLZld1ZWhzN1NLWGlzVURxX3d5WUpvdkRBRnBFY2tHampTSWtaa3VFSUQ2VFNGTEdUYUpZTTZENVJBZDU1R1FqVGJVWVhWbnlXRnlDQ1hGRXFGN1Y4RGN1bEhubw?oc=5",
+     "title": "B-index Etf Connect China Amc Chinext Fdo De Índic (TECX11)"
+    }
+   ],
+   "ids": [
+    "8644231c914a"
+   ],
+   "snippet": "",
+   "prescore": 3.4,
+   "headline": "ETF TECX11 (B-index China AMC ChiNext) em destaque no TradeMap",
+   "category": "mercados",
+   "importance": 1,
+   "importance_reason": "Página de cotação, sem fato novo.",
+   "summary": "Item de cotação do ETF TECX11, que replica o índice ChiNext chinês. Não há informação adicional no material.",
+   "involves": "TECX11; ChiNext; B3",
+   "interpretation": "Ruído informativo.",
+   "impact": "Sem efeito relevante.",
+   "sentiment": "neutro",
+   "entities": [
+    "TECX11"
+   ],
+   "tags": [
+    "ETF",
+    "China"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "e1b8048cb553",
+   "title": "Quem pode pedir medida protetiva e como fazer o pedido",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/02/quem-pode-pedir-medida-protetiva-e-como-fazer-o-pedido.ghtml",
+   "published": "2026-12-02T03:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/02/quem-pode-pedir-medida-protetiva-e-como-fazer-o-pedido.ghtml",
+     "title": "Quem pode pedir medida protetiva e como fazer o pedido"
+    }
+   ],
+   "ids": [
+    "e1b8048cb553"
+   ],
+   "snippet": "Tribunal de Justiça Divulgação/TJMS Uma mulher que sofre ameaça, perseguição ou outra forma de violência de gênero pode solicitar à Justiça uma medida protetiva de urgência. O pedido pode ser feito mesmo sem advogado, boletim de ocorrência ou testemunhas. Siga o canal do g1 no WhatsApp A proteção vale também para mulheres que nunca moraram com o agressor nem tiveram um relacionamento com ele. A depender do risco para a mulher e seus dependentes, o juiz pode determinar, por exemplo, que o agressor saia de casa, mantenha distância da vítima e não entre em contato com ela (veja os detalhes mais a",
+   "prescore": 2.8,
+   "headline": "Quem pode pedir medida protetiva e como fazer o pedido",
+   "category": "outros",
+   "importance": 1,
+   "importance_reason": "Conteúdo de serviço sem relação com mercado.",
+   "summary": "A mulher que sofre ameaça, perseguição ou violência de gênero pode pedir medida protetiva de urgência à Justiça, mesmo sem advogado, boletim de ocorrência ou testemunhas.",
+   "involves": "Justiça; medida protetiva.",
+   "interpretation": "Matéria de serviço, sem fato novo.",
+   "impact": "Sem efeito econômico.",
+   "sentiment": "neutro",
+   "entities": [
+    "Tribunal de Justiça"
+   ],
+   "tags": [
+    "medida protetiva",
+    "serviço"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "86065e2206c1",
+   "title": "MLB Initiates First Work Stoppage Since 2021, Threatening Season",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc2hjREdKS3U4WGdaT3ptdFo0eHpCY0ZzVl8tWVMzSEVsaE5oVTdpb21XcGNDeGpPcjRvZC14T1NfckF4eWtOZ1RoX1NVYm4wYXI2ZFA0bUNPa3NVbk9wRGR6NUdjYy01OU9CVno1OVlWZE1feDNDNWZIYnUzWDh3Z1M5RlZpRGJRVk1BbW4wdHcxM0ttSkpPNDFYZkpsbWhfMUVJR25VTlJYRWV4VlhsTXBRYkVKNkZUMHVRODZNMjJfZWc?oc=5",
+   "published": "2026-12-01T13:00:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc2hjREdKS3U4WGdaT3ptdFo0eHpCY0ZzVl8tWVMzSEVsaE5oVTdpb21XcGNDeGpPcjRvZC14T1NfckF4eWtOZ1RoX1NVYm4wYXI2ZFA0bUNPa3NVbk9wRGR6NUdjYy01OU9CVno1OVlWZE1feDNDNWZIYnUzWDh3Z1M5RlZpRGJRVk1BbW4wdHcxM0ttSkpPNDFYZkpsbWhfMUVJR25VTlJYRWV4VlhsTXBRYkVKNkZUMHVRODZNMjJfZWc?oc=5",
+     "title": "MLB Initiates First Work Stoppage Since 2021, Threatening Season"
+    }
+   ],
+   "ids": [
+    "86065e2206c1"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "MLB inicia primeira paralisação desde 2021, ameaçando a temporada",
+   "category": "outros",
+   "importance": 1,
+   "importance_reason": "Esporte, baixa prioridade.",
+   "summary": "A MLB deflagra a primeira paralisação de trabalho desde 2021, o que ameaça a temporada.",
+   "involves": "MLB.",
+   "interpretation": "Disputa trabalhista esportiva, sem efeito econômico relevante.",
+   "impact": "Sem efeito em mercado.",
+   "sentiment": "negativo",
+   "entities": [
+    "MLB"
+   ],
+   "tags": [
+    "MLB",
+    "esporte"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "cba56ab97623",
+   "title": "At least 4 killed, 11 injured in building fire near Spain's Barcelona",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3RNTVZjM2E3WmNKM1I4R29NcDg0UnF2MTJhRVBYWGpVSlFIeEtnUU1wYjVyOUNBclBMbldQY1U1VjBycG9MNVp0VWlBUEEzdkhRUEdOdzM2NklHUmJYaUJuY190MEFRWDRJamNmaDRzQ1dFY3hOZGlJc0hDd2M5aVcwLXZESnpxcG1TdThhRE93WjQtYm1lWFFxenJpaG12b3ZlSDN3?oc=5",
+   "published": "2026-12-02T06:51:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3RNTVZjM2E3WmNKM1I4R29NcDg0UnF2MTJhRVBYWGpVSlFIeEtnUU1wYjVyOUNBclBMbldQY1U1VjBycG9MNVp0VWlBUEEzdkhRUEdOdzM2NklHUmJYaUJuY190MEFRWDRJamNmaDRzQ1dFY3hOZGlJc0hDd2M5aVcwLXZESnpxcG1TdThhRE93WjQtYm1lWFFxenJpaG12b3ZlSDN3?oc=5",
+     "title": "At least 4 killed, 11 injured in building fire near Spain's Barcelona"
+    }
+   ],
+   "ids": [
+    "cba56ab97623"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Incêndio em prédio perto de Barcelona deixa ao menos 4 mortos e 11 feridos",
+   "category": "outros",
+   "importance": 1,
+   "importance_reason": "Acidente sem efeito econômico.",
+   "summary": "Um incêndio em prédio perto de Barcelona deixou ao menos 4 mortos e 11 feridos.",
+   "involves": "Barcelona",
+   "interpretation": "Acidente.",
+   "impact": "Sem efeito.",
+   "sentiment": "negativo",
+   "entities": [
+    "Barcelona"
+   ],
+   "tags": [
+    "incêndio",
+    "Espanha"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "f4d3418625de",
+   "title": "Fires damage two mosques in Texas, sparking calls for investigation",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOekJ2MVZnUU5FLWt5ZzNqUk9Oa2dZT0I4MWNSbjNaUDExT1p5UVduQmRBUlhreHE5aDR0ZkhnQU93Vm05RU5mLWpBUDZ3RjEwSmc4TzQ5b2N5RHJRcDl4MkRoVXVzcGJxWmtLUDRBNkRKRFQwaVNZREpuLWNtc0lXeWo3OHcxRWFpT09KNkxuSkRRSU44ODRpVHZWZzVzemZKMmlLeXpSVQ?oc=5",
+   "published": "2026-12-02T02:01:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOekJ2MVZnUU5FLWt5ZzNqUk9Oa2dZT0I4MWNSbjNaUDExT1p5UVduQmRBUlhreHE5aDR0ZkhnQU93Vm05RU5mLWpBUDZ3RjEwSmc4TzQ5b2N5RHJRcDl4MkRoVXVzcGJxWmtLUDRBNkRKRFQwaVNZREpuLWNtc0lXeWo3OHcxRWFpT09KNkxuSkRRSU44ODRpVHZWZzVzemZKMmlLeXpSVQ?oc=5",
+     "title": "Fires damage two mosques in Texas, sparking calls for investigation"
+    }
+   ],
+   "ids": [
+    "f4d3418625de"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Incêndios danificam duas mesquitas no Texas e motivam pedidos de investigação",
+   "category": "outros",
+   "importance": 1,
+   "importance_reason": "Crime/segurança local sem impacto econômico.",
+   "summary": "A Reuters informa que incêndios atingiram duas mesquitas no Texas, com pedidos de investigação.",
+   "involves": "Texas, mesquitas",
+   "interpretation": "Caso local.",
+   "impact": "Sem impacto de mercado.",
+   "sentiment": "negativo",
+   "entities": [
+    "Texas"
+   ],
+   "tags": [
+    "Texas",
+    "incêndio"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "4b3531f8d10a",
+   "title": "The Hirshhorn Museum Transforms Its Sculpture Garden—for the Worse",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVVNrQ1E0NDMwS2hoTk9hcnduNlRJb3lYUXRtUG9vNHN1S0FLOHp1dGVwQUhzYVoyQ1J5TUpEbWFPNTJsMGs1dEFzeW5KWW8yMGlVVXk5aHJaT1NLWTRNd1l6ZVljckxtQnh4ZlRLcjZqMy14SEMwazRnSFIzc3l6Z0poUldUZ3lsT1FsQkhia1dEbV94Qkdxclg5TXdGaGJZTEptejdaczhkVWxxVFFFRjliWFp1Tms?oc=5",
+   "published": "2026-12-01T23:31:52+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVVNrQ1E0NDMwS2hoTk9hcnduNlRJb3lYUXRtUG9vNHN1S0FLOHp1dGVwQUhzYVoyQ1J5TUpEbWFPNTJsMGs1dEFzeW5KWW8yMGlVVXk5aHJaT1NLWTRNd1l6ZVljckxtQnh4ZlRLcjZqMy14SEMwazRnSFIzc3l6Z0poUldUZ3lsT1FsQkhia1dEbV94Qkdxclg5TXdGaGJZTEptejdaczhkVWxxVFFFRjliWFp1Tms?oc=5",
+     "title": "The Hirshhorn Museum Transforms Its Sculpture Garden—for the Worse"
+    }
+   ],
+   "ids": [
+    "4b3531f8d10a"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Museu Hirshhorn transforma jardim de esculturas, para pior, diz WSJ",
+   "category": "outros",
+   "importance": 1,
+   "importance_reason": "Crítica cultural sem efeito econômico.",
+   "summary": "O WSJ critica a reforma do jardim de esculturas do Hirshhorn Museum.",
+   "involves": "Hirshhorn Museum",
+   "interpretation": "Crítica cultural.",
+   "impact": "Sem impacto.",
+   "sentiment": "negativo",
+   "entities": [
+    "Hirshhorn Museum"
+   ],
+   "tags": [
+    "cultura"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "ac25b7ed077a",
+   "title": "John Wayne’s Name to Be Removed From California Airport",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFh6OVBZVEpLV19VX3Vnajh2NmRBTnNwa0VFLWp6aWg3QmgzcmdKRHo3YXdwYTlBRmFvc1NTWmRaWG9ENkI2S2ZrUlZuSWRQYUE5V2RsS1R1QkViMlVuMjBsX053UTBxbmxpcU5zQVdGRGdDYjJTUnFvSjhtYjN2alh1cExLSlM1aHpRZTRiak5OdC1mbUE?oc=5",
+   "published": "2026-12-01T23:24:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFh6OVBZVEpLV19VX3Vnajh2NmRBTnNwa0VFLWp6aWg3QmgzcmdKRHo3YXdwYTlBRmFvc1NTWmRaWG9ENkI2S2ZrUlZuSWRQYUE5V2RsS1R1QkViMlVuMjBsX053UTBxbmxpcU5zQVdGRGdDYjJTUnFvSjhtYjN2alh1cExLSlM1aHpRZTRiak5OdC1mbUE?oc=5",
+     "title": "John Wayne’s Name to Be Removed From California Airport"
+    }
+   ],
+   "ids": [
+    "ac25b7ed077a"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Nome de John Wayne será removido de aeroporto da Califórnia",
+   "category": "outros",
+   "importance": 1,
+   "importance_reason": "Tema local, sem efeito econômico.",
+   "summary": "O WSJ informa que o nome de John Wayne será retirado de um aeroporto na Califórnia.",
+   "involves": "John Wayne, Califórnia",
+   "interpretation": "Decisão local.",
+   "impact": "Sem impacto.",
+   "sentiment": "neutro",
+   "entities": [
+    "John Wayne"
+   ],
+   "tags": [
+    "Califórnia"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "1e0fa1ab5398",
+   "title": "Opinion | Santa’s Got a Brand New Labubu",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kSmVRdzY3b0pXazBuSUY4bW9rcC1KWEdqakhTTk0zdGdzZk1tU2FGT1B0R2VqRmQ0dGdhdWZDbC1Lal9nZHE2WnVqUy1BWDFtU1BCejRrSUVIZGtVXzB5bVkwNWZFa3BNOU5BQ0NfRjEtUnpL?oc=5",
+   "published": "2026-12-01T22:43:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kSmVRdzY3b0pXazBuSUY4bW9rcC1KWEdqakhTTk0zdGdzZk1tU2FGT1B0R2VqRmQ0dGdhdWZDbC1Lal9nZHE2WnVqUy1BWDFtU1BCejRrSUVIZGtVXzB5bVkwNWZFa3BNOU5BQ0NfRjEtUnpL?oc=5",
+     "title": "Opinion | Santa’s Got a Brand New Labubu"
+    }
+   ],
+   "ids": [
+    "1e0fa1ab5398"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Opinião: 'Papai Noel ganhou um novo Labubu'",
+   "category": "outros",
+   "importance": 1,
+   "importance_reason": "Coluna de opinião sem relevância.",
+   "summary": "Coluna de opinião do WSJ sobre o brinquedo Labubu no Natal.",
+   "involves": "Labubu",
+   "interpretation": "Texto de opinião leve.",
+   "impact": "Sem impacto.",
+   "sentiment": "neutro",
+   "entities": [
+    "Labubu"
+   ],
+   "tags": [
+    "opinião"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "6ca063e47082",
+   "title": "Opinion | Iran Beats a Woman for Singing",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzUnJYQmxGVDctZ1NoZExTY04wNm96QUNkTTIyeS1xUGRkV1JNRUhxclJ2NWFONG5kcllLU2ZsVVlvcmtpZC1KeE52RWZtNEctT1lmdmt0UmFyalc4SU1WVXhzVkd3MktKNThka082ZVIwZXNyZVE?oc=5",
+   "published": "2026-12-01T22:22:47+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzUnJYQmxGVDctZ1NoZExTY04wNm96QUNkTTIyeS1xUGRkV1JNRUhxclJ2NWFONG5kcllLU2ZsVVlvcmtpZC1KeE52RWZtNEctT1lmdmt0UmFyalc4SU1WVXhzVkd3MktKNThka082ZVIwZXNyZVE?oc=5",
+     "title": "Opinion | Iran Beats a Woman for Singing"
+    }
+   ],
+   "ids": [
+    "6ca063e47082"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Opinião: Irã espanca mulher por cantar",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Opinião sobre direitos humanos, sem efeito de mercado.",
+   "summary": "Texto de opinião do WSJ sobre punição a uma mulher por cantar no Irã.",
+   "involves": "Irã",
+   "interpretation": "Texto de opinião.",
+   "impact": "Sem impacto.",
+   "sentiment": "negativo",
+   "entities": [
+    "Irã"
+   ],
+   "tags": [
+    "Irã",
+    "opinião"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "82f6cec3f306",
+   "title": "Opinion | Affirmative Action’s Worst Kept Secret",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yM2NYYnJiekI1N19PcXplYlNLMGRzN29Lc0NaY0wzdHB3YVhndnZoTWJWZ1FtdDNsSlJRcXBmc1lOYl9rVzFXeWl3ZTZJR1VJVUQ1Y3lMWkJSMVgtc1FRbFRxcGdWeWtqUG9ZeXFZQ1YzMVBQTnVTNEZuMDZtSDg?oc=5",
+   "published": "2026-12-01T22:22:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yM2NYYnJiekI1N19PcXplYlNLMGRzN29Lc0NaY0wzdHB3YVhndnZoTWJWZ1FtdDNsSlJRcXBmc1lOYl9rVzFXeWl3ZTZJR1VJVUQ1Y3lMWkJSMVgtc1FRbFRxcGdWeWtqUG9ZeXFZQ1YzMVBQTnVTNEZuMDZtSDg?oc=5",
+     "title": "Opinion | Affirmative Action’s Worst Kept Secret"
+    }
+   ],
+   "ids": [
+    "82f6cec3f306"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Opinião: o segredo mais mal guardado das cotas raciais",
+   "category": "outros",
+   "importance": 1,
+   "importance_reason": "Opinião sobre política americana, sem efeito em mercado.",
+   "summary": "Texto de opinião do WSJ sobre ação afirmativa.",
+   "involves": "Ação afirmativa, EUA",
+   "interpretation": "Texto de opinião.",
+   "impact": "Sem impacto.",
+   "sentiment": "neutro",
+   "entities": [
+    "Wall Street Journal"
+   ],
+   "tags": [
+    "opinião"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
   }
  ],
  "deals": [
@@ -13094,54 +13024,6 @@
     "value": "€ 12 bilhões",
     "stage": "Em negociação",
     "sector": "Energia",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "cb1ea9102522",
-   "title": "MDS Brasil adquire a Makelaar e reforça sua liderança em seguro de crédito",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFZEU1VKVGExeE9idlZIWm41cUJYMGlGRFZzNVJaUHJ3aFNDcVZuRnhYeTRZdlNDbGJRYVlrTTlfLXFrdWpBeURtTzJXX0dOcWdUaFJ0TmZBVjdteG5LY2xIdE9ldUxzMzJNTHUyWndzMU1KREdHcGhUQnVuQmNTNkVGUzVNTmNlUEFDQkNhQ01PckZXRVA0VzhDejhQd0UxUjVJazlZd1VTeVdhbmVvU0Q3M1o?oc=5",
-   "published": "2026-12-01T18:33:23+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Sonho Seguro",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFZEU1VKVGExeE9idlZIWm41cUJYMGlGRFZzNVJaUHJ3aFNDcVZuRnhYeTRZdlNDbGJRYVlrTTlfLXFrdWpBeURtTzJXX0dOcWdUaFJ0TmZBVjdteG5LY2xIdE9ldUxzMzJNTHUyWndzMU1KREdHcGhUQnVuQmNTNkVGUzVNTmNlUEFDQkNhQ01PckZXRVA0VzhDejhQd0UxUjVJazlZd1VTeVdhbmVvU0Q3M1o?oc=5",
-     "title": "MDS Brasil adquire a Makelaar e reforça sua liderança em seguro de crédito"
-    }
-   ],
-   "ids": [
-    "cb1ea9102522"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "MDS Brasil adquire a Makelaar e reforça liderança em seguro de crédito",
-   "category": "mna",
-   "importance": 5,
-   "importance_reason": "Deal de corretagem de seguros no Brasil, com consolidação do segmento.",
-   "summary": "A MDS Brasil adquiriu a Makelaar, reforçando sua liderança em seguro de crédito. O valor não foi divulgado no material.",
-   "involves": "MDS Brasil, Makelaar",
-   "interpretation": "Consolidação de corretoras de seguros especializadas.",
-   "impact": "Concorrentes de corretagem de seguro de crédito podem virar alvos.",
-   "sentiment": "positivo",
-   "entities": [
-    "MDS Brasil",
-    "Makelaar"
-   ],
-   "tags": [
-    "seguros",
-    "corretagem",
-    "aquisição"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "MDS Brasil",
-    "target": "Makelaar",
-    "value": "não divulgado",
-    "stage": "Anunciado",
-    "sector": "Seguros / corretagem de seguro de crédito",
     "advisors": "não divulgado"
    },
    "ai": true
@@ -13927,53 +13809,6 @@
    "ai": true
   },
   {
-   "id": "9acbd62b18e7",
-   "title": "Dangote Refinery Falls After Africa’s Biggest Trading Debut",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/dangote-refinery-falls-after-africa-s-biggest-trading-debut",
-   "published": "2026-12-02T10:29:04+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/dangote-refinery-falls-after-africa-s-biggest-trading-debut",
-     "title": "Dangote Refinery Falls After Africa’s Biggest Trading Debut"
-    }
-   ],
-   "ids": [
-    "9acbd62b18e7"
-   ],
-   "snippet": "Dangote Petroleum Refinery and Petrochemicals FZE fell on its second day of trading after a debut rally in shares of Africa’s biggest company with a primary local listing.",
-   "prescore": 2.8,
-   "headline": "Dangote Refinery cai no segundo dia após estreia na bolsa, a maior da África",
-   "category": "mna",
-   "importance": 4,
-   "importance_reason": "Grande listagem em mercado emergente, referência para IPOs.",
-   "summary": "A Dangote Petroleum Refinery and Petrochemicals FZE caiu no segundo dia de negociação, após alta na estreia. É a maior empresa da África com listagem primária local.",
-   "involves": "Dangote Petroleum Refinery and Petrochemicals; bolsa nigeriana.",
-   "interpretation": "A realização após o rali de estreia é comum. A operação reforça a janela de IPOs em emergentes.",
-   "impact": "Referência de apetite por IPOs de grande porte em emergentes; sem efeito direto no Brasil.",
-   "sentiment": "misto",
-   "entities": [
-    "Dangote Petroleum Refinery and Petrochemicals"
-   ],
-   "tags": [
-    "IPO",
-    "África",
-    "petróleo"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "IPO",
-    "buyer": "Investidores em bolsa",
-    "target": "Dangote Petroleum Refinery and Petrochemicals",
-    "value": "não divulgado",
-    "stage": "Concluído",
-    "sector": "Refino e petroquímica",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
    "id": "27bad4a3baf0",
    "title": "Singapore Airlines Provides S$1.21 Billion Funding to Air India",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT09GeXhXWjc1U20zQ0ljd21jTlBnSUU3V2hjT0xUUDkwaWNBNE45OTBkczl2Y3VnbGV5OW93Tll0MEwxM3Yta2RlR3RQdUFDMktLejFjQXEtank0WE5qUVNYZjRFeUdSM1lIVnFZdE5Zdk1uRXByQ0N0VlgyYjNRREZUeU85MGJrdm0tZFZRR0Q4VldKOEc0NU54ZGU2OElXVnl4dTZYVGJycWVwOHhJSmNQSms?oc=5",
@@ -14063,53 +13898,6 @@
     "target": "não divulgado",
     "value": "US$ 15 bilhões",
     "stage": "Anunciado",
-    "sector": "Mineração",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "5a9e68176714",
-   "title": "Venezuela’s Largest Nickel Mine Draws Competing Foreign Buyers",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbWtmRjl5aDctNTZZSVVuZFhRTjhrM2xSSVhaMzlsNlYzOXhCT0szQ296bmVEbEtsQUFBWXMxcDNTbld6Yzdmb29mSFhfYnRsUUcyWHFHZVVJa3dDUnA3Tnptd0J5d2U1cFJxMklianQ2dTVnY3g5ei14NDBsQV9CZVp2b3k1RnNsb3BTeTYxeEQ4Qy1zVlE2UHpydUNmekd5ZlN6ajIwWFFudTR6UEVtbGdkSEtONlJKbkx2WQ?oc=5",
-   "published": "2026-12-01T15:26:05+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbWtmRjl5aDctNTZZSVVuZFhRTjhrM2xSSVhaMzlsNlYzOXhCT0szQ296bmVEbEtsQUFBWXMxcDNTbld6Yzdmb29mSFhfYnRsUUcyWHFHZVVJa3dDUnA3Tnptd0J5d2U1cFJxMklianQ2dTVnY3g5ei14NDBsQV9CZVp2b3k1RnNsb3BTeTYxeEQ4Qy1zVlE2UHpydUNmekd5ZlN6ajIwWFFudTR6UEVtbGdkSEtONlJKbkx2WQ?oc=5",
-     "title": "Venezuela’s Largest Nickel Mine Draws Competing Foreign Buyers"
-    }
-   ],
-   "ids": [
-    "5a9e68176714"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Maior mina de níquel da Venezuela atrai compradores estrangeiros concorrentes",
-   "category": "mna",
-   "importance": 4,
-   "importance_reason": "Disputa por ativo, sem Brasil.",
-   "summary": "A maior mina de níquel da Venezuela atrai compradores estrangeiros concorrentes, segundo a Bloomberg. Nomes e valores não divulgados.",
-   "involves": "Mina de níquel da Venezuela",
-   "interpretation": "Interesse de vários players por ativos de metais.",
-   "impact": "Concorrência por níquel e risco político.",
-   "sentiment": "neutro",
-   "entities": [
-    "Venezuela"
-   ],
-   "tags": [
-    "níquel",
-    "mineração",
-    "Venezuela"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Compradores estrangeiros",
-    "target": "Mina de níquel da Venezuela",
-    "value": "não divulgado",
-    "stage": "Em negociação",
     "sector": "Mineração",
     "advisors": "não divulgado"
    },
@@ -14412,54 +14200,6 @@
    "ai": true
   },
   {
-   "id": "813b10be5fba",
-   "title": "AA Kenya Plans Nairobi Bourse Trading as Local Listings Pick Up",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/aa-kenya-plans-nairobi-bourse-trading-as-local-listings-pick-up",
-   "published": "2026-12-02T10:47:47+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/aa-kenya-plans-nairobi-bourse-trading-as-local-listings-pick-up",
-     "title": "AA Kenya Plans Nairobi Bourse Trading as Local Listings Pick Up"
-    }
-   ],
-   "ids": [
-    "813b10be5fba"
-   ],
-   "snippet": "AA Kenya plans to list on the Nairobi Securities Exchange after the motoring club sells shares to a limited group of investors, the bourse’s chief said.",
-   "prescore": 2.8,
-   "headline": "AA Kenya planeja listar na bolsa de Nairóbi após venda a investidores restritos",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Listagem pequena em mercado distante do foco do leitor.",
-   "summary": "A AA Kenya, clube automobilístico, planeja listar na Nairobi Securities Exchange depois de vender ações a um grupo limitado de investidores, segundo o presidente da bolsa.",
-   "involves": "AA Kenya; Nairobi Securities Exchange.",
-   "interpretation": "Indica retomada de listagens locais no Quênia. Escala pequena.",
-   "impact": "Sem efeito para o Brasil.",
-   "sentiment": "positivo",
-   "entities": [
-    "AA Kenya",
-    "Nairobi Securities Exchange"
-   ],
-   "tags": [
-    "listagem",
-    "Quênia",
-    "IPO"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Listagem em bolsa",
-    "buyer": "Investidores restritos",
-    "target": "AA Kenya",
-    "value": "não divulgado",
-    "stage": "Anunciado",
-    "sector": "Serviços / automobilismo",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
    "id": "d1bf6c5166ca",
    "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3dBNEpHRS1iQUttX29SX3lDcWotRmNjSmphMjlGMGtGY0U3NHhuMVQxNl9TMTVmMi1LZk03Ymh4cnRCdHU1aWlNb0IybkZoZDAyUzdSQVRUUW5Ob29ySnhOSDFJMFFZb09DTVEtdFdzdnNEVjNvOFJ0RTI3c3dIbWdxYTV5cExVUUdMcWZXRllCMXRDWTUzclZoYkh0YjFadzdpTXlSMTJST0hiWU5kdW52SQ?oc=5",
@@ -14562,7 +14302,7 @@
    "id": "7b0cbf25ac18",
    "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
    "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-   "published": "2026-12-02T11:34:16+00:00",
+   "published": "2026-12-02T12:30:11+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -14680,6 +14420,111 @@
    "ai": true
   },
   {
+   "id": "4ac4dc57dede",
+   "title": "Marvell Gives Sales Forecast That Fails to Hit High Expectations",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdlkyeG5wMU5yV1c1dXZ4a0RzdUhhZUVONFFrT1NyVnlEUFRFZEZnNlpEUjhfQlhDOFMwdk84enlkSnVlcVJzSFNub0pLaEh0a3FuTFdYTHRqckhMcG9MakptZzhVMWRWYlBSTm1qTXFOa1E0c3I5SlBRTk1CN2dWNXMtbFJIMUlxMlNMQWVJeG1iV3lxVzRkV3pJdUkxdlRyZU9ZemJvb0FMelBSeThaTFo0bV8zQQ?oc=5",
+   "published": "2026-12-02T11:24:09+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdlkyeG5wMU5yV1c1dXZ4a0RzdUhhZUVONFFrT1NyVnlEUFRFZEZnNlpEUjhfQlhDOFMwdk84enlkSnVlcVJzSFNub0pLaEh0a3FuTFdYTHRqckhMcG9MakptZzhVMWRWYlBSTm1qTXFOa1E0c3I5SlBRTk1CN2dWNXMtbFJIMUlxMlNMQWVJeG1iV3lxVzRkV3pJdUkxdlRyZU9ZemJvb0FMelBSeThaTFo0bV8zQQ?oc=5",
+     "title": "Marvell Gives Sales Forecast That Fails to Hit High Expectations"
+    }
+   ],
+   "ids": [
+    "4ac4dc57dede"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Marvell dá projeção de vendas que não atinge altas expectativas",
+   "category": "tech",
+   "importance": 5,
+   "importance_reason": "Sinal sobre o ciclo de semicondutores e IA, com efeito em techs globais.",
+   "summary": "A Marvell divulgou projeção de vendas abaixo das altas expectativas do mercado. O trecho não traz números.",
+   "involves": "Marvell; semicondutores.",
+   "interpretation": "Reflete o grau de exigência com empresas ligadas a IA, na mesma linha do recuo da Nvidia.",
+   "impact": "Pressão sobre o setor de chips e techs globais; efeito indireto sobre fluxo para risco.",
+   "sentiment": "negativo",
+   "entities": [
+    "Marvell"
+   ],
+   "tags": [
+    "semicondutores",
+    "IA",
+    "guidance"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "4a142ba9a2cb",
+   "title": "Ibovespa Futuro ensaia recuperação após tombo de 2% da véspera; PIB fica no radar",
+   "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-ensaia-recuperacao-apos-tombo-de-2-da-vespera-pib-fica-no-radar/",
+   "published": "2026-12-02T12:19:45+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-ensaia-recuperacao-apos-tombo-de-2-da-vespera-pib-fica-no-radar/",
+     "title": "Ibovespa Futuro ensaia recuperação após tombo de 2% da véspera; PIB fica no radar"
+    }
+   ],
+   "ids": [
+    "4a142ba9a2cb"
+   ],
+   "snippet": "No exterior, dados dos Estados Unidos reforçaram as expectativas de que o Fed elevará mais os juros The post Ibovespa Futuro ensaia recuperação após tombo de 2% da véspera; PIB fica no radar appeared first on InfoMoney .",
+   "prescore": 6.2,
+   "headline": "Ibovespa Futuro ensaia recuperação após tombo de 2% da véspera; PIB fica no radar",
+   "category": "mercados",
+   "importance": 4,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "No exterior, dados dos Estados Unidos reforçaram as expectativas de que o Fed elevará mais os juros The post Ibovespa Futuro ensaia recuperação após tombo de 2% da véspera; PIB fica no radar appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "2442c52eeb19",
+   "title": "Why Dangote’s Nigeria Refinery IPO Is Such a Big Deal for Africa",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/why-dangote-s-nigeria-refinery-ipo-is-such-a-big-deal-for-africa",
+   "published": "2026-12-02T12:21:16+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-02/why-dangote-s-nigeria-refinery-ipo-is-such-a-big-deal-for-africa",
+     "title": "Why Dangote’s Nigeria Refinery IPO Is Such a Big Deal for Africa"
+    }
+   ],
+   "ids": [
+    "2442c52eeb19"
+   ],
+   "snippet": "A mega-refinery in Nigeria owned by Africa’s richest person has gone public, raising about $2 billion to fund its expansion. The initial public offering is the continent’s largest to date, and the first to involve simultaneous listings in several countries. Aliko Dangote, who pitched the share sale as an “IPO for the people,” drew first-time investors by setting the minimum stake at just $4.",
+   "prescore": 5.8,
+   "headline": "Why Dangote’s Nigeria Refinery IPO Is Such a Big Deal for Africa",
+   "category": "mna",
+   "importance": 4,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A mega-refinery in Nigeria owned by Africa’s richest person has gone public, raising about $2 billion to fund its expansion. The initial public offering is the continent’s largest to date, and the first to involve simultaneous listings in several countries. Aliko Dangote, who pitched the share sale as an “IPO for the people,” drew first-time investors by setting the minimum stake at just $4.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "eded1fb3e120",
    "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
    "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
@@ -14729,6 +14574,39 @@
    "ai": true
   },
   {
+   "id": "d55b1b6ce2bd",
+   "title": "Dólar tem leve baixa na abertura com exterior, PIB e leilões do BC no radar",
+   "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-02122026/",
+   "published": "2026-12-02T12:22:02+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-02122026/",
+     "title": "Dólar tem leve baixa na abertura com exterior, PIB e leilões do BC no radar"
+    }
+   ],
+   "ids": [
+    "d55b1b6ce2bd"
+   ],
+   "snippet": "Moeda acompanha o movimento externo enquanto investidores avaliam os dados do PIB brasileiro no terceiro trimestre e monitoram os leilões de linha e de swap cambial do Banco Central The post Dólar tem leve baixa na abertura com exterior, PIB e leilões do BC no radar appeared first on InfoMoney .",
+   "prescore": 5.2,
+   "headline": "Dólar tem leve baixa na abertura com exterior, PIB e leilões do BC no radar",
+   "category": "mercados",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Moeda acompanha o movimento externo enquanto investidores avaliam os dados do PIB brasileiro no terceiro trimestre e monitoram os leilões de linha e de swap cambial do Banco Central The post Dólar tem leve baixa na abertura com exterior, PIB e leilões do BC no radar appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "92df5796ebfe",
    "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
    "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/",
@@ -14769,51 +14647,6 @@
    "ai": true
   },
   {
-   "id": "1544c8c155f2",
-   "title": "PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021",
-   "link": "https://www.infomoney.com.br/economia/pib-brasil-terceiro-trimestre-2026-ibge/",
-   "published": "2026-12-02T12:00:24+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/economia/pib-brasil-terceiro-trimestre-2026-ibge/",
-     "title": "PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021"
-    },
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pib-do-brasil-tem-queda-de-04-no-terceiro-trimestre.shtml",
-     "title": "PIB do Brasil tem queda de 0,4% no terceiro trimestre, a primeira desde 2021"
-    },
-    {
-     "source": "g1",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/02/pib-3o-trimestre-2026.ghtml",
-     "title": "PIB cai 0,4% no 3º trimestre, na primeira queda desde 2021"
-    }
-   ],
-   "ids": [
-    "1544c8c155f2",
-    "e1a9f2465f2c",
-    "26c0bc3ee578"
-   ],
-   "snippet": "A expectativa em pesquisa da Reuters era de queda de 0,3% sobre o segundo trimestre e de alta de 1,2% sobre o mesmo período do ano anterior The post PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021 appeared first on InfoMoney .",
-   "prescore": 5.2,
-   "headline": "PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021",
-   "category": "macro",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "A expectativa em pesquisa da Reuters era de queda de 0,3% sobre o segundo trimestre e de alta de 1,2% sobre o mesmo período do ano anterior The post PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021 appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "c7d8f9831dbe",
    "title": "Cognizant Acquires illumifin, Extending its AI Builder Strategy into Agentic Operations for Long-Term Care and Insurance Administration",
    "link": "https://www.prnewswire.com/news-releases/cognizant-acquires-illumifin-extending-its-ai-builder-strategy-into-agentic-operations-for-long-term-care-and-insurance-administration-302954828.html",
@@ -14847,8 +14680,41 @@
    "ai": false
   },
   {
+   "id": "63f79fbd479e",
+   "title": "Boata: Penciled Three Fed Hikes Before 2027 End",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/boata-penciled-three-fed-hikes-before-2027-end-video",
+   "published": "2026-12-02T12:13:47+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-02/boata-penciled-three-fed-hikes-before-2027-end-video",
+     "title": "Boata: Penciled Three Fed Hikes Before 2027 End"
+    }
+   ],
+   "ids": [
+    "63f79fbd479e"
+   ],
+   "snippet": "Ana Boata, Economic Research Head at Allianz Trade on the importance of the AI trade to the Fed rate path. 'It's really a K-shaped economy', Boata says. 'Any strong correction in the AI trade will lead the Fed to cut interest rates' Boata speaks with Bloomberg's Tom Mackenzie, Guy Johnson and Anna Edwards on 'The Opening Trade'. (Source: Bloomberg)",
+   "prescore": 4.8,
+   "headline": "Boata: Penciled Three Fed Hikes Before 2027 End",
+   "category": "internacional",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Ana Boata, Economic Research Head at Allianz Trade on the importance of the AI trade to the Fed rate path. 'It's really a K-shaped economy', Boata says. 'Any strong correction in the AI trade will lead the Fed to cut interest rates' Boata speaks with Bloomberg's Tom Mackenzie, Guy Johnson and Anna Edwards on 'The Opening Trade'. (Source: Bloomberg)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "b385fe99c78b",
-   "title": "Dólar abre sessão desta quarta-feira, com PIB do Brasil no radar",
+   "title": "Dólar abre em queda, com mercado repercutindo recuo do PIB no 3º trimestre",
    "link": "https://g1.globo.com/economia/noticia/2026/12/02/dolar-ibovespa.ghtml",
    "published": "2026-12-02T12:00:00+00:00",
    "region": "BR",
@@ -14856,19 +14722,19 @@
     {
      "source": "g1",
      "link": "https://g1.globo.com/economia/noticia/2026/12/02/dolar-ibovespa.ghtml",
-     "title": "Dólar abre sessão desta quarta-feira, com PIB do Brasil no radar"
+     "title": "Dólar abre em queda, com mercado repercutindo recuo do PIB no 3º trimestre"
     }
    ],
    "ids": [
     "b385fe99c78b"
    ],
-   "snippet": "Entenda o que faz o preço do dólar subir ou cair a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país. O dólar abriu a sessão desta quarta-feira (2). Já as negociações do Ibovespa, principal índice da bolsa brasileira, começam às 10h. O Produto Interno Bruto (PIB) do Brasil é o principal destaque da sessão. Investidores também continuam a repercutir as primeiras falas ",
+   "snippet": "Entenda o que faz o preço do dólar subir ou cair a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país. O dólar abriu a sessão desta quarta-feira (2) em queda, com recuo de 0,32% perto das 9h20, cotado a R$ 5,5684. Já as negociações do Ibovespa, principal índice da bolsa brasileira, começam às 10h. O Produto Interno Bruto (PIB) do Brasil é o principal destaque da sessão",
    "prescore": 4.8,
-   "headline": "Dólar abre sessão desta quarta-feira, com PIB do Brasil no radar",
+   "headline": "Dólar abre em queda, com mercado repercutindo recuo do PIB no 3º trimestre",
    "category": "mercados",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Entenda o que faz o preço do dólar subir ou cair a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país. O dólar abriu a sessão desta quarta-feira (2). Já as negociações do ",
+   "summary": "Entenda o que faz o preço do dólar subir ou cair a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país. O dólar abriu a sessão desta quarta-feira (2) em queda, com recuo de",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14913,61 +14779,28 @@
    "ai": false
   },
   {
-   "id": "b0f1383b0277",
-   "title": "Fundo imobiliário amplia participação em prédio do Nubank (ROXO34); IFIX interrompe sequência de altas",
-   "link": "https://www.moneytimes.com.br/fundo-imobiliario-amplia-participacao-em-predio-do-nubank-roxo34-ifix-interrompe-sequencia-de-altas-igdl/",
-   "published": "2026-12-02T11:11:46+00:00",
-   "region": "BR",
+   "id": "523379378388",
+   "title": "China’s Energy Transition Is Becoming More Market-Driven",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-02/china-s-energy-transition-is-becoming-more-market-driven",
+   "published": "2026-12-02T12:25:59+00:00",
+   "region": "INTL",
    "outlets": [
     {
-     "source": "Money Times",
-     "link": "https://www.moneytimes.com.br/fundo-imobiliario-amplia-participacao-em-predio-do-nubank-roxo34-ifix-interrompe-sequencia-de-altas-igdl/",
-     "title": "Fundo imobiliário amplia participação em prédio do Nubank (ROXO34); IFIX interrompe sequência de altas"
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/newsletters/2026-12-02/china-s-energy-transition-is-becoming-more-market-driven",
+     "title": "China’s Energy Transition Is Becoming More Market-Driven"
     }
    ],
    "ids": [
-    "b0f1383b0277"
+    "523379378388"
    ],
-   "snippet": "O fundo imobiliário Patria Escritório (HGRE11) concluiu a aquisição de mais quatro unidades comerciais do Edifício Módulo Rebouças, localizado em Pinheiros, na zona oeste de São Paulo, por R$ 33,6 milhões, mostra fato relevante divulgado ao mercado. De acordo com o comunicado, a operação corresponde a uma participação de aproximadamente 14,4% do empreendimento. O vendedor […]",
-   "prescore": 4.8,
-   "headline": "Fundo imobiliário amplia participação em prédio do Nubank (ROXO34); IFIX interrompe sequência de altas",
-   "category": "mna",
-   "importance": 3,
+   "snippet": "The country has added renewables at breakneck speed, but it’s now trying to ensure they’re deployed efficiently.",
+   "prescore": 3.8,
+   "headline": "China’s Energy Transition Is Becoming More Market-Driven",
+   "category": "internacional",
+   "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "O fundo imobiliário Patria Escritório (HGRE11) concluiu a aquisição de mais quatro unidades comerciais do Edifício Módulo Rebouças, localizado em Pinheiros, na zona oeste de São Paulo, por R$ 33,6 milhões, mostra fato relevante divulgado ao mercado. De acordo com o comunicado, a operação corresponde a uma participação de aproximadamente 14,4% do empreendimento. O vendedor […]",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "4318b5bcee96",
-   "title": "Minério sobe após Vale sinalizar produção estável e aliviar temores sobre oferta",
-   "link": "https://www.infomoney.com.br/mercados/minerio-sobe-apos-vale-sinalizar-producao-estavel-e-aliviar-temores-sobre-oferta/",
-   "published": "2026-12-02T11:44:08+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/mercados/minerio-sobe-apos-vale-sinalizar-producao-estavel-e-aliviar-temores-sobre-oferta/",
-     "title": "Minério sobe após Vale sinalizar produção estável e aliviar temores sobre oferta"
-    }
-   ],
-   "ids": [
-    "4318b5bcee96"
-   ],
-   "snippet": "A referência de minério de ferro para janeiro ⁠na Bolsa de Cingapura registrou alta de 1,18%, para US$91,05 por tonelada The post Minério sobe após Vale sinalizar produção estável e aliviar temores sobre oferta appeared first on InfoMoney .",
-   "prescore": 4.2,
-   "headline": "Minério sobe após Vale sinalizar produção estável e aliviar temores sobre oferta",
-   "category": "mercados",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "A referência de minério de ferro para janeiro ⁠na Bolsa de Cingapura registrou alta de 1,18%, para US$91,05 por tonelada The post Minério sobe após Vale sinalizar produção estável e aliviar temores sobre oferta appeared first on InfoMoney .",
+   "summary": "The country has added renewables at breakneck speed, but it’s now trying to ensure they’re deployed efficiently.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15035,6 +14868,45 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Responsabilidade fiscal é condição para o Brasil crescer de forma sustentável, afirma Trabuco O futuro ministro da Fazenda, Luiz Carlos Trabuco, se reúne nesta quarta-feira (2) com o atual titular da pasta, Dario Durigan. O encontro ocorre em meio à transição para o quarto mandato do presidente Luiz Inácio Lula da Silva (PT), com Trabuco confirmado para assumir o comando do Ministério da Fazenda a",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "1544c8c155f2",
+   "title": "PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021",
+   "link": "https://www.infomoney.com.br/economia/pib-brasil-terceiro-trimestre-2026-ibge/",
+   "published": "2026-12-02T12:01:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/economia/pib-brasil-terceiro-trimestre-2026-ibge/",
+     "title": "PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021"
+    },
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pib-do-brasil-tem-queda-de-04-no-terceiro-trimestre.shtml",
+     "title": "PIB do Brasil tem queda de 0,4% no terceiro trimestre, a primeira desde 2021"
+    }
+   ],
+   "ids": [
+    "1544c8c155f2",
+    "e1a9f2465f2c"
+   ],
+   "snippet": "A expectativa em pesquisa da Reuters era de queda de 0,3% sobre o segundo trimestre e de alta de 1,2% sobre o mesmo período do ano anterior The post PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021 appeared first on InfoMoney .",
+   "prescore": 3.7,
+   "headline": "PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021",
+   "category": "macro",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A expectativa em pesquisa da Reuters era de queda de 0,3% sobre o segundo trimestre e de alta de 1,2% sobre o mesmo período do ano anterior The post PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021 appeared first on InfoMoney .",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15134,6 +15006,105 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "f9255c90d74d",
+   "title": "Bloomberg News Now",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-news-now-video",
+   "published": "2026-12-02T12:26:02+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-news-now-video",
+     "title": "Bloomberg News Now"
+    }
+   ],
+   "ids": [
+    "f9255c90d74d"
+   ],
+   "snippet": "Warren Buffet dies at 96 Tributes Pour in Remembering Buffett Buffett Only Biographer Remembers Investing Legend +5,500,000% Return on Berkshire Stock from ‘64 to ’24 Jensen Huang Accused of ‘Willful Blindness’ by Lawmakers (Source: Bloomberg)",
+   "prescore": 2.8,
+   "headline": "Bloomberg News Now",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Warren Buffet dies at 96 Tributes Pour in Remembering Buffett Buffett Only Biographer Remembers Investing Legend +5,500,000% Return on Berkshire Stock from ‘64 to ’24 Jensen Huang Accused of ‘Willful Blindness’ by Lawmakers (Source: Bloomberg)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "5b50659c5f4f",
+   "title": "Stocks Fall After Huang's Testimony; Warren Buffett Dies at 96",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-brief-12-02-2026-video",
+   "published": "2026-12-02T12:16:28+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-brief-12-02-2026-video",
+     "title": "Stocks Fall After Huang's Testimony; Warren Buffett Dies at 96"
+    }
+   ],
+   "ids": [
+    "5b50659c5f4f"
+   ],
+   "snippet": "US equity futures drop after Nvidia CEO Jensen Huang's first congressional hearing, where lawmakers accused him of “willful blindness” toward national security. Nvidia General Counsel Tim Teter is set to testify next. Billionaire investor Warren Buffett dies at 96, with business leaders mourning the \"Oracle of Omaha.\" Jason Hsu of Rayliant Global Advisors joins \"Bloomberg Brief\" to discuss the Nvidia hearings. Mark Haefele of UBS Global Management looks at the legacy of Warren Buffett and the outlook for 2027. (Source: Bloomberg)",
+   "prescore": 2.8,
+   "headline": "Stocks Fall After Huang's Testimony; Warren Buffett Dies at 96",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "US equity futures drop after Nvidia CEO Jensen Huang's first congressional hearing, where lawmakers accused him of “willful blindness” toward national security. Nvidia General Counsel Tim Teter is set to testify next. Billionaire investor Warren Buffett dies at 96, with business leaders mourning the \"Oracle of Omaha.\" Jason Hsu of Rayliant Global Advisors joins \"Bloomberg Brief\" to discuss the Nvi",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "ce16c2debcd6",
+   "title": "Lula avança nas negociações com Frente Ampla e articulação política pode ficar com líder do MDB",
+   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/lula-avanca-nas-negociacoes-com-frente-ampla-e-articulacao-politica-pode-ficar-com-lider-do-mdb.ghtml",
+   "published": "2026-12-02T12:15:17+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/lula-avanca-nas-negociacoes-com-frente-ampla-e-articulacao-politica-pode-ficar-com-lider-do-mdb.ghtml",
+     "title": "Lula avança nas negociações com Frente Ampla e articulação política pode ficar com líder do MDB"
+    }
+   ],
+   "ids": [
+    "ce16c2debcd6"
+   ],
+   "snippet": "O líder do MDB na Câmara, Isnaldo Bulhões (MDB-AL), é cotado para a Secretaria de Relações Institucionais da Presidência da República Kayo Magalhães/Câmara dos Deputados O presidente Luiz Inácio Lula da Silva (PT) avançou nas negociações com os partidos da Frente Ampla e do Centrão e pode convidar para a articulação política o líder do MDB, deputado Isnaldo Bulhões, que ocuparia a Secretaria de Relações Institucionais. Seria a volta de um nome de centro ao Palácio do Planalto na era Lula, como ele fez nos dois primeiros mandatos. Segundo assessores presidenciais, o deputado ligado ao president",
+   "prescore": 2.8,
+   "headline": "Lula avança nas negociações com Frente Ampla e articulação política pode ficar com líder do MDB",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O líder do MDB na Câmara, Isnaldo Bulhões (MDB-AL), é cotado para a Secretaria de Relações Institucionais da Presidência da República Kayo Magalhães/Câmara dos Deputados O presidente Luiz Inácio Lula da Silva (PT) avançou nas negociações com os partidos da Frente Ampla e do Centrão e pode convidar para a articulação política o líder do MDB, deputado Isnaldo Bulhões, que ocuparia a Secretaria de Re",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15311,7 +15282,7 @@
   },
   {
    "id": "886d7d7d75af",
-   "title": "Chevrolet confirma hatch elétrico no Brasil; modelo usa base do chinês Wuling Bingo S",
+   "title": "Chevrolet confirma hatch elétrico no Brasil; modelo usa base do chinês Wuling Bingo",
    "link": "https://g1.globo.com/carros/noticia/2026/12/02/chevrolet-hatch-eletrico.ghtml",
    "published": "2026-12-02T11:23:04+00:00",
    "region": "BR",
@@ -15319,19 +15290,19 @@
     {
      "source": "g1",
      "link": "https://g1.globo.com/carros/noticia/2026/12/02/chevrolet-hatch-eletrico.ghtml",
-     "title": "Chevrolet confirma hatch elétrico no Brasil; modelo usa base do chinês Wuling Bingo S"
+     "title": "Chevrolet confirma hatch elétrico no Brasil; modelo usa base do chinês Wuling Bingo"
     }
    ],
    "ids": [
     "886d7d7d75af"
    ],
-   "snippet": "Wuling Bingo S, que será vendido no Brasil pela Chevrolet divulgação/Wuling A Chevrolet anunciará nesta quarta-feira (2) novos modelos que chegarão ao Brasil em 2027, incluindo um hatch elétrico inédito desenvolvido na China para concorrer com o BYD Dolphin Mini e o Geely EX2. A novidade foi revelada antes da apresentação oficial, na programação do evento. O modelo é baseado no Bingo vendido na China, mas o g1 apurou que ele chega ao Brasil com outro nome. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 Na China, o Bingo S tem motor de 102 cv e 18,4 kgfm e apresenta um visual com linhas ",
+   "snippet": "Wuling Bingo S, que será vendido no Brasil pela Chevrolet com nome diferente divulgação/Wuling A Chevrolet anunciará nesta quarta-feira (2) novos modelos que chegarão ao Brasil em 2027, incluindo um hatch elétrico inédito desenvolvido na China para concorrer com o BYD Dolphin Mini e o Geely EX2. A novidade foi revelada antes da apresentação oficial, na programação do evento. O modelo é baseado no Bingo vendido na China, mas o g1 apurou que ele chega ao Brasil com outro nome. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 Na China, o Bingo S tem motor de 102 cv e 18,4 kgfm e apresenta um",
    "prescore": 2.8,
-   "headline": "Chevrolet confirma hatch elétrico no Brasil; modelo usa base do chinês Wuling Bingo S",
+   "headline": "Chevrolet confirma hatch elétrico no Brasil; modelo usa base do chinês Wuling Bingo",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Wuling Bingo S, que será vendido no Brasil pela Chevrolet divulgação/Wuling A Chevrolet anunciará nesta quarta-feira (2) novos modelos que chegarão ao Brasil em 2027, incluindo um hatch elétrico inédito desenvolvido na China para concorrer com o BYD Dolphin Mini e o Geely EX2. A novidade foi revelada antes da apresentação oficial, na programação do evento. O modelo é baseado no Bingo vendido na Ch",
+   "summary": "Wuling Bingo S, que será vendido no Brasil pela Chevrolet com nome diferente divulgação/Wuling A Chevrolet anunciará nesta quarta-feira (2) novos modelos que chegarão ao Brasil em 2027, incluindo um hatch elétrico inédito desenvolvido na China para concorrer com o BYD Dolphin Mini e o Geely EX2. A novidade foi revelada antes da apresentação oficial, na programação do evento. O modelo é baseado no ",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15443,7 +15414,7 @@
   },
   {
    "id": "cfbed6e8fb10",
-   "title": "EU to End Gas Storage Targets in Shift to Market-Led System",
+   "title": "EU to End Gas-Storage Targets in Shift to Market-Led System",
    "link": "https://www.bloomberg.com/news/articles/2026-12-02/eu-to-end-gas-storage-targets-in-shift-to-market-led-system",
    "published": "2026-12-02T11:11:51+00:00",
    "region": "INTL",
@@ -15451,7 +15422,7 @@
     {
      "source": "Bloomberg",
      "link": "https://www.bloomberg.com/news/articles/2026-12-02/eu-to-end-gas-storage-targets-in-shift-to-market-led-system",
-     "title": "EU to End Gas Storage Targets in Shift to Market-Led System"
+     "title": "EU to End Gas-Storage Targets in Shift to Market-Led System"
     }
    ],
    "ids": [
@@ -15459,7 +15430,7 @@
    ],
    "snippet": "The European Union will let mandatory gas-storage targets lapse after next year, returning to a market-led approach to securing supplies after years of requiring facilities to be 90% full before winter.",
    "prescore": 2.8,
-   "headline": "EU to End Gas Storage Targets in Shift to Market-Led System",
+   "headline": "EU to End Gas-Storage Targets in Shift to Market-Led System",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -15508,61 +15479,28 @@
    "ai": false
   },
   {
-   "id": "f8e8523d39c8",
-   "title": "Buffett Taught Generations of Fund Managers How to Invest in Stocks",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-02/buffett-taught-generations-of-fund-managers-how-to-invest-in-stocks",
-   "published": "2026-12-02T11:02:40+00:00",
+   "id": "1594bbb47971",
+   "title": "Eurozone Jobless Rate Hits 6.6%, Adding to Signs of Economic Strain",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTFjald5UzFXN0JDbXFLWnFjZERDR1h2enZTdjVFcWJXc28wVEwtZVRnYW1lVEk0am5nTG1oRXpOcDd6MGFBTGJyTGlRMFF0YkhGY0ZsRVpoNFV5QWx4SlZGa1RPTlVqUDBjbXF6Z2lhRDFaVk1ab1dYZk9KRmJxQ3l2SWpmWVZVNmc?oc=5",
+   "published": "2026-12-02T11:45:00+00:00",
    "region": "INTL",
    "outlets": [
     {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/newsletters/2026-12-02/buffett-taught-generations-of-fund-managers-how-to-invest-in-stocks",
-     "title": "Buffett Taught Generations of Fund Managers How to Invest in Stocks"
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTFjald5UzFXN0JDbXFLWnFjZERDR1h2enZTdjVFcWJXc28wVEwtZVRnYW1lVEk0am5nTG1oRXpOcDd6MGFBTGJyTGlRMFF0YkhGY0ZsRVpoNFV5QWx4SlZGa1RPTlVqUDBjbXF6Z2lhRDFaVk1ab1dYZk9KRmJxQ3l2SWpmWVZVNmc?oc=5",
+     "title": "Eurozone Jobless Rate Hits 6.6%, Adding to Signs of Economic Strain"
     }
    ],
    "ids": [
-    "f8e8523d39c8"
+    "1594bbb47971"
    ],
-   "snippet": "To Buffett, stocks were a piece of a business, not a price on a screen.",
-   "prescore": 2.8,
-   "headline": "Buffett Taught Generations of Fund Managers How to Invest in Stocks",
-   "category": "mercados",
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Eurozone Jobless Rate Hits 6.6%, Adding to Signs of Economic Strain",
+   "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "To Buffett, stocks were a piece of a business, not a price on a screen.",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "a52e9e2b5734",
-   "title": "Colombians See Security Worsening a Decade After FARC Peace Deal",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/colombians-see-security-worsening-a-decade-after-farc-peace-deal",
-   "published": "2026-12-02T11:00:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/colombians-see-security-worsening-a-decade-after-farc-peace-deal",
-     "title": "Colombians See Security Worsening a Decade After FARC Peace Deal"
-    }
-   ],
-   "ids": [
-    "a52e9e2b5734"
-   ],
-   "snippet": "Most Colombians believe security has deteriorated in the nation’s conflict zones in the decade since the government signed a peace deal with armed rebels, according to a new poll.",
-   "prescore": 2.8,
-   "headline": "Colombians See Security Worsening a Decade After FARC Peace Deal",
-   "category": "mna",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Most Colombians believe security has deteriorated in the nation’s conflict zones in the decade since the government signed a peace deal with armed rebels, according to a new poll.",
+   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15660,6 +15598,175 @@
    "headline": "How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter",
    "category": "internacional",
    "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "7ee49f91cb9c",
+   "title": "One of Warren Buffett’s Lasting Lessons",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1FhVUhOVDBVX2ZVajNjRFlsSTZzdGJDYTNHMHg4cV9HTlNNbndrdERkMjRxQ0V5UGRFRGxwNFF1Vng5V3RJTjFKU1RLcDJjZmlKNUZNOTRpcHhmNGNmRjMzYi1RWE83WnpWYW04VnRhNVV2b09YX2NmZE9hWUt2VFhB?oc=5",
+   "published": "2026-12-02T11:01:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1FhVUhOVDBVX2ZVajNjRFlsSTZzdGJDYTNHMHg4cV9HTlNNbndrdERkMjRxQ0V5UGRFRGxwNFF1Vng5V3RJTjFKU1RLcDJjZmlKNUZNOTRpcHhmNGNmRjMzYi1RWE83WnpWYW04VnRhNVV2b09YX2NmZE9hWUt2VFhB?oc=5",
+     "title": "One of Warren Buffett’s Lasting Lessons"
+    }
+   ],
+   "ids": [
+    "7ee49f91cb9c"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "One of Warren Buffett’s Lasting Lessons",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "dd6dd12e6022",
+   "title": "The Unimaginable Life of Huda Abdi, the Doctor With 215,000 Patients",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2TXBfYzJ5QjRXOXNJclpEQWM5SHVyWHNvSTZ6T240Y3dsUGFhM0NQRkN6ckZWeHEtQnJTOGtZX091cmNsUEFjRTNoUV9IX2wxd0ZxNjZ1Y0xKZXdqd3dSOE4wVzZuYjRkUVFjb044UnJxQzJjb1VFWS00b3duOGs?oc=5",
+   "published": "2026-12-02T12:31:19+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2TXBfYzJ5QjRXOXNJclpEQWM5SHVyWHNvSTZ6T240Y3dsUGFhM0NQRkN6ckZWeHEtQnJTOGtZX091cmNsUEFjRTNoUV9IX2wxd0ZxNjZ1Y0xKZXdqd3dSOE4wVzZuYjRkUVFjb044UnJxQzJjb1VFWS00b3duOGs?oc=5",
+     "title": "The Unimaginable Life of Huda Abdi, the Doctor With 215,000 Patients"
+    }
+   ],
+   "ids": [
+    "dd6dd12e6022"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "A vida inimaginável de Huda Abdi, a médica com 215 mil pacientes",
+   "category": "outros",
+   "importance": 1,
+   "importance_reason": "Matéria de perfil, sem relevância para o leitor.",
+   "summary": "O WSJ publica perfil de uma médica com 215 mil pacientes.",
+   "involves": "Huda Abdi",
+   "interpretation": "Reportagem humana.",
+   "impact": "Sem impacto.",
+   "sentiment": "neutro",
+   "entities": [
+    "Huda Abdi"
+   ],
+   "tags": [
+    "perfil"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "8b6f551dc3b5",
+   "title": "Mosaic lança linha de crédito de R$ 350 mi para financiar compra de insumos",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOODJaU3FWUlZCTUFCMUYzU04wX1hjLWJwSWpkaFdLX01YRFFpQWg5aTlOWVRSU3pIV3BEZGxUTmoxQ3JaM1hHYlN3b1poWkxoR2Mwc240aWpIXzFReGVuZ3RkeG1jRFpXOTZSdXJzVDZhZlM3ZUM5MmJVa1NCS1gxY05HQzl3YndnU0RTYUJvVDhic0xEc3dLczQ5Q1hiWGZaSFN5UVQ1UFhOV040eGc?oc=5",
+   "published": "2026-12-02T12:28:46+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "CNN Brasil",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOODJaU3FWUlZCTUFCMUYzU04wX1hjLWJwSWpkaFdLX01YRFFpQWg5aTlOWVRSU3pIV3BEZGxUTmoxQ3JaM1hHYlN3b1poWkxoR2Mwc240aWpIXzFReGVuZ3RkeG1jRFpXOTZSdXJzVDZhZlM3ZUM5MmJVa1NCS1gxY05HQzl3YndnU0RTYUJvVDhic0xEc3dLczQ5Q1hiWGZaSFN5UVQ1UFhOV040eGc?oc=5",
+     "title": "Mosaic lança linha de crédito de R$ 350 mi para financiar compra de insumos"
+    }
+   ],
+   "ids": [
+    "8b6f551dc3b5"
+   ],
+   "snippet": "",
+   "prescore": 2.4,
+   "headline": "Mosaic lança linha de crédito de R$ 350 mi para financiar compra de insumos",
+   "category": "mna",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "079b366b80ab",
+   "title": "Supreme Court Case on State AR-15 Bans Reopens Emotional Gun Debate",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-02/supreme-court-case-on-state-ar-15-bans-reopens-emotional-gun-debate",
+   "published": "2026-12-02T12:22:46+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/newsletters/2026-12-02/supreme-court-case-on-state-ar-15-bans-reopens-emotional-gun-debate",
+     "title": "Supreme Court Case on State AR-15 Bans Reopens Emotional Gun Debate"
+    }
+   ],
+   "ids": [
+    "079b366b80ab"
+   ],
+   "snippet": "Justices today hear arguments in one of the country’s most divisive issues.",
+   "prescore": 2.4,
+   "headline": "Supreme Court Case on State AR-15 Bans Reopens Emotional Gun Debate",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Justices today hear arguments in one of the country’s most divisive issues.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "b54cd60e52cb",
+   "title": "EXCLUSIVO-MMG busca vender participação em minas brasileiras de níquel para obter aprovação da UE para acordo com Anglo American",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNa0lycWsxMGsyZS1xb1lQRlZHTnVVY09XcEVmcDgyWEhmWXdVc01TZFhhei1NeGQ5ZkF0QkNqS1FBS2k4MWlHeC1DVDQyWThLaFBwTjR6WW1aNnM0MUdrT0pOVDdWVE1Bb2dQY1EwUGdnZGlhYVliWGZqZkFXOHhhTUxXZjhDYUQ5OE1TNGp0MVh0b1FfTzhHVHdPUG9nWFJ6a05rOGZsUElnZHVjM21JbS1hb2Q2NVNtZ3hBb2ZON1J4czBmbzVWUnZKZDhGRlNSdDFrcThSZExkb29XUFRyYmwtakcxMzhjYnE4V0lOYk9IXzJRWUdWY3N6dWRuQnZaWkIwY1JaeEdjZkVySk9VTFNhRGNRcklxRHJoUnBVYVJBY0ZPam12am9IaThFMEN3R1E?oc=5",
+   "published": "2026-12-02T12:12:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Terra",
+     "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNa0lycWsxMGsyZS1xb1lQRlZHTnVVY09XcEVmcDgyWEhmWXdVc01TZFhhei1NeGQ5ZkF0QkNqS1FBS2k4MWlHeC1DVDQyWThLaFBwTjR6WW1aNnM0MUdrT0pOVDdWVE1Bb2dQY1EwUGdnZGlhYVliWGZqZkFXOHhhTUxXZjhDYUQ5OE1TNGp0MVh0b1FfTzhHVHdPUG9nWFJ6a05rOGZsUElnZHVjM21JbS1hb2Q2NVNtZ3hBb2ZON1J4czBmbzVWUnZKZDhGRlNSdDFrcThSZExkb29XUFRyYmwtakcxMzhjYnE4V0lOYk9IXzJRWUdWY3N6dWRuQnZaWkIwY1JaeEdjZkVySk9VTFNhRGNRcklxRHJoUnBVYVJBY0ZPam12am9IaThFMEN3R1E?oc=5",
+     "title": "EXCLUSIVO-MMG busca vender participação em minas brasileiras de níquel para obter aprovação da UE para acordo com Anglo American"
+    }
+   ],
+   "ids": [
+    "b54cd60e52cb"
+   ],
+   "snippet": "",
+   "prescore": 2.4,
+   "headline": "EXCLUSIVO-MMG busca vender participação em minas brasileiras de níquel para obter aprovação da UE para acordo com Anglo American",
+   "category": "empresas",
+   "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
    "involves": "",
@@ -15871,6 +15978,138 @@
    "ai": false
   },
   {
+   "id": "bcfd9d506481",
+   "title": "Construtoras de baixa renda não convencem só por estarem baratas; veja preferidas",
+   "link": "https://www.infomoney.com.br/mercados/construtoras-de-baixa-renda-nao-convencem-so-por-estarem-baratas-veja-preferidas/",
+   "published": "2026-12-02T12:35:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/mercados/construtoras-de-baixa-renda-nao-convencem-so-por-estarem-baratas-veja-preferidas/",
+     "title": "Construtoras de baixa renda não convencem só por estarem baratas; veja preferidas"
+    }
+   ],
+   "ids": [
+    "bcfd9d506481"
+   ],
+   "snippet": "Bradesco BBI e Goldman Sachs cortam projeções para o setor, mas mantêm preferência por Cury e Direcional diante de maior visibilidade de resultados The post Construtoras de baixa renda não convencem só por estarem baratas; veja preferidas appeared first on InfoMoney .",
+   "prescore": 2.2,
+   "headline": "Construtoras de baixa renda não convencem só por estarem baratas; veja preferidas",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Bradesco BBI e Goldman Sachs cortam projeções para o setor, mas mantêm preferência por Cury e Direcional diante de maior visibilidade de resultados The post Construtoras de baixa renda não convencem só por estarem baratas; veja preferidas appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "d6aa26fb1a5c",
+   "title": "MMG considers stake sale for EU deal approval — Channel NewsAsia",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRG1ZV2txc0ZucU40QzhKb2NINWVNeVdBaVlIMzF5LUZmclpaZUxMZTViT3RpWEF1ZzJxRG5aS2JpaUhsMVpPN2dTc296NjJDaEtMZnJMMlVLYS1EMWd6Smc2QXAtTU5hSjFfbENiS0hvTjdyUmdxQndFT0lrUEozYngzV3ZJNmlzc0RRNVBmRlN3ckZFb0ozMVl6c3hHZ1o1TEJndXdiYmpxOUFsX2tXUk94cnp4dkk4SmsycFEwWWQ?oc=5",
+   "published": "2026-12-02T12:20:49+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "UA.NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRG1ZV2txc0ZucU40QzhKb2NINWVNeVdBaVlIMzF5LUZmclpaZUxMZTViT3RpWEF1ZzJxRG5aS2JpaUhsMVpPN2dTc296NjJDaEtMZnJMMlVLYS1EMWd6Smc2QXAtTU5hSjFfbENiS0hvTjdyUmdxQndFT0lrUEozYngzV3ZJNmlzc0RRNVBmRlN3ckZFb0ozMVl6c3hHZ1o1TEJndXdiYmpxOUFsX2tXUk94cnp4dkk4SmsycFEwWWQ?oc=5",
+     "title": "MMG considers stake sale for EU deal approval — Channel NewsAsia"
+    }
+   ],
+   "ids": [
+    "d6aa26fb1a5c"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "MMG considers stake sale for EU deal approval — Channel NewsAsia",
+   "category": "mna",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "338c3eafc404",
+   "title": "“Warren era único”: de Tim Cook a Bill Gates, líderes homenageiam Buffett",
+   "link": "https://www.infomoney.com.br/business/de-tim-cook-a-bill-gates-lideres-homenageiam-warren-buffett/",
+   "published": "2026-12-02T12:17:48+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/business/de-tim-cook-a-bill-gates-lideres-homenageiam-warren-buffett/",
+     "title": "“Warren era único”: de Tim Cook a Bill Gates, líderes homenageiam Buffett"
+    }
+   ],
+   "ids": [
+    "338c3eafc404"
+   ],
+   "snippet": "Executivos e investidores destacam não só a trajetória do megainvestidor, mas também sua generosidade, integridade e influência sobre gerações The post “Warren era único”: de Tim Cook a Bill Gates, líderes homenageiam Buffett appeared first on InfoMoney .",
+   "prescore": 2.2,
+   "headline": "“Warren era único”: de Tim Cook a Bill Gates, líderes homenageiam Buffett",
+   "category": "mercados",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Executivos e investidores destacam não só a trajetória do megainvestidor, mas também sua generosidade, integridade e influência sobre gerações The post “Warren era único”: de Tim Cook a Bill Gates, líderes homenageiam Buffett appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "978b870a121f",
+   "title": "Uso de tornozeleiras em agressores de mulheres cresce 90% após nova lei",
+   "link": "https://www.infomoney.com.br/brasil/uso-de-tornozeleiras-em-agressores-de-mulheres-cresce-90-apos-nova-lei/",
+   "published": "2026-12-02T12:15:38+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/brasil/uso-de-tornozeleiras-em-agressores-de-mulheres-cresce-90-apos-nova-lei/",
+     "title": "Uso de tornozeleiras em agressores de mulheres cresce 90% após nova lei"
+    }
+   ],
+   "ids": [
+    "978b870a121f"
+   ],
+   "snippet": "Número de novos monitoramentos quase dobrou entre maio e junho, mas equipamento ainda é utilizado em pequena parcela dos casos com medidas protetivas The post Uso de tornozeleiras em agressores de mulheres cresce 90% após nova lei appeared first on InfoMoney .",
+   "prescore": 2.2,
+   "headline": "Uso de tornozeleiras em agressores de mulheres cresce 90% após nova lei",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Número de novos monitoramentos quase dobrou entre maio e junho, mas equipamento ainda é utilizado em pequena parcela dos casos com medidas protetivas The post Uso de tornozeleiras em agressores de mulheres cresce 90% após nova lei appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "e9cc7282a0fb",
    "title": "Economia brasileira recua 0,4% no terceiro trimestre, primeira queda em mais de cinco anos",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTTJYYm0yWXltUTRITDUwOFhlbHBKQzZTc1dvbkF6Vk1KZk1ob1lVSmh6akRJXy1DUkhiMEQ1RG0xRGVsbFBtMzFhNFNEOHB2VVlVdnFvTzR1UVhqQUd5R1dNZW1LcW9qdnhuT2ZzUEE2aWlSR3BFQkU4dDE2M0gwRzF2TEpYeU51UWdfTGFqV2xnU2dXYnNtQjZLZW9CRWhJVHV4dlMtb0tvVlVTVHFOR1oyTDNSaXFybFdRNEdvSkxFYlZiMGlacXZmeEY?oc=5",
@@ -16036,138 +16275,6 @@
    "ai": false
   },
   {
-   "id": "4e196b380847",
-   "title": "PF investiga diretor da Anvisa por favorecer empresas de canetas emagrecedoras",
-   "link": "https://www.infomoney.com.br/brasil/pf-investiga-diretor-da-anvisa-por-favorecer-empresas-de-canetas-emagrecedoras/",
-   "published": "2026-12-02T11:52:39+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/brasil/pf-investiga-diretor-da-anvisa-por-favorecer-empresas-de-canetas-emagrecedoras/",
-     "title": "PF investiga diretor da Anvisa por favorecer empresas de canetas emagrecedoras"
-    }
-   ],
-   "ids": [
-    "4e196b380847"
-   ],
-   "snippet": "Denúncias apontam possíveis irregularidades na liberação de insumos usados em medicamentos como o Mounjaro The post PF investiga diretor da Anvisa por favorecer empresas de canetas emagrecedoras appeared first on InfoMoney .",
-   "prescore": 2.2,
-   "headline": "PF investiga diretor da Anvisa por favorecer empresas de canetas emagrecedoras",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Denúncias apontam possíveis irregularidades na liberação de insumos usados em medicamentos como o Mounjaro The post PF investiga diretor da Anvisa por favorecer empresas de canetas emagrecedoras appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "72935901bdf6",
-   "title": "Governo vai embargar áreas incendiadas e promete ação contra grileiros no Pará",
-   "link": "https://www.infomoney.com.br/brasil/governo-vai-embargar-areas-incendiadas-e-promete-acao-contra-grileiros-no-para/",
-   "published": "2026-12-02T11:52:37+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/brasil/governo-vai-embargar-areas-incendiadas-e-promete-acao-contra-grileiros-no-para/",
-     "title": "Governo vai embargar áreas incendiadas e promete ação contra grileiros no Pará"
-    }
-   ],
-   "ids": [
-    "72935901bdf6"
-   ],
-   "snippet": "A equipe sobrevoou áreas afetadas e, em seguida, se reuniu com representantes da Secretaria de Meio Ambiente e Sustentabilidade do Pará (Semas) The post Governo vai embargar áreas incendiadas e promete ação contra grileiros no Pará appeared first on InfoMoney .",
-   "prescore": 2.2,
-   "headline": "Governo vai embargar áreas incendiadas e promete ação contra grileiros no Pará",
-   "category": "politica",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "A equipe sobrevoou áreas afetadas e, em seguida, se reuniu com representantes da Secretaria de Meio Ambiente e Sustentabilidade do Pará (Semas) The post Governo vai embargar áreas incendiadas e promete ação contra grileiros no Pará appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "6c7a3127673c",
-   "title": "BC avalia que pressão sobre situação financeira das famílias aumentou",
-   "link": "https://www.infomoney.com.br/economia/bc-avalia-que-pressao-sobre-situacao-financeira-das-familias-aumentou/",
-   "published": "2026-12-02T11:51:49+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/economia/bc-avalia-que-pressao-sobre-situacao-financeira-das-familias-aumentou/",
-     "title": "BC avalia que pressão sobre situação financeira das famílias aumentou"
-    }
-   ],
-   "ids": [
-    "6c7a3127673c"
-   ],
-   "snippet": "Endividamento das pessoas físicas permaneceu elevado e o comprometimento de renda atingiu nova máxima na série histórica de 21 anos The post BC avalia que pressão sobre situação financeira das famílias aumentou appeared first on InfoMoney .",
-   "prescore": 2.2,
-   "headline": "BC avalia que pressão sobre situação financeira das famílias aumentou",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Endividamento das pessoas físicas permaneceu elevado e o comprometimento de renda atingiu nova máxima na série histórica de 21 anos The post BC avalia que pressão sobre situação financeira das famílias aumentou appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "aa24efed1acd",
-   "title": "Nvidia busca acalmar investidores após CEO ser pressionado por caso de espionagem",
-   "link": "https://www.infomoney.com.br/mercados/nvidia-busca-acalmar-investidores-apos-ceo-ser-pressionado-por-caso-de-espionagem/",
-   "published": "2026-12-02T11:48:16+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/mercados/nvidia-busca-acalmar-investidores-apos-ceo-ser-pressionado-por-caso-de-espionagem/",
-     "title": "Nvidia busca acalmar investidores após CEO ser pressionado por caso de espionagem"
-    }
-   ],
-   "ids": [
-    "aa24efed1acd"
-   ],
-   "snippet": "“Eu descreveria esse capítulo para a Nvidia como um período de risco e incerteza elevados, não de turbulência”, disse Hendi Susanto, gestor de portfólio da Gabelli Funds The post Nvidia busca acalmar investidores após CEO ser pressionado por caso de espionagem appeared first on InfoMoney .",
-   "prescore": 2.2,
-   "headline": "Nvidia busca acalmar investidores após CEO ser pressionado por caso de espionagem",
-   "category": "tech",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "“Eu descreveria esse capítulo para a Nvidia como um período de risco e incerteza elevados, não de turbulência”, disse Hendi Susanto, gestor de portfólio da Gabelli Funds The post Nvidia busca acalmar investidores após CEO ser pressionado por caso de espionagem appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "80453eb1bc30",
    "title": "Leilão de baterias promete competição, mesmo com ausências e incertezas sobre custos",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTng0d2ZuY09wU0FmNEtTRzlXY3o4dFVFR1MtaXZ1bk1zSHplVVo5bTBrWmc2RE9QLU95UmlxMjBMSWxzeElDUG1sMHd2cWxRbll3alItOXZpd2Z5VHdJanZERzlGaVlBWjVnb3I1bnNJalV3ZWVaS1l6VWZhYjFEUTlqcXVSZ2ExS1M2NEFGeDFTcjFNbExr0gGcAUFVX3lxTE1MVW9FVm04bFV6bXA3UTJhclJKcHAzM05KaXM3SDdxaFVtbW5vMzlXeEYzV2Y1Y212MEN5N0Y4SFpXNUprN0RpbHkybC0xZ04xdURnd0RISm9KY3lnZWdDSWNacGJJOTFtaEVJVWlzLUdCMkh4dU9la1lyWHloYVo5Wm5ra3NqdHltMnhlLWw3aGlqTHlsdGtRc2VYOA?oc=5",
@@ -16223,6 +16330,138 @@
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "05da4c07a151",
+   "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+   "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+   "published": "2026-12-02T12:37:44+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders"
+    }
+   ],
+   "ids": [
+    "05da4c07a151"
+   ],
+   "snippet": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
+   "prescore": 2.0,
+   "headline": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "5eff824d7bad",
+   "title": "Macy's posts sixth straight quarter of comparable sales growth",
+   "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+   "published": "2026-12-02T12:23:11+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+     "title": "Macy's posts sixth straight quarter of comparable sales growth"
+    }
+   ],
+   "ids": [
+    "5eff824d7bad"
+   ],
+   "snippet": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+   "prescore": 2.0,
+   "headline": "Macy's posts sixth straight quarter of comparable sales growth",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "0b3c735bad1e",
+   "title": "Brasil fica abaixo da média da América Latina; veja o ranking do PIB no 3º trimestre",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/brasil-fica-abaixo-da-media-da-america-latina-veja-o-ranking-do-pib-no-3o-trimestre.shtml",
+   "published": "2026-12-02T12:23:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/brasil-fica-abaixo-da-media-da-america-latina-veja-o-ranking-do-pib-no-3o-trimestre.shtml",
+     "title": "Brasil fica abaixo da média da América Latina; veja o ranking do PIB no 3º trimestre"
+    }
+   ],
+   "ids": [
+    "0b3c735bad1e"
+   ],
+   "snippet": "O PIB (Produto Interno Bruto) do Brasil, que encolheu 0,4% no terceiro trimestre, teve um desempenho inferior à média dos países da OCDE , da União Europeia e da América Latina que já divulgaram o dado para esse período. Leia mais (12/02/2026 - 09h23)",
+   "prescore": 2.0,
+   "headline": "Brasil fica abaixo da média da América Latina; veja o ranking do PIB no 3º trimestre",
+   "category": "macro",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O PIB (Produto Interno Bruto) do Brasil, que encolheu 0,4% no terceiro trimestre, teve um desempenho inferior à média dos países da OCDE , da União Europeia e da América Latina que já divulgaram o dado para esse período. Leia mais (12/02/2026 - 09h23)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "6f0619691eb4",
+   "title": "Da Berkshire à Apple, os seis negócios marcantes de Warren Buffett",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/da-berkshire-a-apple-os-seis-negocios-marcantes-de-warren-buffett.shtml",
+   "published": "2026-12-02T12:20:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/da-berkshire-a-apple-os-seis-negocios-marcantes-de-warren-buffett.shtml",
+     "title": "Da Berkshire à Apple, os seis negócios marcantes de Warren Buffett"
+    }
+   ],
+   "ids": [
+    "6f0619691eb4"
+   ],
+   "snippet": "Transformar a Berkshire Hathaway em um conglomerado de US$ 1,2 trilhão (R$ 6,7 trilhões), com negócios que vão de uma marca de roupas íntimas a uma ferrovia nos Estados Unidos, exigiu uma habilidade específica: fechar negócios . Leia mais (12/02/2026 - 09h20)",
+   "prescore": 2.0,
+   "headline": "Da Berkshire à Apple, os seis negócios marcantes de Warren Buffett",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Transformar a Berkshire Hathaway em um conglomerado de US$ 1,2 trilhão (R$ 6,7 trilhões), com negócios que vão de uma marca de roupas íntimas a uma ferrovia nos Estados Unidos, exigiu uma habilidade específica: fechar negócios . Leia mais (12/02/2026 - 09h20)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16333,67 +16572,34 @@
    "ai": false
   },
   {
-   "id": "5eff824d7bad",
-   "title": "Macy's posts sixth straight quarter of comparable sales growth",
-   "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-   "published": "2026-12-02T11:59:12+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-     "title": "Macy's posts sixth straight quarter of comparable sales growth"
-    }
-   ],
-   "ids": [
-    "5eff824d7bad"
-   ],
-   "snippet": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
-   "prescore": 2.0,
-   "headline": "Macy's posts sixth straight quarter of comparable sales growth",
-   "category": "internacional",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "8cdf6af344e9",
+   "id": "b55273fbac49",
    "title": "TELUS announces agreement to sell TELUS Health's Retirement and Benefits Solutions business to Birch Hill",
-   "link": "https://www.prnewswire.com/news-releases/telus-announces-agreement-to-sell-telus-healths-retirement-and-benefits-solutions-business-to-birch-hill-302955284.html",
+   "link": "https://www.prnewswire.com/news-releases/telus-announces-agreement-to-sell-telus-health-s-retirement-and-benefits-solutions-business-to-birch-hill-825598290.html",
    "published": "2026-12-02T11:45:00+00:00",
    "region": "INTL",
    "outlets": [
     {
      "source": "PR Newswire (M&A)",
-     "link": "https://www.prnewswire.com/news-releases/telus-announces-agreement-to-sell-telus-healths-retirement-and-benefits-solutions-business-to-birch-hill-302955284.html",
+     "link": "https://www.prnewswire.com/news-releases/telus-announces-agreement-to-sell-telus-health-s-retirement-and-benefits-solutions-business-to-birch-hill-825598290.html",
      "title": "TELUS announces agreement to sell TELUS Health's Retirement and Benefits Solutions business to Birch Hill"
     },
     {
      "source": "PR Newswire (M&A)",
-     "link": "https://www.prnewswire.com/news-releases/telus-announces-agreement-to-sell-telus-health-s-retirement-and-benefits-solutions-business-to-birch-hill-825598290.html",
+     "link": "https://www.prnewswire.com/news-releases/telus-announces-agreement-to-sell-telus-healths-retirement-and-benefits-solutions-business-to-birch-hill-302955284.html",
      "title": "TELUS announces agreement to sell TELUS Health's Retirement and Benefits Solutions business to Birch Hill"
     }
    ],
    "ids": [
-    "8cdf6af344e9",
-    "b55273fbac49"
+    "b55273fbac49",
+    "8cdf6af344e9"
    ],
-   "snippet": "Transaction supports TELUS' transformation strategy to strengthen core focus in telecom and digital infrastructure Deal gives Birch Hill a scaled platform for accelerated growth in retirement and benefits administration business VANCOUVER, BC, Dec. 2, 2026 /PRNewswire/ -- TELUS...",
+   "snippet": "Transaction supports TELUS' transformation strategy to strengthen core focus in telecom and digital infrastructure Deal gives Birch Hill a scaled platform for accelerated growth in retirement and benefits administration business VANCOUVER, BC, Dec. 2, 2026 /CNW/ -- TELUS Corporation...",
    "prescore": 2.0,
    "headline": "TELUS announces agreement to sell TELUS Health's Retirement and Benefits Solutions business to Birch Hill",
    "category": "mna",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Transaction supports TELUS' transformation strategy to strengthen core focus in telecom and digital infrastructure Deal gives Birch Hill a scaled platform for accelerated growth in retirement and benefits administration business VANCOUVER, BC, Dec. 2, 2026 /PRNewswire/ -- TELUS...",
+   "summary": "Transaction supports TELUS' transformation strategy to strengthen core focus in telecom and digital infrastructure Deal gives Birch Hill a scaled platform for accelerated growth in retirement and benefits administration business VANCOUVER, BC, Dec. 2, 2026 /CNW/ -- TELUS Corporation...",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16493,39 +16699,6 @@
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "As gigantes chinesas de tecnologia Tencent, Alibaba e ByteDance estão redirecionando parte de seus orçamentos de 2027 destinados a chips da Nvidia e serviços de computação para alternativas nacionais, após novas restrições dos EUA às exportações, segundo quatro pessoas a par do assunto. Leia mais (12/02/2026 - 08h20)",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "05da4c07a151",
-   "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-   "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-   "published": "2026-12-02T11:17:47+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders"
-    }
-   ],
-   "ids": [
-    "05da4c07a151"
-   ],
-   "snippet": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
-   "prescore": 2.0,
-   "headline": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-   "category": "internacional",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16669,8 +16842,173 @@
    "ai": false
   },
   {
+   "id": "b6b2a2763345",
+   "title": "Bradsaúde (BRAD3) fecha operação para hospital com 300 leitos em parceria com o Einstein",
+   "link": "https://www.moneytimes.com.br/bradsaude-brad3-fecha-operacao-para-hospital-com-300-leitos-em-parceria-com-o-einstein-bdap/",
+   "published": "2026-12-02T12:31:05+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/bradsaude-brad3-fecha-operacao-para-hospital-com-300-leitos-em-parceria-com-o-einstein-bdap/",
+     "title": "Bradsaúde (BRAD3) fecha operação para hospital com 300 leitos em parceria com o Einstein"
+    }
+   ],
+   "ids": [
+    "b6b2a2763345"
+   ],
+   "snippet": "A Bradsaúde (BRAD3) informou ao mercado que a Atlântica Hospitais e Participações, empresa indiretamente controlada pela companhia, concluiu o fechamento da operação para a instalação de um hospital no bairro da Vila Mariana, em São Paulo, em parceria com o Hospital Israelita Albert Einstein. Segundo o comunicado, o projeto terá capacidade inicial prevista de 300 […]",
+   "prescore": 1.8,
+   "headline": "Bradsaúde (BRAD3) fecha operação para hospital com 300 leitos em parceria com o Einstein",
+   "category": "mercados",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A Bradsaúde (BRAD3) informou ao mercado que a Atlântica Hospitais e Participações, empresa indiretamente controlada pela companhia, concluiu o fechamento da operação para a instalação de um hospital no bairro da Vila Mariana, em São Paulo, em parceria com o Hospital Israelita Albert Einstein. Segundo o comunicado, o projeto terá capacidade inicial prevista de 300 […]",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "a3f799216469",
+   "title": "Vagas temporárias de fim de ano: quais são os direitos do trabalhador? Regras incluem férias e 13º salário",
+   "link": "https://www.seudinheiro.com/2026/carreiras/vagas-temporarias-de-fim-de-ano-quais-sao-os-direitos-do-trabalhador-veja-regras-de-ferias-fgts-horarios-e-licenca-medica-giov/",
+   "published": "2026-12-02T12:30:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Seu Dinheiro",
+     "link": "https://www.seudinheiro.com/2026/carreiras/vagas-temporarias-de-fim-de-ano-quais-sao-os-direitos-do-trabalhador-veja-regras-de-ferias-fgts-horarios-e-licenca-medica-giov/",
+     "title": "Vagas temporárias de fim de ano: quais são os direitos do trabalhador? Regras incluem férias e 13º salário"
+    }
+   ],
+   "ids": [
+    "a3f799216469"
+   ],
+   "snippet": "Lei estabelece regras para o trabalho temporário e funcionários que realizam funções de curto prazo no fim do ano podem ter mais direitos do que imaginam The post Vagas temporárias de fim de ano: quais são os direitos do trabalhador? Regras incluem férias e 13º salário appeared first on Seu Dinheiro .",
+   "prescore": 1.8,
+   "headline": "Vagas temporárias de fim de ano: quais são os direitos do trabalhador? Regras incluem férias e 13º salário",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Lei estabelece regras para o trabalho temporário e funcionários que realizam funções de curto prazo no fim do ano podem ter mais direitos do que imaginam The post Vagas temporárias de fim de ano: quais são os direitos do trabalhador? Regras incluem férias e 13º salário appeared first on Seu Dinheiro .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "65636700d92b",
+   "title": "Day trade: Compre Azzas 2154 (AZZA3) e venda Iguatemi (IGTI11) para ganhar até 1,4% hoje (2), segundo a Ágora",
+   "link": "https://www.moneytimes.com.br/day-trade-compre-azzas-2154-azza3-e-venda-iguatemi-igti11-para-ganhar-ate-14-hoje-2-segundo-a-agora/",
+   "published": "2026-12-02T12:22:20+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/day-trade-compre-azzas-2154-azza3-e-venda-iguatemi-igti11-para-ganhar-ate-14-hoje-2-segundo-a-agora/",
+     "title": "Day trade: Compre Azzas 2154 (AZZA3) e venda Iguatemi (IGTI11) para ganhar até 1,4% hoje (2), segundo a Ágora"
+    }
+   ],
+   "ids": [
+    "65636700d92b"
+   ],
+   "snippet": "Azzas 2154 (AZZA3) é uma das recomendações de compra em day trade da Ágora Investimentos para esta quarta-feira (2). As ações da empresa fecharam a sessão da última terça-feira (1) cotadas a R$ 15,80. O potencial de ganho é de 1,45% e o stop sugerido é de R$ 15,72. Recomendações day trade – compra Empresa […]",
+   "prescore": 1.8,
+   "headline": "Day trade: Compre Azzas 2154 (AZZA3) e venda Iguatemi (IGTI11) para ganhar até 1,4% hoje (2), segundo a Ágora",
+   "category": "mercados",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Azzas 2154 (AZZA3) é uma das recomendações de compra em day trade da Ágora Investimentos para esta quarta-feira (2). As ações da empresa fecharam a sessão da última terça-feira (1) cotadas a R$ 15,80. O potencial de ganho é de 1,45% e o stop sugerido é de R$ 15,72. Recomendações day trade – compra Empresa […]",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "b66692aaa945",
+   "title": "Fundo imobiliário vende galpões por R$ 526 milhões e prepara compra de novos ativos; lucro pode chegar a R$ 3,80 por cota",
+   "link": "https://www.moneytimes.com.br/fundo-imobiliario-vende-galpoes-por-r-526-milhoes-e-prepara-compra-de-novos-ativos-lucro-pode-chegar-a-r-380-por-cota-igdl/",
+   "published": "2026-12-02T12:13:01+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/fundo-imobiliario-vende-galpoes-por-r-526-milhoes-e-prepara-compra-de-novos-ativos-lucro-pode-chegar-a-r-380-por-cota-igdl/",
+     "title": "Fundo imobiliário vende galpões por R$ 526 milhões e prepara compra de novos ativos; lucro pode chegar a R$ 3,80 por cota"
+    }
+   ],
+   "ids": [
+    "b66692aaa945"
+   ],
+   "snippet": "O fundo imobiliário Tellus Rio Bravo (TRBL11) concluiu a venda de três empreendimentos logísticos de seu portfólio por R$ 526,67 milhões, mostra fato relevante divulgado ao mercado. A operação foi aprovada pelos cotistas do FII em consulta formal e envolve os imóveis TRBL Contagem, em Minas Gerais, One Park, no interior paulista, e TRBL Guarulhos […]",
+   "prescore": 1.8,
+   "headline": "Fundo imobiliário vende galpões por R$ 526 milhões e prepara compra de novos ativos; lucro pode chegar a R$ 3,80 por cota",
+   "category": "mna",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O fundo imobiliário Tellus Rio Bravo (TRBL11) concluiu a venda de três empreendimentos logísticos de seu portfólio por R$ 526,67 milhões, mostra fato relevante divulgado ao mercado. A operação foi aprovada pelos cotistas do FII em consulta formal e envolve os imóveis TRBL Contagem, em Minas Gerais, One Park, no interior paulista, e TRBL Guarulhos […]",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "12e86360659e",
+   "title": "Oncoclínicas (ONCO3): empate no conselho trava assembleia pedida por fundos da Latache",
+   "link": "https://www.moneytimes.com.br/oncoclinicas-onco3-empate-no-conselho-trava-assembleia-pedida-por-fundos-da-latache-bdap/",
+   "published": "2026-12-02T12:12:08+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/oncoclinicas-onco3-empate-no-conselho-trava-assembleia-pedida-por-fundos-da-latache-bdap/",
+     "title": "Oncoclínicas (ONCO3): empate no conselho trava assembleia pedida por fundos da Latache"
+    }
+   ],
+   "ids": [
+    "12e86360659e"
+   ],
+   "snippet": "A disputa pelo comando da Oncoclínicas (ONCO3) ganhou um novo capítulo. O Conselho de Administração da companhia terminou empatado, com três votos favoráveis e três contrários à convocação de uma Assembleia Geral Extraordinária (AGE) solicitada por fundos de investimento ligados à Latache Gestão de Recursos. A reunião ocorreu em 30 de novembro de 2026 e […]",
+   "prescore": 1.8,
+   "headline": "Oncoclínicas (ONCO3): empate no conselho trava assembleia pedida por fundos da Latache",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A disputa pelo comando da Oncoclínicas (ONCO3) ganhou um novo capítulo. O Conselho de Administração da companhia terminou empatado, com três votos favoráveis e três contrários à convocação de uma Assembleia Geral Extraordinária (AGE) solicitada por fundos de investimento ligados à Latache Gestão de Recursos. A reunião ocorreu em 30 de novembro de 2026 e […]",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "11c43ff7f2c8",
-   "title": "Economia brasileira contrai mais do que o esperado no 3º trimestre de 2026",
+   "title": "PIB: Economia brasileira encolhe mais que o esperado no 3T26 e registra primeira contração em mais de cinco anos",
    "link": "https://www.moneytimes.com.br/economia-brasileira-contrai-mais-do-que-o-esperado-no-3o-trimestre-de-2026/",
    "published": "2026-12-02T12:09:31+00:00",
    "region": "BR",
@@ -16678,7 +17016,7 @@
     {
      "source": "Money Times",
      "link": "https://www.moneytimes.com.br/economia-brasileira-contrai-mais-do-que-o-esperado-no-3o-trimestre-de-2026/",
-     "title": "Economia brasileira contrai mais do que o esperado no 3º trimestre de 2026"
+     "title": "PIB: Economia brasileira encolhe mais que o esperado no 3T26 e registra primeira contração em mais de cinco anos"
     }
    ],
    "ids": [
@@ -16686,7 +17024,7 @@
    ],
    "snippet": "O Produto Interno Bruto (PIB) brasileiro recuou 0,4% no terceiro trimestre de 2026 (3T26), segundo dados divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE) nesta quarta-feira (2). Na comparação anual, o PIB avançou 1,1%. A mediana das projeções do Broadcast apontava para uma contração de 0,2%, o primeiro recuo desde a época da pandemia. […]",
    "prescore": 1.8,
-   "headline": "Economia brasileira contrai mais do que o esperado no 3º trimestre de 2026",
+   "headline": "PIB: Economia brasileira encolhe mais que o esperado no 3T26 e registra primeira contração em mais de cinco anos",
    "category": "macro",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -16724,6 +17062,39 @@
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Ilustração de logo do Bradesco. Reuters O Tribunal Superior do Trabalho (TST) manteve a condenação do Bradesco por exigir que funcionários de uma agência no Rio de Janeiro continuassem trabalhando mesmo após registrar o fim do expediente. A prática fazia com que parte das horas extras não fosse registrada e nem paga. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 A decisão foi tomada pela 2",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "26c0bc3ee578",
+   "title": "PIB do Brasil cai 0,4% no 3º trimestre, no primeiro recuo desde 2021",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/02/pib-3o-trimestre-2026.ghtml",
+   "published": "2026-12-02T12:00:24+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/02/pib-3o-trimestre-2026.ghtml",
+     "title": "PIB do Brasil cai 0,4% no 3º trimestre, no primeiro recuo desde 2021"
+    }
+   ],
+   "ids": [
+    "26c0bc3ee578"
+   ],
+   "snippet": "PIB recua 0,4% no 3º trimestre de 2026 O Produto Interno Bruto (PIB) do Brasil recuou 0,4% no terceiro trimestre deste ano, interrompendo uma sequência de 20 trimestres consecutivos de crescimento, informou o Instituto Brasileiro de Geografia e Estatística (IBGE) nesta quarta-feira (2). Essa foi a primeira retração do PIB desde o segundo trimestre de 2021, quando o PIB caiu 0,7%. Em valores correntes, a economia brasileira totalizou R$ 3,5 trilhões entre julho e setembro. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 O resultado representa uma desaceleração em comparação ao trimestre a",
+   "prescore": 1.8,
+   "headline": "PIB do Brasil cai 0,4% no 3º trimestre, no primeiro recuo desde 2021",
+   "category": "macro",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "PIB recua 0,4% no 3º trimestre de 2026 O Produto Interno Bruto (PIB) do Brasil recuou 0,4% no terceiro trimestre deste ano, interrompendo uma sequência de 20 trimestres consecutivos de crescimento, informou o Instituto Brasileiro de Geografia e Estatística (IBGE) nesta quarta-feira (2). Essa foi a primeira retração do PIB desde o segundo trimestre de 2021, quando o PIB caiu 0,7%. Em valores corren",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16783,13 +17154,13 @@
    "ids": [
     "a886c39f4635"
    ],
-   "snippet": "Frango Ministério da Agricultura A Arábia Saudita abriu uma investigação antidumping contra as importações de frango congelado do Brasil, da França, da Rússia e da Ucrânia. O anúncio foi publicado pela Autoridade Geral de Comércio Exterior (GAFT, na sigla em inglês) do país, em 1º de dezembro. ➡️Dumping é a prática de exportar um produto por um preço abaixo do cobrado no mercado de origem. A investigação começou com uma queixa da Al-Watania Poultry, uma das produtoras sauditas de frango. O pedido teve o apoio de outras cinco empresas do setor: Golden Chicken Farms, Almarai, Fakieh Poultry Farm",
+   "snippet": "Arábia Saudita abre investigação contra frango do Brasil; país é o segundo maior comprador do produto nacional. Ministério da Agricultura A Arábia Saudita abriu uma investigação antidumping contra as importações de frango congelado do Brasil, da França, da Rússia e da Ucrânia. O anúncio foi publicado pela Autoridade Geral de Comércio Exterior (GAFT, na sigla em inglês) do país, em 1º de dezembro. ➡️Dumping é a prática de exportar um produto por um preço abaixo do cobrado no mercado de origem. A investigação começou com uma queixa da Al-Watania Poultry, uma das produtoras sauditas de frango. O ",
    "prescore": 1.8,
    "headline": "Arábia Saudita abre investigação contra frango do Brasil; país é o segundo maior comprador do produto nacional",
    "category": "mercados",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Frango Ministério da Agricultura A Arábia Saudita abriu uma investigação antidumping contra as importações de frango congelado do Brasil, da França, da Rússia e da Ucrânia. O anúncio foi publicado pela Autoridade Geral de Comércio Exterior (GAFT, na sigla em inglês) do país, em 1º de dezembro. ➡️Dumping é a prática de exportar um produto por um preço abaixo do cobrado no mercado de origem. A inves",
+   "summary": "Arábia Saudita abre investigação contra frango do Brasil; país é o segundo maior comprador do produto nacional. Ministério da Agricultura A Arábia Saudita abriu uma investigação antidumping contra as importações de frango congelado do Brasil, da França, da Rússia e da Ucrânia. O anúncio foi publicado pela Autoridade Geral de Comércio Exterior (GAFT, na sigla em inglês) do país, em 1º de dezembro. ",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -17154,14 +17525,14 @@
    "id": "g1-economia",
    "name": "g1",
    "ok": true,
-   "count": 57,
+   "count": 56,
    "error": null
   },
   {
    "id": "g1-politica",
    "name": "g1",
    "ok": true,
-   "count": 49,
+   "count": 50,
    "error": null
   },
   {
@@ -17175,21 +17546,21 @@
    "id": "bloomberglinea",
    "name": "Bloomberg Línea",
    "ok": true,
-   "count": 41,
+   "count": 40,
    "error": null
   },
   {
    "id": "bloomberg-markets",
    "name": "Bloomberg",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "error": null
   },
   {
    "id": "bloomberg-deals",
    "name": "Bloomberg",
    "ok": true,
-   "count": 60,
+   "count": 59,
    "error": null
   },
   {
@@ -17238,21 +17609,21 @@
    "id": "q-mna-br",
    "name": "Radar M&A Brasil",
    "ok": true,
-   "count": 57,
+   "count": 58,
    "error": null
   },
   {
    "id": "q-ecm-br",
    "name": "Radar Mercado de Capitais",
    "ok": true,
-   "count": 45,
+   "count": 46,
    "error": null
   },
   {
    "id": "q-mna-latam",
    "name": "Radar M&A LatAm",
    "ok": true,
-   "count": 25,
+   "count": 26,
    "error": null
   },
   {
@@ -17272,9 +17643,9 @@
   {
    "id": "bcb",
    "name": "Banco Central (Selic, IPCA, Focus)",
-   "ok": true,
+   "ok": false,
    "count": 3,
-   "error": null
+   "error": "SGS 432: HTTPError"
   }
  ],
  "official": {
@@ -17450,10 +17821,6 @@
   ],
   "cade": [],
   "macro": {
-   "selic_meta": {
-    "value": 13.75,
-    "date": "09/12/2026"
-   },
    "ipca_12m": {
     "value": 4.63,
     "date": "01/10/2026"
@@ -17483,11 +17850,15 @@
      "2026": 5.6,
      "2027": 5.5
     }
+   },
+   "selic_meta": {
+    "value": 13.75,
+    "date": "09/12/2026"
    }
   },
   "cvm_through": "2026-12-01",
   "cvm_realtime": true,
-  "fetched_at": "2026-12-02T12:15",
+  "fetched_at": "2026-12-02T12:38",
   "complete": false,
   "v": 5
  },
@@ -17509,17 +17880,17 @@
   {
    "id": "bcb",
    "name": "Banco Central (Selic, IPCA, Focus)",
-   "ok": true,
+   "ok": false,
    "count": 3,
-   "error": null
+   "error": "SGS 432: HTTPError"
   }
  ],
  "stats": {
   "raw": 982,
-  "unique": 561,
-  "unique_all": 942,
+  "unique": 549,
+  "unique_all": 943,
   "sources_ok": 27,
   "sources_total": 27,
-  "seconds": 9.6
+  "seconds": 15.1
  }
 }
