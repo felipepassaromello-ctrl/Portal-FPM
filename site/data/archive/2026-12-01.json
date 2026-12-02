@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T07:18:11.607790-03:00",
+ "generated_at": "2026-12-02T07:36:57.759019-03:00",
  "date": "2026-12-01",
  "window": {
   "start": "2026-11-30T08:00:00-03:00",
@@ -10,7 +10,7 @@
  "analysis": {
   "by": "rotina",
   "updated_at": "2026-12-01T08:20:16.769416-03:00",
-  "analyzed": 124
+  "analyzed": 128
  },
  "categories": {
   "mna": "M&A e Deals",
@@ -141,28 +141,28 @@
    "symbol": "BRL=X",
    "name": "Dólar",
    "unit": "R$",
-   "price": 5.5742,
-   "change_pct": 0.12213998254835268,
+   "price": 5.5732,
+   "change_pct": 0.10417827683586456,
    "spark": [
     5.821899890899658,
     5.650300025939941,
     5.557600021362305,
     5.567399978637695,
-    5.57420015335083
+    5.573200225830078
    ]
   },
   {
    "symbol": "EURBRL=X",
    "name": "Euro",
    "unit": "R$",
-   "price": 6.0674,
-   "change_pct": 0.23344561024842836,
+   "price": 6.0681,
+   "change_pct": 0.24500960997273502,
    "spark": [
     6.38162088394165,
     6.191949844360352,
     6.07902717590332,
     6.053268909454346,
-    6.067399978637695
+    6.0680999755859375
    ]
   },
   {
@@ -211,40 +211,40 @@
    "symbol": "BZ=F",
    "name": "Brent",
    "unit": "US$",
-   "price": 96.38,
-   "change_pct": 1.6773911479224468,
+   "price": 96.1,
+   "change_pct": 1.3820013417238597,
    "spark": [
     95.44000244140625,
     95.66000366210938,
     94.79000091552734,
-    96.37999725341797
+    96.0999984741211
    ]
   },
   {
    "symbol": "GC=F",
    "name": "Ouro",
    "unit": "US$",
-   "price": 3649.1,
-   "change_pct": 0.5899068036542499,
+   "price": 3653.7,
+   "change_pct": 0.7167089113785607,
    "spark": [
     3639.60009765625,
     3665.800048828125,
     3627.699951171875,
-    3649.10009765625
+    3653.699951171875
    ]
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "unit": "US$",
-   "price": 59551.89,
-   "change_pct": -0.11689061054011018,
+   "price": 59593.67,
+   "change_pct": -0.04681531468818667,
    "spark": [
     59321.421875,
     59959.484375,
     59535.66015625,
     59621.58203125,
-    59551.890625
+    59593.671875
    ]
   }
  ],
@@ -2874,6 +2874,44 @@
    "ai": true
   },
   {
+   "id": "f0961ec4049c",
+   "title": "Dollar rises for fourth day on data, oil prices jump",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUNCeUZnVGFuazVuRWhuVy02aC1rWXV4Q1FidmdQS1pWdTNTU3RqQ21xcEZVdFZST3pVWXctWFI5aTB0YkREbDl2aGtXdXpBb3FkQmxXRHNXSWhIRk9wOUJvTTBSa3NOUURjemlITmFhWnRhbktBa2tkWUVQR2NPcms5RmhxVEVDazdoTHBaUVpjTjhtRm9xSnBVZ2VGXy04MDR5TA?oc=5",
+   "published": "2026-12-01T01:19:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUNCeUZnVGFuazVuRWhuVy02aC1rWXV4Q1FidmdQS1pWdTNTU3RqQ21xcEZVdFZST3pVWXctWFI5aTB0YkREbDl2aGtXdXpBb3FkQmxXRHNXSWhIRk9wOUJvTTBSa3NOUURjemlITmFhWnRhbktBa2tkWUVQR2NPcms5RmhxVEVDazdoTHBaUVpjTjhtRm9xSnBVZ2VGXy04MDR5TA?oc=5",
+     "title": "Dollar rises for fourth day on data, oil prices jump"
+    }
+   ],
+   "ids": [
+    "f0961ec4049c"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Dólar recua de máxima em 20 meses antes de dados de emprego nos EUA",
+   "category": "mercados",
+   "importance": 5,
+   "importance_reason": "Câmbio global influencia o real.",
+   "summary": "O dólar recuou da máxima em 20 meses antes dos dados de emprego dos EUA.",
+   "involves": "Dólar.",
+   "interpretation": "Realização após forte alta.",
+   "impact": "Alívio para emergentes.",
+   "sentiment": "neutro",
+   "entities": [
+    "Dólar"
+   ],
+   "tags": [
+    "dólar",
+    "câmbio"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
    "id": "88c8c5081d61",
    "title": "Bitcoin perde US$ 350 bilhões em novembro e registra o pior mês desde junho de 2022",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMUVGZ1pvMkNJVFcyZDRUX1ZpWHVOM1NzRWUzam9LLU0yX01lcmFaZTcxa1JXOE9GTHFwODVmcTE3OHVGYnAyNm1TOU5vQWQ5eWdNN0hEZE1GTHRqczNrZ3ZOQXJKUHhZczVUMVhHMWoyV2sxQnRNbVJ2NGFhOGRvQUtGY0luSE1yMFc4R05DcEoxNkZVZTR6LVlwZnNNWkhlUGhJMDRPTWJoQnZmZ1Y0Y1pQZlVNcEY4bVJqN2RiYThuZ1c3TGw3VnM2VdIB3wFBVV95cUxPZHBlYmM0NFJmSWw2c3pyN0hudTcxYU5hMFI5d0VESHBTNEoyTGJkRXdIYTRGSGhnX3RmbExCREowQzZMSHpaeUZLUXp3Rlh4LWZtR3BoUXZjTnBLdm5RMFpLTlJRVlAtZGtCQUFBYnh6dkM4cVBzWDN0V3NoZml1bGpCUmJRcER2c1d6M0I2UGdhVEFsMGhkcmlOYUx1UmUzaGxpVHRQSU1xTENzNGtvdjBsb29aRHVYd2l3UHk1T2VFZDlONThjc2wyRzJyQVZQWHYwVVZRWVJJaWFXd0lF?oc=5",
@@ -5450,6 +5488,45 @@
    "ai": false
   },
   {
+   "id": "6b27a6d6f2af",
+   "title": "Deputada do Rio que incentivou demissão de eleitores do Lula firma acordo de R$ 100 mil com o MPT",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdzRmSGFvdUE2dlVUa2p6NDdWQzl3QVFLYUowOThDNkpTVTBFcEtYYjBfN2NHN1pHVl9Ndy1zS2lXdEV1bVlKZ2JNVXpuN2ZKcUphMk0tMjlBWGtQUG9qdXMzaXQ5RFZnQVlYVDVyVkRyTzFnTUtCQVdybHMzNlU0VTRPeXV0bTdhYXJQX1cyWGxWWG4tLXh0bjFQX0gxUDN5UVBOeWpKODlyT0F6Z0tFRExkd2NOaE5TQjB5aTMxMVFkM3ZzYUtvY2VyUktCT043dnhENdIB2gFBVV95cUxQVF8wSWVmYmE1Ym9OMHZZd1BNc3NhZWRFTG90b3l2LXhfNUtUYW90YWVTT3ZpSWdzNkltRDJuVWZUaVFsNE9ieUIweC03Ty1fU1N2d1FIQVRQOEx5bW14QUc1YzZsb2lITnNqaGdRck5qd0ZtRHRNLTNycEtyVDlvQXdmcXprSkZXTThLYmdvNjFXYkRjSERqbzlDM0tJM01pSV9tOTR1alZlaXVTYVJCZWUyMnlhdGZBbXNkYVE1RkRWTy1XRkFCWnNoNGNjRndFTHdDSEhWN2VzZw?oc=5",
+   "published": "2026-11-30T18:23:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdzRmSGFvdUE2dlVUa2p6NDdWQzl3QVFLYUowOThDNkpTVTBFcEtYYjBfN2NHN1pHVl9Ndy1zS2lXdEV1bVlKZ2JNVXpuN2ZKcUphMk0tMjlBWGtQUG9qdXMzaXQ5RFZnQVlYVDVyVkRyTzFnTUtCQVdybHMzNlU0VTRPeXV0bTdhYXJQX1cyWGxWWG4tLXh0bjFQX0gxUDN5UVBOeWpKODlyT0F6Z0tFRExkd2NOaE5TQjB5aTMxMVFkM3ZzYUtvY2VyUktCT043dnhENdIB2gFBVV95cUxQVF8wSWVmYmE1Ym9OMHZZd1BNc3NhZWRFTG90b3l2LXhfNUtUYW90YWVTT3ZpSWdzNkltRDJuVWZUaVFsNE9ieUIweC03Ty1fU1N2d1FIQVRQOEx5bW14QUc1YzZsb2lITnNqaGdRck5qd0ZtRHRNLTNycEtyVDlvQXdmcXprSkZXTThLYmdvNjFXYkRjSERqbzlDM0tJM01pSV9tOTR1alZlaXVTYVJCZWUyMnlhdGZBbXNkYVE1RkRWTy1XRkFCWnNoNGNjRndFTHdDSEhWN2VzZw?oc=5",
+     "title": "Deputada do Rio que incentivou demissão de eleitores do Lula firma acordo de R$ 100 mil com o MPT"
+    }
+   ],
+   "ids": [
+    "6b27a6d6f2af"
+   ],
+   "snippet": "",
+   "prescore": 3.2,
+   "headline": "Deputada do Rio que incentivou demissão de eleitores de Lula firma acordo de R$ 100 mil com o MPT",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Caso trabalhista pontual sem efeito econômico.",
+   "summary": "Uma deputada do Rio fez acordo de R$ 100 mil com o MPT por incentivar a demissão de eleitores de Lula.",
+   "involves": "MPT, deputada do Rio.",
+   "interpretation": "Desfecho de caso de assédio eleitoral.",
+   "impact": "Sem impacto de mercado.",
+   "sentiment": "neutro",
+   "entities": [
+    "MPT"
+   ],
+   "tags": [
+    "MPT",
+    "eleições",
+    "trabalho"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
    "id": "b391b83a2706",
    "title": "Nem o efeito Trabuco salva as maquininhas: BTG vê 2027 difícil para Stone e PagBank",
    "link": "https://exame.com/invest/mercados/nem-o-efeito-trabuco-salva-as-maquininhas-btg-ve-2027-dificil-para-stone-e-pagbank/",
@@ -5845,39 +5922,6 @@
    "prescore": 2.8,
    "headline": "More Companies Are Turning to AI to Make Compensation Decisions",
    "category": "tech",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "1ec01324c15b",
-   "title": "Silêncio se torna mais relevante em meio à hiperconectividade, diz psicóloga",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUXF5VWprcXRsMDdhVGkzWG1TT1owTG4tZlZENnJjQkZCNjROY21naEFOa2ZoVzdWdzJCT0ZTMEZSbmQ5WFEwbkRFNE8xZXBpVXliaFJEMzZ4VWEzUEZES19YS1N3ZHA5S3RETXNhWk1YYzJLMXVGRC1uMGFIV2ExbzVBWEprR1RmX1dqWmY5ZjdZR2tNendpZXNITGJ2RUItWTkyd3dBaGpPRW5fZXhKZkVNeGtEaGU5eHFkdVpjWklJc2ZYZVlFR3I4aFpjRnJDRTd4YVZZM3lrdmvSAeoBQVVfeXFMTzJTa1RjRVNRMnNkc1lpQ1YtR25HSHItT19ZN0NmWllmcVJEd09IbFNrUGxmQmxuYU5fcUFKdFA1X1gxcTdjek96QmJldUlCU0pXbTRFdENOUTMwcG9RNDZXN3JDT3JmOUQ3RTdmdncwTDBjV2xZMllSclBYMGF3RXJxRHFvZFZNZlBrOXBKMjJWYmRUUXlRRXlRV0N3U2pMUkxlUkVrTlV0Ym5CTWtuMnlmRUU1TEc2bkVtMHV4ekdFdDZVWUJCSlFNcmJaSUxXWkxMclZ2UEVYRVlWMFAyU2ZER25EMXA1R0ZB?oc=5",
-   "published": "2026-12-01T09:50:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUXF5VWprcXRsMDdhVGkzWG1TT1owTG4tZlZENnJjQkZCNjROY21naEFOa2ZoVzdWdzJCT0ZTMEZSbmQ5WFEwbkRFNE8xZXBpVXliaFJEMzZ4VWEzUEZES19YS1N3ZHA5S3RETXNhWk1YYzJLMXVGRC1uMGFIV2ExbzVBWEprR1RmX1dqWmY5ZjdZR2tNendpZXNITGJ2RUItWTkyd3dBaGpPRW5fZXhKZkVNeGtEaGU5eHFkdVpjWklJc2ZYZVlFR3I4aFpjRnJDRTd4YVZZM3lrdmvSAeoBQVVfeXFMTzJTa1RjRVNRMnNkc1lpQ1YtR25HSHItT19ZN0NmWllmcVJEd09IbFNrUGxmQmxuYU5fcUFKdFA1X1gxcTdjek96QmJldUlCU0pXbTRFdENOUTMwcG9RNDZXN3JDT3JmOUQ3RTdmdncwTDBjV2xZMllSclBYMGF3RXJxRHFvZFZNZlBrOXBKMjJWYmRUUXlRRXlRV0N3U2pMUkxlUkVrTlV0Ym5CTWtuMnlmRUU1TEc2bkVtMHV4ekdFdDZVWUJCSlFNcmJaSUxXWkxMclZ2UEVYRVlWMFAyU2ZER25EMXA1R0ZB?oc=5",
-     "title": "Silêncio se torna mais relevante em meio à hiperconectividade, diz psicóloga"
-    }
-   ],
-   "ids": [
-    "1ec01324c15b"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Silêncio se torna mais relevante em meio à hiperconectividade, diz psicóloga",
-   "category": "empresas",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -6332,6 +6376,46 @@
    "ai": false
   },
   {
+   "id": "9dcb9e899d20",
+   "title": "Vacina de Oxford contra Ebola Bundibugyo inicia testes de eficácia no Congo",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTnliTm1rUEF5c0RMc3ltTWxMUTZiREJtZkxESV8zMEtpd1l1TElkbTF6aWUyTVBUc25ORjlCTVBaSGE5d3k0LXNCOUtHLUNvc2RMTVFLTmJpalBZZzFIaDlrWmVsU3JKTTgtSW5XQ2o5SWtaX3hFVnQxcmUwZWpQYnJrLVd4cWd1Mm5abVI3aVZMWlNrOG1ZUU1pbmhnbFBFQzhFUE1xYVA2Q2JhbDJ6MjZNNUUyNzNhaEpoWlNtYWJibmZxeHBjSDM1Z1ViQdIB3AFBVV95cUxNTmVfWDlkODhkUUZmWG1wTHMwREcxWXBFSklzQ3JTd21FSnhjOWNhb0Z0ZENtTVlRTlVIYWg3UFdreEtkZk9RS1h2Mk1hV1JKYXZHYS1zbXBSWkVQU2RMYVR6NGhOOVpQYUtuYzJYOC13TlZzVnlsVVNXbmJxQ0x4czVVcnBFZC1rcXMwcFhSRXRQVzJGOXNVaGF1SWtvV1Z4aFZac2Q2R1FsSC1zZVptN3B3VTJPM3ROTkFZeVlFUGhZV1QtNXIxam5obFNGVjNlbmZjSzdpM0JUSkRU?oc=5",
+   "published": "2026-11-30T18:50:39+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTnliTm1rUEF5c0RMc3ltTWxMUTZiREJtZkxESV8zMEtpd1l1TElkbTF6aWUyTVBUc25ORjlCTVBaSGE5d3k0LXNCOUtHLUNvc2RMTVFLTmJpalBZZzFIaDlrWmVsU3JKTTgtSW5XQ2o5SWtaX3hFVnQxcmUwZWpQYnJrLVd4cWd1Mm5abVI3aVZMWlNrOG1ZUU1pbmhnbFBFQzhFUE1xYVA2Q2JhbDJ6MjZNNUUyNzNhaEpoWlNtYWJibmZxeHBjSDM1Z1ViQdIB3AFBVV95cUxNTmVfWDlkODhkUUZmWG1wTHMwREcxWXBFSklzQ3JTd21FSnhjOWNhb0Z0ZENtTVlRTlVIYWg3UFdreEtkZk9RS1h2Mk1hV1JKYXZHYS1zbXBSWkVQU2RMYVR6NGhOOVpQYUtuYzJYOC13TlZzVnlsVVNXbmJxQ0x4czVVcnBFZC1rcXMwcFhSRXRQVzJGOXNVaGF1SWtvV1Z4aFZac2Q2R1FsSC1zZVptN3B3VTJPM3ROTkFZeVlFUGhZV1QtNXIxam5obFNGVjNlbmZjSzdpM0JUSkRU?oc=5",
+     "title": "Vacina de Oxford contra Ebola Bundibugyo inicia testes de eficácia no Congo"
+    }
+   ],
+   "ids": [
+    "9dcb9e899d20"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Vacina de Oxford contra Ebola Bundibugyo inicia testes de eficácia no Congo",
+   "category": "outros",
+   "importance": 2,
+   "importance_reason": "Saúde global, sem efeito direto no mercado do leitor.",
+   "summary": "A vacina de Oxford contra o Ebola Bundibugyo iniciou testes de eficácia no Congo, segundo o Valor.",
+   "involves": "Universidade de Oxford; Congo",
+   "interpretation": "Avanço de pesquisa em saúde pública; sem componente de mercado no material.",
+   "impact": "Impacto marginal.",
+   "sentiment": "positivo",
+   "entities": [
+    "Oxford",
+    "Congo"
+   ],
+   "tags": [
+    "Ebola",
+    "vacina",
+    "saúde"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
    "id": "6a977e5292ef",
    "title": "Dívida Pública Federal alcança R$ 9,5 trilhões em outubro, alta de 1,25% em relação a setembro",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPXzg5NWozbFJZZlNTUHFfQWR2NEszZkppZ2J4b1BlWW1GeFAzcWNfbmd3UUc4d2o0QVZnSncxaTBLMTJMQkVLQXRQU2ZPV0Nza1dldklTdFhDWUpxZjBRbmh1U2kyd2JRLWptT0pLSnEtUExUUVEtdlZzbHo1LVd4N1RLZ2xZZFVobjRqT1pYVlpobGFvVXlvRHpLQUVhajB5WGJzbk5kZ3FuaG9BRWQyYU5ENldqSlBXMFRIdlBab0xVNE9JVDZOMTY0eWpsc1E2SHVDMVpIaDNqZlpFNGxJdFFSb9IB8gFBVV95cUxPU2VPSGkzLTFLT1VLTE85OGlaMjVBUlhNakZPR1k5QmJGTjB3bkxSQlUyWTNzWjU2Z2dsS3hmQ1htRFp0cFphMWR2TVl2clA4eEtWWEhEa3kySldfUWZwX01SQTBMUDE3ZHI4VXJJRjUtZWp1MmJaUlhsMEZDQ0hqZlJSeW9vUmUyOEVzVEVSWVJydGM5R2VRSVQyTHhLcUlVVFZPd0MzSVRkRTVNcE5qdXg4dWo4M1dJLVJoSTBmSktsMTFEQ2RLUU9HUV9WWFR2R1A3RHA0WGlCbkZIblBSeHlhSXUtY2dGLWtBVnFyanQxQQ?oc=5",
@@ -6396,6 +6480,44 @@
    "is_deal": false,
    "deal": null,
    "ai": false
+  },
+  {
+   "id": "c8d9b010e2d8",
+   "title": "Premiê da Suécia permanece no poder e volta a depender da extrema direita",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd1hNRFlhc0lZa0hzTkJ5SEE0TEJLeHdsOS1EbmJpcmpiNWNaTFF1UE1NYXBvSDBnZGpPblF4RmtuR0RHNXZNQmRydUw0VTgtZ0NFTTYweDZQWWZORExVZ055ZFJ2WWtPc0VnMEFSX09fTjRCNzlSdWg3dFFzX3dLZkxjN2pkMzVfeFB4ZUJvNWR6ODBObVJOWTZvbnRJejdCWlBoV2tkOVJDamVZbTlGSV93WHFQa1lqdHAzWjNtQnRXaHpC0gHTAUFVX3lxTE52SjhiX1ZxRXE5V09PRHhTLTdEdGR0U2N5Z0NWTGo2cUVNX1FxamNCdnFlQ1lXbVpwMmRucUFKN2VrdDlKYjJSUFM2UUI4d0xqaG5zTGZJMnp5TG9SMkJZbUhjRlI2VGNXMkFwY0VNTDBwOWdaR0tKaGN1MmtrY0xmX3Q3Q056THRyUHpNd2F1YXJxbmQ1RlRfbnlIcG9yNllTb2E2akdGMkVQOUR1ZklSUGYyNHE4RmR0dGxvY0Q0Wjlfci1UZHdMaXVkSGlmUTUzU3c?oc=5",
+   "published": "2026-11-30T15:53:45+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd1hNRFlhc0lZa0hzTkJ5SEE0TEJLeHdsOS1EbmJpcmpiNWNaTFF1UE1NYXBvSDBnZGpPblF4RmtuR0RHNXZNQmRydUw0VTgtZ0NFTTYweDZQWWZORExVZ055ZFJ2WWtPc0VnMEFSX09fTjRCNzlSdWg3dFFzX3dLZkxjN2pkMzVfeFB4ZUJvNWR6ODBObVJOWTZvbnRJejdCWlBoV2tkOVJDamVZbTlGSV93WHFQa1lqdHAzWjNtQnRXaHpC0gHTAUFVX3lxTE52SjhiX1ZxRXE5V09PRHhTLTdEdGR0U2N5Z0NWTGo2cUVNX1FxamNCdnFlQ1lXbVpwMmRucUFKN2VrdDlKYjJSUFM2UUI4d0xqaG5zTGZJMnp5TG9SMkJZbUhjRlI2VGNXMkFwY0VNTDBwOWdaR0tKaGN1MmtrY0xmX3Q3Q056THRyUHpNd2F1YXJxbmQ1RlRfbnlIcG9yNllTb2E2akdGMkVQOUR1ZklSUGYyNHE4RmR0dGxvY0Q0Wjlfci1UZHdMaXVkSGlmUTUzU3c?oc=5",
+     "title": "Premiê da Suécia permanece no poder e volta a depender da extrema direita"
+    }
+   ],
+   "ids": [
+    "c8d9b010e2d8"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Premiê da Suécia permanece no poder e volta a depender da extrema direita",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Política europeia periférica.",
+   "summary": "O premiê da Suécia segue no poder e volta a depender do apoio da extrema direita.",
+   "involves": "Suécia; extrema direita",
+   "interpretation": "Mantém o arranjo de governo, sem mudança de rumo.",
+   "impact": "Sem efeito relevante.",
+   "sentiment": "neutro",
+   "entities": [
+    "Suécia"
+   ],
+   "tags": [
+    "Suécia",
+    "política"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
   },
   {
    "id": "59ce4aa8cb4a",
@@ -6608,39 +6730,6 @@
    "ai": false
   },
   {
-   "id": "34fd3e82b887",
-   "title": "US exchange copper stocks top 1 million tons",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYkZjb0JLUFFvTlRhU003bFF3NVNILWFVRGVINVBNb29qNTJyU2pCakRtV2V6RDJEb1VaNFBnUXRSVnR4eEJYZnBNX0d2MGstOUNEbkdoZm5DcWdKT3M2YzJXb0thdFNtSEdobFdsamViTjRYenlQTmdkUVEwVnQtSGVSLWo5c09ETlo0QkN2ZVZsd3pFME1iMFdWZ2M?oc=5",
-   "published": "2026-12-01T07:08:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYkZjb0JLUFFvTlRhU003bFF3NVNILWFVRGVINVBNb29qNTJyU2pCakRtV2V6RDJEb1VaNFBnUXRSVnR4eEJYZnBNX0d2MGstOUNEbkdoZm5DcWdKT3M2YzJXb0thdFNtSEdobFdsamViTjRYenlQTmdkUVEwVnQtSGVSLWo5c09ETlo0QkN2ZVZsd3pFME1iMFdWZ2M?oc=5",
-     "title": "US exchange copper stocks top 1 million tons"
-    }
-   ],
-   "ids": [
-    "34fd3e82b887"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "US exchange copper stocks top 1 million tons",
-   "category": "mercados",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "5fa7e122e0f1",
    "title": "EU agrees to expand and strengthen carbon emissions border levy",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3ZER0NyQkdVU1BEUFRvSHFOdFgtQmpWak5EbEZ3YWR2Vjc2cGR5TDdteWNTZVQ0Wl9oWVgwYnFHUW1GVXozeG5xVTlpbktLcEdtVTQyMFgtMWtMN2xMbUdiRUpQbndHYURoWk9zdHVmSExKYjJXQnh0MlJqUUt4aUFvaWZpTjBEa1RGbHQzenVOWm9YV2k4Sk1MQkRCakc3UWIwWTdvbGFTOGF0N3RaeXRwU0NQcExQT1loSTFJVU1JbGk2U282cmFqVQ?oc=5",
@@ -6725,39 +6814,6 @@
    "snippet": "",
    "prescore": 2.6,
    "headline": "Oil rises nearly 5% as demand rebounds, Middle East supply disrupted",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "b70034f57186",
-   "title": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RqWEdfWjBmVFFoMng1bm5mQnZmMUlqMFgydjZsUk9tLXQ4UjhLTmliVEZDc3RCaWV4T09FMEhkYjNneUYtYjY0NWFGMGlSdkh5T2FHYUdkM3VnaS1hUk9zVVl2cTYwTmU4X2tkZDFGU2NDazlTc2dhWFZPRGF3NlJMSUxIWlBUaEl2MjZYYTgtVU1OeEFzc3pXTTRPYndXODhlQ2tZRDZhZHo3SDhvOGZCaldvM0k?oc=5",
-   "published": "2026-11-30T23:41:55+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RqWEdfWjBmVFFoMng1bm5mQnZmMUlqMFgydjZsUk9tLXQ4UjhLTmliVEZDc3RCaWV4T09FMEhkYjNneUYtYjY0NWFGMGlSdkh5T2FHYUdkM3VnaS1hUk9zVVl2cTYwTmU4X2tkZDFGU2NDazlTc2dhWFZPRGF3NlJMSUxIWlBUaEl2MjZYYTgtVU1OeEFzc3pXTTRPYndXODhlQ2tZRDZhZHo3SDhvOGZCaldvM0k?oc=5",
-     "title": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say"
-    }
-   ],
-   "ids": [
-    "b70034f57186"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -6917,39 +6973,6 @@
    "ai": false
   },
   {
-   "id": "46fd0d077145",
-   "title": "Exclusive | Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZzlOQVo3N3A0SkR4QUt1VVpRQ2xQLUY5NHBOYVR3b2MtM1JicGpTU21BNGk2VkxXa19aOWNkRnVmckV5VmNpR2FYXzVKXy1QNXFKNTFSaGtuZ3ZneHhsdXVfQkgxY2JRNU5IUUpkeFIyUVpyektOSEUzSks1dU00QV92VzBST2J1Q3QxYUtnX3R3RGFnOFBWdzRrS0tMNjNQRk5STmFsN1lmbElhSnF3RHp3?oc=5",
-   "published": "2026-11-30T20:35:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZzlOQVo3N3A0SkR4QUt1VVpRQ2xQLUY5NHBOYVR3b2MtM1JicGpTU21BNGk2VkxXa19aOWNkRnVmckV5VmNpR2FYXzVKXy1QNXFKNTFSaGtuZ3ZneHhsdXVfQkgxY2JRNU5IUUpkeFIyUVpyektOSEUzSks1dU00QV92VzBST2J1Q3QxYUtnX3R3RGFnOFBWdzRrS0tMNjNQRk5STmFsN1lmbElhSnF3RHp3?oc=5",
-     "title": "Exclusive | Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs"
-    }
-   ],
-   "ids": [
-    "46fd0d077145"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Exclusive | Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs",
-   "category": "mercados",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "75e7924b194e",
    "title": "EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFJUXpwRDBWSmw1UHFPTTAtMEFPdjhNeUhIT3hvb3MyVTB6YTIzdm81Z1Q4VE10Ui1ZeHlVWkM5dzgxRjJ5ZXRfZVhGVXdLNkhwWDNFOWZfQlFVczNQR3RtT21WSkVWc2tNV3NiV3pqZ1FYZXVFX3did190QmV5MmdYa09jMkpmMkJabXhEbThlQktGMnAxMjhjMnFJMHhOU1oycnhtWFE5amR1dnhIcTZXZw?oc=5",
@@ -6968,6 +6991,39 @@
    "snippet": "",
    "prescore": 2.6,
    "headline": "EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "b70034f57186",
+   "title": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RqWEdfWjBmVFFoMng1bm5mQnZmMUlqMFgydjZsUk9tLXQ4UjhLTmliVEZDc3RCaWV4T09FMEhkYjNneUYtYjY0NWFGMGlSdkh5T2FHYUdkM3VnaS1hUk9zVVl2cTYwTmU4X2tkZDFGU2NDazlTc2dhWFZPRGF3NlJMSUxIWlBUaEl2MjZYYTgtVU1OeEFzc3pXTTRPYndXODhlQ2tZRDZhZHo3SDhvOGZCaldvM0k?oc=5",
+   "published": "2026-11-30T19:19:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RqWEdfWjBmVFFoMng1bm5mQnZmMUlqMFgydjZsUk9tLXQ4UjhLTmliVEZDc3RCaWV4T09FMEhkYjNneUYtYjY0NWFGMGlSdkh5T2FHYUdkM3VnaS1hUk9zVVl2cTYwTmU4X2tkZDFGU2NDazlTc2dhWFZPRGF3NlJMSUxIWlBUaEl2MjZYYTgtVU1OeEFzc3pXTTRPYndXODhlQ2tZRDZhZHo3SDhvOGZCaldvM0k?oc=5",
+     "title": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say"
+    }
+   ],
+   "ids": [
+    "b70034f57186"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -8559,39 +8615,6 @@
    "ai": false
   },
   {
-   "id": "f9f6ba9e5e1f",
-   "title": "Como a tecnologia e a prevenção ampliam a segurança em mobilidade no Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTZIdWo3UkFka0RYU0pHcDM3bXRjbm80RnpIWWlSWGNMOXR6LWhDcDI4X2RzQ2pFMHZTaExHdUVval9XYklMTUt0SGdlNjAzZHdENmQyQnRyNEpuU0R1OVB4WWE2SzVvdVNiMlZUZnZ5enA2eEM4SnAxbXNYMTdlQ2JzeHFvZFhhd09zcGtmMHJ3dHN5WF9sUXVpeWRxd0ZIalJsbVRjcGJPaFgzSElFTjc1LWxNRHFjVlJ2U0RuNEvSAcYBQVVfeXFMT04wRERXMzB2N1BhYmhoWHdRTTNxQzJ2Vkk4N0VzNjF5RDRHeHBDZkNxbnk2Unc2TFpYTGFLdGR3X1I5elhYZkNTUGVXM014Y3FlaUdZdVlXYlJVTnlUb3dibmVMRDNFdTZ2YnRHN2FNajFUUGtHV0VUNVRaZ0NlNlhzM2lZVHVPMzA2amEyNXoxb1dOXzZPOFNTOUhmN1FpT2kwaVVCaTZ0bnl2NVhFcG5sV2xHaXl5am5ZY09vVU9LUmgyRVVB?oc=5",
-   "published": "2026-11-30T17:32:21+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTZIdWo3UkFka0RYU0pHcDM3bXRjbm80RnpIWWlSWGNMOXR6LWhDcDI4X2RzQ2pFMHZTaExHdUVval9XYklMTUt0SGdlNjAzZHdENmQyQnRyNEpuU0R1OVB4WWE2SzVvdVNiMlZUZnZ5enA2eEM4SnAxbXNYMTdlQ2JzeHFvZFhhd09zcGtmMHJ3dHN5WF9sUXVpeWRxd0ZIalJsbVRjcGJPaFgzSElFTjc1LWxNRHFjVlJ2U0RuNEvSAcYBQVVfeXFMT04wRERXMzB2N1BhYmhoWHdRTTNxQzJ2Vkk4N0VzNjF5RDRHeHBDZkNxbnk2Unc2TFpYTGFLdGR3X1I5elhYZkNTUGVXM014Y3FlaUdZdVlXYlJVTnlUb3dibmVMRDNFdTZ2YnRHN2FNajFUUGtHV0VUNVRaZ0NlNlhzM2lZVHVPMzA2amEyNXoxb1dOXzZPOFNTOUhmN1FpT2kwaVVCaTZ0bnl2NVhFcG5sV2xHaXl5am5ZY09vVU9LUmgyRVVB?oc=5",
-     "title": "Como a tecnologia e a prevenção ampliam a segurança em mobilidade no Brasil"
-    }
-   ],
-   "ids": [
-    "f9f6ba9e5e1f"
-   ],
-   "snippet": "",
-   "prescore": 2.2,
-   "headline": "Como a tecnologia e a prevenção ampliam a segurança em mobilidade no Brasil",
-   "category": "tech",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "4d9ae9d65167",
    "title": "Que papel o agro desempenha na economia de um município do interior? Veja com a AgroSB!",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNc0NlSVFFMmlUYWxiSHFOU3ZYT3pMMTBGLThnUlA2U0RlbXZvOUNpcGwyTW43NnhjalBlYU9oT01WVXd1Z2N4VW5zMHZZNERPUW9QMEhnbG5vUlVzRnMtYXpTWXdXMHV6R1pXUEg4dzJqT1BwYUJpTGM1MEtXRG9GX2pEUTdjQTNjMWRzbFp5SVp6dGRNN1c2cFRJLUE5MjI4dERLeTNUY0xKaDRTZ2pFRl9JaC1iWWxZZlR5VXdNeEtHNVlVajhIb2V5a0NOZmdBN29icFZCNHpTLUxlRHZHbER4X0FCRG5MNVBfdFY0SQ?oc=5",
@@ -8908,39 +8931,6 @@
    "prescore": 2.2,
    "headline": "Mubadala launches tender offer to raise stake in Kepler Weber",
    "category": "internacional",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "17ce3a7aee73",
-   "title": "Dívida pública volta a subir e vai a 83,7% do PIB, maior patamar desde a pandemia",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDhWbmI4M3UzOGFWVHpIeC04UEt1S3VBRUQ4Vk1YUUpicmlWclpab3JyMTZ3ZTNUanRJSzlfVGo0eUFKWFVlcDEweEJjMlVzeVZlQlNremdvSnZTcmFoOExUcG14UmpBcHdfT1Rpbm50eFIwU0FraTZfS1pKUGZmY0VzRUk5VENkdUHSAY8BQVVfeXFMTzl3ZmVOSUtRUmpTOUtSQnZFbENBRGt5WkVpYnB0TnhqVTlteXdoYmZBLTBTRUFSYkdQZ2V2Y0o0MHVoa2V1UlFTOGNDSEtHQVN5R0FFUldpTEI2MkhKUUk4TXVtMzZXeVZiYm5IZ0wtVjBvdUNEM1gxNGtTWXpHTFlTWVU2dF9DNmJVSktxdTg?oc=5",
-   "published": "2026-11-30T13:16:33+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDhWbmI4M3UzOGFWVHpIeC04UEt1S3VBRUQ4Vk1YUUpicmlWclpab3JyMTZ3ZTNUanRJSzlfVGo0eUFKWFVlcDEweEJjMlVzeVZlQlNremdvSnZTcmFoOExUcG14UmpBcHdfT1Rpbm50eFIwU0FraTZfS1pKUGZmY0VzRUk5VENkdUHSAY8BQVVfeXFMTzl3ZmVOSUtRUmpTOUtSQnZFbENBRGt5WkVpYnB0TnhqVTlteXdoYmZBLTBTRUFSYkdQZ2V2Y0o0MHVoa2V1UlFTOGNDSEtHQVN5R0FFUldpTEI2MkhKUUk4TXVtMzZXeVZiYm5IZ0wtVjBvdUNEM1gxNGtTWXpHTFlTWVU2dF9DNmJVSktxdTg?oc=5",
-     "title": "Dívida pública volta a subir e vai a 83,7% do PIB, maior patamar desde a pandemia"
-    }
-   ],
-   "ids": [
-    "17ce3a7aee73"
-   ],
-   "snippet": "",
-   "prescore": 2.2,
-   "headline": "Dívida pública volta a subir e vai a 83,7% do PIB, maior patamar desde a pandemia",
-   "category": "macro",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -11314,6 +11304,39 @@
    "is_deal": false,
    "deal": null,
    "ai": false
+  },
+  {
+   "id": "8f76bc331b4c",
+   "title": "Juiz dos EUA suspende execução por fuzilamento de militar condenado por massacre",
+   "link": "https://g1.globo.com/mundo/noticia/2026/11/30/juiz-dos-eua-suspende-execucao-por-fuzilamento-de-militar-condenado-por-massacre.ghtml",
+   "published": "2026-11-30T22:18:11+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/30/juiz-dos-eua-suspende-execucao-por-fuzilamento-de-militar-condenado-por-massacre.ghtml",
+     "title": "Juiz dos EUA suspende execução por fuzilamento de militar condenado por massacre"
+    }
+   ],
+   "ids": [
+    "8f76bc331b4c"
+   ],
+   "snippet": "EUA marcam fuzilamento de major condenado Um juiz federal dos Estados Unidos suspendeu temporariamente nesta segunda-feira (30) a execução de Nidal Hasan, condenado pelo massacre de 2009 na base militar de Fort Hood, no Texas. O ex-major do Exército americano seria executado por um pelotão de fuzilamento na quinta-feira (3). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A decisão foi tomada pelo juiz Anthony Mattivi durante uma audiência em Kansas City, após Hasan pedir mais tempo para contestar judicialmente a execução, segundo documentos apresentados à Justiça. O ex-militar pre",
+   "prescore": 1.6,
+   "headline": "Juiz dos EUA suspende execução por fuzilamento de militar condenado por massacre",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "EUA marcam fuzilamento de major condenado Um juiz federal dos Estados Unidos suspendeu temporariamente nesta segunda-feira (30) a execução de Nidal Hasan, condenado pelo massacre de 2009 na base militar de Fort Hood, no Texas. O ex-major do Exército americano seria executado por um pelotão de fuzilamento na quinta-feira (3). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A decisão foi",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   }
  ],
  "deals": [
@@ -12474,7 +12497,7 @@
   },
   {
    "id": "6ee5503c10b3",
-   "title": "Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta terça-feira (1º)",
+   "title": "Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)",
    "link": "https://www.moneytimes.com.br/contracao-do-pib-no-brasil-e-mercado-de-trabalho-nos-eua-mexem-com-dia-ibovespa-em-dolar-cai-nesta-terca-feira-1o-rens/",
    "published": "2026-12-02T10:13:03+00:00",
    "region": "BR",
@@ -12482,7 +12505,7 @@
     {
      "source": "Money Times",
      "link": "https://www.moneytimes.com.br/contracao-do-pib-no-brasil-e-mercado-de-trabalho-nos-eua-mexem-com-dia-ibovespa-em-dolar-cai-nesta-terca-feira-1o-rens/",
-     "title": "Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta terça-feira (1º)"
+     "title": "Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)"
     }
    ],
    "ids": [
@@ -12490,7 +12513,7 @@
    ],
    "snippet": "Os investidores locais aguardam a publicação do PIB do terceiro trimestre na manhã desta quarta-feira (2). A mediana das projeções do Broadcast aponta para uma contração de 0,2%, o primeiro recuo desde a época da pandemia. A desaceleração econômica em meio a uma inflação acima do teto da meta estipulada pelo Banco Central coloca a […]",
    "prescore": 7.8,
-   "headline": "Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta terça-feira (1º)",
+   "headline": "Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)",
    "category": "mercados",
    "importance": 5,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -13123,45 +13146,6 @@
    "ai": false
   },
   {
-   "id": "22d5d35390d5",
-   "title": "Anthropic Finds Encryption Flaws Though No Immediate Threat",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5",
-   "published": "2026-12-01T19:01:33+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5",
-     "title": "Anthropic Finds Encryption Flaws Though No Immediate Threat"
-    }
-   ],
-   "ids": [
-    "22d5d35390d5"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Anthropic encontra falhas em criptografia e diz que não há ameaça imediata",
-   "category": "tech",
-   "importance": 4,
-   "importance_reason": "Tema de segurança digital, sem efeito direto em deals ou mercado.",
-   "summary": "Segundo a Bloomberg, a Anthropic identificou falhas de criptografia e afirma que não há ameaça imediata. Detalhes não constam no material.",
-   "involves": "Anthropic; criptografia.",
-   "interpretation": "Mostra o uso de IA para achar vulnerabilidades; gravidade real não está clara.",
-   "impact": "Efeito indireto em segurança cibernética e em empresas de IA.",
-   "sentiment": "neutro",
-   "entities": [
-    "Anthropic"
-   ],
-   "tags": [
-    "IA",
-    "criptografia",
-    "segurança"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "99b741321ed2",
    "title": "Japan's low-return supermarkets are tantalising to private equity",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYVFEMzU3eGM1aGZidmx2Wk05NzdmVlNtQWliZXBPTFlHR0FMNFhVT0s5T2xJUi01QmIxTWV1dnN4RDAwQ0tQTHRwOE5oUFRZZE12RDczbDZrdGFXdkRZT19Vc3A3MjFicWVzc3ZIQnc0TE0tUm80U3RSNEZTdW41MHNzQlNkNzNXb0hIMnFJamJ5LTRXZm9EOG40OHhJV29JRmZobG1UdWh0bXVVU2Y5SDlIcmxNZGpy?oc=5",
@@ -13262,6 +13246,51 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "3f6c6ae135fb",
+   "title": "Ford to End a Century of Vehicle Production in Germany",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0steXFfbzhUTVA5dkE3YWJOdk1KM19EZEdTamtuT1paSVZWVVYyM3dRWFRkN2ptcjMxZ3RyVE9uQUJOd1FaeTllWGpBVzV3VE45MkpueVdxYUplc19tcTNoYWFVWlpOOEhKLS0tYnpITnNxVzdDX2VmX2dTT0tIY2RPMFVIZDRlUTZNMHRmc2lhdFlIR1E?oc=5",
+   "published": "2026-12-01T13:28:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0steXFfbzhUTVA5dkE3YWJOdk1KM19EZEdTamtuT1paSVZWVVYyM3dRWFRkN2ptcjMxZ3RyVE9uQUJOd1FaeTllWGpBVzV3VE45MkpueVdxYUplc19tcTNoYWFVWlpOOEhKLS0tYnpITnNxVzdDX2VmX2dTT0tIY2RPMFVIZDRlUTZNMHRmc2lhdFlIR1E?oc=5",
+     "title": "Ford to End a Century of Vehicle Production in Germany"
+    },
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pPX2FmdmNpdFdDNGgtMmEwaEw3YzhkUEhTLWVfNVV3anhCcV9tb3MzWS1xQXR3aVI5NzFOa0JndjJDbTBIblhiR09QeE9TWjVPTXNaanJGaG5hM1djQXFSQ3V4ODJwTnl4RjduUm1kM0EwZExmRDJ0TnlycGIyMGs5elZ1LVkwR3ctZl9EdTZ5VlM2MTRFOXAxalJnVXp5ZkNTN1ZtODQyRFZsNmJVZVE1WQ?oc=5",
+     "title": "Ford to end car production in Germany after nearly a century"
+    },
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+     "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges"
+    }
+   ],
+   "ids": [
+    "3f6c6ae135fb",
+    "6f7cf8bb4fa0",
+    "5d05aef05891"
+   ],
+   "snippet": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
+   "prescore": 5.6,
+   "headline": "Ford to End a Century of Vehicle Production in Germany",
+   "category": "internacional",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14194,6 +14223,39 @@
    "ai": false
   },
   {
+   "id": "6f50ec19bc5b",
+   "title": "Vanguard Completes Acquisition of Altruist",
+   "link": "https://www.prnewswire.com/news-releases/vanguard-completes-acquisition-of-altruist-302954525.html",
+   "published": "2026-12-01T21:00:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "PR Newswire (M&A)",
+     "link": "https://www.prnewswire.com/news-releases/vanguard-completes-acquisition-of-altruist-302954525.html",
+     "title": "Vanguard Completes Acquisition of Altruist"
+    }
+   ],
+   "ids": [
+    "6f50ec19bc5b"
+   ],
+   "snippet": "Transaction supports efforts to expand access to high-quality financial advice while preserving Altruist's distinct operating model and advisor focus VALLEY FORGE, Pa., Dec. 1, 2026 /PRNewswire/ -- Vanguard has completed its acquisition of Altruist, an AI-forward wealth technology and...",
+   "prescore": 5.0,
+   "headline": "Vanguard Completes Acquisition of Altruist",
+   "category": "mna",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Transaction supports efforts to expand access to high-quality financial advice while preserving Altruist's distinct operating model and advisor focus VALLEY FORGE, Pa., Dec. 1, 2026 /PRNewswire/ -- Vanguard has completed its acquisition of Altruist, an AI-forward wealth technology and...",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "57ef3420406a",
    "title": "Shell completes acquisition of Tri Star Energy, more than doubling US company-owned convenience retail sites",
    "link": "https://www.prnewswire.com/news-releases/shell-completes-acquisition-of-tri-star-energy-more-than-doubling-us-company-owned-convenience-retail-sites-302954271.html",
@@ -14249,39 +14311,6 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "NEW YORK, Dec. 1, 2026 /PRNewswire/ -- The Middle Market Private Equity team of AEA Investors (\"AEA\" or \"the Firm\") announced today that its fund has completed the sale of Spectrum Control (\"Spectrum Control\" or the \"Company\") to funds managed by Greenbriar Equity Group, L.P. Spectrum...",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "6f50ec19bc5b",
-   "title": "Vanguard Completes Acquisition of Altruist",
-   "link": "https://www.prnewswire.com/news-releases/vanguard-completes-acquisition-of-altruist-302954525.html",
-   "published": "2026-12-01T21:00:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "PR Newswire (M&A)",
-     "link": "https://www.prnewswire.com/news-releases/vanguard-completes-acquisition-of-altruist-302954525.html",
-     "title": "Vanguard Completes Acquisition of Altruist"
-    }
-   ],
-   "ids": [
-    "6f50ec19bc5b"
-   ],
-   "snippet": "Transaction supports efforts to expand access to high-quality financial advice while preserving Altruist's distinct operating model and advisor focus VALLEY FORGE, Pa., Dec. 1, 2026 /PRNewswire/ -- Vanguard has completed its acquisition of Altruist, an AI-forward wealth technology and...",
-   "prescore": 5.0,
-   "headline": "Vanguard Completes Acquisition of Altruist",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Transaction supports efforts to expand access to high-quality financial advice while preserving Altruist's distinct operating model and advisor focus VALLEY FORGE, Pa., Dec. 1, 2026 /PRNewswire/ -- Vanguard has completed its acquisition of Altruist, an AI-forward wealth technology and...",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14381,6 +14410,39 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "O deputado Capitão Alberto Neto (PL-AM) questionou no Cade (Conselho Administrativo de Defesa Econômica) o anúncio de compra pela chinesa Huaxin da divisão de cimentos da siderúrgica CSN por R$ 12,7 bilhões. A assinatura do contrato foi informada por meio fato relevante pela companhia brasileira em novembro. Leia mais (12/01/2026 - 12h17)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "28821fa2caca",
+   "title": "Prada rebrands as 1913 Group after Versace acquisition",
+   "link": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
+   "published": "2026-12-01T14:14:37+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
+     "title": "Prada rebrands as 1913 Group after Versace acquisition"
+    }
+   ],
+   "ids": [
+    "28821fa2caca"
+   ],
+   "snippet": "Prada Group is rebranding as 1913 Group after its Versace acquisition, separating the parent company from its expanding luxury brand portfolio.",
+   "prescore": 5.0,
+   "headline": "Prada rebrands as 1913 Group after Versace acquisition",
+   "category": "mna",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Prada Group is rebranding as 1913 Group after its Versace acquisition, separating the parent company from its expanding luxury brand portfolio.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14913,45 +14975,6 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "3f6c6ae135fb",
-   "title": "Ford to End a Century of Vehicle Production in Germany",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0steXFfbzhUTVA5dkE3YWJOdk1KM19EZEdTamtuT1paSVZWVVYyM3dRWFRkN2ptcjMxZ3RyVE9uQUJOd1FaeTllWGpBVzV3VE45MkpueVdxYUplc19tcTNoYWFVWlpOOEhKLS0tYnpITnNxVzdDX2VmX2dTT0tIY2RPMFVIZDRlUTZNMHRmc2lhdFlIR1E?oc=5",
-   "published": "2026-12-01T13:28:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0steXFfbzhUTVA5dkE3YWJOdk1KM19EZEdTamtuT1paSVZWVVYyM3dRWFRkN2ptcjMxZ3RyVE9uQUJOd1FaeTllWGpBVzV3VE45MkpueVdxYUplc19tcTNoYWFVWlpOOEhKLS0tYnpITnNxVzdDX2VmX2dTT0tIY2RPMFVIZDRlUTZNMHRmc2lhdFlIR1E?oc=5",
-     "title": "Ford to End a Century of Vehicle Production in Germany"
-    },
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pPX2FmdmNpdFdDNGgtMmEwaEw3YzhkUEhTLWVfNVV3anhCcV9tb3MzWS1xQXR3aVI5NzFOa0JndjJDbTBIblhiR09QeE9TWjVPTXNaanJGaG5hM1djQXFSQ3V4ODJwTnl4RjduUm1kM0EwZExmRDJ0TnlycGIyMGs5elZ1LVkwR3ctZl9EdTZ5VlM2MTRFOXAxalJnVXp5ZkNTN1ZtODQyRFZsNmJVZVE1WQ?oc=5",
-     "title": "Ford to end car production in Germany after nearly a century"
-    }
-   ],
-   "ids": [
-    "3f6c6ae135fb",
-    "6f7cf8bb4fa0"
-   ],
-   "snippet": "",
-   "prescore": 4.1,
-   "headline": "Ford to End a Century of Vehicle Production in Germany",
-   "category": "internacional",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15949,6 +15972,39 @@
    "ai": false
   },
   {
+   "id": "0cafd118e92d",
+   "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+   "published": "2026-12-02T09:54:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+     "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects"
+    }
+   ],
+   "ids": [
+    "0cafd118e92d"
+   ],
+   "snippet": "",
+   "prescore": 3.6,
+   "headline": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "a02e58187eb9",
    "title": "Huang admits Nvidia chips were smuggled into China",
    "link": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
@@ -16272,6 +16328,39 @@
    "prescore": 3.4,
    "headline": "Fundo imobiliário compra R$ 475 mi em imóveis em SP, mas cota cai 3,6% na B3",
    "category": "tech",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "3ecd6d546b93",
+   "title": "Um dos maiores acionistas da Kepler Weber, a gestora @trigonocapital recebeu com bons olhos a chegada da gestora de origem árabe Mubadala no negócio agrícola mas não vai aderir à OPA e vender suas ações na empresa, afirma Werner Roger, CIO e",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8ydk1uaVNkMEwwbmNoMzF1dG5MNXh5RTdHbjJQUlNPZDlsRERhNXBDY092SEVPa3ZMVXJRNjhpODRRZEJ4dDZBZndGUlE1b1dMVWc?oc=5",
+   "published": "2026-12-01T22:21:06+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8ydk1uaVNkMEwwbmNoMzF1dG5MNXh5RTdHbjJQUlNPZDlsRERhNXBDY092SEVPa3ZMVXJRNjhpODRRZEJ4dDZBZndGUlE1b1dMVWc?oc=5",
+     "title": "Um dos maiores acionistas da Kepler Weber, a gestora @trigonocapital recebeu com bons olhos a chegada da gestora de origem árabe Mubadala no negócio agrícola mas não vai aderir à OPA e vender suas ações na empresa, afirma Werner Roger, CIO e"
+    }
+   ],
+   "ids": [
+    "3ecd6d546b93"
+   ],
+   "snippet": "",
+   "prescore": 3.4,
+   "headline": "Um dos maiores acionistas da Kepler Weber, a gestora @trigonocapital recebeu com bons olhos a chegada da gestora de origem árabe Mubadala no negócio agrícola mas não vai aderir à OPA e vender suas ações na empresa, afirma Werner Roger, CIO e",
+   "category": "mercados",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -17472,72 +17561,6 @@
    "is_deal": false,
    "deal": null,
    "ai": false
-  },
-  {
-   "id": "3e07ddf19477",
-   "title": "Medtronic recommends rejection of below-market mini-tender offer by New York Stock and Bond LLC",
-   "link": "https://www.prnewswire.com/news-releases/medtronic-recommends-rejection-of-below-market-mini-tender-offer-by-new-york-stock-and-bond-llc-302954511.html",
-   "published": "2026-12-01T21:05:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "PR Newswire (M&A)",
-     "link": "https://www.prnewswire.com/news-releases/medtronic-recommends-rejection-of-below-market-mini-tender-offer-by-new-york-stock-and-bond-llc-302954511.html",
-     "title": "Medtronic recommends rejection of below-market mini-tender offer by New York Stock and Bond LLC"
-    }
-   ],
-   "ids": [
-    "3e07ddf19477"
-   ],
-   "snippet": "GALWAY, Ireland, Dec. 1, 2026 /PRNewswire/ -- Medtronic plc (NYSE: MDT) recently became aware that New York Stock and Bond LLC has made an unsolicited mini-tender offer to purchase up to 50,000 Medtronic ordinary shares, representing approximately 0.004% of the company's outstanding...",
-   "prescore": 3.0,
-   "headline": "Medtronic recommends rejection of below-market mini-tender offer by New York Stock and Bond LLC",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "GALWAY, Ireland, Dec. 1, 2026 /PRNewswire/ -- Medtronic plc (NYSE: MDT) recently became aware that New York Stock and Bond LLC has made an unsolicited mini-tender offer to purchase up to 50,000 Medtronic ordinary shares, representing approximately 0.004% of the company's outstanding...",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "5c90021e4b28",
-   "title": "A partir de qual renda vale a pena investir em PGBL?",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/a-partir-de-qual-renda-vale-a-pena-investir-em-pgbl.shtml",
-   "published": "2026-12-01T21:00:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/a-partir-de-qual-renda-vale-a-pena-investir-em-pgbl.shtml",
-     "title": "A partir de qual renda vale a pena investir em PGBL?"
-    }
-   ],
-   "ids": [
-    "5c90021e4b28"
-   ],
-   "snippet": "Nesta época do ano, é comum ouvir recomendações sobre as vantagens de investir em planos de previdência do tipo PGBL (Plano Gerador de Benefício Livre). A possibilidade de reduzir o Imposto de Renda devido hoje em até 27,5% do valor aplicado e pagar uma alíquota de apenas 10% no futuro é atraente. Mas em quais condições essa vantagem realmente se concretiza? Leia mais (12/01/2026 - 18h00)",
-   "prescore": 3.0,
-   "headline": "A partir de qual renda vale a pena investir em PGBL?",
-   "category": "mna",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Nesta época do ano, é comum ouvir recomendações sobre as vantagens de investir em planos de previdência do tipo PGBL (Plano Gerador de Benefício Livre). A possibilidade de reduzir o Imposto de Renda devido hoje em até 27,5% do valor aplicado e pagar uma alíquota de apenas 10% no futuro é atraente. Mas em quais condições essa vantagem realmente se concretiza? Leia mais (12/01/2026 - 18h00)",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
   }
  ],
  "sources": [
@@ -17650,7 +17673,7 @@
    "id": "bloomberglinea",
    "name": "Bloomberg Línea",
    "ok": true,
-   "count": 39,
+   "count": 40,
    "error": null
   },
   {
@@ -17742,7 +17765,7 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (245 bytes; título: 'Request Rejected'; scripts: nenhum com id); do3: formato inesperado (247 bytes; título: 'Request Rejected'; scripts: nenhum com id)"
+   "error": "do1: formato inesperado (245 bytes; título: 'Request Rejected'; scripts: nenhum com id); do3: formato inesperado (245 bytes; título: 'Request Rejected'; scripts: nenhum com id)"
   },
   {
    "id": "bcb",
@@ -18114,7 +18137,7 @@
   },
   "cvm_through": "2026-11-30",
   "cvm_realtime": true,
-  "fetched_at": "2026-12-02T10:18",
+  "fetched_at": "2026-12-02T10:37",
   "complete": false,
   "v": 5
  },
@@ -18131,7 +18154,7 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (245 bytes; título: 'Request Rejected'; scripts: nenhum com id); do3: formato inesperado (247 bytes; título: 'Request Rejected'; scripts: nenhum com id)"
+   "error": "do1: formato inesperado (245 bytes; título: 'Request Rejected'; scripts: nenhum com id); do3: formato inesperado (245 bytes; título: 'Request Rejected'; scripts: nenhum com id)"
   },
   {
    "id": "bcb",
@@ -18142,11 +18165,11 @@
   }
  ],
  "stats": {
-  "raw": 943,
-  "unique": 309,
+  "raw": 944,
+  "unique": 308,
   "unique_all": 903,
   "sources_ok": 27,
   "sources_total": 27,
-  "seconds": 11.9
+  "seconds": 9.8
  }
 }
