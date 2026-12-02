@@ -978,7 +978,9 @@ def cmd_montar(args) -> None:
         for key, src in (("noticias", news), ("deals", deals), ("leads", leads), ("ofertas", of_k)):
             if src.get(k):
                 p[key] = src[k][:80] if key != "noticias" else sorted(src[k], key=lambda x: x["d"], reverse=True)[:80]
-        if not p:
+        # companhia ativa sem dado nenhum ainda (registro novo na CVM, como a J&F em 30/11): grava o perfil só com o nome,
+        # para a página dela não pedir um arquivo que não existe
+        if not p and c.get("sit") != "ATIVO":
             continue
         p["nm"] = next((curated[tk[:4]][0] for tk in c.get("tk", []) if tk[:4] in curated), None) or title(c.get("nc") or c.get("n") or "")
         save_json(perfil_dir / f"{k}.json", scrub(p), compact=True)
