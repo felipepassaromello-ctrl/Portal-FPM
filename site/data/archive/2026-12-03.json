@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:05:51.764488-03:00",
+ "generated_at": "2026-12-03T10:16:21.048911-03:00",
  "date": "2026-12-03",
  "window": {
   "start": "2026-12-02T08:00:00-03:00",
@@ -10,7 +10,7 @@
  "analysis": {
   "by": "rotina",
   "updated_at": "2026-12-03T08:19:23.601397-03:00",
-  "analyzed": 247
+  "analyzed": 245
  },
  "categories": {
   "mna": "M&A e Deals",
@@ -125,41 +125,42 @@
    "symbol": "^BVSP",
    "name": "Ibovespa",
    "unit": "pts",
-   "price": 172625.31,
-   "change_pct": -1.1485303296665528,
+   "price": 172604.66,
+   "change_pct": -0.011782766111512188,
    "spark": [
     176573.0,
     178348.0,
     174631.0,
-    172625.0
+    172625.0,
+    172604.65625
    ]
   },
   {
    "symbol": "BRL=X",
    "name": "Dólar",
    "unit": "R$",
-   "price": 5.6216,
-   "change_pct": 0.552700907531789,
+   "price": 5.6134,
+   "change_pct": 0.4060287594882084,
    "spark": [
     5.650300025939941,
     5.557600021362305,
     5.567399978637695,
     5.590700149536133,
-    5.621600151062012
+    5.613399982452393
    ]
   },
   {
    "symbol": "EURBRL=X",
    "name": "Euro",
    "unit": "R$",
-   "price": 6.0866,
-   "change_pct": 0.3680405519260077,
+   "price": 6.08,
+   "change_pct": 0.2592065448214331,
    "spark": [
     6.191949844360352,
     6.07902717590332,
     6.053268909454346,
     6.064280986785889,
-    6.086599826812744
+    6.079999923706055
    ]
   },
   {
@@ -208,40 +209,40 @@
    "symbol": "BZ=F",
    "name": "Brent",
    "unit": "US$",
-   "price": 90.94,
-   "change_pct": -4.605057953145453,
+   "price": 90.84,
+   "change_pct": -4.7099567238149564,
    "spark": [
     95.66000366210938,
     94.79000091552734,
     95.33000183105469,
-    90.94000244140625
+    90.83999633789062
    ]
   },
   {
    "symbol": "GC=F",
    "name": "Ouro",
    "unit": "US$",
-   "price": 3781.8,
-   "change_pct": 2.780269058295959,
+   "price": 3788.2,
+   "change_pct": 2.9542057344747796,
    "spark": [
     3665.800048828125,
     3627.699951171875,
     3679.5,
-    3781.800048828125
+    3788.199951171875
    ]
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "unit": "US$",
-   "price": 51668.02,
-   "change_pct": -12.230707927947371,
+   "price": 52194.52,
+   "change_pct": -11.336333955886213,
    "spark": [
     59959.484375,
     59535.66015625,
     59621.58203125,
     58867.9921875,
-    51668.01953125
+    52194.51953125
    ]
   }
  ],
@@ -1987,46 +1988,6 @@
    "ai": true
   },
   {
-   "id": "abd8beb68822",
-   "title": "Mudança nas regras: CVM aprova novas normas para registro de emissores e debêntures de infraestrutura",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXlOY1ZQRHlob0dRNjhrZFNyZVhGekxmeGN3UlBUQ0Y1ZWdXTHp3TGdzVFFDQ3RpZzg0ckNDcHJtbldKQ3FpekhVeThyVTBNd1JOVWxjWFlpYkwtN0hRSjlGaDNEV2d4Z01KRjlwd0ZOTjNBSTFKN0t6Z0xhVWlBQnFDcWx4ZjM2THRXYVBmdUstWlp3VXRHMDlzNFY?oc=5",
-   "published": "2026-12-02T11:39:37+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "+55 Invest",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXlOY1ZQRHlob0dRNjhrZFNyZVhGekxmeGN3UlBUQ0Y1ZWdXTHp3TGdzVFFDQ3RpZzg0ckNDcHJtbldKQ3FpekhVeThyVTBNd1JOVWxjWFlpYkwtN0hRSjlGaDNEV2d4Z01KRjlwd0ZOTjNBSTFKN0t6Z0xhVWlBQnFDcWx4ZjM2THRXYVBmdUstWlp3VXRHMDlzNFY?oc=5",
-     "title": "Mudança nas regras: CVM aprova novas normas para registro de emissores e debêntures de infraestrutura"
-    }
-   ],
-   "ids": [
-    "abd8beb68822"
-   ],
-   "snippet": "",
-   "prescore": 4.4,
-   "headline": "CVM aprova novas normas para registro de emissores e debêntures de infraestrutura",
-   "category": "mna",
-   "importance": 6,
-   "importance_reason": "Mudança regulatória que afeta emissões de dívida e o mercado de capitais, mas o detalhe não consta no material.",
-   "summary": "A CVM aprovou novas normas para o registro de emissores e para debêntures de infraestrutura. Valores e detalhes das regras não foram divulgados no material disponível.",
-   "involves": "CVM; emissores; debêntures de infraestrutura",
-   "interpretation": "Ajuste regulatório de rotina com potencial de simplificar o acesso ao mercado. O alcance depende do texto final, que o título não traz.",
-   "impact": "Pode reduzir custo e prazo de emissões, favorecendo pipeline de debêntures de infraestrutura e de ofertas. Efeito concreto depende dos detalhes.",
-   "sentiment": "positivo",
-   "entities": [
-    "CVM"
-   ],
-   "tags": [
-    "CVM",
-    "debêntures",
-    "infraestrutura",
-    "regulação"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "874dc91f1459",
    "title": "Só ‘ultra-high’. A Corient está engolindo gestoras e já tem US$ 550 bilhões",
    "link": "https://braziljournal.com/so-ultra-high-a-corient-esta-engolindo-gestoras-e-ja-tem-us-550-bilhoes",
@@ -3026,7 +2987,7 @@
   },
   {
    "id": "a09a9a4ff67c",
-   "title": "'Do not ignore this' — Big Tech warns world to adopt advanced encryption as AI advances",
+   "title": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
    "published": "2026-12-03T05:28:00+00:00",
    "region": "INTL",
@@ -3034,7 +2995,7 @@
     {
      "source": "Reuters",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
-     "title": "'Do not ignore this' — Big Tech warns world to adopt advanced encryption as AI advances"
+     "title": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears"
     }
    ],
    "ids": [
@@ -3180,6 +3141,39 @@
    "is_deal": false,
    "deal": null,
    "ai": true
+  },
+  {
+   "id": "ef91121552b9",
+   "title": "QI Tech Expande Operações com Aquisição da Finaxis, Reforçando Presença em Fundos de Investimento e Aguardando Aval do Banco Central para Nova Compra",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOSUVYVHhibTJzdW83TkRkYXBRNlk2YmpheXBFVmpOaFBKM1hOMVFSdTl3Y09oLTVDT2Z1Rnh4cHY5T2RyV0F2WTVQMDVxODFvN2hqWUpsTXc5Z1BybkRLMGlyZmhhN2JXOTV1QWNGeFU0dmhCcnhKcFotSWt1dDVSaGNGVm9GS3FmQjZ1NzV2cTFNZGpTaFIteVZjRkRIUnNNelgxeTliTjNEaEtTU2ctMDBPbTZCV2VYRkRKNmtVTVJKOWFmMHllSWJvNC1RR3lYN1A2c2Rybm1XUU9DWkFVRmhiQ0hPaU12RUZMTG5YODBCTUtjemRoTWx3aHlkOTVsZ2h5aDVrMjBCVXFMMGgzQw?oc=5",
+   "published": "2026-12-02T17:36:52+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Repórter Maceió",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOSUVYVHhibTJzdW83TkRkYXBRNlk2YmpheXBFVmpOaFBKM1hOMVFSdTl3Y09oLTVDT2Z1Rnh4cHY5T2RyV0F2WTVQMDVxODFvN2hqWUpsTXc5Z1BybkRLMGlyZmhhN2JXOTV1QWNGeFU0dmhCcnhKcFotSWt1dDVSaGNGVm9GS3FmQjZ1NzV2cTFNZGpTaFIteVZjRkRIUnNNelgxeTliTjNEaEtTU2ctMDBPbTZCV2VYRkRKNmtVTVJKOWFmMHllSWJvNC1RR3lYN1A2c2Rybm1XUU9DWkFVRmhiQ0hPaU12RUZMTG5YODBCTUtjemRoTWx3aHlkOTVsZ2h5aDVrMjBCVXFMMGgzQw?oc=5",
+     "title": "QI Tech Expande Operações com Aquisição da Finaxis, Reforçando Presença em Fundos de Investimento e Aguardando Aval do Banco Central para Nova Compra"
+    }
+   ],
+   "ids": [
+    "ef91121552b9"
+   ],
+   "snippet": "",
+   "prescore": 7.4,
+   "headline": "QI Tech Expande Operações com Aquisição da Finaxis, Reforçando Presença em Fundos de Investimento e Aguardando Aval do Banco Central para Nova Compra",
+   "category": "mna",
+   "importance": 5,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   },
   {
    "id": "39b815909140",
@@ -4879,7 +4873,7 @@
   },
   {
    "id": "b9da6cfb34d0",
-   "title": "Gold extends gains as markets brace for key US jobs report",
+   "title": "Gold jumps to two-week high as markets brace for key US jobs report",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
    "published": "2026-12-03T02:33:00+00:00",
    "region": "INTL",
@@ -4887,7 +4881,7 @@
     {
      "source": "Reuters",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
-     "title": "Gold extends gains as markets brace for key US jobs report"
+     "title": "Gold jumps to two-week high as markets brace for key US jobs report"
     }
    ],
    "ids": [
@@ -6007,53 +6001,6 @@
    "ai": true
   },
   {
-   "id": "42e0790c7cdb",
-   "title": "South Africa Pension Giant Bets $823 Million on Retail Assets",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/south-africa-pension-giant-bets-823-million-on-retail-assets",
-   "published": "2026-12-03T06:15:20+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-03/south-africa-pension-giant-bets-823-million-on-retail-assets",
-     "title": "South Africa Pension Giant Bets $823 Million on Retail Assets"
-    }
-   ],
-   "ids": [
-    "42e0790c7cdb"
-   ],
-   "snippet": "South Africa’s biggest pension fund is expanding its property holdings ahead of a planned 2029 stock-market listing of its real estate unit, agreeing to buy stakes in some of Johannesburg’s best-known commercial and retail properties for 14.3 billion rand ($8236 million).",
-   "prescore": 2.8,
-   "headline": "Maior fundo de pensão sul-africano compra imóveis por US$ 823 mi antes de listagem em 2029",
-   "category": "mna",
-   "importance": 4,
-   "importance_reason": "Deal imobiliário fora do Brasil.",
-   "summary": "O maior fundo de pensão da África do Sul vai comprar participações em imóveis comerciais de Joanesburgo por 14,3 bilhões de rands (US$ 823 milhões), antes da listagem planejada da unidade imobiliária em 2029.",
-   "involves": "Fundo de pensão sul-africano, Joanesburgo",
-   "interpretation": "Prepara o portfólio para o IPO da unidade imobiliária.",
-   "impact": "Referência para ativos imobiliários, sem efeito no Brasil.",
-   "sentiment": "positivo",
-   "entities": [
-    "Joanesburgo"
-   ],
-   "tags": [
-    "imóveis",
-    "África do Sul",
-    "IPO"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Maior fundo de pensão da África do Sul",
-    "target": "Participações em imóveis comerciais e de varejo em Joanesburgo",
-    "value": "14,3 bilhões de rands (US$ 823 milhões)",
-    "stage": "Anunciado",
-    "sector": "Imobiliário",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
    "id": "32eeb6e5a4f8",
    "title": "Russian Accountability Is Key to Peace in Europe, Says Kallas",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeWt2ZllnTW1oSHZQTEZzRTdOTnRCdVU5d0dfQVdNWW81NTRQSXBVQmJzY3dnaHZNQnhCNlh4Qkd2cjczaHlVOEp4bjd0VDVMaEN1LW5taFhBUWVnX1V2R1FYT2dBeEdSRThOUzRTZDZJMU1CTEVTWnhuajUtMjhISGYzeGhNZHQyQmxWSXp1SExGRjQ5eGc3SXdUWnhYWE9oY0ZhUlpCeGU4blRjUlFDUA?oc=5",
@@ -6296,6 +6243,45 @@
     "sector": "Previdência / gestão de ativos",
     "advisors": "não divulgado"
    },
+   "ai": true
+  },
+  {
+   "id": "307ebc0a6495",
+   "title": "Oracle Fails to Get Suit Alleging It Misled Bondholders Tossed",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONG5EUFBFY2pzYnRmRDNST1BUbHlXRnBHVERLY1ZGUlJXVWtFX05BZm9iUlZRcVA2dEhpOUU4bk5zX1lGdU4xOG5MZktjYzdESXp6azlKbHY3TWtFS293bmoyQXFVa2dEM0hrY2E4ci1PYTdYaXhtNDZZT1RiQkdxVk1wR3FDNlBfUlZ1X1hEeUdlWmt4WWo0eFhOZ0ZsWWRjeWNQdVBTMElqU25SY0JETldhSQ?oc=5",
+   "published": "2026-12-02T19:32:14+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONG5EUFBFY2pzYnRmRDNST1BUbHlXRnBHVERLY1ZGUlJXVWtFX05BZm9iUlZRcVA2dEhpOUU4bk5zX1lGdU4xOG5MZktjYzdESXp6azlKbHY3TWtFS293bmoyQXFVa2dEM0hrY2E4ci1PYTdYaXhtNDZZT1RiQkdxVk1wR3FDNlBfUlZ1X1hEeUdlWmt4WWo0eFhOZ0ZsWWRjeWNQdVBTMElqU25SY0JETldhSQ?oc=5",
+     "title": "Oracle Fails to Get Suit Alleging It Misled Bondholders Tossed"
+    }
+   ],
+   "ids": [
+    "307ebc0a6495"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Oracle não consegue derrubar ação de detentores de bonds por informações enganosas",
+   "category": "empresas",
+   "importance": 4,
+   "importance_reason": "Risco jurídico e de crédito de grande emissora.",
+   "summary": "A Oracle não conseguiu arquivar ação que alega ter enganado detentores de títulos de dívida.",
+   "involves": "Oracle, bondholders",
+   "interpretation": "O processo avança e pode expor a empresa por divulgação sobre financiamento de IA.",
+   "impact": "Pode afetar o spread de crédito da Oracle.",
+   "sentiment": "negativo",
+   "entities": [
+    "Oracle"
+   ],
+   "tags": [
+    "Oracle",
+    "bonds",
+    "litígio"
+   ],
+   "is_deal": false,
+   "deal": null,
    "ai": true
   },
   {
@@ -7374,51 +7360,82 @@
    "ai": true
   },
   {
-   "id": "c07c8a0cb7c4",
-   "title": "FalconX estuda nova captação de recursos enquanto avalia IPO nos EUA",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUTBCOGdoUmMzbU9kLXpsTUw2VmRLOXdFQzJHMWc2MmtYQm9JYXFmTDNPUXpiWHV0Y2ZiUWRHZnQxRXowdFlqVVl0c2JtcEE2ODJvbklTSEItdFFRZHZQTEV0b1o3b2JMT0wzd0RhazlOd2cyOTRvNFVEbTZJUFVFakFqQ3RWd0N4cFJ2SnFIT3R5cjZkQzEyN0pyYW05UmlBbmJBaXhzRnFYMndQVVBMeHI1Vk9hSmpDa2lFWTVwWmV4QV9OaHQ2eC1n?oc=5",
-   "published": "2026-12-02T19:48:01+00:00",
+   "id": "9fbb660fb587",
+   "title": "Sucesso no mercado de motos de serviço, Avelloz, entra no mercado de alta cilindrada com a aquisição da Moto Morini Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQR1YwTUNpWHNCMFJMMTd2dXVTTFZrSTk4OGp0bV80WnJSUE44UXNvUUY4UURJUTVnYUl2d3NVMFFPMUM2QkYySjZJWktmTC16VUFFZS01MHhWMVdFTkpvNktZdDNqS0t4cy10SEhlWE9NbzNTU2xCeU9SN1ZtcWl4b2cxcW1GaGNpcWdMUHh6SWxtSkVfbDhXdUlvbE9WaEZ2TXJac2MteEZZZ245RmVXSkt4WnBPaVBkZUdzN3BqWGk2bDBYenZKbGxqelhYbGdTVmNDbExQNDFfcmlhb0xhQlE5OFA1eG1yTFJFamJOVFJSbUx6ODI2Tm5MU01KVTFudGdpZWdZc0s0Zw?oc=5",
+   "published": "2026-12-03T10:00:00+00:00",
    "region": "BR",
    "outlets": [
     {
-     "source": "CoinDesk",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUTBCOGdoUmMzbU9kLXpsTUw2VmRLOXdFQzJHMWc2MmtYQm9JYXFmTDNPUXpiWHV0Y2ZiUWRHZnQxRXowdFlqVVl0c2JtcEE2ODJvbklTSEItdFFRZHZQTEV0b1o3b2JMT0wzd0RhazlOd2cyOTRvNFVEbTZJUFVFakFqQ3RWd0N4cFJ2SnFIT3R5cjZkQzEyN0pyYW05UmlBbmJBaXhzRnFYMndQVVBMeHI1Vk9hSmpDa2lFWTVwWmV4QV9OaHQ2eC1n?oc=5",
-     "title": "FalconX estuda nova captação de recursos enquanto avalia IPO nos EUA"
+     "source": "JC",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQR1YwTUNpWHNCMFJMMTd2dXVTTFZrSTk4OGp0bV80WnJSUE44UXNvUUY4UURJUTVnYUl2d3NVMFFPMUM2QkYySjZJWktmTC16VUFFZS01MHhWMVdFTkpvNktZdDNqS0t4cy10SEhlWE9NbzNTU2xCeU9SN1ZtcWl4b2cxcW1GaGNpcWdMUHh6SWxtSkVfbDhXdUlvbE9WaEZ2TXJac2MteEZZZ245RmVXSkt4WnBPaVBkZUdzN3BqWGk2bDBYenZKbGxqelhYbGdTVmNDbExQNDFfcmlhb0xhQlE5OFA1eG1yTFJFamJOVFJSbUx6ODI2Tm5MU01KVTFudGdpZWdZc0s0Zw?oc=5",
+     "title": "Sucesso no mercado de motos de serviço, Avelloz, entra no mercado de alta cilindrada com a aquisição da Moto Morini Brasil"
     }
    ],
    "ids": [
-    "c07c8a0cb7c4"
+    "9fbb660fb587"
    ],
    "snippet": "",
    "prescore": 5.4,
-   "headline": "FalconX estuda nova captação enquanto avalia IPO nos EUA",
+   "headline": "Sucesso no mercado de motos de serviço, Avelloz, entra no mercado de alta cilindrada com a aquisição da Moto Morini Brasil",
    "category": "mna",
    "importance": 3,
-   "importance_reason": "Plano de captação de empresa cripto americana, sem ligação com o Brasil.",
-   "summary": "A FalconX estuda nova captação de recursos enquanto avalia um IPO nos EUA, segundo a CoinDesk. Valores não foram divulgados.",
-   "involves": "FalconX; mercado cripto; EUA.",
-   "interpretation": "Mostra reabertura gradual do mercado de capitais para empresas cripto.",
-   "impact": "Pouco efeito direto no Brasil.",
-   "sentiment": "positivo",
-   "entities": [
-    "FalconX"
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "3fa2322e04c0",
+   "title": "Moretti: expectativa do governo é fechar PEC sobre de ajuste fiscal nesta quinta",
+   "link": "https://www.infomoney.com.br/politica/moretti-expectativa-do-governo-e-fechar-pec-sobre-de-ajuste-fiscal-nesta-quinta/",
+   "published": "2026-12-03T03:13:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/politica/moretti-expectativa-do-governo-e-fechar-pec-sobre-de-ajuste-fiscal-nesta-quinta/",
+     "title": "Moretti: expectativa do governo é fechar PEC sobre de ajuste fiscal nesta quinta"
+    },
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbWIyV24wYXdWYWN0VkxwTkE0bW1td0dkcnZCTVhiQm5KbEFUSlR2TXRjZlZSbEQtWEhVWkdwRUJ1QWs4R2VIdU1qZWFrLW13ODZFZFFSWkIxQzhCVGZBLXFHVlowWnJYQkZMczE0MlpJbkJydVlZWmVuYjBXZmJKNzJOM1ZxVVlCUnlaUTMtMTZjSWJjc21fZm9KRjZHZXQ2dW5HbXhBWnZoWmVjWDk5YVc3T1EzSnJhM1FteEdQejBseE9KcWlEUDRYWWRiR3VXOVHSAdcBQVVfeXFMTlp3b0hzQ0VMb3FVRXRPMW5aTGctZENCRmlqMkM4QVlTU3hkdl9pSklHc0hHcERDZEVxaEVnYkp6RUZJUlZGV1g3cTcwclVYVENMbDJPYjVnQlRBRUhRY214UjZxd3k1dGtOemdWNlJTN2ZpMEpiQlpJUjd0a3ViWkFMeHdDVTdqNHZYbUxuM2ctQTdhNzFFVGZENlZvWE9HeVRlNHl3aFVNQ0I5dEthQ3dkSGloSmlONkVhSldYWlVzMGxqQUpxcmlWU1F0SFN0YVZuQ2dVeWc?oc=5",
+     "title": "Moretti diz que expectativa do governo é fechar PEC com novas medidas de ajuste fiscal nesta quinta"
+    },
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/moretti-expectativa-do-governo-e-fechar-pec-com-novas-medidas-de-ajuste-fiscal-nesta-quinta-jcav/",
+     "title": "Moretti: expectativa do governo é fechar PEC com novas medidas de ajuste fiscal nesta quinta"
+    }
    ],
-   "tags": [
-    "IPO",
-    "cripto",
-    "captação"
+   "ids": [
+    "3fa2322e04c0",
+    "eb8c253cbc34",
+    "c00332cb04f9"
    ],
-   "is_deal": true,
-   "deal": {
-    "type": "IPO",
-    "buyer": "não divulgado",
-    "target": "FalconX",
-    "value": "não divulgado",
-    "stage": "Rumor",
-    "sector": "Cripto / serviços financeiros",
-    "advisors": "não divulgado"
-   },
-   "ai": true
+   "snippet": "A PEC com ajustes fiscais atende a uma das principais reivindicações do mercado financeiro, que cobra medidas capazes de conter o avanço das despesas obrigatórias e melhorar a trajetória da dívida pública The post Moretti: expectativa do governo é fechar PEC sobre de ajuste fiscal nesta quinta appeared first on InfoMoney .",
+   "prescore": 5.2,
+   "headline": "Moretti: expectativa do governo é fechar PEC sobre de ajuste fiscal nesta quinta",
+   "category": "mercados",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A PEC com ajustes fiscais atende a uma das principais reivindicações do mercado financeiro, que cobra medidas capazes de conter o avanço das despesas obrigatórias e melhorar a trajetória da dívida pública The post Moretti: expectativa do governo é fechar PEC sobre de ajuste fiscal nesta quinta appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   },
   {
    "id": "3fa2322e04c0",
@@ -7592,47 +7609,6 @@
    "is_deal": false,
    "deal": null,
    "ai": false
-  },
-  {
-   "id": "0e88c75353ad",
-   "title": "PDGR3 cai 12,5% e MEAL3 sobe 13,2% na bolsa hoje; Ibovespa -0,7%",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanBvSFNwNnhUdHFQMW10NEV2SVBubVIwTXprZ1Nab2Y1dWYwdTB2Q3NfSTNwREhlcGlIeUtMdUpDdlpRbzl3eXoweVkzYmxWMEJlX1V2YS01SDB2NFBuc0J5UTIzb2M3V3ZhQ3ByZkhvOXZmRm94dmticTdqZ0tWdS11UWJGUHFQWTB1SFpLTThJYUVOS2FZTkV3?oc=5",
-   "published": "2026-12-02T17:35:47+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Visno Invest",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanBvSFNwNnhUdHFQMW10NEV2SVBubVIwTXprZ1Nab2Y1dWYwdTB2Q3NfSTNwREhlcGlIeUtMdUpDdlpRbzl3eXoweVkzYmxWMEJlX1V2YS01SDB2NFBuc0J5UTIzb2M3V3ZhQ3ByZkhvOXZmRm94dmticTdqZ0tWdS11UWJGUHFQWTB1SFpLTThJYUVOS2FZTkV3?oc=5",
-     "title": "PDGR3 cai 12,5% e MEAL3 sobe 13,2% na bolsa hoje; Ibovespa -0,7%"
-    }
-   ],
-   "ids": [
-    "0e88c75353ad"
-   ],
-   "snippet": "",
-   "prescore": 4.4,
-   "headline": "PDGR3 cai 12,5% e MEAL3 sobe 13,2% na bolsa hoje; Ibovespa -0,7%",
-   "category": "mercados",
-   "importance": 3,
-   "importance_reason": "Movimentos fortes em empresas pequenas, sem causa informada.",
-   "summary": "PDGR3 caiu 12,5% e MEAL3 subiu 13,2% no pregão, com o Ibovespa em queda de 0,7%.",
-   "involves": "PDGR3, MEAL3, Ibovespa.",
-   "interpretation": "A fonte não explica os movimentos.",
-   "impact": "Efeito limitado.",
-   "sentiment": "neutro",
-   "entities": [
-    "PDGR3",
-    "MEAL3",
-    "Ibovespa"
-   ],
-   "tags": [
-    "bolsa",
-    "PDGR3",
-    "MEAL3"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
   },
   {
    "id": "67abbcffdaf4",
@@ -8159,6 +8135,46 @@
    "tags": [
     "automotivo",
     "elétricos"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "f928fbc19436",
+   "title": "Bank of Canada Too Hawkish As Tariffs Hit, RBC’s Lascelles Says",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTzQxZU0wa3VYZTNxNDZoNGxxTVdzTmI3djlWODVKdzNLNjZwdU8zRThMQlQ2ZnFEVjdKM2lFWFZVLVQwUDEzS21xQUt3X3ZoLUtFS3ZwQzhNNDJyNTBpNDlENnE1ODh5SE1jcDM1VGIwRHBqaFZoY2JJbnowVmhGSnBoUjcyeUIxOGRKR203NGxyVVlna2djWUYxZ05McHVVQ3RRZWNoekRtamhibXdxZjZHZw?oc=5",
+   "published": "2026-12-03T00:10:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTzQxZU0wa3VYZTNxNDZoNGxxTVdzTmI3djlWODVKdzNLNjZwdU8zRThMQlQ2ZnFEVjdKM2lFWFZVLVQwUDEzS21xQUt3X3ZoLUtFS3ZwQzhNNDJyNTBpNDlENnE1ODh5SE1jcDM1VGIwRHBqaFZoY2JJbnowVmhGSnBoUjcyeUIxOGRKR203NGxyVVlna2djWUYxZ05McHVVQ3RRZWNoekRtamhibXdxZjZHZw?oc=5",
+     "title": "Bank of Canada Too Hawkish As Tariffs Hit, RBC’s Lascelles Says"
+    }
+   ],
+   "ids": [
+    "f928fbc19436"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Banco do Canadá está duro demais com impacto das tarifas, diz Lascelles, do RBC",
+   "category": "internacional",
+   "importance": 3,
+   "importance_reason": "Opinião sobre política monetária canadense.",
+   "summary": "O economista Lascelles, do RBC, avalia que o Banco do Canadá está excessivamente hawkish enquanto as tarifas pesam sobre a economia.",
+   "involves": "Banco do Canadá, RBC, tarifas",
+   "interpretation": "Sugere espaço para afrouxamento caso o impacto tarifário se confirme.",
+   "impact": "Pouco efeito direto no Brasil; contribui para o quadro de juros globais.",
+   "sentiment": "neutro",
+   "entities": [
+    "Banco do Canadá",
+    "RBC"
+   ],
+   "tags": [
+    "juros",
+    "Canadá",
+    "tarifas"
    ],
    "is_deal": false,
    "deal": null,
@@ -9851,94 +9867,28 @@
    "ai": false
   },
   {
-   "id": "7141eda3fdb2",
-   "title": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUNHYTRDeHlxOGRYWUlpRHdUY2swREFSQXlBLTZ2czZGeDFsOTdUZXk5eURZX3d4cndmekFvUUlJdU9kbGluZXVBUUwzY0FubUZRRDRsRG5adHBCVW10cU84ZXRFT1lleDZtbDVLVnB0T01GRGFUUkRadGlRZFdXTXVLcUhQQVFDX0FZOXJJa05SYjM0RFVIZlphUlAzdnlqVzRHMjFtWUkzWFlRa3Rxd1dlYw?oc=5",
-   "published": "2026-12-02T23:57:40+00:00",
+   "id": "7070c197833a",
+   "title": "US Backs Wynn, Ross in Challenge to NY Pied-A-Terre Tax",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/wynn-ross-get-doj-backing-in-challenge-to-ny-pied-a-terre-tax",
+   "published": "2026-12-03T00:17:58+00:00",
    "region": "INTL",
    "outlets": [
     {
      "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUNHYTRDeHlxOGRYWUlpRHdUY2swREFSQXlBLTZ2czZGeDFsOTdUZXk5eURZX3d4cndmekFvUUlJdU9kbGluZXVBUUwzY0FubUZRRDRsRG5adHBCVW10cU84ZXRFT1lleDZtbDVLVnB0T01GRGFUUkRadGlRZFdXTXVLcUhQQVFDX0FZOXJJa05SYjM0RFVIZlphUlAzdnlqVzRHMjFtWUkzWFlRa3Rxd1dlYw?oc=5",
-     "title": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise"
+     "link": "https://www.bloomberg.com/news/articles/2026-12-03/wynn-ross-get-doj-backing-in-challenge-to-ny-pied-a-terre-tax",
+     "title": "US Backs Wynn, Ross in Challenge to NY Pied-A-Terre Tax"
     }
    ],
    "ids": [
-    "7141eda3fdb2"
+    "7070c197833a"
    ],
-   "snippet": "",
+   "snippet": "Casino magnate Steve Wynn and former US Commerce Secretary Wilbur Ross got the backing of the US Department of Justice in their suit against New York’s controversial new tax on second homes.",
    "prescore": 2.8,
-   "headline": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise",
+   "headline": "US Backs Wynn, Ross in Challenge to NY Pied-A-Terre Tax",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "c3749ceffb79",
-   "title": "Greer Says G-20 Is a Window for Trade Pacts with Canada, Mexico",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa01VcFhsWDJGRmNLS3VnWEl5RkRMOG5yclhOazR3Q0w1ak5LWHdMNFhTTnhTLWJDOENORGxJSXBLZDJSYURwa0xnSFZQbm4ya0dvT3o4RFoweTg3WUJ5VGRLSG01MmZsMHdzUXRGcFUzOWdZUHZyVmNWWEthRmhFc1A4QUcxaXk1ZG5QM1NPOVJrallvdEF3N2lWbUtrbWRHVHhrX3JBS0dHZUV4QVlGX3hZZw?oc=5",
-   "published": "2026-12-02T23:22:24+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa01VcFhsWDJGRmNLS3VnWEl5RkRMOG5yclhOazR3Q0w1ak5LWHdMNFhTTnhTLWJDOENORGxJSXBLZDJSYURwa0xnSFZQbm4ya0dvT3o4RFoweTg3WUJ5VGRLSG01MmZsMHdzUXRGcFUzOWdZUHZyVmNWWEthRmhFc1A4QUcxaXk1ZG5QM1NPOVJrallvdEF3N2lWbUtrbWRHVHhrX3JBS0dHZUV4QVlGX3hZZw?oc=5",
-     "title": "Greer Says G-20 Is a Window for Trade Pacts with Canada, Mexico"
-    }
-   ],
-   "ids": [
-    "c3749ceffb79"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Greer Says G-20 Is a Window for Trade Pacts with Canada, Mexico",
-   "category": "mercados",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "6d02863df41d",
-   "title": "Google anuncia investimento de US$ 17 bilhões em complexo de data centers na Geórgia",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVXFyTjI5QzdLcXdFRlhYai1iSmg2bWxiR1VQcE9UNGJtdEVJX24wQkhTanUtbmZfdDFuUXJpMzBZOUkxbXNibHlaMkx5ZFZTMGgtNjZlTE1IV01xYUw3bkpmNlJ1XzdPNjRidm9sVHgxVGVCSE1LNlBrMENpTFplc1FHRWNaUUFxM1R0bVNlQlBXUmdwSXlEUl9oZFdydUJGWGpkd3Y5dTNRYTZoc0hYUDFtVHZ0M0VlOFRpYWtJVDN3eW9iWk1ZRjNpNi12MURfM091SkRELXfSAecBQVVfeXFMTk5iYUJnLXloVzhIY0JZNFdXMTcyWW9LTVh1VGRib0VxbXdYbTlfN2kzSDdfd3RlbWlvNHl3Q25teGJYR0kzVlczUWQ4aFZGVEtSQ3RUQjFGNndQOTFzNWk5a1hWbUJrbkZ3X3p1Q01jaVlDeEJ6OVZpb1djMm1sVmlmM0wyd2gzNVFXRzQwYkNtay1icWlSX0dWUzBsSmhPc29QeDU1YlJRbW1TNy1tMnF3SDlzLUJueVZ0Q3gtUVlZRkJxcFFTTjNCZVpQcjR0VTFOWFVkZnFTeE1ZWm5jS0ZEbnVMYXV3?oc=5",
-   "published": "2026-12-02T18:46:08+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVXFyTjI5QzdLcXdFRlhYai1iSmg2bWxiR1VQcE9UNGJtdEVJX24wQkhTanUtbmZfdDFuUXJpMzBZOUkxbXNibHlaMkx5ZFZTMGgtNjZlTE1IV01xYUw3bkpmNlJ1XzdPNjRidm9sVHgxVGVCSE1LNlBrMENpTFplc1FHRWNaUUFxM1R0bVNlQlBXUmdwSXlEUl9oZFdydUJGWGpkd3Y5dTNRYTZoc0hYUDFtVHZ0M0VlOFRpYWtJVDN3eW9iWk1ZRjNpNi12MURfM091SkRELXfSAecBQVVfeXFMTk5iYUJnLXloVzhIY0JZNFdXMTcyWW9LTVh1VGRib0VxbXdYbTlfN2kzSDdfd3RlbWlvNHl3Q25teGJYR0kzVlczUWQ4aFZGVEtSQ3RUQjFGNndQOTFzNWk5a1hWbUJrbkZ3X3p1Q01jaVlDeEJ6OVZpb1djMm1sVmlmM0wyd2gzNVFXRzQwYkNtay1icWlSX0dWUzBsSmhPc29QeDU1YlJRbW1TNy1tMnF3SDlzLUJueVZ0Q3gtUVlZRkJxcFFTTjNCZVpQcjR0VTFOWFVkZnFTeE1ZWm5jS0ZEbnVMYXV3?oc=5",
-     "title": "Google anuncia investimento de US$ 17 bilhões em complexo de data centers na Geórgia"
-    }
-   ],
-   "ids": [
-    "6d02863df41d"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Google anuncia investimento de US$ 17 bilhões em complexo de data centers na Geórgia",
-   "category": "empresas",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
+   "summary": "Casino magnate Steve Wynn and former US Commerce Secretary Wilbur Ross got the backing of the US Department of Justice in their suit against New York’s controversial new tax on second homes.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -10066,6 +10016,39 @@
    "ai": true
   },
   {
+   "id": "14f4db835fb6",
+   "title": "Wall Street’s Tradeweb Explores Perpetual Futures Expansion",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb2VKUHJnenRFNDlTYnU1b09BemhaU0R2aUhscW1NWDRXNHVLOHBGOVoydjN5UWt3emJxZVY4b1NlRndrczFYQ0djR1lyaGljMDhycHN3ckc4cV95WkxnTDRMR1IyZ19PWWlGSzZCS0ZRYjc1bGNsS2U3RlN6bl9ZZEFVblE3azZIWXAzM3BWSFJ2U1lWUzVUV0ptRmsyZmMyN0RHSjNkQ2FWWkMtM2Rr?oc=5",
+   "published": "2026-12-02T14:45:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb2VKUHJnenRFNDlTYnU1b09BemhaU0R2aUhscW1NWDRXNHVLOHBGOVoydjN5UWt3emJxZVY4b1NlRndrczFYQ0djR1lyaGljMDhycHN3ckc4cV95WkxnTDRMR1IyZ19PWWlGSzZCS0ZRYjc1bGNsS2U3RlN6bl9ZZEFVblE3azZIWXAzM3BWSFJ2U1lWUzVUV0ptRmsyZmMyN0RHSjNkQ2FWWkMtM2Rr?oc=5",
+     "title": "Wall Street’s Tradeweb Explores Perpetual Futures Expansion"
+    }
+   ],
+   "ids": [
+    "14f4db835fb6"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Wall Street’s Tradeweb Explores Perpetual Futures Expansion",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "6c2200df8a38",
    "title": "Warren Buffett Dodged Enron Investment, European Adviser Says",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnpOLXpQQzMxbVE4M2J2UnNua1ZfaUxhYkR6XzZrQ1BxWmJET05jNjNTMm84YzlqTFVYaXJVTjZ0ZUNxS1M2ZU82XzV4SUhOTmx6ZG95ZWJWNml0b0NwY3EyLVkzZ3ZBSVhlblFYN0k3Yk5jSDBsd01JdmhHRnlUTjlyVTEwcml2WWdhWDRndEN3SDRzMXQySXNidlctQVdNRHlXcThWRU94MURFeTBQQg?oc=5",
@@ -10104,25 +10087,25 @@
    "ai": true
   },
   {
-   "id": "c816f8434cca",
-   "title": "Ataques da Ucrânia reduzem em 24% produção diária de gasolina da Rússia em novembro",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeU5wUVI0VXFMZWxUbmR2UU9VREp6V0JId2xKaEl4UWFGRVFKbTFvNEtua21xX09uQWMwWEFoSnkyTFZSdmwyU1k1OGlucUFBa210aTZEdmZYU0VOdDg2SWkwT2JxMENpM01wMC1VTnF6OXlpRlJVUWM1UTZxTzRmR1JlMUxqQnl6b215NFFnT3NlcFVHWHZMckVxMlozd1I1NkhwcWdaOWxsaHVoV1FFdktjc1d0QWFvdzk1cTNKdEN2MU5JamxKSHhKSlYwNFZKMU1vQUEtdkVmWTBPcVNRLXg1enF1QdIB9AFBVV95cUxQYUlaOEhJdDd3TnFNc1V1Q05xQ0w3RTd5cHQ3dWF6R3JkOXlPMDJXZ0MxMEk2NEstSVhFbVBfR3hSUnJXaUV5dU1SbFFqd3lMLTRuSWdhbnZsMVNaVEMwd3lVUE9SbFdaeF9RSmt5STV0Tk82Rmg4WHFmR0VfS2dEVVlFODRsMDJ3bzlyMVFnXzF6UmxPSF9PWFdCV19hTWxLZGR1empvSFB0M3poOWkybEcyVFRhTWlYaEhNaHo2Zl9sUjQ4LXBxUEJRVU9VVi14WmxWUHBfZjdQaTBYR0pTSDFBbUFNQ0hoY01PRllaTzBxWTA1?oc=5",
-   "published": "2026-12-02T12:22:08+00:00",
+   "id": "19ba4c5ca37d",
+   "title": "Irã diz que navio-tanque pegou fogo após atingir mina no Estreito de Ormuz",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnJFektHblcxaUUxTEhfanhKQVlGRlRDcXlWdTZaMkhsS2lsQ3dTWGVud1QyeEtKb1lDZzE3MlhudF9WU2pjNTE5NTl1ZEV0cGowNkZKM2EzTm92WkhBNVFKbVRwcU93a1laLXBLTWRKQWlMUFBpM3o2VDgzNjcyUzdOSE1YbWtUTTkzWEtEbkJmVkdUVDVLaWI1MUlSZmNJczNlREZZOFJIYkplOWY2S3ZPQ01KeW1yZHFjTXpjTTRvb1UzeGfSAdQBQVVfeXFMTm5fUHNnaFpQbDBQemRBc0tpMjlhVTBMeThBY1F3M21EYkc5Z3RCMllDVnB2WXBHSThkRDR1OElTSGVCOGRua3JpWm13R0tnbHgxeHViSnB3S0l0ZFVZYTdaZE9YZGhENjJfZENodHBZT0tYU1d2a0VJT0RtQWNmVmRDUzRUN1pCd2xWZEZvd0FEa3ppbS1UM1M5MlVDQjM4aU1KbmR4b0NkMF9BOWpPNWpHN1UzWU5iUXRQMGoxTGFob2h5aU15U01OSnd4T3Z4QnhUSEg?oc=5",
+   "published": "2026-12-02T11:22:00+00:00",
    "region": "BR",
    "outlets": [
     {
      "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeU5wUVI0VXFMZWxUbmR2UU9VREp6V0JId2xKaEl4UWFGRVFKbTFvNEtua21xX09uQWMwWEFoSnkyTFZSdmwyU1k1OGlucUFBa210aTZEdmZYU0VOdDg2SWkwT2JxMENpM01wMC1VTnF6OXlpRlJVUWM1UTZxTzRmR1JlMUxqQnl6b215NFFnT3NlcFVHWHZMckVxMlozd1I1NkhwcWdaOWxsaHVoV1FFdktjc1d0QWFvdzk1cTNKdEN2MU5JamxKSHhKSlYwNFZKMU1vQUEtdkVmWTBPcVNRLXg1enF1QdIB9AFBVV95cUxQYUlaOEhJdDd3TnFNc1V1Q05xQ0w3RTd5cHQ3dWF6R3JkOXlPMDJXZ0MxMEk2NEstSVhFbVBfR3hSUnJXaUV5dU1SbFFqd3lMLTRuSWdhbnZsMVNaVEMwd3lVUE9SbFdaeF9RSmt5STV0Tk82Rmg4WHFmR0VfS2dEVVlFODRsMDJ3bzlyMVFnXzF6UmxPSF9PWFdCV19hTWxLZGR1empvSFB0M3poOWkybEcyVFRhTWlYaEhNaHo2Zl9sUjQ4LXBxUEJRVU9VVi14WmxWUHBfZjdQaTBYR0pTSDFBbUFNQ0hoY01PRllaTzBxWTA1?oc=5",
-     "title": "Ataques da Ucrânia reduzem em 24% produção diária de gasolina da Rússia em novembro"
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnJFektHblcxaUUxTEhfanhKQVlGRlRDcXlWdTZaMkhsS2lsQ3dTWGVud1QyeEtKb1lDZzE3MlhudF9WU2pjNTE5NTl1ZEV0cGowNkZKM2EzTm92WkhBNVFKbVRwcU93a1laLXBLTWRKQWlMUFBpM3o2VDgzNjcyUzdOSE1YbWtUTTkzWEtEbkJmVkdUVDVLaWI1MUlSZmNJczNlREZZOFJIYkplOWY2S3ZPQ01KeW1yZHFjTXpjTTRvb1UzeGfSAdQBQVVfeXFMTm5fUHNnaFpQbDBQemRBc0tpMjlhVTBMeThBY1F3M21EYkc5Z3RCMllDVnB2WXBHSThkRDR1OElTSGVCOGRua3JpWm13R0tnbHgxeHViSnB3S0l0ZFVZYTdaZE9YZGhENjJfZENodHBZT0tYU1d2a0VJT0RtQWNmVmRDUzRUN1pCd2xWZEZvd0FEa3ppbS1UM1M5MlVDQjM4aU1KbmR4b0NkMF9BOWpPNWpHN1UzWU5iUXRQMGoxTGFob2h5aU15U01OSnd4T3Z4QnhUSEg?oc=5",
+     "title": "Irã diz que navio-tanque pegou fogo após atingir mina no Estreito de Ormuz"
     }
    ],
    "ids": [
-    "c816f8434cca"
+    "19ba4c5ca37d"
    ],
    "snippet": "",
    "prescore": 2.8,
-   "headline": "Ataques da Ucrânia reduzem em 24% produção diária de gasolina da Rússia em novembro",
-   "category": "internacional",
+   "headline": "Irã diz que navio-tanque pegou fogo após atingir mina no Estreito de Ormuz",
+   "category": "empresas",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -10137,25 +10120,25 @@
    "ai": false
   },
   {
-   "id": "b4b428c40979",
-   "title": "Dona da Zara mantém vantagem sobre rivais com forte início das vendas de fim de ano",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSmE4QUxfT2ZzbWdPRDZiVXdqWlRLWTh4d1pfVGJ1UzhyNXlCQXVTYTcyX0hWZHFaTUdDYmJIblJaNXhLZmxoUWJhZ0RNYjFLZjUyRkxxRzU2NWNDdVRXcUVrYmVJdEVwMGFQdTctWE9KVXgxYjBZekpJVEFGSXVfUGJrTzd5ekJUNHZubG9mT2Ffa013eHVnZEZvTGZPS1ZoeTNuWEMtMmFTSkdPbVlBUENFY215bmRXcm8xRnBfOHlESXFDejNadDFfV2ZMMzVubTBVT3pLLWnSAecBQVVfeXFMUFNJa3FOUU1acmMwOHdfUGpOWXF5YmtwWV9fLTJ1eGw2SVhCOEN2Y3dDUUhyMEk1bkR1RzRaZXVHbDVTREFnRFZTeGJNRE83RDRkWHNnS1RreG1iTnl2YmFNN1dWV0dGSlBGQWs1OVBwR3o4aVFWc1F4LVJTY1hmN1NaclhaVDhnOWVYdVgyeTVxeTdyd1BneFNUVmxFX1NJQzZ6TmloUldfOUZwNEpKN0FKLTRaWk1wRWtqdkVTa3BFOU5LQWxIODZfdGZYNTRhZGE4QndkTWZwYkV4OFNNR0Q3dUd0bUZj?oc=5",
-   "published": "2026-12-02T11:58:31+00:00",
-   "region": "BR",
+   "id": "e752006b08a8",
+   "title": "Chinese EV Maker BYD to Begin Production at Hungarian Plant Next Year",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNkEzb0ZCcjhuUm5jQXoxMVQzM2JtU0dXbXBpQnpLajJwQ0FraDNUeEpYYzF6bnZHc2MxcjFHSXNjRWxTXzJSWlN2eE5HRzBORm5TcVAxM0wtSW9ST3FQRVIwMXhobHNEN25oRUZFdkZQY3FVWEVaOHZ3NTBrQmI1eUIzMGZVaEhDdTJoc3BIMVo5dldCVmlHZ3dxdDQ1bU5zUnFwT2xkQlU4S3ZUNXZGakp6bw?oc=5",
+   "published": "2026-12-03T10:46:00+00:00",
+   "region": "INTL",
    "outlets": [
     {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSmE4QUxfT2ZzbWdPRDZiVXdqWlRLWTh4d1pfVGJ1UzhyNXlCQXVTYTcyX0hWZHFaTUdDYmJIblJaNXhLZmxoUWJhZ0RNYjFLZjUyRkxxRzU2NWNDdVRXcUVrYmVJdEVwMGFQdTctWE9KVXgxYjBZekpJVEFGSXVfUGJrTzd5ekJUNHZubG9mT2Ffa013eHVnZEZvTGZPS1ZoeTNuWEMtMmFTSkdPbVlBUENFY215bmRXcm8xRnBfOHlESXFDejNadDFfV2ZMMzVubTBVT3pLLWnSAecBQVVfeXFMUFNJa3FOUU1acmMwOHdfUGpOWXF5YmtwWV9fLTJ1eGw2SVhCOEN2Y3dDUUhyMEk1bkR1RzRaZXVHbDVTREFnRFZTeGJNRE83RDRkWHNnS1RreG1iTnl2YmFNN1dWV0dGSlBGQWs1OVBwR3o4aVFWc1F4LVJTY1hmN1NaclhaVDhnOWVYdVgyeTVxeTdyd1BneFNUVmxFX1NJQzZ6TmloUldfOUZwNEpKN0FKLTRaWk1wRWtqdkVTa3BFOU5LQWxIODZfdGZYNTRhZGE4QndkTWZwYkV4OFNNR0Q3dUd0bUZj?oc=5",
-     "title": "Dona da Zara mantém vantagem sobre rivais com forte início das vendas de fim de ano"
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNkEzb0ZCcjhuUm5jQXoxMVQzM2JtU0dXbXBpQnpLajJwQ0FraDNUeEpYYzF6bnZHc2MxcjFHSXNjRWxTXzJSWlN2eE5HRzBORm5TcVAxM0wtSW9ST3FQRVIwMXhobHNEN25oRUZFdkZQY3FVWEVaOHZ3NTBrQmI1eUIzMGZVaEhDdTJoc3BIMVo5dldCVmlHZ3dxdDQ1bU5zUnFwT2xkQlU4S3ZUNXZGakp6bw?oc=5",
+     "title": "Chinese EV Maker BYD to Begin Production at Hungarian Plant Next Year"
     }
    ],
    "ids": [
-    "b4b428c40979"
+    "e752006b08a8"
    ],
    "snippet": "",
-   "prescore": 2.8,
-   "headline": "Dona da Zara mantém vantagem sobre rivais com forte início das vendas de fim de ano",
-   "category": "empresas",
+   "prescore": 2.6,
+   "headline": "Chinese EV Maker BYD to Begin Production at Hungarian Plant Next Year",
+   "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -11204,43 +11187,6 @@
    "ai": true
   },
   {
-   "id": "2dcec61e2ada",
-   "title": "Edição Impressa 02/12/2026",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51Z0ZFZWNNSGJYZXZmRHVTTGF0THVkSjRnQVVJSW0wY1VZWGZpSFU5OEtQNk96bTNtWFdiTXNjbklFT2xKMTRjaDVKYWUtVlA0aGE2cA?oc=5",
-   "published": "2026-12-02T20:43:51+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51Z0ZFZWNNSGJYZXZmRHVTTGF0THVkSjRnQVVJSW0wY1VZWGZpSFU5OEtQNk96bTNtWFdiTXNjbklFT2xKMTRjaDVKYWUtVlA0aGE2cA?oc=5",
-     "title": "Edição Impressa 02/12/2026"
-    }
-   ],
-   "ids": [
-    "2dcec61e2ada"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Edição Impressa do Valor Econômico de 02/12/2026",
-   "category": "outros",
-   "importance": 1,
-   "importance_reason": "Índice de edição, sem conteúdo.",
-   "summary": "Chamada da edição impressa do dia, sem informações.",
-   "involves": "Valor Econômico",
-   "interpretation": "Sem conteúdo analisável.",
-   "impact": "Sem efeito.",
-   "sentiment": "neutro",
-   "entities": [
-    "Valor Econômico"
-   ],
-   "tags": [
-    "edição"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "20c29532fac4",
    "title": "Retrospectiva Spotify 2026: saiba como ver o seu Wrapped",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmpFRkNQNVhrTDFkWUt2cTE5U2ZmU0V5bTV6YlZRbERoVFV1VVJlcWs2d2xuNEFxcGJFNFBDZmNubDRQdk5VMEJkVk1qQXRMeW9YUDY3VEdQX25hS2xrbHR4UDRBZUVYTGF0Y1MxbVMzM1ZRRnd2ak52aFRGNTdwQmNkU2RqcUFJdVZlWGNSSlMzT3RRZFVNS3A4SEtrcC16UlZpckhOMGFmcGRKS3RwVEFob9IBwgFBVV95cUxNNHJxSDdldUktem5TVFBxN0FQWXktZHg5MlhackpwS2V2UzlNd3NVa0tXQzBDZWFNOFFGcjhnNnRiRHh0dG9DM2ZoeE5jeGpWS01oUTM4ZXNCeUFhTkxPSXpad1RvSFFpemVlZzhfZ0QyZEw2WmJjMlpPdWdvQVpOVEJPcWtlcHFoQ1Atb05LVC02dlhKUEp6QnR2U0JsTzJuZTZzbHNDbUlQT1R5NUVaU3psc0FyMFNreGlMZXktM3prQQ?oc=5",
@@ -11390,7 +11336,7 @@
   },
   {
    "id": "7c59d4b2bbaf",
-   "title": "Nepal declara mortas 3.915 pessoas desaparecidas após avalanche em agosto",
+   "title": "Nepal declara mortas 3.915 pessoas desaparecidas após avalanche; total de mortos passa de 5 mil",
    "link": "https://g1.globo.com/mundo/noticia/2026/12/03/nepal-declara-mortas-3915-pessoas-desaparecidas-apos-avalanche-em-agosto.ghtml",
    "published": "2026-12-03T03:53:16+00:00",
    "region": "BR",
@@ -11398,13 +11344,13 @@
     {
      "source": "g1",
      "link": "https://g1.globo.com/mundo/noticia/2026/12/03/nepal-declara-mortas-3915-pessoas-desaparecidas-apos-avalanche-em-agosto.ghtml",
-     "title": "Nepal declara mortas 3.915 pessoas desaparecidas após avalanche em agosto"
+     "title": "Nepal declara mortas 3.915 pessoas desaparecidas após avalanche; total de mortos passa de 5 mil"
     }
    ],
    "ids": [
     "7c59d4b2bbaf"
    ],
-   "snippet": "Vilarejo destruído após avalanche provocar tragédia no Nepal, em 26 de agosto de 2026 Stringer via Reuters O governo do Nepal declarou mortas 3.915 pessoas que estavam desaparecidas após uma avalanche que atingiu a região de fronteira com o Tibete, na China, em agosto deste ano. A informação foi divulgada nesta quinta-feira (3) pelo chefe da autoridade nacional de gestão de desastres do país, Dharam Raj Uprety, à agência AFP. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Segundo Uprety, entre as pessoas declaradas mortas estão 623 estrangeiros de 19 países. \"Ao todo, 3.915 pessoa",
+   "snippet": "Vilarejo destruído após avalanche provocar tragédia no Nepal, em 26 de agosto de 2026 Stringer via Reuters O governo do Nepal declarou mortas 3.915 pessoas que estavam desaparecidas após a avalanche devastadora que atingiu a região de fronteira com o Tibete, na China, em agosto deste ano. Com isso, o total de mortos no país devido à tragédia saltou para 5.366. A informação foi divulgada nesta quinta-feira (3) pelo chefe da autoridade nacional de gestão de desastres do país, Dharam Raj Uprety, à agência AFP. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Segundo Uprety, entre as pe",
    "prescore": 2.6,
    "headline": "Nepal declara mortas 3.915 pessoas desaparecidas após avalanche em agosto",
    "category": "internacional",
@@ -12158,28 +12104,28 @@
    "ai": false
   },
   {
-   "id": "c4f1d9e192b8",
-   "title": "What's in Jill Wine-Banks' FBI File?",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-03/disclosure-what-s-in-jill-wine-banks-fbi-file-video",
-   "published": "2026-12-03T08:09:50+00:00",
-   "region": "INTL",
+   "id": "276efe23d784",
+   "title": "Chinesa DBN, de biotecnologia, avalia oportunidades de aquisições no Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLU9pdjRpME03dW5Cd3R5ajJYalBUbDB6M1Zxbmk4Xy1JdmlobTdWaFlaTFl2dEUyWXp2My0yeldHWHVEbHZmRnVOS2xLOENHVm12ZFBENkpsd05oRG1WaFFCOVJ6eXozSWhHWW1LMXE1RW1FZ0pQd0JlakczWG8xMnZ4UnlqZnFkMnZEMnRjcXpSNEpMbEJWWUxjWTQ3RVlraHQwdDJhQXlKT0phZ0RkMFR0RFVqM05NNk5LQ2pUcnJZYnJ4cGdWUFY0X0N0a1lIWF9FaTRERS0zUTln0gHcAUFVX3lxTE8tT2l2NGkwTTd1bkJ3dHlqMlhqUFRsMHozVnFuaThfLUl2aWhtN1ZoWVpMWXZ0RTJZenYzLTJ6V0dYdURsdmZGdU5LbEs4Q0dWbXZkUEQ2Smx3TmhEbVZoUUI5Unp5ejNJaEdZbUsxcTVFbUVnSlB3QmVqRzNYbzEydnhSeWpmcWQydkQydGNxelI0SkxsQlZZTGNZNDdFWWtodDB0MmFBeUpPSmFnRGQwVHREVWozTk02TktDalRycllicnhwZ1ZQVjRfQ3RrWUhYX0VpNERFLTNROWc?oc=5",
+   "published": "2026-12-03T08:00:00+00:00",
+   "region": "BR",
    "outlets": [
     {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-03/disclosure-what-s-in-jill-wine-banks-fbi-file-video",
-     "title": "What's in Jill Wine-Banks' FBI File?"
+     "source": "Globo Rural",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLU9pdjRpME03dW5Cd3R5ajJYalBUbDB6M1Zxbmk4Xy1JdmlobTdWaFlaTFl2dEUyWXp2My0yeldHWHVEbHZmRnVOS2xLOENHVm12ZFBENkpsd05oRG1WaFFCOVJ6eXozSWhHWW1LMXE1RW1FZ0pQd0JlakczWG8xMnZ4UnlqZnFkMnZEMnRjcXpSNEpMbEJWWUxjWTQ3RVlraHQwdDJhQXlKT0phZ0RkMFR0RFVqM05NNk5LQ2pUcnJZYnJ4cGdWUFY0X0N0a1lIWF9FaTRERS0zUTln0gHcAUFVX3lxTE8tT2l2NGkwTTd1bkJ3dHlqMlhqUFRsMHozVnFuaThfLUl2aWhtN1ZoWVpMWXZ0RTJZenYzLTJ6V0dYdURsdmZGdU5LbEs4Q0dWbXZkUEQ2Smx3TmhEbVZoUUI5Unp5ejNJaEdZbUsxcTVFbUVnSlB3QmVqRzNYbzEydnhSeWpmcWQydkQydGNxelI0SkxsQlZZTGNZNDdFWWtodDB0MmFBeUpPSmFnRGQwVHREVWozTk02TktDalRycllicnhwZ1ZQVjRfQ3RrWUhYX0VpNERFLTNROWc?oc=5",
+     "title": "Chinesa DBN, de biotecnologia, avalia oportunidades de aquisições no Brasil"
     }
    ],
    "ids": [
-    "c4f1d9e192b8"
+    "276efe23d784"
    ],
-   "snippet": "Years after Watergate prosecutor Jill Wine-Banks requested her FBI file, it arrived on CD. Taking her first look on the Disclosure podcast, she finds a time capsule of Watergate, Patty Hearst and half-century-old details that are puzzlingly withheld. (Source: Bloomberg)",
+   "snippet": "",
    "prescore": 2.4,
-   "headline": "What's in Jill Wine-Banks' FBI File?",
-   "category": "internacional",
+   "headline": "Chinesa DBN, de biotecnologia, avalia oportunidades de aquisições no Brasil",
+   "category": "tech",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Years after Watergate prosecutor Jill Wine-Banks requested her FBI file, it arrived on CD. Taking her first look on the Disclosure podcast, she finds a time capsule of Watergate, Patty Hearst and half-century-old details that are puzzlingly withheld. (Source: Bloomberg)",
+   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -12312,6 +12258,105 @@
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Após quase 10 horas, a corrida pelo mercado de baterias em larga escala no Brasil tem seus primeiros vencedores. EDF, Neoenergia e CPFL estão entre os grupos com propostas selecionadas ao longo da quarta-feira, 2 de dezembro. Ao todo, os projetos somam cerca de R$ 14,9 bilhões em investimentos previstos. Essa primeira rodada foi reservada […] O post Primeira rodada do leilão de baterias vira marat",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "45ec63a8e6b2",
+   "title": "Farage Sets Up Scrap on Badenoch’s Turf for Control of Right",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/farage-sets-up-scrap-for-dominance-of-right-on-badenoch-s-turf",
+   "published": "2026-12-03T00:01:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-03/farage-sets-up-scrap-for-dominance-of-right-on-badenoch-s-turf",
+     "title": "Farage Sets Up Scrap on Badenoch’s Turf for Control of Right"
+    }
+   ],
+   "ids": [
+    "45ec63a8e6b2"
+   ],
+   "snippet": "As Nigel Farage’s Reform UK seeks to recover dominance over the right wing of British politics, it’s staging an election stunt in Conservative Leader Kemi Badenoch’s own constituency.",
+   "prescore": 2.4,
+   "headline": "Farage Sets Up Scrap on Badenoch’s Turf for Control of Right",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "As Nigel Farage’s Reform UK seeks to recover dominance over the right wing of British politics, it’s staging an election stunt in Conservative Leader Kemi Badenoch’s own constituency.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "ad69bcadcfd2",
+   "title": "Agência da mineração afunda enquanto Brasil disputa mercado global de minerais críticos",
+   "link": "https://neofeed.com.br/economia/agencia-da-mineracao-afunda-enquanto-brasil-disputa-mercado-global-de-minerais-criticos/",
+   "published": "2026-12-02T22:18:39+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "NeoFeed",
+     "link": "https://neofeed.com.br/economia/agencia-da-mineracao-afunda-enquanto-brasil-disputa-mercado-global-de-minerais-criticos/",
+     "title": "Agência da mineração afunda enquanto Brasil disputa mercado global de minerais críticos"
+    }
+   ],
+   "ids": [
+    "ad69bcadcfd2"
+   ],
+   "snippet": "Enquanto o Brasil se prepara para avançar no mercado global de minerais críticos e estratégicos, um estudo do Instituto Escolhas revela um completo descaso do poder público com a Agência Nacional de Mineração (ANM), responsável por regular e fiscalizar o setor. De acordo com o estudo, a agência vive uma situação crítica, com cerca de […] O post Agência da mineração afunda enquanto Brasil disputa mercado global de minerais críticos apareceu primeiro em NeoFeed .",
+   "prescore": 2.4,
+   "headline": "Agência da mineração afunda enquanto Brasil disputa mercado global de minerais críticos",
+   "category": "macro",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Enquanto o Brasil se prepara para avançar no mercado global de minerais críticos e estratégicos, um estudo do Instituto Escolhas revela um completo descaso do poder público com a Agência Nacional de Mineração (ANM), responsável por regular e fiscalizar o setor. De acordo com o estudo, a agência vive uma situação crítica, com cerca de […] O post Agência da mineração afunda enquanto Brasil disputa m",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "b5fc8ce95b76",
+   "title": "Concentração empresarial e democracia ambiental: quem governa as águas no Brasil?",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLTBibGJ3NGhPelZHemlBdEthMVFGZU1WS1ZYNXlYMXpzNlJmRnU0U1ZQQXgyOWRXdTJkR2o3dGFHTnVScTV1RFhIbkxfYnNnaC0yakpBVTF5T0haOWN0R3c1ZXBLVUJJb2ZGdXhJLWdmenJrRjBtTHcwNmVZOTV0N0ItZDZ2UjZmT0loYW5CdlFuY1p5ODRUTTc4ZkQ0SlZWRkQ0RDBudUNLRDlkU0E?oc=5",
+   "published": "2026-12-02T22:15:41+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "((o))eco | Jornalismo Ambiental",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLTBibGJ3NGhPelZHemlBdEthMVFGZU1WS1ZYNXlYMXpzNlJmRnU0U1ZQQXgyOWRXdTJkR2o3dGFHTnVScTV1RFhIbkxfYnNnaC0yakpBVTF5T0haOWN0R3c1ZXBLVUJJb2ZGdXhJLWdmenJrRjBtTHcwNmVZOTV0N0ItZDZ2UjZmT0loYW5CdlFuY1p5ODRUTTc4ZkQ0SlZWRkQ0RDBudUNLRDlkU0E?oc=5",
+     "title": "Concentração empresarial e democracia ambiental: quem governa as águas no Brasil?"
+    }
+   ],
+   "ids": [
+    "b5fc8ce95b76"
+   ],
+   "snippet": "",
+   "prescore": 2.4,
+   "headline": "Concentração empresarial e democracia ambiental: quem governa as águas no Brasil?",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -13806,53 +13851,6 @@
    "ai": true
   },
   {
-   "id": "42e0790c7cdb",
-   "title": "South Africa Pension Giant Bets $823 Million on Retail Assets",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/south-africa-pension-giant-bets-823-million-on-retail-assets",
-   "published": "2026-12-03T06:15:20+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-03/south-africa-pension-giant-bets-823-million-on-retail-assets",
-     "title": "South Africa Pension Giant Bets $823 Million on Retail Assets"
-    }
-   ],
-   "ids": [
-    "42e0790c7cdb"
-   ],
-   "snippet": "South Africa’s biggest pension fund is expanding its property holdings ahead of a planned 2029 stock-market listing of its real estate unit, agreeing to buy stakes in some of Johannesburg’s best-known commercial and retail properties for 14.3 billion rand ($8236 million).",
-   "prescore": 2.8,
-   "headline": "Maior fundo de pensão sul-africano compra imóveis por US$ 823 mi antes de listagem em 2029",
-   "category": "mna",
-   "importance": 4,
-   "importance_reason": "Deal imobiliário fora do Brasil.",
-   "summary": "O maior fundo de pensão da África do Sul vai comprar participações em imóveis comerciais de Joanesburgo por 14,3 bilhões de rands (US$ 823 milhões), antes da listagem planejada da unidade imobiliária em 2029.",
-   "involves": "Fundo de pensão sul-africano, Joanesburgo",
-   "interpretation": "Prepara o portfólio para o IPO da unidade imobiliária.",
-   "impact": "Referência para ativos imobiliários, sem efeito no Brasil.",
-   "sentiment": "positivo",
-   "entities": [
-    "Joanesburgo"
-   ],
-   "tags": [
-    "imóveis",
-    "África do Sul",
-    "IPO"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Maior fundo de pensão da África do Sul",
-    "target": "Participações em imóveis comerciais e de varejo em Joanesburgo",
-    "value": "14,3 bilhões de rands (US$ 823 milhões)",
-    "stage": "Anunciado",
-    "sector": "Imobiliário",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
    "id": "d856ef95db55",
    "title": "BlackRock, WTW Plan to Set Up Superfund in UK Pensions Push",
    "link": "https://www.bloomberg.com/news/articles/2026-12-02/blackrock-wtw-said-to-form-superfund-in-uk-pensions-push",
@@ -13991,53 +13989,6 @@
     "value": "não divulgado",
     "stage": "Anunciado",
     "sector": "Saúde / telecom",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "c07c8a0cb7c4",
-   "title": "FalconX estuda nova captação de recursos enquanto avalia IPO nos EUA",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUTBCOGdoUmMzbU9kLXpsTUw2VmRLOXdFQzJHMWc2MmtYQm9JYXFmTDNPUXpiWHV0Y2ZiUWRHZnQxRXowdFlqVVl0c2JtcEE2ODJvbklTSEItdFFRZHZQTEV0b1o3b2JMT0wzd0RhazlOd2cyOTRvNFVEbTZJUFVFakFqQ3RWd0N4cFJ2SnFIT3R5cjZkQzEyN0pyYW05UmlBbmJBaXhzRnFYMndQVVBMeHI1Vk9hSmpDa2lFWTVwWmV4QV9OaHQ2eC1n?oc=5",
-   "published": "2026-12-02T19:48:01+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "CoinDesk",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUTBCOGdoUmMzbU9kLXpsTUw2VmRLOXdFQzJHMWc2MmtYQm9JYXFmTDNPUXpiWHV0Y2ZiUWRHZnQxRXowdFlqVVl0c2JtcEE2ODJvbklTSEItdFFRZHZQTEV0b1o3b2JMT0wzd0RhazlOd2cyOTRvNFVEbTZJUFVFakFqQ3RWd0N4cFJ2SnFIT3R5cjZkQzEyN0pyYW05UmlBbmJBaXhzRnFYMndQVVBMeHI1Vk9hSmpDa2lFWTVwWmV4QV9OaHQ2eC1n?oc=5",
-     "title": "FalconX estuda nova captação de recursos enquanto avalia IPO nos EUA"
-    }
-   ],
-   "ids": [
-    "c07c8a0cb7c4"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "FalconX estuda nova captação enquanto avalia IPO nos EUA",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Plano de captação de empresa cripto americana, sem ligação com o Brasil.",
-   "summary": "A FalconX estuda nova captação de recursos enquanto avalia um IPO nos EUA, segundo a CoinDesk. Valores não foram divulgados.",
-   "involves": "FalconX; mercado cripto; EUA.",
-   "interpretation": "Mostra reabertura gradual do mercado de capitais para empresas cripto.",
-   "impact": "Pouco efeito direto no Brasil.",
-   "sentiment": "positivo",
-   "entities": [
-    "FalconX"
-   ],
-   "tags": [
-    "IPO",
-    "cripto",
-    "captação"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "IPO",
-    "buyer": "não divulgado",
-    "target": "FalconX",
-    "value": "não divulgado",
-    "stage": "Rumor",
-    "sector": "Cripto / serviços financeiros",
     "advisors": "não divulgado"
    },
    "ai": true
@@ -14602,44 +14553,6 @@
    "ai": true
   },
   {
-   "id": "f1447671465a",
-   "title": "Bitcoin Falls Toward $56,000 as Crypto Remains Under Pressure",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTNKZnNHcVlvSjRhQkNPSWpQSzRlQTlkNlQ2enpJRW5mcXNXRnNjdVBoaHA1ME9mMG8wcVVmd05abXlPeEoyRnFBN0VfNjNMZ3hVTzhabFAtdXF4T1Z4T2xUWXZsUnlScm5EXzVyRjZrSHpRWXljZGtHd2tDMTJFNXRNX0tkaTNubWppUGZjN3AzaENqLWtFakJfaXZ0ZmxidnlDZ1k5NGQwdUZtaFc2RA?oc=5",
-   "published": "2026-12-03T12:17:25+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTNKZnNHcVlvSjRhQkNPSWpQSzRlQTlkNlQ2enpJRW5mcXNXRnNjdVBoaHA1ME9mMG8wcVVmd05abXlPeEoyRnFBN0VfNjNMZ3hVTzhabFAtdXF4T1Z4T2xUWXZsUnlScm5EXzVyRjZrSHpRWXljZGtHd2tDMTJFNXRNX0tkaTNubWppUGZjN3AzaENqLWtFakJfaXZ0ZmxidnlDZ1k5NGQwdUZtaFc2RA?oc=5",
-     "title": "Bitcoin Falls Toward $56,000 as Crypto Remains Under Pressure"
-    }
-   ],
-   "ids": [
-    "f1447671465a"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Bitcoin cai rumo a US$ 56 mil com cripto sob pressão",
-   "category": "mercados",
-   "importance": 5,
-   "importance_reason": "Queda relevante em cripto, só o título disponível.",
-   "summary": "O Bitcoin recua em direção a US$ 56 mil, com o mercado de criptoativos sob pressão.",
-   "involves": "Bitcoin, criptoativos",
-   "interpretation": "Indica aversão a risco no segmento.",
-   "impact": "Pressão sobre empresas e fundos de cripto.",
-   "sentiment": "negativo",
-   "entities": [
-    "Bitcoin"
-   ],
-   "tags": [
-    "Bitcoin",
-    "cripto"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "515eda658444",
    "title": "Hongli Group Inc. Announces Entering into Stock Purchase Agreement to Acquire 20% Equity Interest in Xell Energy, Inc.",
    "link": "https://www.prnewswire.com/news-releases/hongli-group-inc-announces-entering-into-stock-purchase-agreement-to-acquire-20-equity-interest-in-xell-energy-inc-302955944.html",
@@ -14766,6 +14679,39 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Creates scaled functional-snacking platform expected to position Hershey as a leader in U.S. protein bars Brings protein puff bars, differentiated texture innovation and BUILT's in-house manufacturing capabilities to Hershey's functional snacking portfolio Transaction expected to be...",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "4ae21f5d7734",
+   "title": "The Fed Isn’t Coming to Save This Market, Amoroso Says",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-03/the-fed-isn-t-coming-to-save-this-market-amoroso-says-video",
+   "published": "2026-12-03T13:11:35+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-03/the-fed-isn-t-coming-to-save-this-market-amoroso-says-video",
+     "title": "The Fed Isn’t Coming to Save This Market, Amoroso Says"
+    }
+   ],
+   "ids": [
+    "4ae21f5d7734"
+   ],
+   "snippet": "Anastasia Amoroso, chief investment strategist at Partners Group, explains why she doesn’t expect equity markets to rally into the end of the year. She speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+   "prescore": 4.8,
+   "headline": "The Fed Isn’t Coming to Save This Market, Amoroso Says",
+   "category": "mercados",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Anastasia Amoroso, chief investment strategist at Partners Group, explains why she doesn’t expect equity markets to rally into the end of the year. She speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14937,6 +14883,72 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "[RESUMO] Lula terá muitos e grandes desafios em seu quarto e último mandato. Para o autor do texto a seguir, contudo, o maior legado do petista seria deixar uma rota de pacificação, de integrar seus eleitores e seus opositores em um planejamento comum ao país. Em um cenário de rivalidade patológica que dilacera as famílias e condena o Brasil ao conflito destrutivo, avalia ele, Lula deveria propor ",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "c38d6d5c64fe",
+   "title": "Congresso deve promulgar hoje a PEC da Segurança Pública",
+   "link": "https://g1.globo.com/politica/ao-vivo/congresso-pec-da-seguranca-publica.ghtml",
+   "published": "2026-12-03T13:15:02+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/politica/ao-vivo/congresso-pec-da-seguranca-publica.ghtml",
+     "title": "Congresso deve promulgar hoje a PEC da Segurança Pública"
+    }
+   ],
+   "ids": [
+    "c38d6d5c64fe"
+   ],
+   "snippet": "Congresso deve promulgar hoje a PEC da Segurança Pública Cerimônia reúne o presidente Lula (PT) e os presidentes do Senado, Davi Alcolumbre (União Brasil-AP), e da Câmara, Hugo Motta (Republicanos-PB) A proposta dá mais poder ao governo federal contra organizações criminosas, ampliando a cooperação com estados e municípios; entenda. O texto prevê punições mais severas aos chefes de facções, que deverão cumprir pena obrigatoriamente em prisão de segurança máxima.. A promulgação da PEC fará com que o presidente Lula (PT) recrie o Ministério da Segurança Pública, promessa feita durante tramitação",
+   "prescore": 3.8,
+   "headline": "Congresso deve promulgar hoje a PEC da Segurança Pública",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Congresso deve promulgar hoje a PEC da Segurança Pública Cerimônia reúne o presidente Lula (PT) e os presidentes do Senado, Davi Alcolumbre (União Brasil-AP), e da Câmara, Hugo Motta (Republicanos-PB) A proposta dá mais poder ao governo federal contra organizações criminosas, ampliando a cooperação com estados e municípios; entenda. O texto prevê punições mais severas aos chefes de facções, que de",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "51e5a3dd927a",
+   "title": "Ibovespa tem leve queda com novo pacote fiscal no radar; 5 coisas para saber antes de investir hoje (3)",
+   "link": "https://www.moneytimes.com.br/ibovespa-5-coisas-3-12-26-lils/",
+   "published": "2026-12-03T13:13:04+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/ibovespa-5-coisas-3-12-26-lils/",
+     "title": "Ibovespa tem leve queda com novo pacote fiscal no radar; 5 coisas para saber antes de investir hoje (3)"
+    }
+   ],
+   "ids": [
+    "51e5a3dd927a"
+   ],
+   "snippet": "O Ibovespa (IBOV) opera próximo da estabilidade instantes após a abertura das negociações nesta quinta-feira (3), com investidores à espera de uma segunda etapa do pacote fiscal e dados de produção industrial mais fracos. Por volta de 10h15 (horário de Brasília), o principal índice da bolsa brasileira tinha leve queda de 0,04%, aos 172.558,73 pontos. […]",
+   "prescore": 3.8,
+   "headline": "Ibovespa tem leve queda com novo pacote fiscal no radar; 5 coisas para saber antes de investir hoje (3)",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O Ibovespa (IBOV) opera próximo da estabilidade instantes após a abertura das negociações nesta quinta-feira (3), com investidores à espera de uma segunda etapa do pacote fiscal e dados de produção industrial mais fracos. Por volta de 10h15 (horário de Brasília), o principal índice da bolsa brasileira tinha leve queda de 0,04%, aos 172.558,73 pontos. […]",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15218,6 +15230,72 @@
    "ai": false
   },
   {
+   "id": "bd2c57edc815",
+   "title": "Troca-troca de interesses conduz indicação ao STF",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/troca-troca-de-interesses-conduz-indicacao-ao-stf.shtml",
+   "published": "2026-12-03T13:04:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/troca-troca-de-interesses-conduz-indicacao-ao-stf.shtml",
+     "title": "Troca-troca de interesses conduz indicação ao STF"
+    }
+   ],
+   "ids": [
+    "bd2c57edc815"
+   ],
+   "snippet": "Pegou mal a notícia de que o presidente Luiz Inácio da Silva (PT) pretendia se reunir com ministros do Supremo Tribunal Federal e comandantes do Congresso para tratar da cadeira vaga há mais de um ano no STF . Leia mais (12/03/2026 - 10h04)",
+   "prescore": 3.0,
+   "headline": "Troca-troca de interesses conduz indicação ao STF",
+   "category": "mna",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Pegou mal a notícia de que o presidente Luiz Inácio da Silva (PT) pretendia se reunir com ministros do Supremo Tribunal Federal e comandantes do Congresso para tratar da cadeira vaga há mais de um ano no STF . Leia mais (12/03/2026 - 10h04)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "76ae2730a492",
+   "title": "Dólar abre em alta com valorização no exterior e espera pela definição da equipe de Trabuco na Fazenda",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-sobe-com-valorizacao-no-exterior-e-espera-pela-definicao-da-equipe-de-trabuco-na-fazenda.shtml",
+   "published": "2026-12-03T13:03:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-sobe-com-valorizacao-no-exterior-e-espera-pela-definicao-da-equipe-de-trabuco-na-fazenda.shtml",
+     "title": "Dólar abre em alta com valorização no exterior e espera pela definição da equipe de Trabuco na Fazenda"
+    }
+   ],
+   "ids": [
+    "76ae2730a492"
+   ],
+   "snippet": "O dólar abriu em alta nesta quinta-feira (3), acompanhando a valorização da moeda no exterior. Às 9h48, a divisa avançava 0,62%, cotada a R$ 5,620. No cenário doméstico, os investidores também acompanham os sinais sobre a transição no comando do Ministério da Fazenda. Leia mais (12/03/2026 - 10h03)",
+   "prescore": 3.0,
+   "headline": "Dólar abre em alta com valorização no exterior e espera pela definição da equipe de Trabuco na Fazenda",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O dólar abriu em alta nesta quinta-feira (3), acompanhando a valorização da moeda no exterior. Às 9h48, a divisa avançava 0,62%, cotada a R$ 5,620. No cenário doméstico, os investidores também acompanham os sinais sobre a transição no comando do Ministério da Fazenda. Leia mais (12/03/2026 - 10h03)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "dd138399069e",
    "title": "Google e Monashees escolhem primeiras apostas conjuntas em IA no Brasil",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGdjTkRHZzNUQUVSdDQxMG1TSHhERElRTFR4UDcyMFdPTXEtZ2FzSFhCNnpVMFpHYTRUS2MzekxGMDBYTWw0N2RfcGVrWUlsTW1oNjBCWmNwV3dBRFpJZzMxM1g1N3E1VVdSbHpKT1FWMEtnRXJ1amROY254UGt4ekVYeHJIMFVCdVNtdDE2VEU4LVdwekdiRW9TM201WjF3N0hxTG1pd2lndDlUVFFQY1JuaFVMZ2VuakhLaUZuYnNKTlQ50gHTAUFVX3lxTE1aREs4Z0t1cGNRWVFsbXVNdm1qbm5qRW9obnM2dDVPMThSdjNoVHpNNWFNWW8zc0E0bk5VTTVPTm50ZmthTzY2MnQ2T3hWaFR2N0pneGh2aHBCS1I1QUZJbG9CWjc5MFZNbjhlSFdwSUNyM094MmF5dEp3U1JMTm15Vzh4alprX1E1eW0zNWkyQl83bmhMa2MwcDE3VHlwbHVGWG5rR1lEMUxVYTdxVTVMS1l5TFdXT1llV2NJVThQcFM5YkFvRlhrc1JMZnFsNHB2THM?oc=5",
@@ -15240,6 +15318,72 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "76b7c2f5aa31",
+   "title": "US Data Center Trade 'Very Late Stage:' Orchard Global",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-03/us-data-center-trade-very-late-stage-orchard-global-video",
+   "published": "2026-12-03T13:02:20+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-03/us-data-center-trade-very-late-stage-orchard-global-video",
+     "title": "US Data Center Trade 'Very Late Stage:' Orchard Global"
+    }
+   ],
+   "ids": [
+    "76b7c2f5aa31"
+   ],
+   "snippet": "Orchard Global CEO Paul Horvath discusses why the US data center trade is past its prime and where the credit investor is putting its money instead on The Opening Trade. \"Now in Europe, there is much less software in Europe. So we are doing meat and potatoes lending: manufacturing companies, food processing companies, companies that don't ask us to pay when the tech bubble will crack.\" He speaks to Bloomberg's Anna Edwards, Guy Johnson, and Tom Mackenzie on 'The Opening Trade' (Source: Bloomberg)",
+   "prescore": 2.8,
+   "headline": "US Data Center Trade 'Very Late Stage:' Orchard Global",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Orchard Global CEO Paul Horvath discusses why the US data center trade is past its prime and where the credit investor is putting its money instead on The Opening Trade. \"Now in Europe, there is much less software in Europe. So we are doing meat and potatoes lending: manufacturing companies, food processing companies, companies that don't ask us to pay when the tech bubble will crack.\" He speaks t",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "51974a97b7af",
+   "title": "CVC Credit Closes €1 Billion Private Debt Continuation Fund",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/cvc-credit-closes-1-billion-private-debt-continuation-fund",
+   "published": "2026-12-03T12:59:12+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-03/cvc-credit-closes-1-billion-private-debt-continuation-fund",
+     "title": "CVC Credit Closes €1 Billion Private Debt Continuation Fund"
+    }
+   ],
+   "ids": [
+    "51974a97b7af"
+   ],
+   "snippet": "CVC Credit has created a new continuation vehicle of about €1 billion ($1.1 billion) to buy assets from several of its European direct lending funds, according to people familiar with the matter.",
+   "prescore": 2.8,
+   "headline": "CVC Credit Closes €1 Billion Private Debt Continuation Fund",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "CVC Credit has created a new continuation vehicle of about €1 billion ($1.1 billion) to buy assets from several of its European direct lending funds, according to people familiar with the matter.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15582,105 +15726,6 @@
    "ai": false
   },
   {
-   "id": "bdf851158abc",
-   "title": "Oil Falls as Traders Assess US-Iran Fighting Over Hormuz",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-03/oil-falls-as-traders-assess-us-iran-fighting-over-hormuz-video",
-   "published": "2026-12-03T11:37:38+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-03/oil-falls-as-traders-assess-us-iran-fighting-over-hormuz-video",
-     "title": "Oil Falls as Traders Assess US-Iran Fighting Over Hormuz"
-    }
-   ],
-   "ids": [
-    "bdf851158abc"
-   ],
-   "snippet": "Oil reversed a two-day gain on concerns about an escalation in clashes between the US and Iran over the Strait of Hormuz. Fighting over the crucial waterway is at its highest intensity since the summer with American forces having suffered more damage than the Pentagon has made public, according to reports from the New York Times. Will Kennedy reports on Bloomberg Television. (Source: Bloomberg)",
-   "prescore": 2.8,
-   "headline": "Oil Falls as Traders Assess US-Iran Fighting Over Hormuz",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Oil reversed a two-day gain on concerns about an escalation in clashes between the US and Iran over the Strait of Hormuz. Fighting over the crucial waterway is at its highest intensity since the summer with American forces having suffered more damage than the Pentagon has made public, according to reports from the New York Times. Will Kennedy reports on Bloomberg Television. (Source: Bloomberg)",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "941b903f28ea",
-   "title": "Anthropic, Apple Join Call For Encryption Overhaul; Jensen Huang in Washington",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-03/the-opening-trade-12-03-2026-video",
-   "published": "2026-12-03T11:28:13+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-03/the-opening-trade-12-03-2026-video",
-     "title": "Anthropic, Apple Join Call For Encryption Overhaul; Jensen Huang in Washington"
-    }
-   ],
-   "ids": [
-    "941b903f28ea"
-   ],
-   "snippet": "Anthropic, Apple and other major technology companies backed a call by the US government to overhaul how encryption works due to rapidly evolving threats from artificial intelligence. Nvidia General Counsel Tim Teter’s testimony to House committee leaders on Wednesday contradicted parts of what Chief Executive Officer Jensen Huang said the previous day, according to lawmakers who interviewed both executives about the chipmaker’s compliance with US export controls. The Opening Trade has everything you need to know as markets open across Europe. With analysis you won't find anywhere else, we bre",
-   "prescore": 2.8,
-   "headline": "Anthropic, Apple Join Call For Encryption Overhaul; Jensen Huang in Washington",
-   "category": "mercados",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Anthropic, Apple and other major technology companies backed a call by the US government to overhaul how encryption works due to rapidly evolving threats from artificial intelligence. Nvidia General Counsel Tim Teter’s testimony to House committee leaders on Wednesday contradicted parts of what Chief Executive Officer Jensen Huang said the previous day, according to lawmakers who interviewed both ",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "bab23951e28b",
-   "title": "Charts Point to a Tough Road for US Stocks Rebound",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/charts-point-to-a-tough-road-for-us-stocks-rebound",
-   "published": "2026-12-03T11:27:20+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/charts-point-to-a-tough-road-for-us-stocks-rebound",
-     "title": "Charts Point to a Tough Road for US Stocks Rebound"
-    }
-   ],
-   "ids": [
-    "bab23951e28b"
-   ],
-   "snippet": "Breadth, volume show that there’s not much conviction in the rally",
-   "prescore": 2.8,
-   "headline": "Charts Point to a Tough Road for US Stocks Rebound",
-   "category": "mercados",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Breadth, volume show that there’s not much conviction in the rally",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "1e194dcfb849",
    "title": "México limita importação de frango sem tarifa e excedente pode pagar até 75%; país é um dos principais mercados para o Brasil",
    "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/03/mexico-limita-importacao-de-frango-sem-tarifa-e-excedente-pode-pagar-ate-75percent-pais-e-um-dos-principais-mercados-para-o-brasil.ghtml",
@@ -15879,6 +15924,39 @@
    "ai": false
   },
   {
+   "id": "d23d93ded613",
+   "title": "Here Are the Lawmakers to Watch at Jensen Huang’s Senate Hearing",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV05jYlhaZk9nNzhHNmRlaEFOaHI3NTQ2LXRHUXk0NlNRWFIxUE9LUHFKV21CZHV5Y095TXZqVk9NZ211LUxxUmR1S3g4T2hpWmJkd2s3T09aRHJOZVdLS0h0c0YyLURpU1RBbmc2MEJOSTdjRWxadVF3UU1xaW1SMTBXSGxRNGVLd3JTMmktS0ppQkNIWHBSMExjUWlOT0pfM19WeXpPM1FETW5a?oc=5",
+   "published": "2026-12-03T12:00:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV05jYlhaZk9nNzhHNmRlaEFOaHI3NTQ2LXRHUXk0NlNRWFIxUE9LUHFKV21CZHV5Y095TXZqVk9NZ211LUxxUmR1S3g4T2hpWmJkd2s3T09aRHJOZVdLS0h0c0YyLURpU1RBbmc2MEJOSTdjRWxadVF3UU1xaW1SMTBXSGxRNGVLd3JTMmktS0ppQkNIWHBSMExjUWlOT0pfM19WeXpPM1FETW5a?oc=5",
+     "title": "Here Are the Lawmakers to Watch at Jensen Huang’s Senate Hearing"
+    }
+   ],
+   "ids": [
+    "d23d93ded613"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Here Are the Lawmakers to Watch at Jensen Huang’s Senate Hearing",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "b9e9c2e66d16",
    "title": "Exclusive | Hershey Strikes $2.8 Billion Deal for Protein-Bar Maker Built",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekNXQlVSVUFibkdwN0FJWWMxSzA0YjI4N2xCVWpSWGJjc21MY0F0TEk2dU5aRENWN3VkS3cyTVJjY1M0WmNtWVZ4cmpuMEJ0aUItV2hUa1pTNlhOdTJqMHFwdHBUamZPYk0zaTRaUHpMSWkwN1IwVkxSUHhtcU90dnVtMm5QNXBtdzJ6MmFZbV9ndXV2LXM1M0NoXzdhXzlLV2txYzF5N0k?oc=5",
@@ -16000,6 +16078,39 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "f44be3549c34",
+   "title": "Nvidia’s Jensen Huang Faces Skeptical Senate, Raised Stakes",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/nvidia-s-jensen-huang-faces-skeptical-senate-raised-stakes",
+   "published": "2026-12-03T13:07:10+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/nvidia-s-jensen-huang-faces-skeptical-senate-raised-stakes",
+     "title": "Nvidia’s Jensen Huang Faces Skeptical Senate, Raised Stakes"
+    }
+   ],
+   "ids": [
+    "f44be3549c34"
+   ],
+   "snippet": "Today’s testimony is in public before the Senate Banking Committee.",
+   "prescore": 2.4,
+   "headline": "Nvidia’s Jensen Huang Faces Skeptical Senate, Raised Stakes",
+   "category": "tech",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Today’s testimony is in public before the Senate Banking Committee.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16149,6 +16260,39 @@
    "ai": false
   },
   {
+   "id": "108e4c64e7d0",
+   "title": "Warren Buffett e os seguros: como proteger o dinheiro que você investe?",
+   "link": "https://www.infomoney.com.br/minhas-financas/warren-buffett-e-os-seguros-como-proteger-o-dinheiro-que-voce-investe/",
+   "published": "2026-12-03T13:15:42+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/minhas-financas/warren-buffett-e-os-seguros-como-proteger-o-dinheiro-que-voce-investe/",
+     "title": "Warren Buffett e os seguros: como proteger o dinheiro que você investe?"
+    }
+   ],
+   "ids": [
+    "108e4c64e7d0"
+   ],
+   "snippet": "Reserva de emergência e seguro de vida ajudam a preservar o dinheiro acumulado e que imprevistos comprometam os objetivos financeiros de longo prazo The post Warren Buffett e os seguros: como proteger o dinheiro que você investe? appeared first on InfoMoney .",
+   "prescore": 2.2,
+   "headline": "Warren Buffett e os seguros: como proteger o dinheiro que você investe?",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Reserva de emergência e seguro de vida ajudam a preservar o dinheiro acumulado e que imprevistos comprometam os objetivos financeiros de longo prazo The post Warren Buffett e os seguros: como proteger o dinheiro que você investe? appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "23f44f80d66b",
    "title": "Computação quântica ameaça o Bitcoin? Entenda o alerta que derrubou a criptomoeda",
    "link": "https://www.infomoney.com.br/onde-investir/computacao-quantica-ameaca-o-bitcoin-entenda-o-alerta-que-derrubou-a-criptomoeda/",
@@ -16248,6 +16392,39 @@
    "ai": false
   },
   {
+   "id": "35e6df06e78c",
+   "title": "‘Os carros estão mais baratos agora’: como as fabricantes chinesas estão revolucionando a Argentina",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYXgxeE0tQ1VNZUJwNS1MamwwMnRlNzJPTnF6TUNQS1NpMXhpckZyZURUVUFPblB2VzdrNFZFNDVYVnBxYnVkTDkyQ0lPeTFNQ3VRaERRM1FldEExendrQ2ZiVXdxdnBzV0hJNzRqNmtRV0pDVWNxUjJCcTQ1bUR0RkNaMl9pa2xHclZFZkR1UWlFTVc0ZVVJetIBngFBVV95cUxQcC10TGF4TkVycWN1R3JLejdyVVo4Z2pXblFOSkNUaEpkWTJ1di1ERFN2anZlV0hSY2IybEtVR05hcUlPZ1N0aG4ta3REVUNneTRndk05UFhuaTFQU3Y1VkJDX0g5bWk1c200R2RyRWtZOUpvOHp3bklrS1FFVmdrQzBKQ24yUlJXTGNHbHJEMVlQYV92cVROZWhZQXZMdw?oc=5",
+   "published": "2026-12-03T12:43:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYXgxeE0tQ1VNZUJwNS1MamwwMnRlNzJPTnF6TUNQS1NpMXhpckZyZURUVUFPblB2VzdrNFZFNDVYVnBxYnVkTDkyQ0lPeTFNQ3VRaERRM1FldEExendrQ2ZiVXdxdnBzV0hJNzRqNmtRV0pDVWNxUjJCcTQ1bUR0RkNaMl9pa2xHclZFZkR1UWlFTVc0ZVVJetIBngFBVV95cUxQcC10TGF4TkVycWN1R3JLejdyVVo4Z2pXblFOSkNUaEpkWTJ1di1ERFN2anZlV0hSY2IybEtVR05hcUlPZ1N0aG4ta3REVUNneTRndk05UFhuaTFQU3Y1VkJDX0g5bWk1c200R2RyRWtZOUpvOHp3bklrS1FFVmdrQzBKQ24yUlJXTGNHbHJEMVlQYV92cVROZWhZQXZMdw?oc=5",
+     "title": "‘Os carros estão mais baratos agora’: como as fabricantes chinesas estão revolucionando a Argentina"
+    }
+   ],
+   "ids": [
+    "35e6df06e78c"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "‘Os carros estão mais baratos agora’: como as fabricantes chinesas estão revolucionando a Argentina",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "2195cd8579d8",
    "title": "Justiça condena policiais, advogado e empresário delatados por Gritzbach",
    "link": "https://www.infomoney.com.br/brasil/justica-condena-policiais-advogado-e-empresario-delatados-por-gritzbach/",
@@ -16314,39 +16491,6 @@
    "ai": false
   },
   {
-   "id": "1e090566589f",
-   "title": "Europa precisa de mais gastos conjuntos, diz presidente do BCE",
-   "link": "https://www.infomoney.com.br/mundo/europa-precisa-de-mais-gastos-conjuntos-diz-presidente-do-bce/",
-   "published": "2026-12-03T12:21:54+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/mundo/europa-precisa-de-mais-gastos-conjuntos-diz-presidente-do-bce/",
-     "title": "Europa precisa de mais gastos conjuntos, diz presidente do BCE"
-    }
-   ],
-   "ids": [
-    "1e090566589f"
-   ],
-   "snippet": "Europa precisa de mais gastos conjuntos, diz presidente do BCE The post Europa precisa de mais gastos conjuntos, diz presidente do BCE appeared first on InfoMoney .",
-   "prescore": 2.2,
-   "headline": "Europa precisa de mais gastos conjuntos, diz presidente do BCE",
-   "category": "internacional",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Europa precisa de mais gastos conjuntos, diz presidente do BCE The post Europa precisa de mais gastos conjuntos, diz presidente do BCE appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "52d87e674eee",
    "title": "Rivio atrai ex-CTO da Wildlife como sócio para escalar agentes de IA em hospitais",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNFJmZTFCczMzdnpDbTlWY3dNb0VUNnFIU1hvdXlMMm5RaVJmTnYzTUtPeUJFVlJONG5SWllLYkl5Ym1Xb1JXYWpCMk85SHEzWDlHU1RZSzM0WHBMWXVubjR4dEhGREllOVhCcjNMdHZ3TzUtdGt0TWh5Wl96bTc5ak9FTXNPMkFpOXNBLU1xNlYtelRnN0p1NTdtQVZGOEFkNnZoS2lDeTV0N1g4Uy1xUFRWM1lkd0JsWmZoaGFqY2VfNFnSAdcBQVVfeXFMT0o4cVNjTWJFbzNmd1UxUWRYVjg4UlVKZ3lHZzFVa1RPYTFIZ1NwMktFb2tRYWo3QmhvQVpkY2p2dWV5Tmk1b2VvWWlrb1IxbWt0YlJ5NlowTUpuUHNHdEw5SVFia3dJcUozSzdCbEdrdFNxNUE1VG1VQ2h5UjlPNEtuR0hESkJuejI3ZjV1Z1dOZ1hRUXo1M0JQMTl5VVpKeXZUNktnaFdkY2NUTm0yNjJ6MXduQXBqSktneER3VkVaaGJDZm5tY2NPVWc0Z3hveHltQnhsNjA?oc=5",
@@ -16380,6 +16524,72 @@
    "ai": false
   },
   {
+   "id": "4e6aa87cac4a",
+   "title": "Bitcoin plunges 13% as quantum security worries grow",
+   "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+   "published": "2026-12-03T13:13:34+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+     "title": "Bitcoin plunges 13% as quantum security worries grow"
+    }
+   ],
+   "ids": [
+    "4e6aa87cac4a"
+   ],
+   "snippet": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+   "prescore": 2.0,
+   "headline": "Bitcoin plunges 13% as quantum security worries grow",
+   "category": "mercados",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "b17a01c7c022",
+   "title": "Tech companies give markets a scare about encryption. What investors need to know",
+   "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+   "published": "2026-12-03T13:08:37+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+     "title": "Tech companies give markets a scare about encryption. What investors need to know"
+    }
+   ],
+   "ids": [
+    "b17a01c7c022"
+   ],
+   "snippet": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+   "prescore": 2.0,
+   "headline": "Tech companies give markets a scare about encryption. What investors need to know",
+   "category": "mercados",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "c9accb6931d5",
    "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
    "link": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
@@ -16402,39 +16612,6 @@
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Russia urged foreign governments to evacuate their diplomatic missions from Kyiv, as Ukraine called on allies to speed up air defense support.",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "b17a01c7c022",
-   "title": "Tech companies give markets a scare about encryption. What investors need to know",
-   "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
-   "published": "2026-12-03T13:03:24+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
-     "title": "Tech companies give markets a scare about encryption. What investors need to know"
-    }
-   ],
-   "ids": [
-    "b17a01c7c022"
-   ],
-   "snippet": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
-   "prescore": 2.0,
-   "headline": "Tech companies give markets a scare about encryption. What investors need to know",
-   "category": "mercados",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16600,39 +16777,6 @@
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Durch die Übernahme eines führenden spezialisierten US-amerikanischen Drittverwalters für Pflegeversicherungen wird das Unternehmen um einen Anbieter von Versicherungstechnologie und Verwaltungsdienstleistungen für verschiedene Versicherungssparten mit rund 2,5 Millionen verwalteten...",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "4e6aa87cac4a",
-   "title": "Bitcoin plunges 13% as quantum security worries grow",
-   "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-   "published": "2026-12-03T12:17:50+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-     "title": "Bitcoin plunges 13% as quantum security worries grow"
-    }
-   ],
-   "ids": [
-    "4e6aa87cac4a"
-   ],
-   "snippet": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
-   "prescore": 2.0,
-   "headline": "Bitcoin plunges 13% as quantum security worries grow",
-   "category": "mercados",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -17040,6 +17184,39 @@
    "ai": false
   },
   {
+   "id": "1889af7ebdaa",
+   "title": "Senado da Índia aprova reforma que amplia em 50% o número de deputados após protestos contra governo",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/senado-da-india-aprova-reforma-que-amplia-em-50-o-numero-de-deputados-apos-protestos-contra-governo.shtml",
+   "published": "2026-12-03T13:01:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/senado-da-india-aprova-reforma-que-amplia-em-50-o-numero-de-deputados-apos-protestos-contra-governo.shtml",
+     "title": "Senado da Índia aprova reforma que amplia em 50% o número de deputados após protestos contra governo"
+    }
+   ],
+   "ids": [
+    "1889af7ebdaa"
+   ],
+   "snippet": "O Senado da Índia aprovou nesta quinta-feira (3) um pacote de projetos de lei que prevê ampliar o número de parlamentares e redesenhar os distritos eleitorais do país. Trata-se de etapa importante para a reforma eleitoral proposta pelo primeiro-ministro Narendra Modi , que pretende mudar a representação política na maior democracia do mundo. Leia mais (12/03/2026 - 10h01)",
+   "prescore": 1.8,
+   "headline": "Senado da Índia aprova reforma que amplia em 50% o número de deputados após protestos contra governo",
+   "category": "politica",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O Senado da Índia aprovou nesta quinta-feira (3) um pacote de projetos de lei que prevê ampliar o número de parlamentares e redesenhar os distritos eleitorais do país. Trata-se de etapa importante para a reforma eleitoral proposta pelo primeiro-ministro Narendra Modi , que pretende mudar a representação política na maior democracia do mundo. Leia mais (12/03/2026 - 10h01)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "738e40f243c5",
    "title": "Magazine Luiza (MGLU3), Iguatemi (IGTI11), Sanepar (SAPR4) e outros destaques desta quinta-feira (3)",
    "link": "https://www.moneytimes.com.br/magazine-luiza-mglu3-iguatemi-igti11-sanepar-sapr4-e-outros-destaques-desta-quinta-feira-mlem/",
@@ -17370,39 +17547,6 @@
    "ai": false
   },
   {
-   "id": "f4a92a9552ea",
-   "title": "Leilão inédito contrata 2,17 GW em baterias, com R$ 14,9 bilhões em investimentos estimados",
-   "link": "https://www.moneytimes.com.br/leilao-inedito-contrata-217-gw-em-baterias-com-r-149-bilhoes-em-investimentos-estimados-mlem/",
-   "published": "2026-12-03T11:21:49+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Money Times",
-     "link": "https://www.moneytimes.com.br/leilao-inedito-contrata-217-gw-em-baterias-com-r-149-bilhoes-em-investimentos-estimados-mlem/",
-     "title": "Leilão inédito contrata 2,17 GW em baterias, com R$ 14,9 bilhões em investimentos estimados"
-    }
-   ],
-   "ids": [
-    "f4a92a9552ea"
-   ],
-   "snippet": "O Brasil garantiu a contratação de 69 projetos de baterias para o setor elétrico nacional em um leilão inédito voltado para a tecnologia nesta quarta-feira (2), assegurando 2,17 gigawatts (GW) em disponibilidade de potência e R$14,9 bilhões em novos investimentos, segundo dados oficiais do certame. O certame marca a entrada das baterias de grande porte, […]",
-   "prescore": 1.8,
-   "headline": "Leilão inédito contrata 2,17 GW em baterias, com R$ 14,9 bilhões em investimentos estimados",
-   "category": "tech",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "O Brasil garantiu a contratação de 69 projetos de baterias para o setor elétrico nacional em um leilão inédito voltado para a tecnologia nesta quarta-feira (2), assegurando 2,17 gigawatts (GW) em disponibilidade de potência e R$14,9 bilhões em novos investimentos, segundo dados oficiais do certame. O certame marca a entrada das baterias de grande porte, […]",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "7061005e4b48",
    "title": "Jaguar Type 01: após polêmico rebranding, elétrico de 1.030 cv define recomeço da marca",
    "link": "https://www.seudinheiro.com/2026/lifestyle/jaguar-type-01-apos-polemico-rebranding-eletrico-de-1-030-cv-define-recomeco-da-marca-edvl/",
@@ -17710,7 +17854,7 @@
    "id": "folha-poder",
    "name": "Folha",
    "ok": true,
-   "count": 44,
+   "count": 45,
    "error": null
   },
   {
@@ -17808,14 +17952,14 @@
    "id": "q-mna-br",
    "name": "Radar M&A Brasil",
    "ok": true,
-   "count": 27,
+   "count": 60,
    "error": null
   },
   {
    "id": "q-ecm-br",
    "name": "Radar Mercado de Capitais",
    "ok": true,
-   "count": 43,
+   "count": 27,
    "error": null
   },
   {
@@ -18017,7 +18161,7 @@
   },
   "cvm_through": "2026-12-02",
   "cvm_realtime": true,
-  "fetched_at": "2026-12-03T13:06",
+  "fetched_at": "2026-12-03T13:16",
   "complete": false,
   "v": 5
  },
@@ -18045,11 +18189,11 @@
   }
  ],
  "stats": {
-  "raw": 973,
-  "unique": 527,
-  "unique_all": 923,
+  "raw": 992,
+  "unique": 529,
+  "unique_all": 944,
   "sources_ok": 27,
   "sources_total": 27,
-  "seconds": 11.8
+  "seconds": 10.2
  }
 }
