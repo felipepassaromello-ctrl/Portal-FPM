@@ -1085,6 +1085,43 @@
         }
       }
     }
+    // repercussão de um fato grande: em 02/12 a morte de Warren Buffett teve 19 cartões, quase todos perfis, homenagens
+    // e listas de conselhos com nota 1 a 3. As de nota baixa que têm no título o nome principal de um cartão de nota 6
+    // ou mais (ou o mesmo nome como entidade principal) entram nele, em "Mais N matérias sobre <nome>".
+    // assuntos largos demais para virar um cartão só (países, governos, moedas, temas)
+    const ENT_SKIP = new Set(["brasil", "eua", "estados unidos", "china", "russia", "ucrania", "israel", "ira", "gaza", "europa",
+      "japao", "argentina", "governo", "governo lula", "lula", "trump", "donald trump", "fazenda", "banco central", "mercado",
+      "ibovespa", "dolar", "real", "bolsa", "petroleo", "congresso", "senado", "camara", "stf", "fed", "ia",
+      "inteligencia artificial", "data centers", "opep"]);
+    const GENERIC = new Set("saude energia capital group grupo holding participacoes brasil bank banco seguros".split(" "));
+    const deacc = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    const esc_re = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    // o nome tem de aparecer com maiúscula ("Vale", não "vale a pena") ou por inteiro ("Porto Saúde", não "saúde")
+    const anchors = pool.filter((a) => a.i.summary && (a.i.importance || 0) >= 6 && !a.i.dup_of && (a.i.entities || []).length)
+      .map((a) => ({ a, name: a.i.entities[0] }))
+      .filter((x) => fold(x.name).length >= 4 && !ENT_SKIP.has(fold(x.name)))
+      .map((x) => {
+        const n = deacc(x.name).trim(), last = n.split(/\s+/).pop();
+        // nome de uma palavra só com maiúscula ("Vale" não pega "vale a pena"); nome composto por inteiro, em qualquer caixa
+        const full = new RegExp(`(^|[^A-Za-z0-9])${esc_re(n)}($|[^A-Za-z0-9])`, /\s/.test(n) ? "i" : "");
+        // o sobrenome sozinho ("Buffett", "Trabuco") só vale para o assunto do dia: o nome entre as entidades de 3 ou mais
+        // notícias. Sem isso, "J.P. Morgan" pegava "Morgan Stanley" e "Anglo American", "Latin American"
+        const big = pool.filter((p) => (p.i.entities || []).slice(0, 4).map(fold).includes(fold(x.name))).length >= 3;
+        const short = big && /\s/.test(n) && /^[A-Z]/.test(last) && last.length >= 4 && !GENERIC.has(fold(last)) ? new RegExp(`(^|[^A-Za-z0-9])${esc_re(last)}($|[^A-Za-z0-9])`) : null;
+        return { ...x, test: (t) => full.test(t) || (!!short && short.test(t)) };
+      });
+    for (const b of pool) {
+      if (b.i.dup_of || used.has(b.i.id) || (b.i.importance || 0) > 3) continue;
+      // notícia analisada: o nome tem de estar entre as entidades principais dela ("Morgan Stanley" não é "J.P. Morgan");
+      // sem análise, vale o título
+      const t = deacc(b.i.headline || b.i.title), be = (b.i.entities || []).slice(0, 4).map(fold);
+      const x = anchors.find((x) => x.a !== b && (be.length ? be.includes(fold(x.name)) : x.test(t)));
+      if (!x) continue;
+      b.i.dup_of = x.a.i.id;
+      b.i.dup_kind = "entity";
+      b.i.dup_name = x.name;
+      used.add(b.i.id);
+    }
   }
 
   function groupedDups(items) {
@@ -1096,7 +1133,7 @@
     if (!list || !list.length) return "";
     const n = list.length;
     return `<details class="dups"${state.openDups.has(id) ? " open" : ""}>
-      <summary>${icon("chev", "ic ic-sm")}Mais ${n} ${n === 1 ? "matéria" : "matérias"} sobre ${list.every((d) => d.dup_kind === "topic") ? "o mesmo assunto" : "este deal"}</summary>
+      <summary>${icon("chev", "ic ic-sm")}Mais ${n} ${n === 1 ? "matéria" : "matérias"} sobre ${list.some((d) => d.dup_kind === "entity") && list.every((d) => d.dup_kind !== "deal" && d.dup_kind) ? esc(list.find((d) => d.dup_name)?.dup_name || "o mesmo assunto") : list.every((d) => d.dup_kind === "topic") ? "o mesmo assunto" : "este deal"}</summary>
       <ul>${list.map((d) => `<li><button type="button" class="dup-row" data-dup="${d.id}"><span class="dup-src">${esc(d.outlets[0]?.source || "")}</span>${esc(d.headline)}</button></li>`).join("")}</ul>
     </details>`;
   }
