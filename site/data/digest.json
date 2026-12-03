@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:14:01.619647-03:00",
+ "generated_at": "2026-12-02T21:22:51.047256-03:00",
  "date": "2026-12-02",
  "window": {
   "start": "2026-12-01T08:00:00-03:00",
@@ -10,7 +10,7 @@
  "analysis": {
   "by": "rotina",
   "updated_at": "2026-12-02T08:19:07.425513-03:00",
-  "analyzed": 176
+  "analyzed": 169
  },
  "categories": {
   "mna": "M&A e Deals",
@@ -139,25 +139,23 @@
    "price": 5.5675,
    "change_pct": 0.0017965542746800622,
    "spark": [
-    5.821899890899658,
     5.650300025939941,
     5.557600021362305,
     5.567399978637695,
-    5.567500114440918
+    5.590700149536133
    ]
   },
   {
    "symbol": "EURBRL=X",
    "name": "Euro",
    "unit": "R$",
-   "price": 6.0411,
-   "change_pct": -0.2010303793928525,
+   "price": 6.0421,
+   "change_pct": -0.18451037978672868,
    "spark": [
-    6.38162088394165,
     6.191949844360352,
     6.07902717590332,
     6.053268909454346,
-    6.041100025177002
+    6.064280986785889
    ]
   },
   {
@@ -206,40 +204,39 @@
    "symbol": "BZ=F",
    "name": "Brent",
    "unit": "US$",
-   "price": 93.01,
-   "change_pct": -1.8778361623960738,
+   "price": 92.85,
+   "change_pct": -2.046630337366695,
    "spark": [
     95.44000244140625,
     95.66000366210938,
     94.79000091552734,
-    93.01000213623047
+    92.8499984741211
    ]
   },
   {
    "symbol": "GC=F",
    "name": "Ouro",
    "unit": "US$",
-   "price": 3684.6,
-   "change_pct": 1.568488287178882,
+   "price": 3664.0,
+   "change_pct": 1.0006353699786752,
    "spark": [
     3639.60009765625,
     3665.800048828125,
     3627.699951171875,
-    3684.60009765625
+    3664.0
    ]
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "unit": "US$",
-   "price": 58936.25,
-   "change_pct": -1.149469718684737,
+   "price": 59129.71,
+   "change_pct": -0.8249899021334106,
    "spark": [
-    59321.421875,
     59959.484375,
     59535.66015625,
     59621.58203125,
-    58936.25
+    59129.7109375
    ]
   }
  ],
@@ -285,58 +282,6 @@
    "is_deal": false,
    "deal": null,
    "ai": true
-  },
-  {
-   "id": "c37630100671",
-   "title": "Anthropic estreia na Nasdaq como a maior IPO da história",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXB2SzA3UlJrdlFzS0JmSE1YVDFQejkwWXV3XzE3ZkRXM05TZE1Qc2xhV1ItTlRuOHFVREdWZ2NIV3U1SXhSNFRNUXFpN2RlRUxZZEhKZUt4dlJDclJLaU9nT2hQdmpGUkJDc1l2eXBoVFZtRHR6U3hsLUhmZElsRl9ROXV1TWk4NENUREh0SjhHM0NWeHFjUUJ0NjZDOER0Ui1lMXY2UTJJUGdRV0o5ODNNc09wZVhYREliMA?oc=5",
-   "published": "2026-12-01T15:13:07+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Jornal de Brasília",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXB2SzA3UlJrdlFzS0JmSE1YVDFQejkwWXV3XzE3ZkRXM05TZE1Qc2xhV1ItTlRuOHFVREdWZ2NIV3U1SXhSNFRNUXFpN2RlRUxZZEhKZUt4dlJDclJLaU9nT2hQdmpGUkJDc1l2eXBoVFZtRHR6U3hsLUhmZElsRl9ROXV1TWk4NENUREh0SjhHM0NWeHFjUUJ0NjZDOER0Ui1lMXY2UTJJUGdRV0o5ODNNc09wZVhYREliMA?oc=5",
-     "title": "Anthropic estreia na Nasdaq como a maior IPO da história"
-    }
-   ],
-   "ids": [
-    "c37630100671"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "Anthropic estreia na Nasdaq com o maior IPO da história",
-   "category": "mna",
-   "importance": 8,
-   "importance_reason": "Maior IPO da história muda a referência do mercado de capitais e de IA.",
-   "summary": "A Anthropic estreou na Nasdaq no maior IPO da história. Outras notícias do lote falam em mais de US$ 100 bilhões levantados.",
-   "involves": "Anthropic, Nasdaq",
-   "interpretation": "Marco para o mercado de IPOs e para a precificação de empresas de IA.",
-   "impact": "Reabre a janela de IPOs de tecnologia e pressiona rivais privados como a OpenAI.",
-   "sentiment": "positivo",
-   "entities": [
-    "Anthropic",
-    "Nasdaq"
-   ],
-   "tags": [
-    "Anthropic",
-    "IPO",
-    "IA"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "IPO",
-    "buyer": "",
-    "target": "Anthropic",
-    "value": "mais de US$ 100 bilhões (segundo outras notícias do lote)",
-    "stage": "Concluído",
-    "sector": "Tecnologia / IA",
-    "advisors": "não divulgado"
-   },
-   "ai": true,
-   "update": {
-    "date": "2026-11-24",
-    "from": "Anunciado"
-   }
   },
   {
    "id": "2c7f7093d7fa",
@@ -1118,53 +1063,6 @@
     "value": "não divulgado",
     "stage": "Concluído",
     "sector": "Petróleo e gás / perfuração offshore",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "b88892f0caca",
-   "title": "OpenAI corta meta de captação e adia IPO para 2027",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaUJYUS1QZ0pOR25La3pwc3ZSMFU1R2JsaDNCcXVTcW1raUlmMnEtN19mVmU1Ty1hNTdpRWF0ZFpuODZ4WlhHSUozbnFUQXVsU245SUlkaWJ6N3Jsa3BzNHBzVHd2WHFCelpldi1QdTZGUV9xSFhONkE0SkRvWmdLTW1hOA?oc=5",
-   "published": "2026-12-01T12:17:26+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "SpaceMoney",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaUJYUS1QZ0pOR25La3pwc3ZSMFU1R2JsaDNCcXVTcW1raUlmMnEtN19mVmU1Ty1hNTdpRWF0ZFpuODZ4WlhHSUozbnFUQXVsU245SUlkaWJ6N3Jsa3BzNHBzVHd2WHFCelpldi1QdTZGUV9xSFhONkE0SkRvWmdLTW1hOA?oc=5",
-     "title": "OpenAI corta meta de captação e adia IPO para 2027"
-    }
-   ],
-   "ids": [
-    "b88892f0caca"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "OpenAI corta meta de captação e adia IPO para 2027",
-   "category": "mna",
-   "importance": 6,
-   "importance_reason": "Adiamento de IPO de grande referência global.",
-   "summary": "A OpenAI reduziu a meta de captação e adiou seu IPO para 2027, segundo a SpaceMoney.",
-   "involves": "OpenAI",
-   "interpretation": "Reflete as dificuldades de captação após o IPO da Anthropic.",
-   "impact": "Menos oferta de IA no curto prazo; pressão sobre avaliações privadas.",
-   "sentiment": "negativo",
-   "entities": [
-    "OpenAI"
-   ],
-   "tags": [
-    "OpenAI",
-    "IPO",
-    "captação"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "IPO",
-    "buyer": "",
-    "target": "OpenAI",
-    "value": "não divulgado",
-    "stage": "Anunciado",
-    "sector": "Tecnologia / IA",
     "advisors": "não divulgado"
    },
    "ai": true
@@ -1986,47 +1884,6 @@
     "Imposto Seletivo",
     "reforma tributária",
     "MP"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "ddd73eb16f92",
-   "title": "Stocks Mixed as Tech Drop Spurs Gains Elsewhere: Markets Wrap",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
-   "published": "2026-12-01T22:05:15+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
-     "title": "Stocks Mixed as Tech Drop Spurs Gains Elsewhere: Markets Wrap"
-    }
-   ],
-   "ids": [
-    "ddd73eb16f92"
-   ],
-   "snippet": "Wall Street traders drove a rotation out of chipmakers and into a broader category of stocks on bets that a strong economy will keep powering corporate earnings.",
-   "prescore": 2.8,
-   "headline": "Bolsas dos EUA caem com Nvidia após audiência de Huang no Congresso",
-   "category": "mercados",
-   "importance": 6,
-   "importance_reason": "Recuo de techs em Wall Street afeta o apetite por risco global.",
-   "summary": "O rali de ações de IA perde força e os futuros dos EUA recuam, com a Nvidia em queda após parlamentares criticarem Jensen Huang em audiência no Congresso.",
-   "involves": "Nvidia; Jensen Huang; Congresso dos EUA; Wall Street.",
-   "interpretation": "O risco regulatório e político sobre IA volta ao radar e pesa sobre o setor.",
-   "impact": "Pressão sobre techs e índices americanos, com efeito negativo sobre o Ibovespa na abertura.",
-   "sentiment": "negativo",
-   "entities": [
-    "Nvidia",
-    "Jensen Huang",
-    "Congresso dos EUA"
-   ],
-   "tags": [
-    "Wall Street",
-    "Nvidia",
-    "IA"
    ],
    "is_deal": false,
    "deal": null,
@@ -3555,46 +3412,6 @@
    "ai": true
   },
   {
-   "id": "77ed5d21fd56",
-   "title": "Marvell Reports Higher Third-Quarter Revenue on Strong Data-Center Demand",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX0NzQUlKSGNFVGNhZkVGT1F4M0dJcWFZZnU3OGR4V3VwZW41cXlLUWxXTlFsRVRxOUlzS0RRbGJVOXdtdkp5cEQ2Sjd3NWQyU0daLVQ4b3hZMjJaekdGOFdrYVYzbG1xZ0t0dHFtXzQ3bnVUdFYyUDQ1YnZLN0pyN2xKdEpiWElYaGdTbHY4SXNZN0lkUzB3ZGMxbGE3UzN2bDB4d2VCMmRHTnVUeVV5eGFNbmQtV0lZUDNlLQ?oc=5",
-   "published": "2026-12-01T22:39:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX0NzQUlKSGNFVGNhZkVGT1F4M0dJcWFZZnU3OGR4V3VwZW41cXlLUWxXTlFsRVRxOUlzS0RRbGJVOXdtdkp5cEQ2Sjd3NWQyU0daLVQ4b3hZMjJaekdGOFdrYVYzbG1xZ0t0dHFtXzQ3bnVUdFYyUDQ1YnZLN0pyN2xKdEpiWElYaGdTbHY4SXNZN0lkUzB3ZGMxbGE3UzN2bDB4d2VCMmRHTnVUeVV5eGFNbmQtV0lZUDNlLQ?oc=5",
-     "title": "Marvell Reports Higher Third-Quarter Revenue on Strong Data-Center Demand"
-    }
-   ],
-   "ids": [
-    "77ed5d21fd56"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Marvell reporta receita maior no 3º tri com forte demanda de data centers",
-   "category": "tech",
-   "importance": 5,
-   "importance_reason": "Resultado que confirma demanda por infraestrutura de IA.",
-   "summary": "O WSJ informa que a Marvell reportou receita maior no terceiro trimestre, puxada por forte demanda de data centers. Números não constam do trecho.",
-   "involves": "Marvell, data centers",
-   "interpretation": "Reforça o ciclo de investimento em infraestrutura de IA.",
-   "impact": "Positivo para a cadeia de semicondutores e data centers.",
-   "sentiment": "positivo",
-   "entities": [
-    "Marvell"
-   ],
-   "tags": [
-    "Marvell",
-    "semicondutores",
-    "data center",
-    "resultado"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "efe7154ec640",
    "title": "Investors see geopolitics moving markets in 2027",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbGVCZGVZX0JJTmg0Z2Nac2dwUnl4R2FMVjI1RnJkenNGRlhBN21iM2ZicU42REhleUJlbzh3UVVldnBOQWdFcXR6bUtUSWxuTC10R2VPNWdQcTZMdERqa3RQZkNWbkNBRG13NG5QWHV2aV9Bbllad1gtMHFINzNvN0JZRVZUaE1XNGxYWDRmU3Y3QU5FQndnZFJCX2lGV2hXVW9r?oc=5",
@@ -4652,45 +4469,6 @@
    "ai": true
   },
   {
-   "id": "300f02c91ea1",
-   "title": "Gold Climbs as Soft US Jobs Data Offers Relief Before Payrolls",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high",
-   "published": "2026-12-02T00:06:09+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high",
-     "title": "Gold Climbs as Soft US Jobs Data Offers Relief Before Payrolls"
-    }
-   ],
-   "ids": [
-    "300f02c91ea1"
-   ],
-   "snippet": "Gold rose after a weaker-than-expected US employment report offered some relief to investors concerned about further Federal Reserve interest-rate hikes, as traders await further jobs data later this week.",
-   "prescore": 2.8,
-   "headline": "Ouro sobe levemente à espera de dados de emprego dos EUA e do rumo dos juros do Fed",
-   "category": "internacional",
-   "importance": 4,
-   "importance_reason": "Movimento diário de commodity ligado à expectativa pelo Fed.",
-   "summary": "O ouro avançou levemente antes de novos dados de emprego dos EUA, que podem dar pistas sobre a trajetória de juros do Fed além de dezembro.",
-   "involves": "Ouro, Federal Reserve, dados de emprego dos EUA.",
-   "interpretation": "Rotina de mercado: o ouro reage à expectativa sobre juros americanos.",
-   "impact": "Dados fortes de emprego tendem a limitar o ouro via juros mais altos; sinal fraco ajudaria o metal.",
-   "sentiment": "neutro",
-   "entities": [
-    "Federal Reserve"
-   ],
-   "tags": [
-    "ouro",
-    "Fed",
-    "juros"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "d0f15d9e4199",
    "title": "BP Signs Oil Exploration License for Offshore Venezuela Field",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEp2TU5QQktOa0RkcUNsbU85VVloeV9qemQxcHFHWUphNXRfWnlnekVBek15cE1sa2E5NFFPNGwxVkNCVzBNM1dOOHVUWjFqWXh2VHhwRWhiT3pSXzJZMHJCU184YllQUGx3THlyMERqa1Njck5nS0k3dWg5cFoyOTU2b2pOdHJqSEY5VzY3WHVBb09ENWlmUkJTenM3N2VIeEcta1NBNVJoOUN6Q1lmS09n?oc=5",
@@ -5396,7 +5174,7 @@
    "id": "e91d17c17e95",
    "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmlUdWxDVVpFRkh4aWRiOF9xU2JyWXFuemZPYmFraEZsZTRQRC0zaFY4ZFdRRHk4akhsUl9nUXdJS1hnNFFvV1ptVjhCb2NVOUh2cFdPcFZCZkdMLTJrTnNEYnoxNjI5bGVsSEprZF9RM2tPbGgyRlpZS1IzZEZidzRHbHVZTFVNQ0ZUTXZuZTFZZmwzeGpZ?oc=5",
-   "published": "2026-12-02T00:04:00+00:00",
+   "published": "2026-12-02T00:06:16+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -5563,72 +5341,6 @@
    "prescore": 4.6,
    "headline": "Dollar gains on Fed expectations, yen eyed for intervention",
    "category": "internacional",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "0fa90070c78f",
-   "title": "Ibovespa fecha em queda em pregão com Trabuco sob holofote",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT0FUdTRZRFVjUFFPbzkwR0c1TzM0b3dYV3NJaEthQTh4UkF5dmZWRnQ0cWdTM2JGUUl1cWNGaFRGZ0hmNHBKd0dkVk9aNVcxTFM5azYwOW50YS00Z3RDYWVuVHhac2QzOFRVZzI2a05oV1hvaEpLeFhHWXlXMnVBTjdoY1dmODJBZ0xiTVV3dHUzY3RfZi1vLVRtQnBDMHdyWFh3TllVWmdSTEk?oc=5",
-   "published": "2026-12-01T16:03:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Portal do Holanda",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT0FUdTRZRFVjUFFPbzkwR0c1TzM0b3dYV3NJaEthQTh4UkF5dmZWRnQ0cWdTM2JGUUl1cWNGaFRGZ0hmNHBKd0dkVk9aNVcxTFM5azYwOW50YS00Z3RDYWVuVHhac2QzOFRVZzI2a05oV1hvaEpLeFhHWXlXMnVBTjdoY1dmODJBZ0xiTVV3dHUzY3RfZi1vLVRtQnBDMHdyWFh3TllVWmdSTEk?oc=5",
-     "title": "Ibovespa fecha em queda em pregão com Trabuco sob holofote"
-    }
-   ],
-   "ids": [
-    "0fa90070c78f"
-   ],
-   "snippet": "",
-   "prescore": 4.4,
-   "headline": "Ibovespa fecha em queda em pregão com Trabuco sob holofote",
-   "category": "mercados",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "87d1109b07ae",
-   "title": "J&F estreia na CVM sem ações: o que muda na dívida",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONFpvT2lXMTQwZ2o5SkhNZDA3UGNBQXdhbmNQZFhVaDkxYjNBeDFKVDlqX1F2Y0JDdGJtbDJxMmNyajV1ZjlXODI5akt6d2FpR0NXbnRVTUlLdUlpTHcwWGk5bXBnWlM3bkdnWHlvTUk0dndzUEs2RWJ1QTVneVRrX0VHVVJnaU40SlNONFVyZGNTSThCYzVtVlRVUQ?oc=5",
-   "published": "2026-12-01T15:14:19+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "ativovirtual.com.br",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONFpvT2lXMTQwZ2o5SkhNZDA3UGNBQXdhbmNQZFhVaDkxYjNBeDFKVDlqX1F2Y0JDdGJtbDJxMmNyajV1ZjlXODI5akt6d2FpR0NXbnRVTUlLdUlpTHcwWGk5bXBnWlM3bkdnWHlvTUk0dndzUEs2RWJ1QTVneVRrX0VHVVJnaU40SlNONFVyZGNTSThCYzVtVlRVUQ?oc=5",
-     "title": "J&F estreia na CVM sem ações: o que muda na dívida"
-    }
-   ],
-   "ids": [
-    "87d1109b07ae"
-   ],
-   "snippet": "",
-   "prescore": 4.4,
-   "headline": "J&F estreia na CVM sem ações: o que muda na dívida",
-   "category": "mercados",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -6232,7 +5944,7 @@
   },
   {
    "id": "d1bf6c5166ca",
-   "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal",
+   "title": "Two Trump-Linked Crypto Firms Soar After Restructuring Deal",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3dBNEpHRS1iQUttX29SX3lDcWotRmNjSmphMjlGMGtGY0U3NHhuMVQxNl9TMTVmMi1LZk03Ymh4cnRCdHU1aWlNb0IybkZoZDAyUzdSQVRUUW5Ob29ySnhOSDFJMFFZb09DTVEtdFdzdnNEVjNvOFJ0RTI3c3dIbWdxYTV5cExVUUdMcWZXRllCMXRDWTUzclZoYkh0YjFadzdpTXlSMTJST0hiWU5kdW52SQ?oc=5",
    "published": "2026-12-01T21:09:25+00:00",
    "region": "INTL",
@@ -6240,7 +5952,7 @@
     {
      "source": "Bloomberg",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3dBNEpHRS1iQUttX29SX3lDcWotRmNjSmphMjlGMGtGY0U3NHhuMVQxNl9TMTVmMi1LZk03Ymh4cnRCdHU1aWlNb0IybkZoZDAyUzdSQVRUUW5Ob29ySnhOSDFJMFFZb09DTVEtdFdzdnNEVjNvOFJ0RTI3c3dIbWdxYTV5cExVUUdMcWZXRllCMXRDWTUzclZoYkh0YjFadzdpTXlSMTJST0hiWU5kdW52SQ?oc=5",
-     "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal"
+     "title": "Two Trump-Linked Crypto Firms Soar After Restructuring Deal"
     }
    ],
    "ids": [
@@ -6948,44 +6660,6 @@
    "ai": true
   },
   {
-   "id": "8d6c9bdbace5",
-   "title": "Exclusive | Authorities Probe Suspicious Package at U.K. Air Base After Positive Test",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2ZqQmZBNEo0SUhlZ1M3X0hWYnk1NDBTSVNqODJZRHhDM0JRWTJNYnBobm1JelkzSGFMMG42aTUwR09YVjBMdVRRU09KYjQ0NHhiRDJBbHhDMzRxbzFhb29mcEh0MUpCVUNLb18wY21KOGNqXzNzMTFQN0tHRDk3MVdQV1NtSmRQVWtUdHBWZVdvSzFtSkNRd0FTVzJXNkdscXZrUVNQUWpHTVNBU2pvZHdNdzk?oc=5",
-   "published": "2026-12-01T22:23:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2ZqQmZBNEo0SUhlZ1M3X0hWYnk1NDBTSVNqODJZRHhDM0JRWTJNYnBobm1JelkzSGFMMG42aTUwR09YVjBMdVRRU09KYjQ0NHhiRDJBbHhDMzRxbzFhb29mcEh0MUpCVUNLb18wY21KOGNqXzNzMTFQN0tHRDk3MVdQV1NtSmRQVWtUdHBWZVdvSzFtSkNRd0FTVzJXNkdscXZrUVNQUWpHTVNBU2pvZHdNdzk?oc=5",
-     "title": "Exclusive | Authorities Probe Suspicious Package at U.K. Air Base After Positive Test"
-    }
-   ],
-   "ids": [
-    "8d6c9bdbace5"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Autoridades investigam pacote suspeito em base aérea no Reino Unido após teste positivo",
-   "category": "internacional",
-   "importance": 3,
-   "importance_reason": "Incidente de segurança sem efeito claro em mercado.",
-   "summary": "Em exclusivo, o WSJ informa que autoridades investigam um pacote suspeito em base aérea do Reino Unido após teste positivo.",
-   "involves": "Reino Unido, base aérea",
-   "interpretation": "Incidente em apuração; natureza não detalhada.",
-   "impact": "Sem impacto de mercado.",
-   "sentiment": "negativo",
-   "entities": [
-    "Reino Unido"
-   ],
-   "tags": [
-    "segurança",
-    "Reino Unido"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "db19e4194617",
    "title": "Tesla registrations rise across Europe in November, Norway bucks trend",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT3BJNnJfQmdPaGx3NEFtdF9yMUVBS0JZRDQxMXlmdEFzb05tdlk3OHdGYzBsSWVBUDc4V05yNkpCTl85cEoxbDI5ZUNVV3FqeUdYN3dxZnpOQUxnMDU5VDUtbm90TXdiUmpSaEVkUGI1SlYxN0ZFWEtaZV9NUmdQSzdSQjNhMlNWTldybFg4X1RHeFdlX29KTU82U1paSkRYRi1pX1o2NjB0TzBZVWloRmVWbUQta2g5aEpIbERFLTlXSGFkcDB5aXBGN0xOVDlpUEJrNw?oc=5",
@@ -7412,6 +7086,39 @@
    "ai": true
   },
   {
+   "id": "b72cacefa4c9",
+   "title": "KKR-Backed Data Center Firm’s $2.4 Billion Loan Sale Faces Delay",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3lWUWMtSDBKQ3llRVRrMVNnSmpYYlFSck5YR0JjdnphdHdXanY1TGFZM19USTlFekYyTEJXZ1VGcl92NkJSeGN1eER0R01hVVk1RlpJQzBJTmhfNWR0NnpIQkQ4WG5aOWF5dHZSRGYweXpuaGMzZE0xNmZxeW1aQ1ZYQ2J0UzVVZ3BZV3p4STQzdGZjUENiSnktQ3ZreUhQMnB2V0YzRjFpUG9EdHpYNE1zWno?oc=5",
+   "published": "2026-12-02T08:19:48+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3lWUWMtSDBKQ3llRVRrMVNnSmpYYlFSck5YR0JjdnphdHdXanY1TGFZM19USTlFekYyTEJXZ1VGcl92NkJSeGN1eER0R01hVVk1RlpJQzBJTmhfNWR0NnpIQkQ4WG5aOWF5dHZSRGYweXpuaGMzZE0xNmZxeW1aQ1ZYQ2J0UzVVZ3BZV3p4STQzdGZjUENiSnktQ3ZreUhQMnB2V0YzRjFpUG9EdHpYNE1zWno?oc=5",
+     "title": "KKR-Backed Data Center Firm’s $2.4 Billion Loan Sale Faces Delay"
+    }
+   ],
+   "ids": [
+    "b72cacefa4c9"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "KKR-Backed Data Center Firm’s $2.4 Billion Loan Sale Faces Delay",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "537e9ccea8c4",
    "title": "Relator muda PL das big techs e espera destravar votação",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWlhGdGRtUk44bUo3UjNmeHB6RlNDcVhJRS12dWxlTHQ0YVJmZjFMMGl2NV92LTNPRDc5cW1ub0hJRnlsbFpnaTlLNXJ3MmYyQkhxc1hIRTIzbUR2Vk9IYW5EVzhXQUduT0NibVEzblRfemhsOWo2OWxzMXNhVUdpYlgzRW4xaFNlZk5HSGN6c3FsVEI2X3RaXzNOajZQVlBXVzV4bXd4S2s3b2ZXTl9EYnhqMkLSAcMBQVVfeXFMT0Y0OXVJSHkzNHJkdVkzUmhHN01ISDRLR0QxT2VtM1dfekdxbmg4LVdNX0hIbzY5QkxSbjM2dHZ4Y296bXI0YnY1a2p3NFFYLWFkVS1hWVk1OVJGeV9Pd2ZYSnZzYnBOTmtCTzZEYkc4SnJBS1JmeWZhcHRfc3pjX09Fd3c2YTdubE5MeldYMnJXOS1tOXY4OGpJV1p4bFhFaUhmcW9CdF9iaUgtYkIwWWxpcFJQN3hFZWxKdWZ5Y3QzcVNJ?oc=5",
@@ -7508,39 +7215,6 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "112d331aadff",
-   "title": "Yen Slide Eases on Report of Planned Bessent, Katayama Talks",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/yen-s-slide-past-160-tests-tokyo-as-traders-eye-fed-decision",
-   "published": "2026-12-02T02:45:01+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/yen-s-slide-past-160-tests-tokyo-as-traders-eye-fed-decision",
-     "title": "Yen Slide Eases on Report of Planned Bessent, Katayama Talks"
-    }
-   ],
-   "ids": [
-    "112d331aadff"
-   ],
-   "snippet": "The yen’s slide past 160 per dollar is testing Japanese authorities’ tolerance for further weakness, with traders betting Tokyo may hold off on intervention until after next week’s Federal Reserve decision.",
-   "prescore": 2.8,
-   "headline": "Yen Slide Eases on Report of Planned Bessent, Katayama Talks",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "The yen’s slide past 160 per dollar is testing Japanese authorities’ tolerance for further weakness, with traders betting Tokyo may hold off on intervention until after next week’s Federal Reserve decision.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -7669,39 +7343,6 @@
    "snippet": "",
    "prescore": 2.8,
    "headline": "Nvidia Touts Space Computers, US Production at DC Event",
-   "category": "tech",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "7301e3636219",
-   "title": "All the Bonds Are for AI",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbXdCWUpLX3kzanUwTGxBNHZ3OXZDV1RpZDhpbVVfUmVETlRwSGs2LTUtY2pqcVJCLTRzT0pCQkQtM0E5YlpaNjdqMkp6ak5lVXVFRFFZdWFTY3NEdFRVWTZVV2lGVDVpcHhnQkFxZWNGazQyU0hzaUprbWtVTkpLSVdYcWhSZ1lo?oc=5",
-   "published": "2026-12-01T20:28:16+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbXdCWUpLX3kzanUwTGxBNHZ3OXZDV1RpZDhpbVVfUmVETlRwSGs2LTUtY2pqcVJCLTRzT0pCQkQtM0E5YlpaNjdqMkp6ak5lVXVFRFFZdWFTY3NEdFRVWTZVV2lGVDVpcHhnQkFxZWNGazQyU0hzaUprbWtVTkpLSVdYcWhSZ1lo?oc=5",
-     "title": "All the Bonds Are for AI"
-    }
-   ],
-   "ids": [
-    "7301e3636219"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "All the Bonds Are for AI",
    "category": "tech",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -7847,6 +7488,39 @@
    "prescore": 2.8,
    "headline": "Waymo Taps AMD Chips to Power Its Autonomous Driving System",
    "category": "tech",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "47f85b99f35f",
+   "title": "Bill to Ban Chinese Cars Headed for Vote Next Week, Moreno Says",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOak83V2x1TUs3Wk5CRnFpZnJrZ0J0c2dsV3FsS2xqcjUtUTc3Y1UyOXRtSlRRNUlnXzk4NXRwa0JKblk2dEhPTG9vMzMzN3d0RE9Ed2RtU2VQRFZhdlFYdktheXV6REV0OWNJbmNXdGk3SGFCRkhCN1dINW9rYV9LNGVfdWt1RW5STGNmQm5XOUtVcUszbVpsMktLTVc5VDNQekpkNzlfYzJWWkc2NW84Z1JrMA?oc=5",
+   "published": "2026-12-01T16:23:28+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOak83V2x1TUs3Wk5CRnFpZnJrZ0J0c2dsV3FsS2xqcjUtUTc3Y1UyOXRtSlRRNUlnXzk4NXRwa0JKblk2dEhPTG9vMzMzN3d0RE9Ed2RtU2VQRFZhdlFYdktheXV6REV0OWNJbmNXdGk3SGFCRkhCN1dINW9rYV9LNGVfdWt1RW5STGNmQm5XOUtVcUszbVpsMktLTVc5VDNQekpkNzlfYzJWWkc2NW84Z1JrMA?oc=5",
+     "title": "Bill to Ban Chinese Cars Headed for Vote Next Week, Moreno Says"
+    }
+   ],
+   "ids": [
+    "47f85b99f35f"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Bill to Ban Chinese Cars Headed for Vote Next Week, Moreno Says",
+   "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -8238,7 +7912,7 @@
    "id": "65bf31437c3b",
    "title": "Warren Buffett’s Advice for Living a Financially Savvy Life",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDlXQzNucDJKVE5RVGdndi1tUzlvLU9OU0plMGFoYkRzUlF1aEZJeTZ3V1VxWHkyUWp6UG1uaG1lMUFJaDN5NjFHcGVCb0RyTW03R1ZSblRNdjctQllMZ2tHUF9ta1JuYXl6V0ZDbk9VdmJzSFdzZ1ZkNkNocjJMVGVLQnhsdl9RNWlieGF2SzBaaEMxSWhxM3ZDNkxrdjBhUmdtbm9mN3U?oc=5",
-   "published": "2026-12-02T04:59:36+00:00",
+   "published": "2026-12-02T04:59:00+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -8452,10 +8126,43 @@
    "ai": false
   },
   {
+   "id": "ebe01599f23a",
+   "title": "COMMENTARY: Trading Day: A story of AI and economic resilience",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2YzLXRyRVc2QWE3VlEyZU1lanI3dTNySk90MnJUUHZaRGo3QkdTZ1Bna002YnZnVzdmUVdUbWVfbURIWU82STN6Ymx4Q29QcVlSRU8wMW5OcUotSnRRUjdaOXFKNnpsNTU3bURHN19PRkVrWVlKa3oyb2RRNXpkMVhRSzZMUUNsTS0xYlZiMzNUcy1mcUVTRHRPTVNDNHR3czNsQUJn?oc=5",
+   "published": "2026-12-01T22:57:17+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2YzLXRyRVc2QWE3VlEyZU1lanI3dTNySk90MnJUUHZaRGo3QkdTZ1Bna002YnZnVzdmUVdUbWVfbURIWU82STN6Ymx4Q29QcVlSRU8wMW5OcUotSnRRUjdaOXFKNnpsNTU3bURHN19PRkVrWVlKa3oyb2RRNXpkMVhRSzZMUUNsTS0xYlZiMzNUcy1mcUVTRHRPTVNDNHR3czNsQUJn?oc=5",
+     "title": "COMMENTARY: Trading Day: A story of AI and economic resilience"
+    }
+   ],
+   "ids": [
+    "ebe01599f23a"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "COMMENTARY: Trading Day: A story of AI and economic resilience",
+   "category": "tech",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "544459a77f24",
    "title": "Exclusive | François Pinault Asks $35 Million for Richard Neutra-Designed L.A. Home",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTm1mRTZpMVluTmVMTndFZXlwV1Nsd1RyQnNsbXh1RWJPU1pyeUIxTDZTQzdRQkJyZDg4cTI2ZTJWc1NQdWtJZDBoUno1LS1FbWNMdTJNUlVYbmFYN21VelF1T3lJbXRiVW9nV1Z5cUoyRURFdjNkQjVKbWkxbVZyQUhiY2pZTXF5Y0dhVlphc0s4d29kLWVUMURNdVZYMmM?oc=5",
-   "published": "2026-12-01T22:10:00+00:00",
+   "published": "2026-12-01T22:11:47+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -8551,39 +8258,6 @@
    "ai": false
   },
   {
-   "id": "41fb551bc6ce",
-   "title": "Any country with a threat in its airspace has a right to knock it down, says Rubio",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX2tETlFmNnB5cVRwRE9NY1NhQ2U4WF96a2xsVVIxU2tYTjlJNWVGdHVOTXRsLUpyelQ0RmtSMXFULXFsUUJMSUprWlpGZjZRdnRTQkh5WTZVdFFWSTBmQnhHV0lHR0o0Y2NzZ2ZVYjJMRHA4NkRqc0ZpaTZaWlFMX0VEVVVUVU5uZTZ5dFhLOVJvVE45Vk45S1lySEZJRDBYc1pZMHlGOE1UaDFTTUpVQVU0dw?oc=5",
-   "published": "2026-12-01T20:42:55+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX2tETlFmNnB5cVRwRE9NY1NhQ2U4WF96a2xsVVIxU2tYTjlJNWVGdHVOTXRsLUpyelQ0RmtSMXFULXFsUUJMSUprWlpGZjZRdnRTQkh5WTZVdFFWSTBmQnhHV0lHR0o0Y2NzZ2ZVYjJMRHA4NkRqc0ZpaTZaWlFMX0VEVVVUVU5uZTZ5dFhLOVJvVE45Vk45S1lySEZJRDBYc1pZMHlGOE1UaDFTTUpVQVU0dw?oc=5",
-     "title": "Any country with a threat in its airspace has a right to knock it down, says Rubio"
-    }
-   ],
-   "ids": [
-    "41fb551bc6ce"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Any country with a threat in its airspace has a right to knock it down, says Rubio",
-   "category": "mercados",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "e47dcb743dc4",
    "title": "Amazon cuts white-collar jobs across units as company hosts flashy AWS show",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb0VpVjhiN0F2Q1pfTVdPdjFpanRXUDkyUnhqX1dpaTdDTk5idlBUVXhoSjZzeml5SkhTWnMzSXBIeDNUbWMydmEtTXJiSDhCTGZ6MFdRNDBsN3dRS2xhZ1VmV1FwUzlRTW53OFVhUUd2RGktNF9PZmoxQk1HYXpIX2t1Wm1FMUxzd29rN2I3NFMybTFGUnBxM0Jobm0wWkZtaFgxZjdJOHI0VUtmUHI0Z0RwaDNCYzNrOHc0QmZhUU96WkE?oc=5",
@@ -8635,39 +8309,6 @@
    "snippet": "",
    "prescore": 2.6,
    "headline": "Former IBM employee drops trade-secret lawsuit against company",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "998f39ec0d99",
-   "title": "US Senate Democrats reelect Schumer; leader vows 'economic populism'",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcGxuci1wbnRZYXV5RWp3Uy1ueVdPRUhobHl3RnRFX3oxT21EbkFzNGJoRkp3RW9pSXdKYlZvQkdnNmJRSkplSlo0eVFDSGI0Sk5oa05OTnhZTFZ6Y2pSdEdvcW5adUhVdjZJZDVnV0JwVE1vaGdYMnRTWElvTGZta3VPV2RxZzQyQTAxZGxEMnVvNXhnLTl1ZFJGT1VlVzdKVUVmZ0p1RQ?oc=5",
-   "published": "2026-12-01T19:48:11+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcGxuci1wbnRZYXV5RWp3Uy1ueVdPRUhobHl3RnRFX3oxT21EbkFzNGJoRkp3RW9pSXdKYlZvQkdnNmJRSkplSlo0eVFDSGI0Sk5oa05OTnhZTFZ6Y2pSdEdvcW5adUhVdjZJZDVnV0JwVE1vaGdYMnRTWElvTGZta3VPV2RxZzQyQTAxZGxEMnVvNXhnLTl1ZFJGT1VlVzdKVUVmZ0p1RQ?oc=5",
-     "title": "US Senate Democrats reelect Schumer; leader vows 'economic populism'"
-    }
-   ],
-   "ids": [
-    "998f39ec0d99"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "US Senate Democrats reelect Schumer; leader vows 'economic populism'",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -8833,6 +8474,39 @@
    "snippet": "",
    "prescore": 2.6,
    "headline": "Micron CEO Still Sees Memory Crunch Lasting Through 2028",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "0b7cf66c3021",
+   "title": "Trump Says Turkey Giving Up Russian Missile System to Get F-35",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcERJNG9nWXU3c0pITnViRjlfM2llazRpTnhOZ1FKUWQ0UGFsVEtDMFdNMTN5djdocjhpUGJCNnJEYXFZb3REdGp5ZUU1U3JHbmpqXzVWZVJNN3ZmVlluQ013dGlxd2JQWFdxSWNSbkVWbXBxUEVhYUd3UERqZnJKSjlNc0dVdWRGQzc0Y2dHRQ?oc=5",
+   "published": "2026-12-01T17:58:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcERJNG9nWXU3c0pITnViRjlfM2llazRpTnhOZ1FKUWQ0UGFsVEtDMFdNMTN5djdocjhpUGJCNnJEYXFZb3REdGp5ZUU1U3JHbmpqXzVWZVJNN3ZmVlluQ013dGlxd2JQWFdxSWNSbkVWbXBxUEVhYUd3UERqZnJKSjlNc0dVdWRGQzc0Y2dHRQ?oc=5",
+     "title": "Trump Says Turkey Giving Up Russian Missile System to Get F-35"
+    }
+   ],
+   "ids": [
+    "0b7cf66c3021"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Trump Says Turkey Giving Up Russian Missile System to Get F-35",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -9143,44 +8817,6 @@
    "is_deal": false,
    "deal": null,
    "ai": false
-  },
-  {
-   "id": "8644231c914a",
-   "title": "B-index Etf Connect China Amc Chinext Fdo De Índic (TECX11)",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3VUMmpXS1VfMzdjTVE2cktWajN1NERZT1Z3QTR4MlJLZld1ZWhzN1NLWGlzVURxX3d5WUpvdkRBRnBFY2tHampTSWtaa3VFSUQ2VFNGTEdUYUpZTTZENVJBZDU1R1FqVGJVWVhWbnlXRnlDQ1hGRXFGN1Y4RGN1bEhubw?oc=5",
-   "published": "2026-12-01T15:14:56+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "trademap.com.br",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3VUMmpXS1VfMzdjTVE2cktWajN1NERZT1Z3QTR4MlJLZld1ZWhzN1NLWGlzVURxX3d5WUpvdkRBRnBFY2tHampTSWtaa3VFSUQ2VFNGTEdUYUpZTTZENVJBZDU1R1FqVGJVWVhWbnlXRnlDQ1hGRXFGN1Y4RGN1bEhubw?oc=5",
-     "title": "B-index Etf Connect China Amc Chinext Fdo De Índic (TECX11)"
-    }
-   ],
-   "ids": [
-    "8644231c914a"
-   ],
-   "snippet": "",
-   "prescore": 3.4,
-   "headline": "ETF TECX11 (B-index China AMC ChiNext) em destaque no TradeMap",
-   "category": "mercados",
-   "importance": 1,
-   "importance_reason": "Página de cotação, sem fato novo.",
-   "summary": "Item de cotação do ETF TECX11, que replica o índice ChiNext chinês. Não há informação adicional no material.",
-   "involves": "TECX11; ChiNext; B3",
-   "interpretation": "Ruído informativo.",
-   "impact": "Sem efeito relevante.",
-   "sentiment": "neutro",
-   "entities": [
-    "TECX11"
-   ],
-   "tags": [
-    "ETF",
-    "China"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
   },
   {
    "id": "e1b8048cb553",
@@ -9577,39 +9213,6 @@
    "ai": false
   },
   {
-   "id": "2254c8f5668d",
-   "title": "Israel Raids Settler Outposts as West Bank Violence Surges",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/israel-raids-extremist-settlements-as-west-bank-violence-surges",
-   "published": "2026-12-02T08:51:42+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/israel-raids-extremist-settlements-as-west-bank-violence-surges",
-     "title": "Israel Raids Settler Outposts as West Bank Violence Surges"
-    }
-   ],
-   "ids": [
-    "2254c8f5668d"
-   ],
-   "snippet": "Israel’s security forces raided a cluster of Jewish settler outposts in the West Bank after determining them to be hubs for attacks on Palestinians, following months of surging violence in the territory.",
-   "prescore": 2.4,
-   "headline": "Israel Raids Settler Outposts as West Bank Violence Surges",
-   "category": "internacional",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Israel’s security forces raided a cluster of Jewish settler outposts in the West Bank after determining them to be hubs for attacks on Palestinians, following months of surging violence in the territory.",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "7e8b50cf9800",
    "title": "J&F assumi integralmente operações e obrigações da Eldorado Brasil Celulose",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmZYTllubE84bVc1VE9jRUpPZEc5Nm1LNTgtVTdZNjZjUnlNT2NaMm9weGU4UGQ0bXc3amUzNnlid2dDUy1DVWlNVm90XzhacENMdWZGczMxd1Y2allJS0xaRjBFa1Nab05TZFY4cEJMakMzTS1yYVh4V1VvSGZSZ0NWZXRDcm1LN09heS1oY2gzaEZxd005akF3NHJyUTVrd3hLQ1NIVjB3dHhxRnh0UU54cGI?oc=5",
@@ -9775,20 +9378,20 @@
    "ai": false
   },
   {
-   "id": "1e7a9fc19aff",
+   "id": "184b8801f80f",
    "title": "V.tal compra AP WIP Tower Brasil",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kUDFyYnZjS3ItVFdfMl9UWkhpN2lFSXJuN1RhNzVKd3EzN0hjcFo3U0EydERySnVvd1lFNVJmdGNES19QcnJRRzFjT0gwQ0g1RUpPS2VLNnJYeHVONldhUGhzdlpTWGptZFlfUFZEb0pRdzRNQzRyV2VLNA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNeW9aQVBkOGcyeG96UW90QThYbU1qOE9hc0VJWnZyMHVjckNjc20yei1saFJEZHRINlF3TURwLVpOT2N6N3pHQ2xpT0pzZDJWRVNSVkFxQk0wS2FCZXZ3NDJuanJpQ1Q0ZVNiTUpfV1lfb2ZXSlU4N2lyUQ?oc=5",
    "published": "2026-12-01T22:33:11+00:00",
    "region": "BR",
    "outlets": [
     {
      "source": "TI INSIDE Online",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kUDFyYnZjS3ItVFdfMl9UWkhpN2lFSXJuN1RhNzVKd3EzN0hjcFo3U0EydERySnVvd1lFNVJmdGNES19QcnJRRzFjT0gwQ0g1RUpPS2VLNnJYeHVONldhUGhzdlpTWGptZFlfUFZEb0pRdzRNQzRyV2VLNA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNeW9aQVBkOGcyeG96UW90QThYbU1qOE9hc0VJWnZyMHVjckNjc20yei1saFJEZHRINlF3TURwLVpOT2N6N3pHQ2xpT0pzZDJWRVNSVkFxQk0wS2FCZXZ3NDJuanJpQ1Q0ZVNiTUpfV1lfb2ZXSlU4N2lyUQ?oc=5",
      "title": "V.tal compra AP WIP Tower Brasil"
     }
    ],
    "ids": [
-    "1e7a9fc19aff"
+    "184b8801f80f"
    ],
    "snippet": "",
    "prescore": 2.4,
@@ -9907,39 +9510,6 @@
    "ai": false
   },
   {
-   "id": "2b4b02551868",
-   "title": "Novembro marca recorde histórico para as ações da Hapvida",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZNFZ6YzJHQ2hxeGR6ZDg5cjlMUjlKUkQ1amdSNFlnLXBmbzJTMlF1TkFEVVc1eTMyTjluUzEyZEVfdEt4UmFTeVdtc1hYeW50eHRxZi1WdDg?oc=5",
-   "published": "2026-12-01T19:46:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "TradeMap",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZNFZ6YzJHQ2hxeGR6ZDg5cjlMUjlKUkQ1amdSNFlnLXBmbzJTMlF1TkFEVVc1eTMyTjluUzEyZEVfdEt4UmFTeVdtc1hYeW50eHRxZi1WdDg?oc=5",
-     "title": "Novembro marca recorde histórico para as ações da Hapvida"
-    }
-   ],
-   "ids": [
-    "2b4b02551868"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "Novembro marca recorde histórico para as ações da Hapvida",
-   "category": "mercados",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "de49ad2bb794",
    "title": "Mercado de crédito privado soma R$ 2 trilhões, com quase metade da dívida atrelada ao CDI",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR3lBR3dCUnFsd3JJX1FWeDBrZW5KWDYxWHhxdDFmR1BxcldiT3dXcHlNY1dBVlQzaUw0N2RIQUxjam13S1M0Um02aElKVk1iNWZXUkV4MFk4UXRvRFlNNDZDMGxLaXRQbktxLWlFRUJkaWlDR21hUlBtN2N2Y3dhUjMtYjNManAwcDdLVmxObDVRZGRGQWhwZXB6Mnh3eUxPLU5EcFlZYmhmNm5Mck1WSHN4WHBseTYyVkZKb3VkdXJCbEx1dTdKVENCS3VNYWVya2RERWs1NGR4N3F2OFRyUU5VQ01mQmlmRjl3QtIB7AFBVV95cUxPR3lBR3dCUnFsd3JJX1FWeDBrZW5KWDYxWHhxdDFmR1BxcldiT3dXcHlNY1dBVlQzaUw0N2RIQUxjam13S1M0Um02aElKVk1iNWZXUkV4MFk4UXRvRFlNNDZDMGxLaXRQbktxLWlFRUJkaWlDR21hUlBtN2N2Y3dhUjMtYjNManAwcDdLVmxObDVRZGRGQWhwZXB6Mnh3eUxPLU5EcFlZYmhmNm5Mck1WSHN4WHBseTYyVkZKb3VkdXJCbEx1dTdKVENCS3VNYWVya2RERWs1NGR4N3F2OFRyUU5VQ01mQmlmRjl3Qg?oc=5",
@@ -10006,39 +9576,6 @@
    "ai": false
   },
   {
-   "id": "5470cf5824cf",
-   "title": "Após tombo em outubro, Assaí dispara e registra melhor novembro da história",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51R2VfWi1Samtzam9xa2xUM0hqUldfR3hndGYwLTJIUHNUT283UUktV3JHY2xPT0g2aHNzZVZmSmV3c3lPTkNxeFRJTnkzeTBrYjR6alpscl8?oc=5",
-   "published": "2026-12-01T19:14:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "TradeMap",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51R2VfWi1Samtzam9xa2xUM0hqUldfR3hndGYwLTJIUHNUT283UUktV3JHY2xPT0g2aHNzZVZmSmV3c3lPTkNxeFRJTnkzeTBrYjR6alpscl8?oc=5",
-     "title": "Após tombo em outubro, Assaí dispara e registra melhor novembro da história"
-    }
-   ],
-   "ids": [
-    "5470cf5824cf"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "Após tombo em outubro, Assaí dispara e registra melhor novembro da história",
-   "category": "tech",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "0b4c63acee2a",
    "title": "Natura e Avon crescem 74% no TikTok Shop e transformam compra em conversa - E-Commerce Brasil",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN1F5cU0wcjhnTUtmQ1RaalRoY1J3Wk9ETzZxMW56R0pWR1pBVE9GRXdkQXN1cm0xeENuV1ZFYkpUYzU2cGk0NS1HS2hYUEZ3OS00RHlDOHpGbUJBaHB3TWRWeXVxWWZ3VG5vcnU0b3JZbDM3V3NCZXJTODh4VEhldlZvdEc1bThCYlczdHlLaWJ4UHZUaHZLVzNUOUR1MlIzN0xLZ3I1eFNOTkFfalBMLW0tU2g0Y0k?oc=5",
@@ -10090,39 +9627,6 @@
    "snippet": "",
    "prescore": 2.4,
    "headline": "Sócios da Viação Garcia compram mais uma empresa de ônibus",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "1cd1cce9f0c5",
-   "title": "Gx Cleanch (BCTE39)",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTUZLSWRDTUNXY0JsMW1RVnhRU2V6SER6R2RZdXZmTHBldGl6cnMwaGRrazJta1JlNWFJY3NENFFXQm1NVDd4SlM0MHNrRzZld3FwRFQ5QWtPaWtsUERlRjVUR1FIRnZkNnpnRlI1NG9yS1dIQmVUU1VkODN2WjM2MjBIYw?oc=5",
-   "published": "2026-12-01T18:38:23+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "trademap.com.br",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTUZLSWRDTUNXY0JsMW1RVnhRU2V6SER6R2RZdXZmTHBldGl6cnMwaGRrazJta1JlNWFJY3NENFFXQm1NVDd4SlM0MHNrRzZld3FwRFQ5QWtPaWtsUERlRjVUR1FIRnZkNnpnRlI1NG9yS1dIQmVUU1VkODN2WjM2MjBIYw?oc=5",
-     "title": "Gx Cleanch (BCTE39)"
-    }
-   ],
-   "ids": [
-    "1cd1cce9f0c5"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "Gx Cleanch (BCTE39)",
    "category": "empresas",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -10408,6 +9912,39 @@
    "ai": false
   },
   {
+   "id": "2deb82c1d13d",
+   "title": "Repligen (R2GE34)",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0xXWFI2ZGxjTkdkX0J6QWgtenJRVGJvTTBLbDVYNFVjS0piQjZBNmpsVk9BSV9wLU1jaGZPem45MVB5VlN2R0R1UzNOVVdWQ1ZpYWwwSGFwdUlmRDVrRzFvWV82RjJndzJ1VWtyWlFwOHZoSzJnRFBpZnhFbHVyZEZpLW5TTklsRzdYUHpQZmdKRlZrZDhRUA?oc=5",
+   "published": "2026-12-01T13:03:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "trademap.com.br",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0xXWFI2ZGxjTkdkX0J6QWgtenJRVGJvTTBLbDVYNFVjS0piQjZBNmpsVk9BSV9wLU1jaGZPem45MVB5VlN2R0R1UzNOVVdWQ1ZpYWwwSGFwdUlmRDVrRzFvWV82RjJndzJ1VWtyWlFwOHZoSzJnRFBpZnhFbHVyZEZpLW5TTklsRzdYUHpQZmdKRlZrZDhRUA?oc=5",
+     "title": "Repligen (R2GE34)"
+    }
+   ],
+   "ids": [
+    "2deb82c1d13d"
+   ],
+   "snippet": "",
+   "prescore": 2.4,
+   "headline": "Repligen (R2GE34)",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "647ac24d2bd9",
    "title": "Fundada em Cuiabá, UpBoost mapeia dúvidas de quem compra periférico gamer",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNk5QeXZMSVBVcEN6cjNPYkxIaDhkc1ZRM1JEX2lDX1BpLXAwemlXVlhUU3R6clplRDFKaHVlRUIwajdEekZLRGRBY1RoYkVPZ3NYVmRYb3BaT2Z4M1BXZWRnaVBaRE0xTGlBR2tXMkZQZGhlSy0wMTV1RVhkX05vZ21OV2xmWEVQOUQwX3ZCUkJCY28zdVBPdURJek1qbHo5N2hTRG05MFNwYmtmcmVV?oc=5",
@@ -10441,39 +9978,6 @@
    "ai": false
   },
   {
-   "id": "fa8e7d953490",
-   "title": "Energisa aprova reorganização societária de 12 empresas do segmento de energia renovável",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdGpiZUhzUVo3V3dvNGZBTHFrYjlPbUxOY2FuY0tWVW9wNjgxZHROSklrQmdlYVB2MEVPbWs1Qy1nUnBTN1V4ckpCYjhoV3pxVzNGT1NFOGpoOWtGR1hCMnJpQXhNNDFKLVFiVFYxTEZOb1R6THNhSjN0R3F5ZDA5NFA3bTlkWDQxVmhNdTluLWhKMlZxWUJkSXRNZXU1b2hwbFRsRG1UeHVyMmpOb1YwODdVeWVWTUpBNE1TcllfRmgzZG1GdS1DOEFoUW9UdEhXa1E?oc=5",
-   "published": "2026-12-01T12:02:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Times Brasil | CNBC",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdGpiZUhzUVo3V3dvNGZBTHFrYjlPbUxOY2FuY0tWVW9wNjgxZHROSklrQmdlYVB2MEVPbWs1Qy1nUnBTN1V4ckpCYjhoV3pxVzNGT1NFOGpoOWtGR1hCMnJpQXhNNDFKLVFiVFYxTEZOb1R6THNhSjN0R3F5ZDA5NFA3bTlkWDQxVmhNdTluLWhKMlZxWUJkSXRNZXU1b2hwbFRsRG1UeHVyMmpOb1YwODdVeWVWTUpBNE1TcllfRmgzZG1GdS1DOEFoUW9UdEhXa1E?oc=5",
-     "title": "Energisa aprova reorganização societária de 12 empresas do segmento de energia renovável"
-    }
-   ],
-   "ids": [
-    "fa8e7d953490"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "Energisa aprova reorganização societária de 12 empresas do segmento de energia renovável",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "24a300562fa3",
    "title": "BitMine compra 7.640 ETH em uma semana e chega a 6.093.204 ETH em carteira",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEtkNEFSd3g0Ry11YUdaM2ZqcVVSNUR4ZUxZeUFUV0Fsdk5mU1BYRWt0SVVFN2IxMTRuOHRIVGFJZldtRjFnVjFUSlhqQWdUTEJzVm1VUFBGMXh5ODhCQXJVdzM5TkdGa1NJTVI5c2k2M3Z2TUR4OUdlekFfQi11d0xRaGs?oc=5",
@@ -10492,72 +9996,6 @@
    "snippet": "",
    "prescore": 2.4,
    "headline": "BitMine compra 7.640 ETH em uma semana e chega a 6.093.204 ETH em carteira",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "c502e16e0bed",
-   "title": "Ativo Teste (TF723)",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Bd2lUaEZSVC1VV1N2NXZSb21obERUdmd1MnBzYW01Mm9oYUgteVl1ckp1M3hQLXIxNDNLVnhCU3B5N1VwZ204cXFrRzA?oc=5",
-   "published": "2026-12-01T11:26:37+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "trademap.com.br",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Bd2lUaEZSVC1VV1N2NXZSb21obERUdmd1MnBzYW01Mm9oYUgteVl1ckp1M3hQLXIxNDNLVnhCU3B5N1VwZ204cXFrRzA?oc=5",
-     "title": "Ativo Teste (TF723)"
-    }
-   ],
-   "ids": [
-    "c502e16e0bed"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "Ativo Teste (TF723)",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "97aa96489adf",
-   "title": "Destaques do dia",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SZFJiaDBYbTRWSXIwaGE1UF9GSG56U2tKRmFDYkUtZkdPY2hSQTYtNFRSMVhDSUJwOGJLbnA2MW1hMnNxbFM0MnVlRl90UXJkeGNRZHNQT2I?oc=5",
-   "published": "2026-12-01T11:00:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "trademap.com.br",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SZFJiaDBYbTRWSXIwaGE1UF9GSG56U2tKRmFDYkUtZkdPY2hSQTYtNFRSMVhDSUJwOGJLbnA2MW1hMnNxbFM0MnVlRl90UXJkeGNRZHNQT2I?oc=5",
-     "title": "Destaques do dia"
-    }
-   ],
-   "ids": [
-    "97aa96489adf"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "Destaques do dia",
    "category": "empresas",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -11693,61 +11131,504 @@
    "is_deal": false,
    "deal": null,
    "ai": false
-  }
- ],
- "deals": [
+  },
   {
-   "id": "c37630100671",
-   "title": "Anthropic estreia na Nasdaq como a maior IPO da história",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXB2SzA3UlJrdlFzS0JmSE1YVDFQejkwWXV3XzE3ZkRXM05TZE1Qc2xhV1ItTlRuOHFVREdWZ2NIV3U1SXhSNFRNUXFpN2RlRUxZZEhKZUt4dlJDclJLaU9nT2hQdmpGUkJDc1l2eXBoVFZtRHR6U3hsLUhmZElsRl9ROXV1TWk4NENUREh0SjhHM0NWeHFjUUJ0NjZDOER0Ui1lMXY2UTJJUGdRV0o5ODNNc09wZVhYREliMA?oc=5",
-   "published": "2026-12-01T15:13:07+00:00",
+   "id": "978728ebb50d",
+   "title": "Governo avalia retorno de Paulo Caffarelli ao comando do Banco do Brasil, em aceno ao mercado",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmVnUUNCV0NVTGlBU1NuU2R4OGRUWFE2UFNFcnFmMmduTTVkMElNV2dRUVRuTVNLOEdnN0F4elRpQjllalgyVV9tLUJhUEgteGV5MGRuVEYtNUllc0UtZm5uZmJDVUwxNEJJUVdyQVktQ3BoNFNMbl9kb0MwekFsU0V5VUZQbmNxbkZfV09OZzhQSDMyTklv0gGcAUFVX3lxTE1udU1yOUNDM1pyNnZpbDYxckNzRmRoaUN6UkFrWk1aUFh6ZVZkTTdDeWZ0Tkx4Zm1PbFBXLV9lS01SV2dibkxUTDU5d2lrUHAwVzBtT0JVdG5rVWlrZ2lRRF9Bc2dQcEdpaHp5V0FKRER6OW9CZWJUQXk3UnpETkRrLXBXMGVwZnZqQkNHQ00yY3FhdHVpUjFDWVUxWA?oc=5",
+   "published": "2026-12-01T13:40:00+00:00",
    "region": "BR",
    "outlets": [
     {
-     "source": "Jornal de Brasília",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXB2SzA3UlJrdlFzS0JmSE1YVDFQejkwWXV3XzE3ZkRXM05TZE1Qc2xhV1ItTlRuOHFVREdWZ2NIV3U1SXhSNFRNUXFpN2RlRUxZZEhKZUt4dlJDclJLaU9nT2hQdmpGUkJDc1l2eXBoVFZtRHR6U3hsLUhmZElsRl9ROXV1TWk4NENUREh0SjhHM0NWeHFjUUJ0NjZDOER0Ui1lMXY2UTJJUGdRV0o5ODNNc09wZVhYREliMA?oc=5",
-     "title": "Anthropic estreia na Nasdaq como a maior IPO da história"
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmVnUUNCV0NVTGlBU1NuU2R4OGRUWFE2UFNFcnFmMmduTTVkMElNV2dRUVRuTVNLOEdnN0F4elRpQjllalgyVV9tLUJhUEgteGV5MGRuVEYtNUllc0UtZm5uZmJDVUwxNEJJUVdyQVktQ3BoNFNMbl9kb0MwekFsU0V5VUZQbmNxbkZfV09OZzhQSDMyTklv0gGcAUFVX3lxTE1udU1yOUNDM1pyNnZpbDYxckNzRmRoaUN6UkFrWk1aUFh6ZVZkTTdDeWZ0Tkx4Zm1PbFBXLV9lS01SV2dibkxUTDU5d2lrUHAwVzBtT0JVdG5rVWlrZ2lRRF9Bc2dQcEdpaHp5V0FKRER6OW9CZWJUQXk3UnpETkRrLXBXMGVwZnZqQkNHQ00yY3FhdHVpUjFDWVUxWA?oc=5",
+     "title": "Governo avalia retorno de Paulo Caffarelli ao comando do Banco do Brasil, em aceno ao mercado"
     }
    ],
    "ids": [
-    "c37630100671"
+    "978728ebb50d"
    ],
    "snippet": "",
-   "prescore": 5.4,
-   "headline": "Anthropic estreia na Nasdaq com o maior IPO da história",
-   "category": "mna",
-   "importance": 8,
-   "importance_reason": "Maior IPO da história muda a referência do mercado de capitais e de IA.",
-   "summary": "A Anthropic estreou na Nasdaq no maior IPO da história. Outras notícias do lote falam em mais de US$ 100 bilhões levantados.",
-   "involves": "Anthropic, Nasdaq",
-   "interpretation": "Marco para o mercado de IPOs e para a precificação de empresas de IA.",
-   "impact": "Reabre a janela de IPOs de tecnologia e pressiona rivais privados como a OpenAI.",
-   "sentiment": "positivo",
-   "entities": [
-    "Anthropic",
-    "Nasdaq"
-   ],
-   "tags": [
-    "Anthropic",
-    "IPO",
-    "IA"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "IPO",
-    "buyer": "",
-    "target": "Anthropic",
-    "value": "mais de US$ 100 bilhões (segundo outras notícias do lote)",
-    "stage": "Concluído",
-    "sector": "Tecnologia / IA",
-    "advisors": "não divulgado"
-   },
-   "ai": true,
-   "update": {
-    "date": "2026-11-24",
-    "from": "Anunciado"
-   }
+   "prescore": 2.2,
+   "headline": "Governo avalia retorno de Paulo Caffarelli ao comando do Banco do Brasil, em aceno ao mercado",
+   "category": "politica",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   },
+  {
+   "id": "8b50afda149a",
+   "title": "COP31 coloca economia circular em evidência, mas Brasil destina corretamente apenas 30% do entulho",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVjR0SGJrXzM4eWVnX0ozWkYzcC1iWjVjc2xpelV6ZF9NdnlILXJ0QUFNbzQ4Z00tZlFKeFVCbENlRDJhSGJ3VlhacjRNQmh0UDBKRG1RMWJ6RkRUMjRRcnZRYmMwYjBKb0x6RkRBbjNLZnptc2hnZnB6OGlreFlhQ19WWkRaZnNIM1BySHpHNGo1NlUyWm9tWTFXazZsQVZQZUZTMmNCc2Y3VDdXZHhCc0tGOTRLM1VBUUx2WHh1NlA5S0kxeTJ2bW1BU0lSeE8telkxOVNFNVdnbDVsNlhyYm9KWHVTS1YyWGVxd21nVDllcEdQRGpYVQ?oc=5",
+   "published": "2026-12-01T13:38:58+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVjR0SGJrXzM4eWVnX0ozWkYzcC1iWjVjc2xpelV6ZF9NdnlILXJ0QUFNbzQ4Z00tZlFKeFVCbENlRDJhSGJ3VlhacjRNQmh0UDBKRG1RMWJ6RkRUMjRRcnZRYmMwYjBKb0x6RkRBbjNLZnptc2hnZnB6OGlreFlhQ19WWkRaZnNIM1BySHpHNGo1NlUyWm9tWTFXazZsQVZQZUZTMmNCc2Y3VDdXZHhCc0tGOTRLM1VBUUx2WHh1NlA5S0kxeTJ2bW1BU0lSeE8telkxOVNFNVdnbDVsNlhyYm9KWHVTS1YyWGVxd21nVDllcEdQRGpYVQ?oc=5",
+     "title": "COP31 coloca economia circular em evidência, mas Brasil destina corretamente apenas 30% do entulho"
+    }
+   ],
+   "ids": [
+    "8b50afda149a"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "COP31 coloca economia circular em evidência, mas Brasil destina corretamente apenas 30% do entulho",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "b552f894c6e4",
+   "title": "Ford decide encerrar em 2028 produção de veículos em fábrica na Alemanha",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcUhDaEgzZ2w0aGpFcGhWdU5aWHQ2TllZVG16TWQzMlZCdl9BSkQxTlRfNndtVTM2OEtNV2lFMFJQWjE3RzgzU3ZpUHNoeXRjYzZjNGJRakRSdGhZNnN2WDA4UVFraDZiNDlhYjdKVllWVVExQzFNUU0tOU5vbjJCeHdWZTlSTlB1RjlqUEtDVF92QTNuaTgzTUlOb3dIUzIyZ2h30gGoAUFVX3lxTFBTbTItc3JwYlR4dUlPR1M3aDM5Mjd2REhEQXNpcUVyWjRZQVo1OFFNc0JGSHRxaC01ZHFQT2YzbWdTdk5wQ29sOVhIaXJYZGJkeTNaWURQeFZzeDZSelQyNlE0czRlUE5yS0J1NDAzSHoxZFZvemNRYklxMG1NUWRuMGN2OFdOUzFZRHEzcWpVU0lSTnU3SmV5d21GanViRlBQWDFLUkk1Ng?oc=5",
+   "published": "2026-12-01T13:21:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcUhDaEgzZ2w0aGpFcGhWdU5aWHQ2TllZVG16TWQzMlZCdl9BSkQxTlRfNndtVTM2OEtNV2lFMFJQWjE3RzgzU3ZpUHNoeXRjYzZjNGJRakRSdGhZNnN2WDA4UVFraDZiNDlhYjdKVllWVVExQzFNUU0tOU5vbjJCeHdWZTlSTlB1RjlqUEtDVF92QTNuaTgzTUlOb3dIUzIyZ2h30gGoAUFVX3lxTFBTbTItc3JwYlR4dUlPR1M3aDM5Mjd2REhEQXNpcUVyWjRZQVo1OFFNc0JGSHRxaC01ZHFQT2YzbWdTdk5wQ29sOVhIaXJYZGJkeTNaWURQeFZzeDZSelQyNlE0czRlUE5yS0J1NDAzSHoxZFZvemNRYklxMG1NUWRuMGN2OFdOUzFZRHEzcWpVU0lSTnU3SmV5d21GanViRlBQWDFLUkk1Ng?oc=5",
+     "title": "Ford decide encerrar em 2028 produção de veículos em fábrica na Alemanha"
+    }
+   ],
+   "ids": [
+    "b552f894c6e4"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Ford decide encerrar em 2028 produção de veículos em fábrica na Alemanha",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "7818a365fe7c",
+   "title": "IFC buys 3.6% stake in Porto Saúde for $80 million",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWkFlNHNWUzB5dXFjOG9xUTNYMFNqODE2akpickNna2Jid0ttYnIyMUVxN3JCWkplVk0wVzk0Yl9OSloyUkJhVjJzOTdBUlUzdHU5SHg2ZkVxYnU1bGZCTF8yNVlVdmFJNlNKYXV1RjcyTk5STk9NYnFsQkNwbGk3RWFWWXRHZ3ZxZTk2b2ZIdE43NGYtM1ktMF9TcDF3eVBEVG9EdkVlZ0FFSHpLMHExbzEtSUw3aU5jQ1FwaFYzUdIBzgFBVV95cUxQNFlhaXdKOVktMFZBbzVpVmUtdnF1clFqZjVvOGZJSFJOdVB1d29FVWJpTUhKWmxTZUxSQ3lwZkp6SHpLdnJWR1pfd0NNdEpXVldxNW90aFpfUGhuS1FDVkdBbUExNGY5X01SZXJuUk10c0NvWTQ4RWt2d0JCcDJ0SnNJY3F5ZktrNmhYbzMzTThCRWNIbDN1QnBaUGhtTVFGMjR3dFVrQXYzNjE3YWM3WlVxdW1SOTROX1FuY3Z2UVpQTVY0WGxKRUhqYXJXdw?oc=5",
+   "published": "2026-12-01T12:14:13+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Valor International",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWkFlNHNWUzB5dXFjOG9xUTNYMFNqODE2akpickNna2Jid0ttYnIyMUVxN3JCWkplVk0wVzk0Yl9OSloyUkJhVjJzOTdBUlUzdHU5SHg2ZkVxYnU1bGZCTF8yNVlVdmFJNlNKYXV1RjcyTk5STk9NYnFsQkNwbGk3RWFWWXRHZ3ZxZTk2b2ZIdE43NGYtM1ktMF9TcDF3eVBEVG9EdkVlZ0FFSHpLMHExbzEtSUw3aU5jQ1FwaFYzUdIBzgFBVV95cUxQNFlhaXdKOVktMFZBbzVpVmUtdnF1clFqZjVvOGZJSFJOdVB1d29FVWJpTUhKWmxTZUxSQ3lwZkp6SHpLdnJWR1pfd0NNdEpXVldxNW90aFpfUGhuS1FDVkdBbUExNGY5X01SZXJuUk10c0NvWTQ4RWt2d0JCcDJ0SnNJY3F5ZktrNmhYbzMzTThCRWNIbDN1QnBaUGhtTVFGMjR3dFVrQXYzNjE3YWM3WlVxdW1SOTROX1FuY3Z2UVpQTVY0WGxKRUhqYXJXdw?oc=5",
+     "title": "IFC buys 3.6% stake in Porto Saúde for $80 million"
+    }
+   ],
+   "ids": [
+    "7818a365fe7c"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "IFC buys 3.6% stake in Porto Saúde for $80 million",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "e64e78718116",
+   "title": "Antes de separar Arezzo e Soma, Azzas reparte a Farm para \"destravar valor\" da marca",
+   "link": "https://exame.com/invest/mercados/antes-de-separar-arezzo-e-soma-azzas-reparte-a-farm-para-destravar-valor-da-marca/",
+   "published": "2026-12-02T09:06:37+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Exame",
+     "link": "https://exame.com/invest/mercados/antes-de-separar-arezzo-e-soma-azzas-reparte-a-farm-para-destravar-valor-da-marca/",
+     "title": "Antes de separar Arezzo e Soma, Azzas reparte a Farm para \"destravar valor\" da marca"
+    }
+   ],
+   "ids": [
+    "e64e78718116"
+   ],
+   "snippet": "Assembleia de 23 de dezembro antecipa a divisão de Birman e Jatahy na grife",
+   "prescore": 2.0,
+   "headline": "Antes de separar Arezzo e Soma, Azzas reparte a Farm para \"destravar valor\" da marca",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Assembleia de 23 de dezembro antecipa a divisão de Birman e Jatahy na grife",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "1efbb0594e6b",
+   "title": "Novo app da Caixa vira caça a 'dinheiro esquecido'; veja como consultar seu saldo",
+   "link": "https://exame.com/invest/minhas-financas/novo-app-da-caixa-vira-caca-a-dinheiro-esquecido-veja-como-consultar-seu-saldo/",
+   "published": "2026-12-02T09:05:45+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Exame",
+     "link": "https://exame.com/invest/minhas-financas/novo-app-da-caixa-vira-caca-a-dinheiro-esquecido-veja-como-consultar-seu-saldo/",
+     "title": "Novo app da Caixa vira caça a 'dinheiro esquecido'; veja como consultar seu saldo"
+    }
+   ],
+   "ids": [
+    "1efbb0594e6b"
+   ],
+   "snippet": "Caixa diz que os valores são do próprio cliente e não um golpe nem um resgate especial; veja como conferir se há saldo em seu nome",
+   "prescore": 2.0,
+   "headline": "Novo app da Caixa vira caça a 'dinheiro esquecido'; veja como consultar seu saldo",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Caixa diz que os valores são do próprio cliente e não um golpe nem um resgate especial; veja como conferir se há saldo em seu nome",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "6e8fc17580d9",
+   "title": "MDB reprova ideia de movimento político com participação de Tarcísio",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mdb-reprova-ideia-de-movimento-politico-com-participacao-de-tarcisio.shtml",
+   "published": "2026-12-02T09:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mdb-reprova-ideia-de-movimento-politico-com-participacao-de-tarcisio.shtml",
+     "title": "MDB reprova ideia de movimento político com participação de Tarcísio"
+    }
+   ],
+   "ids": [
+    "6e8fc17580d9"
+   ],
+   "snippet": "O MDB reprovou a ideia do deputado federal Alceu Moreira (RS) de incluir o governador de São Paulo , Tarcísio de Freitas (Republicanos), em um novo movimento político que pretende criar. Leia mais (12/02/2026 - 06h00)",
+   "prescore": 2.0,
+   "headline": "MDB reprova ideia de movimento político com participação de Tarcísio",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O MDB reprovou a ideia do deputado federal Alceu Moreira (RS) de incluir o governador de São Paulo , Tarcísio de Freitas (Republicanos), em um novo movimento político que pretende criar. Leia mais (12/02/2026 - 06h00)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "ec6b343c602c",
+   "title": "Alesp turbina salários com penduricalhos, e 216 funcionários ganham mais que Tarcísio",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alesp-turbina-salarios-com-penduricalhos-e-216-funcionarios-ganham-mais-que-tarcisio.shtml",
+   "published": "2026-12-02T07:03:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alesp-turbina-salarios-com-penduricalhos-e-216-funcionarios-ganham-mais-que-tarcisio.shtml",
+     "title": "Alesp turbina salários com penduricalhos, e 216 funcionários ganham mais que Tarcísio"
+    }
+   ],
+   "ids": [
+    "ec6b343c602c"
+   ],
+   "snippet": "Um grupo de 216 funcionários da Alesp (Assembleia Legislativa de São Paulo ) recebeu mais do que o governador Tarcísio de Freitas ( Republicanos ) após ter os salários turbinados por penduricalhos no mês de outubro. Leia mais (12/02/2026 - 04h03)",
+   "prescore": 2.0,
+   "headline": "Alesp turbina salários com penduricalhos, e 216 funcionários ganham mais que Tarcísio",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Um grupo de 216 funcionários da Alesp (Assembleia Legislativa de São Paulo ) recebeu mais do que o governador Tarcísio de Freitas ( Republicanos ) após ter os salários turbinados por penduricalhos no mês de outubro. Leia mais (12/02/2026 - 04h03)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "70b5058ca408",
+   "title": "Projeto para estabelecer regras para redes sociais nas eleições trava na Câmara e deve ficar para 2027",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/projeto-para-estabelecer-regras-para-redes-sociais-nas-eleicoes-trava-na-camara-e-deve-ficar-para-2027.shtml",
+   "published": "2026-12-02T07:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/projeto-para-estabelecer-regras-para-redes-sociais-nas-eleicoes-trava-na-camara-e-deve-ficar-para-2027.shtml",
+     "title": "Projeto para estabelecer regras para redes sociais nas eleições trava na Câmara e deve ficar para 2027"
+    }
+   ],
+   "ids": [
+    "70b5058ca408"
+   ],
+   "snippet": "A promessa de uma lei sobre a propaganda eleitoral nas redes sociais para impedir o favorecimento a candidatos específicos e dar mais transparência sobre os algoritmos das empresas travou na Câmara dos Deputados e deve ficar para 2027, segundo líderes partidários. O adiamento pode permitir que a direita tenha mais poder para influenciar a elaboração das regras ou até interditar o debate. Leia mais (12/02/2026 - 04h00)",
+   "prescore": 2.0,
+   "headline": "Projeto para estabelecer regras para redes sociais nas eleições trava na Câmara e deve ficar para 2027",
+   "category": "politica",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A promessa de uma lei sobre a propaganda eleitoral nas redes sociais para impedir o favorecimento a candidatos específicos e dar mais transparência sobre os algoritmos das empresas travou na Câmara dos Deputados e deve ficar para 2027, segundo líderes partidários. O adiamento pode permitir que a direita tenha mais poder para influenciar a elaboração das regras ou até interditar o debate. Leia mais",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "5e3ffb7076cf",
+   "title": "Warren Buffett em 15 frases: os ensinamentos do 'Oráculo de Omaha'",
+   "link": "https://exame.com/invest/mercados/warren-buffett-em-15-frases-os-ensinamentos-do-oraculo-de-omaha/",
+   "published": "2026-12-02T06:44:32+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Exame",
+     "link": "https://exame.com/invest/mercados/warren-buffett-em-15-frases-os-ensinamentos-do-oraculo-de-omaha/",
+     "title": "Warren Buffett em 15 frases: os ensinamentos do 'Oráculo de Omaha'"
+    }
+   ],
+   "ids": [
+    "5e3ffb7076cf"
+   ],
+   "snippet": "Conhecido como Oráculo de Omaha, o bilionário morreu aos 96 anos e influenciou gerações de investidores",
+   "prescore": 2.0,
+   "headline": "Warren Buffett em 15 frases: os ensinamentos do 'Oráculo de Omaha'",
+   "category": "mercados",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Conhecido como Oráculo de Omaha, o bilionário morreu aos 96 anos e influenciou gerações de investidores",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "8867574abf80",
+   "title": "MLB begins player lockout after failing to reach new labor deal",
+   "link": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html",
+   "published": "2026-12-02T05:34:20+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html",
+     "title": "MLB begins player lockout after failing to reach new labor deal"
+    }
+   ],
+   "ids": [
+    "8867574abf80"
+   ],
+   "snippet": "Major League Baseball began a lockout of its players from 12:01 a.m. ET Wednesday after failing to reach a new labor deal with the MLBPA.",
+   "prescore": 2.0,
+   "headline": "MLB begins player lockout after failing to reach new labor deal",
+   "category": "mna",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Major League Baseball began a lockout of its players from 12:01 a.m. ET Wednesday after failing to reach a new labor deal with the MLBPA.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "34c08e313973",
+   "title": "Por que a Ativa tirou o Mercado Livre da carteira mesmo com recorde na Black Friday",
+   "link": "https://exame.com/invest/mercados/por-que-a-ativa-tirou-o-mercado-livre-da-carteira-mesmo-com-recorde-na-black-friday/",
+   "published": "2026-12-02T05:00:40+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Exame",
+     "link": "https://exame.com/invest/mercados/por-que-a-ativa-tirou-o-mercado-livre-da-carteira-mesmo-com-recorde-na-black-friday/",
+     "title": "Por que a Ativa tirou o Mercado Livre da carteira mesmo com recorde na Black Friday"
+    }
+   ],
+   "ids": [
+    "34c08e313973"
+   ],
+   "snippet": "Corretora vê trimestre dependente de dezembro, mas segue otimista no longo prazo",
+   "prescore": 2.0,
+   "headline": "Por que a Ativa tirou o Mercado Livre da carteira mesmo com recorde na Black Friday",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Corretora vê trimestre dependente de dezembro, mas segue otimista no longo prazo",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "c91fb67477ec",
+   "title": "INSS libera novos pagamentos nesta quarta-feira, 2; consulte o calendário",
+   "link": "https://exame.com/invest/minhas-financas/inss-libera-novos-pagamentos-nesta-quarta-feira-2-consulte-o-calendario/",
+   "published": "2026-12-02T05:00:39+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Exame",
+     "link": "https://exame.com/invest/minhas-financas/inss-libera-novos-pagamentos-nesta-quarta-feira-2-consulte-o-calendario/",
+     "title": "INSS libera novos pagamentos nesta quarta-feira, 2; consulte o calendário"
+    }
+   ],
+   "ids": [
+    "c91fb67477ec"
+   ],
+   "snippet": "Benefícios previdenciários variam conforme as regras de cálculo, com teto de R$ 8.475,55 em 2026",
+   "prescore": 2.0,
+   "headline": "INSS libera novos pagamentos nesta quarta-feira, 2; consulte o calendário",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Benefícios previdenciários variam conforme as regras de cálculo, com teto de R$ 8.475,55 em 2026",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "8b2f22490c13",
+   "title": "'Short stay' com imposto de hotel? Hospedagem em AirBnB pode ficar mais cara: entenda",
+   "link": "https://exame.com/invest/minhas-financas/short-stay-com-imposto-de-hotel-hospedagem-em-airbnb-pode-ficar-mais-cara-entenda/",
+   "published": "2026-12-02T05:00:22+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Exame",
+     "link": "https://exame.com/invest/minhas-financas/short-stay-com-imposto-de-hotel-hospedagem-em-airbnb-pode-ficar-mais-cara-entenda/",
+     "title": "'Short stay' com imposto de hotel? Hospedagem em AirBnB pode ficar mais cara: entenda"
+    }
+   ],
+   "ids": [
+    "8b2f22490c13"
+   ],
+   "snippet": "Proprietários que ultrapassarem determinados limites de faturamento e quantidade de imóveis terão de recolher IBS e CBS a partir de 2027",
+   "prescore": 2.0,
+   "headline": "'Short stay' com imposto de hotel? Hospedagem em AirBnB pode ficar mais cara: entenda",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Proprietários que ultrapassarem determinados limites de faturamento e quantidade de imóveis terão de recolher IBS e CBS a partir de 2027",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "09d86de33279",
+   "title": "Trabuco repetirá Levy? Ibiuna lembra 2015 e adota otimismo comedido com novo ministro",
+   "link": "https://exame.com/invest/mercados/trabuco-repetira-levy-ibiuna-lembra-2015-e-adota-otimismo-comedido-com-novo-ministro/",
+   "published": "2026-12-02T05:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Exame",
+     "link": "https://exame.com/invest/mercados/trabuco-repetira-levy-ibiuna-lembra-2015-e-adota-otimismo-comedido-com-novo-ministro/",
+     "title": "Trabuco repetirá Levy? Ibiuna lembra 2015 e adota otimismo comedido com novo ministro"
+    }
+   ],
+   "ids": [
+    "09d86de33279"
+   ],
+   "snippet": "Carta aos cotistas avisa que um ministro com credibilidade e sem base política tem alcance limitado",
+   "prescore": 2.0,
+   "headline": "Trabuco repetirá Levy? Ibiuna lembra 2015 e adota otimismo comedido com novo ministro",
+   "category": "politica",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Carta aos cotistas avisa que um ministro com credibilidade e sem base política tem alcance limitado",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  }
+ ],
+ "deals": [
   {
    "id": "131be843063a",
    "title": "QI Tech compra a Finaxis para crescer em administração e custódia",
@@ -11948,53 +11829,6 @@
     "value": "não divulgado",
     "stage": "Concluído",
     "sector": "Petróleo e gás / perfuração offshore",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "b88892f0caca",
-   "title": "OpenAI corta meta de captação e adia IPO para 2027",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaUJYUS1QZ0pOR25La3pwc3ZSMFU1R2JsaDNCcXVTcW1raUlmMnEtN19mVmU1Ty1hNTdpRWF0ZFpuODZ4WlhHSUozbnFUQXVsU245SUlkaWJ6N3Jsa3BzNHBzVHd2WHFCelpldi1QdTZGUV9xSFhONkE0SkRvWmdLTW1hOA?oc=5",
-   "published": "2026-12-01T12:17:26+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "SpaceMoney",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaUJYUS1QZ0pOR25La3pwc3ZSMFU1R2JsaDNCcXVTcW1raUlmMnEtN19mVmU1Ty1hNTdpRWF0ZFpuODZ4WlhHSUozbnFUQXVsU245SUlkaWJ6N3Jsa3BzNHBzVHd2WHFCelpldi1QdTZGUV9xSFhONkE0SkRvWmdLTW1hOA?oc=5",
-     "title": "OpenAI corta meta de captação e adia IPO para 2027"
-    }
-   ],
-   "ids": [
-    "b88892f0caca"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "OpenAI corta meta de captação e adia IPO para 2027",
-   "category": "mna",
-   "importance": 6,
-   "importance_reason": "Adiamento de IPO de grande referência global.",
-   "summary": "A OpenAI reduziu a meta de captação e adiou seu IPO para 2027, segundo a SpaceMoney.",
-   "involves": "OpenAI",
-   "interpretation": "Reflete as dificuldades de captação após o IPO da Anthropic.",
-   "impact": "Menos oferta de IA no curto prazo; pressão sobre avaliações privadas.",
-   "sentiment": "negativo",
-   "entities": [
-    "OpenAI"
-   ],
-   "tags": [
-    "OpenAI",
-    "IPO",
-    "captação"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "IPO",
-    "buyer": "",
-    "target": "OpenAI",
-    "value": "não divulgado",
-    "stage": "Anunciado",
-    "sector": "Tecnologia / IA",
     "advisors": "não divulgado"
    },
    "ai": true
@@ -12976,7 +12810,7 @@
   },
   {
    "id": "d1bf6c5166ca",
-   "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal",
+   "title": "Two Trump-Linked Crypto Firms Soar After Restructuring Deal",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3dBNEpHRS1iQUttX29SX3lDcWotRmNjSmphMjlGMGtGY0U3NHhuMVQxNl9TMTVmMi1LZk03Ymh4cnRCdHU1aWlNb0IybkZoZDAyUzdSQVRUUW5Ob29ySnhOSDFJMFFZb09DTVEtdFdzdnNEVjNvOFJ0RTI3c3dIbWdxYTV5cExVUUdMcWZXRllCMXRDWTUzclZoYkh0YjFadzdpTXlSMTJST0hiWU5kdW52SQ?oc=5",
    "published": "2026-12-01T21:09:25+00:00",
    "region": "INTL",
@@ -12984,7 +12818,7 @@
     {
      "source": "Bloomberg",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3dBNEpHRS1iQUttX29SX3lDcWotRmNjSmphMjlGMGtGY0U3NHhuMVQxNl9TMTVmMi1LZk03Ymh4cnRCdHU1aWlNb0IybkZoZDAyUzdSQVRUUW5Ob29ySnhOSDFJMFFZb09DTVEtdFdzdnNEVjNvOFJ0RTI3c3dIbWdxYTV5cExVUUdMcWZXRllCMXRDWTUzclZoYkh0YjFadzdpTXlSMTJST0hiWU5kdW52SQ?oc=5",
-     "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal"
+     "title": "Two Trump-Linked Crypto Firms Soar After Restructuring Deal"
     }
    ],
    "ids": [
@@ -13107,6 +12941,45 @@
    "ai": false
   },
   {
+   "id": "bb6ee2e7250b",
+   "title": "Acionistas do Magazine Luiza aprovam retirada de 'poison pill' de estatuto",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/acionistas-do-magazine-luiza-aprovam-retirada-de-poison-pill-de-estatuto.shtml",
+   "published": "2026-12-02T22:58:38+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/acionistas-do-magazine-luiza-aprovam-retirada-de-poison-pill-de-estatuto.shtml",
+     "title": "Acionistas do Magazine Luiza aprovam retirada de 'poison pill' de estatuto"
+    },
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/acionistas-do-magazine-luiza-aprovam-retirada-de-poison-pill-de-estatuto-ccgg/",
+     "title": "Acionistas do Magazine Luiza (MGLU3) aprovam retirada de “poison pill” de estatuto"
+    }
+   ],
+   "ids": [
+    "bb6ee2e7250b",
+    "d5bfaf8eeac8"
+   ],
+   "snippet": "Acionistas do Magazine Luiza aprovaram nesta quarta-feira (2), em assembleia geral extraordinária, mudanças no estatuto social da companhia, incluindo a exclusão da obrigação de OPA (oferta pública de aquisição) de ações no caso de atingimento de participação relevante. Leia mais (12/02/2026 - 20h35)",
+   "prescore": 7.5,
+   "headline": "Acionistas do Magazine Luiza aprovam retirada de 'poison pill' de estatuto",
+   "category": "mna",
+   "importance": 5,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Acionistas do Magazine Luiza aprovaram nesta quarta-feira (2), em assembleia geral extraordinária, mudanças no estatuto social da companhia, incluindo a exclusão da obrigação de OPA (oferta pública de aquisição) de ações no caso de atingimento de participação relevante. Leia mais (12/02/2026 - 20h35)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "ef91121552b9",
    "title": "QI Tech Expande Operações com Aquisição da Finaxis, Reforçando Presença em Fundos de Investimento e Aguardando Aval do Banco Central para Nova Compra",
    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOSUVYVHhibTJzdW83TkRkYXBRNlk2YmpheXBFVmpOaFBKM1hOMVFSdTl3Y09oLTVDT2Z1Rnh4cHY5T2RyV0F2WTVQMDVxODFvN2hqWUpsTXc5Z1BybkRLMGlyZmhhN2JXOTV1QWNGeFU0dmhCcnhKcFotSWt1dDVSaGNGVm9GS3FmQjZ1NzV2cTFNZGpTaFIteVZjRkRIUnNNelgxeTliTjNEaEtTU2ctMDBPbTZCV2VYRkRKNmtVTVJKOWFmMHllSWJvNC1RR3lYN1A2c2Rybm1XUU9DWkFVRmhiQ0hPaU12RUZMTG5YODBCTUtjemRoTWx3aHlkOTVsZ2h5aDVrMjBCVXFMMGgzQw?oc=5",
@@ -13190,7 +13063,7 @@
    "id": "0cafd118e92d",
    "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
-   "published": "2026-12-02T15:51:00+00:00",
+   "published": "2026-12-02T16:22:58+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -13425,6 +13298,39 @@
    "ai": false
   },
   {
+   "id": "49493ab32b5e",
+   "title": "Nasdaq IPOs Eclipse NYSE, Shopping For Consumer M&A",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-deals-12-2-2026-video",
+   "published": "2026-12-02T22:49:34+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-deals-12-2-2026-video",
+     "title": "Nasdaq IPOs Eclipse NYSE, Shopping For Consumer M&A"
+    }
+   ],
+   "ids": [
+    "49493ab32b5e"
+   ],
+   "snippet": "A weekly, midday program that delivers high-impact, editorially driven coverage of the most important corporate transactions shaping the global market. Today's guests: NASDAQ CEO Adena Friedman, Prelude Growth Partners Co-Founder & Managing Partner Neda Daneshzadeh, Advent International Managing Partner Tricia Glynn, Bain & Company Co-Head of US Consumer & Retail Investing Vertical Emily Miller, and Evercore Head of Equity Capital Markets Kristy Grippi. (Source: Bloomberg)",
+   "prescore": 5.8,
+   "headline": "Nasdaq IPOs Eclipse NYSE, Shopping For Consumer M&A",
+   "category": "mna",
+   "importance": 4,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A weekly, midday program that delivers high-impact, editorially driven coverage of the most important corporate transactions shaping the global market. Today's guests: NASDAQ CEO Adena Friedman, Prelude Growth Partners Co-Founder & Managing Partner Neda Daneshzadeh, Advent International Managing Partner Tricia Glynn, Bain & Company Co-Head of US Consumer & Retail Investing Vertical Emily Miller, a",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "1eabaa2ac027",
    "title": "Northern Star Assessing New Takeover Bid From Gold Fields",
    "link": "https://www.bloomberg.com/news/articles/2026-12-02/northern-star-says-hasn-t-formed-view-on-latest-gold-fields-bid",
@@ -13480,72 +13386,6 @@
    "importance": 4,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "O Grupo Dolly, dono do refrigerante que virou febre entre os consumidores de renda menor, entrou com pedido de recuperação extrajudicial na Justiça de São Paulo na terça-feira (1), para renegociar R$ 88 milhões em dívidas. É a nova tentativa de reestruturação do conglomerado, que passou oito anos em recuperação judicial, encerrada em maio deste […]",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "bf2365f01286",
-   "title": "Brazil’s Patria Buys UnitedHealth Assets in $1 Billion Deal",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-patria-buys-unitedhealth-assets-in-1-billion-deal",
-   "published": "2026-12-02T21:26:24+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-patria-buys-unitedhealth-assets-in-1-billion-deal",
-     "title": "Brazil’s Patria Buys UnitedHealth Assets in $1 Billion Deal"
-    }
-   ],
-   "ids": [
-    "bf2365f01286"
-   ],
-   "snippet": "Brazilian alternative asset manager Patria Investments Ltd completed its acquisition of UnitedHealth Group Inc.’s healthcare businesses in Chile and Colombia in a deal valued at about $1 billion, expanding its regional presence as the US insurer retreats from South America.",
-   "prescore": 5.8,
-   "headline": "Brazil’s Patria Buys UnitedHealth Assets in $1 Billion Deal",
-   "category": "mna",
-   "importance": 4,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Brazilian alternative asset manager Patria Investments Ltd completed its acquisition of UnitedHealth Group Inc.’s healthcare businesses in Chile and Colombia in a deal valued at about $1 billion, expanding its regional presence as the US insurer retreats from South America.",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "eeba99e0f645",
-   "title": "It Takes A Globe To Do An IPO: Grippi",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-02/it-take-a-globe-to-do-an-ipo-grippi-video",
-   "published": "2026-12-02T20:25:35+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-02/it-take-a-globe-to-do-an-ipo-grippi-video",
-     "title": "It Takes A Globe To Do An IPO: Grippi"
-    }
-   ],
-   "ids": [
-    "eeba99e0f645"
-   ],
-   "snippet": "Kristy Grippi, head of equity capital markets at Evercore, joins Dani Burger on “Bloomberg Deals.” They discuss the massive IPOs in 2026, the pipeline for 2027, and industrials. (Source: Bloomberg)",
-   "prescore": 5.8,
-   "headline": "It Takes A Globe To Do An IPO: Grippi",
-   "category": "mna",
-   "importance": 4,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Kristy Grippi, head of equity capital markets at Evercore, joins Dani Burger on “Bloomberg Deals.” They discuss the massive IPOs in 2026, the pipeline for 2027, and industrials. (Source: Bloomberg)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -13728,39 +13568,6 @@
    "ai": false
   },
   {
-   "id": "c07c8a0cb7c4",
-   "title": "FalconX estuda nova captação de recursos enquanto avalia IPO nos EUA",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUTBCOGdoUmMzbU9kLXpsTUw2VmRLOXdFQzJHMWc2MmtYQm9JYXFmTDNPUXpiWHV0Y2ZiUWRHZnQxRXowdFlqVVl0c2JtcEE2ODJvbklTSEItdFFRZHZQTEV0b1o3b2JMT0wzd0RhazlOd2cyOTRvNFVEbTZJUFVFakFqQ3RWd0N4cFJ2SnFIT3R5cjZkQzEyN0pyYW05UmlBbmJBaXhzRnFYMndQVVBMeHI1Vk9hSmpDa2lFWTVwWmV4QV9OaHQ2eC1n?oc=5",
-   "published": "2026-12-02T19:48:01+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "CoinDesk",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUTBCOGdoUmMzbU9kLXpsTUw2VmRLOXdFQzJHMWc2MmtYQm9JYXFmTDNPUXpiWHV0Y2ZiUWRHZnQxRXowdFlqVVl0c2JtcEE2ODJvbklTSEItdFFRZHZQTEV0b1o3b2JMT0wzd0RhazlOd2cyOTRvNFVEbTZJUFVFakFqQ3RWd0N4cFJ2SnFIT3R5cjZkQzEyN0pyYW05UmlBbmJBaXhzRnFYMndQVVBMeHI1Vk9hSmpDa2lFWTVwWmV4QV9OaHQ2eC1n?oc=5",
-     "title": "FalconX estuda nova captação de recursos enquanto avalia IPO nos EUA"
-    }
-   ],
-   "ids": [
-    "c07c8a0cb7c4"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "FalconX estuda nova captação de recursos enquanto avalia IPO nos EUA",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "9278d4ba807e",
    "title": "Plataformas digitais precisam de regras de “fair play”, defende presidente do Cade",
    "link": "https://neofeed.com.br/poder/plataformas-digitais-precisam-de-regras-de-fair-play-defende-presidente-do-cade/",
@@ -13893,6 +13700,72 @@
    "ai": false
   },
   {
+   "id": "00cb5f2c776e",
+   "title": "Brazil's Patria completes acquisition of UnitedHealth assets in Chile, Colombia",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdlZub3R2ZFowY0FSRnU3M0FITEVSYjFrMzlTVlhrTzJKOTJhckU1RWdtcFZvTXRkOWVVMW1Hbjltb1UyOU9TQ0VDd3YzMXRTWUZ3bzJmeklueDMwUUJibmpfNzdOS1VCeEJSWi1yLVY1SjJwY1diTjF6QTRwTS1ja2xqX3hwUUxUWTl1MFNZR2RNcVNqbTJrekZ4YmRiNmwyV3BqdXFCbTRiV0pEMG9QQlNzM0RfVnVIWHpIRmp5MDRCaXVKN3c?oc=5",
+   "published": "2026-12-02T23:49:43+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdlZub3R2ZFowY0FSRnU3M0FITEVSYjFrMzlTVlhrTzJKOTJhckU1RWdtcFZvTXRkOWVVMW1Hbjltb1UyOU9TQ0VDd3YzMXRTWUZ3bzJmeklueDMwUUJibmpfNzdOS1VCeEJSWi1yLVY1SjJwY1diTjF6QTRwTS1ja2xqX3hwUUxUWTl1MFNZR2RNcVNqbTJrekZ4YmRiNmwyV3BqdXFCbTRiV0pEMG9QQlNzM0RfVnVIWHpIRmp5MDRCaXVKN3c?oc=5",
+     "title": "Brazil's Patria completes acquisition of UnitedHealth assets in Chile, Colombia"
+    }
+   ],
+   "ids": [
+    "00cb5f2c776e"
+   ],
+   "snippet": "",
+   "prescore": 5.2,
+   "headline": "Brazil's Patria completes acquisition of UnitedHealth assets in Chile, Colombia",
+   "category": "mna",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "662e914a8e95",
+   "title": "Patria adquire ativos da UnitedHealth no Chile e na Colômbia em negócio de US$ 1 bilhão",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM3lEOUVKTFJOMDV5bGpuY3dmMjVWXzlsQXU1eWlLeFpWM3NSRVlfeEVOUlJtbGtaTHF6azZjekxVek5DSDRTVFNMd2hwRE9lUjhUeWVZeTlRaTV1ZXVTdUllN3dja1F1SFhCNzU0YjBIN0ppUzduMmV3MWdqSTEtcmVyUjVwdG5Nb24tTl94cERhZG1FRFZ5RWFteEpkS1RUc2o5MTY3WlFWRGZRYjRDdk9paXhMWDllM0FKOTBtWUFpU1pYWDZNaHdR0gHeAUFVX3lxTE5MMGhYYzZlWEpWUExwQ0VNcVNkQVgyeElPeXBJdl9NVWJaQlluVThhMzIwSVVZcEZia0kzXzBIWnpDX00wdFZYWGVSRk11Ui1Fbmk4RDVwbFJ3aXBUdXdSSGxSaDJBWm81aFpKRXFvdU1UNmJ5Qnd3cDlVUHl6Z3BoTl9hcEx3b1o2RUpSeHBtenFRSk94UHlOM1JDUVhZczdaOXpvODFrRGVaVFhHcDN4eHRwNFVkdVNkN2xIamFyQzc0aWpFNm1lT2dEc29JN1R5bldRSHpPam43UUU2QQ?oc=5",
+   "published": "2026-12-02T23:09:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Bloomberg Línea",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM3lEOUVKTFJOMDV5bGpuY3dmMjVWXzlsQXU1eWlLeFpWM3NSRVlfeEVOUlJtbGtaTHF6azZjekxVek5DSDRTVFNMd2hwRE9lUjhUeWVZeTlRaTV1ZXVTdUllN3dja1F1SFhCNzU0YjBIN0ppUzduMmV3MWdqSTEtcmVyUjVwdG5Nb24tTl94cERhZG1FRFZ5RWFteEpkS1RUc2o5MTY3WlFWRGZRYjRDdk9paXhMWDllM0FKOTBtWUFpU1pYWDZNaHdR0gHeAUFVX3lxTE5MMGhYYzZlWEpWUExwQ0VNcVNkQVgyeElPeXBJdl9NVWJaQlluVThhMzIwSVVZcEZia0kzXzBIWnpDX00wdFZYWGVSRk11Ui1Fbmk4RDVwbFJ3aXBUdXdSSGxSaDJBWm81aFpKRXFvdU1UNmJ5Qnd3cDlVUHl6Z3BoTl9hcEx3b1o2RUpSeHBtenFRSk94UHlOM1JDUVhZczdaOXpvODFrRGVaVFhHcDN4eHRwNFVkdVNkN2xIamFyQzc0aWpFNm1lT2dEc29JN1R5bldRSHpPam43UUU2QQ?oc=5",
+     "title": "Patria adquire ativos da UnitedHealth no Chile e na Colômbia em negócio de US$ 1 bilhão"
+    }
+   ],
+   "ids": [
+    "662e914a8e95"
+   ],
+   "snippet": "",
+   "prescore": 5.2,
+   "headline": "Patria adquire ativos da UnitedHealth no Chile e na Colômbia em negócio de US$ 1 bilhão",
+   "category": "mna",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "98ca3300180d",
    "title": "EXCLUSIVE: MMG poised to sell Brazilian nickel mine equity stake as it seeks EU approval of Anglo American deal",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWVrNmQ5aG1jNGYyQnhCaVRJQWRSZ3p4cjNVa2ZIN3NyOEVzaEVhemFYUDhwMXFJcWY1ODNNZHpIYUttZnktZnlGWXdaQzczVV9fVzNOYnVka0JzZXZuZ3hzRE9GN2U5RW5uZnltc3E0aWhGNndpdmJkNHBRNTAxM2Fvak9Ja1IyR1dLYkV2Rnhwbl9oN01WQ1pvRkY3OE1NZHlHSFhWSDI4U0pCWDlIdWFBS3RKQk1uaVMxYlhB?oc=5",
@@ -13905,20 +13778,20 @@
      "title": "EXCLUSIVE: MMG poised to sell Brazilian nickel mine equity stake as it seeks EU approval of Anglo American deal"
     },
     {
-     "source": "CNA",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWUFTNU50QUE0QkJoMVV3c3FjeGJraVJFaG82c0Q2dmNYRl8yS3AtaXVrV0JYLUk5Zk1vWkhHakFhWk01SFdLaWNZa09HbjRfbmppN1M3Sk00eXNueTZpYWMxT3ZBejJVVFJQVDNLdW9lZ01SX1ZqSzgza1VhbUN5REYyeDhJODdqbFJOd0Z0ZGdYaU8wZkpGQUI3YVRRUS1jUFZUSVljVURnejN0bEtrU2JXbUVkQzNIZ1lsb2lhZTMyUlJWREdIVk05eHhkeWdKNGRseDNqX0FoeU1Ya09j?oc=5",
-     "title": "Exclusive-MMG eyes sale of equity stake in Brazilian nickel mine to get EU approval for Anglo American deal"
-    },
-    {
      "source": "TradingView",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb0dQejktcUtQMHJEM1AyLV9Zak1GS1pBOF9nVGRrUE9DTGZYWlphS2dHT1NpRlJsc0xmaDNoQ1A5SlVORUdmVlpMZW1QUUtVU3FabXRXYlcwZWdXRk5EOUhzcmFQTkN0ZVZ0dWs3YjdDOG9lbzJRaGVFcGJQeWllTE5CcG4yVjBzWUx2LXlsMjlwMVd1MzRFY3YxZ3BhU1VTUjM4VzFfQWVuMEhUTklKUDAwNk9DNk42aDQwY2VCRG5TMGtSM0gwWUNCS3dPYU04SG5EdmpQbXI?oc=5",
      "title": "MMG set to sell Brazilian nickel mine stake, seeking E.U. approval of Anglo deal"
+    },
+    {
+     "source": "CNA",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWUFTNU50QUE0QkJoMVV3c3FjeGJraVJFaG82c0Q2dmNYRl8yS3AtaXVrV0JYLUk5Zk1vWkhHakFhWk01SFdLaWNZa09HbjRfbmppN1M3Sk00eXNueTZpYWMxT3ZBejJVVFJQVDNLdW9lZ01SX1ZqSzgza1VhbUN5REYyeDhJODdqbFJOd0Z0ZGdYaU8wZkpGQUI3YVRRUS1jUFZUSVljVURnejN0bEtrU2JXbUVkQzNIZ1lsb2lhZTMyUlJWREdIVk05eHhkeWdKNGRseDNqX0FoeU1Ya09j?oc=5",
+     "title": "Exclusive-MMG eyes sale of equity stake in Brazilian nickel mine to get EU approval for Anglo American deal"
     }
    ],
    "ids": [
     "98ca3300180d",
-    "4a2e2b92adf2",
-    "ff4b035e79e2"
+    "ff4b035e79e2",
+    "4a2e2b92adf2"
    ],
    "snippet": "",
    "prescore": 5.2,
@@ -14334,28 +14207,61 @@
    "ai": false
   },
   {
-   "id": "7d5e8c948ce1",
-   "title": "HomeFront Brands Acquires Bloomin' Blinds, Its Second Acquisition of 2026",
-   "link": "https://www.prnewswire.com/news-releases/homefront-brands-acquires-bloomin-blinds-its-second-acquisition-of-2026-302954985.html",
+   "id": "243fe43c37cc",
+   "title": "Wealthcare Announces Acquisition of Bucket List Wealth Management & Senior Financial Security, Adding $450 Million in AUM/A",
+   "link": "https://www.prnewswire.com/news-releases/wealthcare-announces-acquisition-of-bucket-list-wealth-management--senior-financial-security-adding-450-million-in-auma-302954903.html",
    "published": "2026-12-02T14:00:00+00:00",
    "region": "INTL",
    "outlets": [
     {
      "source": "PR Newswire (M&A)",
-     "link": "https://www.prnewswire.com/news-releases/homefront-brands-acquires-bloomin-blinds-its-second-acquisition-of-2026-302954985.html",
-     "title": "HomeFront Brands Acquires Bloomin' Blinds, Its Second Acquisition of 2026"
+     "link": "https://www.prnewswire.com/news-releases/wealthcare-announces-acquisition-of-bucket-list-wealth-management--senior-financial-security-adding-450-million-in-auma-302954903.html",
+     "title": "Wealthcare Announces Acquisition of Bucket List Wealth Management & Senior Financial Security, Adding $450 Million in AUM/A"
     }
    ],
    "ids": [
-    "7d5e8c948ce1"
+    "243fe43c37cc"
    ],
-   "snippet": "Window covering repair, sales, installation and motorization specialized franchise joins HomeFront's home services portfolio; Kristopher Stuart to serve as Brand Chairman and Danessa Itaya named Brand President HUNTERSVILLE, N.C., Dec. 2, 2026 /PRNewswire/ -- HomeFront Brands, a...",
+   "snippet": "WEST CHESTER, Pa., Dec. 2, 2026 /PRNewswire/ -- Wealthcare Advisory Partners LLC (Wealthcare), a technology-enabled RIA supporting independent financial advisors, today announced the acquisition of Bucket List Wealth Management and Senior Financial Security, adding $450 million in assets...",
    "prescore": 5.0,
-   "headline": "HomeFront Brands Acquires Bloomin' Blinds, Its Second Acquisition of 2026",
+   "headline": "Wealthcare Announces Acquisition of Bucket List Wealth Management & Senior Financial Security, Adding $450 Million in AUM/A",
    "category": "mna",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Window covering repair, sales, installation and motorization specialized franchise joins HomeFront's home services portfolio; Kristopher Stuart to serve as Brand Chairman and Danessa Itaya named Brand President HUNTERSVILLE, N.C., Dec. 2, 2026 /PRNewswire/ -- HomeFront Brands, a...",
+   "summary": "WEST CHESTER, Pa., Dec. 2, 2026 /PRNewswire/ -- Wealthcare Advisory Partners LLC (Wealthcare), a technology-enabled RIA supporting independent financial advisors, today announced the acquisition of Bucket List Wealth Management and Senior Financial Security, adding $450 million in assets...",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "8e05abc8e1a8",
+   "title": "China Bond Redemption Drives Fund Losses, Record ETF Outflows",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/china-bond-redemption-drives-fund-losses-record-etf-outflows",
+   "published": "2026-12-03T00:00:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-03/china-bond-redemption-drives-fund-losses-record-etf-outflows",
+     "title": "China Bond Redemption Drives Fund Losses, Record ETF Outflows"
+    }
+   ],
+   "ids": [
+    "8e05abc8e1a8"
+   ],
+   "snippet": "A selloff in Chinese corporate bonds has triggered record redemptions at some funds, rattling the wealth management industry.",
+   "prescore": 4.8,
+   "headline": "China Bond Redemption Drives Fund Losses, Record ETF Outflows",
+   "category": "internacional",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A selloff in Chinese corporate bonds has triggered record redemptions at some funds, rattling the wealth management industry.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14494,6 +14400,45 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "bd7d7bede33e",
+   "title": "Justiça manda bloquear R$ 1,5 milhão de leilão de tríplex em Guarujá para pagar Lula",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/justica-manda-bloquear-r-15-milhao-de-leilao-de-triplex-em-guaruja-para-pagar-lula.shtml",
+   "published": "2026-12-02T17:28:11+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/justica-manda-bloquear-r-15-milhao-de-leilao-de-triplex-em-guaruja-para-pagar-lula.shtml",
+     "title": "Justiça manda bloquear R$ 1,5 milhão de leilão de tríplex em Guarujá para pagar Lula"
+    },
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/02/justica-bloqueia-r-15-milhao-de-leilao-do-triplex-no-guaruja-para-ressarcir-familia-de-lula.ghtml",
+     "title": "Justiça bloqueia R$ 1,5 milhão de leilão do triplex no Guarujá para ressarcir família de Lula"
+    }
+   ],
+   "ids": [
+    "bd7d7bede33e",
+    "c47ae44d9a53"
+   ],
+   "snippet": "A Justiça de São Paulo mandou bloquear mais de R$ 1,5 milhão recebido pelo Grupo Metha (antiga Construtora OAS) no leilão do tríplex de Guarujá , no litoral de São Paulo. Leia mais (12/02/2026 - 20h18)",
+   "prescore": 4.5,
+   "headline": "Justiça manda bloquear R$ 1,5 milhão de leilão de tríplex em Guarujá para pagar Lula",
+   "category": "politica",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A Justiça de São Paulo mandou bloquear mais de R$ 1,5 milhão recebido pelo Grupo Metha (antiga Construtora OAS) no leilão do tríplex de Guarujá , no litoral de São Paulo. Leia mais (12/02/2026 - 20h18)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15002,45 +14947,6 @@
    "ai": false
   },
   {
-   "id": "90516ba140af",
-   "title": "Acionistas do Magazine Luiza aprovam retirada de “poison pill” de estatuto; entenda",
-   "link": "https://www.infomoney.com.br/mercados/acionistas-do-magazine-luiza-aprovam-retirada-de-poison-pill-de-estatuto-entenda/",
-   "published": "2026-12-02T21:54:59+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/mercados/acionistas-do-magazine-luiza-aprovam-retirada-de-poison-pill-de-estatuto-entenda/",
-     "title": "Acionistas do Magazine Luiza aprovam retirada de “poison pill” de estatuto; entenda"
-    },
-    {
-     "source": "Money Times",
-     "link": "https://www.moneytimes.com.br/acionistas-do-magazine-luiza-aprovam-retirada-de-poison-pill-de-estatuto-ccgg/",
-     "title": "Acionistas do Magazine Luiza (MGLU3) aprovam retirada de “poison pill” de estatuto"
-    }
-   ],
-   "ids": [
-    "90516ba140af",
-    "d5bfaf8eeac8"
-   ],
-   "snippet": "Dispositivo exigia que quem adquirisse ou se tornasse titular de 20% ou mais das ações da companhia deveria, em até 60 dias, fazer uma OPA por todas as ações The post Acionistas do Magazine Luiza aprovam retirada de “poison pill” de estatuto; entenda appeared first on InfoMoney .",
-   "prescore": 3.7,
-   "headline": "Acionistas do Magazine Luiza aprovam retirada de “poison pill” de estatuto; entenda",
-   "category": "mercados",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Dispositivo exigia que quem adquirisse ou se tornasse titular de 20% ou mais das ações da companhia deveria, em até 60 dias, fazer uma OPA por todas as ações The post Acionistas do Magazine Luiza aprovam retirada de “poison pill” de estatuto; entenda appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "d6bb35befe5d",
    "title": "MMG Considers Brazilian Nickel Mine Stake Sale for EU Deal Approval",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZWRUeFZJaXlWbHpTU0hmZS1pSEtxODVIMmxxVWhZV3NTWXZkR1JkanFlTFo0U1QtQmR3VUt3WS0xcE5GaGJSMUhtSEpUVVlPMmt4ZHVpOGNGOFczZ1ZqUlE0OW5tUVAwQ01yUUprRHJkWmlUb21wRjZHNFhrV21mMTEzZG82R3hFX1JwOEpDNlpSa1p4dWlFbm1OYzZSUmI5?oc=5",
@@ -15146,72 +15052,6 @@
    "ai": false
   },
   {
-   "id": "37b2588fc608",
-   "title": "U.S. Businesses Warned About Heightened Risks of China Investments",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemdmeW1JOUd0MzBabHRvZVg0YTVfQ21QZmZxeDhpa1B2cTJ0RkllbmJ3SWpuN2wteTlnVW9jY0h1N3l4ZGdWbjItZ0xxcWt2SGg5VW1yaU0xVG1vcmR1cG95Wm5aRXlUMGVZcWNTeVRxZVRPVUN4alc5WjFJWFcydjdyRmd2MWF1ZjJ1YmZZNFdoNEdQQlA3T2ZaYmdkVnlMVUNMckdNQ2otaXYwX0JGNUhB?oc=5",
-   "published": "2026-12-02T11:41:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemdmeW1JOUd0MzBabHRvZVg0YTVfQ21QZmZxeDhpa1B2cTJ0RkllbmJ3SWpuN2wteTlnVW9jY0h1N3l4ZGdWbjItZ0xxcWt2SGg5VW1yaU0xVG1vcmR1cG95Wm5aRXlUMGVZcWNTeVRxZVRPVUN4alc5WjFJWFcydjdyRmd2MWF1ZjJ1YmZZNFdoNEdQQlA3T2ZaYmdkVnlMVUNMckdNQ2otaXYwX0JGNUhB?oc=5",
-     "title": "U.S. Businesses Warned About Heightened Risks of China Investments"
-    }
-   ],
-   "ids": [
-    "37b2588fc608"
-   ],
-   "snippet": "",
-   "prescore": 3.6,
-   "headline": "U.S. Businesses Warned About Heightened Risks of China Investments",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "c69f6ca83419",
-   "title": "PODCAST: Warren Buffett, China space weapon and Alaska's smuggled beers case",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc040NnZrLUhEOENBZlZ2UU1YV3hobTA4LWd1TFplLW05dzdjVjFnUmdNNkxPWEM0ajRlSjQzOW1FcjE3UlhLb2VTQ3hmVEtfeVM3bndIMlI1cmk1Z3ZMUFJCN1ZwUmczeHRfdEc0cGxhNzUyZlNsLTFXeGwwSlNVdlZJMi1Sb0phTkFTa1Z3ZHNmUnQ3Q3VtS0R5N0dvdEY0UFdVc042TUFTZw?oc=5",
-   "published": "2026-12-02T11:29:01+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc040NnZrLUhEOENBZlZ2UU1YV3hobTA4LWd1TFplLW05dzdjVjFnUmdNNkxPWEM0ajRlSjQzOW1FcjE3UlhLb2VTQ3hmVEtfeVM3bndIMlI1cmk1Z3ZMUFJCN1ZwUmczeHRfdEc0cGxhNzUyZlNsLTFXeGwwSlNVdlZJMi1Sb0phTkFTa1Z3ZHNmUnQ3Q3VtS0R5N0dvdEY0UFdVc042TUFTZw?oc=5",
-     "title": "PODCAST: Warren Buffett, China space weapon and Alaska's smuggled beers case"
-    }
-   ],
-   "ids": [
-    "c69f6ca83419"
-   ],
-   "snippet": "",
-   "prescore": 3.6,
-   "headline": "PODCAST: Warren Buffett, China space weapon and Alaska's smuggled beers case",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "33ab9cd42560",
    "title": "Senado adia votação de projeto para acomodar políticos em agências reguladoras",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-adia-drible-a-lei-das-estatais-para-acomodar-aliados-de-lula-e-politicos-derrotados-nas-urnas.shtml",
@@ -15280,6 +15120,39 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "A Ford Motor está fazendo recall de 704 mil veículos utilitários esportivos nos Estados Unidos, pois eles podem permitir que gases de escapamento tóxicos, incluindo monóxido de carbono letal, entrem no interior do veículo quando o motor está em marcha lenta, após relatos de duas mortes relacionadas ao problema. Leia mais (12/02/2026 - 15h23)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "1dcf6be001a2",
+   "title": "Rep. LaLota: Nvidia Scrutiny Could Spur New Chip Restrictions",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/rep-lalota-scrutiny-could-spur-new-chip-restrictions-video",
+   "published": "2026-12-02T23:57:58+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-02/rep-lalota-scrutiny-could-spur-new-chip-restrictions-video",
+     "title": "Rep. LaLota: Nvidia Scrutiny Could Spur New Chip Restrictions"
+    }
+   ],
+   "ids": [
+    "1dcf6be001a2"
+   ],
+   "snippet": "Republican Representative Nick LaLota of New York says scrutiny of Nvidia CEO Jensen Huang could build support across the aisle in Congress for tighter restrictions on advanced chip exports to China. Rep. LaLota also discusses the possibility of further congressional hearings, the defense authorization bill and FISA renewal, and predicts a version of a congressional stock trading ban will reach the House floor next week. He speaks with Kailey Leinz and Joe Mathieu on Bloomberg's Balance of Power. (Source: Bloomberg)",
+   "prescore": 3.4,
+   "headline": "Rep. LaLota: Nvidia Scrutiny Could Spur New Chip Restrictions",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Republican Representative Nick LaLota of New York says scrutiny of Nvidia CEO Jensen Huang could build support across the aisle in Congress for tighter restrictions on advanced chip exports to China. Rep. LaLota also discusses the possibility of further congressional hearings, the defense authorization bill and FISA renewal, and predicts a version of a congressional stock trading ban will reach th",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15379,72 +15252,6 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Rep. French Hill, a Republican from Arkansas and chair of the House Financial Services Committee, says he is focused on finding out why some of Nvidia's advanced AI chips were diverted to China. He also speaks about the House passing a landmark energy permitting bill, avoiding a government shutdown, and the impact of Warren Buffett. (Source: Bloomberg)",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "5086848ceadb",
-   "title": "Congress Passes Landmark Bill to Overhaul Energy Permitting",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-02/congress-passes-landmark-bill-to-overhaul-permitting-video",
-   "published": "2026-12-02T19:21:27+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-02/congress-passes-landmark-bill-to-overhaul-permitting-video",
-     "title": "Congress Passes Landmark Bill to Overhaul Energy Permitting"
-    }
-   ],
-   "ids": [
-    "5086848ceadb"
-   ],
-   "snippet": "Republican Senator Shelley Moore Capito of West Virginia talked about the sweeping energy permitting bill Congress passed yesterday, government funding and Nvidia chips diverted to China. Capito said that impacts of the permitting reform could go into effect 'rather quickly,' and that the legislation is not getting rid of environmental parameters, but will streamline the process. Capito, who also sits on the Senate Commerce Committee, said that she still backs Commerce Secretary Howard Lutnick, despite questions surrounding how Nvidia chips made it to a Chinese facility, but urged transparency",
-   "prescore": 3.4,
-   "headline": "Congress Passes Landmark Bill to Overhaul Energy Permitting",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Republican Senator Shelley Moore Capito of West Virginia talked about the sweeping energy permitting bill Congress passed yesterday, government funding and Nvidia chips diverted to China. Capito said that impacts of the permitting reform could go into effect 'rather quickly,' and that the legislation is not getting rid of environmental parameters, but will streamline the process. Capito, who also ",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "43c0aa9ff3d9",
-   "title": "Boletim Cambial (02/12): Euro e Dólar PTAX",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NZERVdks4VnduRk5mSFJvN056ZGVYZ2czeGVBSnFobW9vLUtsQWw3d2Q4ZmI0T0NsZW14M0lyQVM0TnBFMzBnR3BTVXljNDRzekMtOU5wRDM?oc=5",
-   "published": "2026-12-02T16:30:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "TradeMap",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NZERVdks4VnduRk5mSFJvN056ZGVYZ2czeGVBSnFobW9vLUtsQWw3d2Q4ZmI0T0NsZW14M0lyQVM0TnBFMzBnR3BTVXljNDRzekMtOU5wRDM?oc=5",
-     "title": "Boletim Cambial (02/12): Euro e Dólar PTAX"
-    }
-   ],
-   "ids": [
-    "43c0aa9ff3d9"
-   ],
-   "snippet": "",
-   "prescore": 3.4,
-   "headline": "Boletim Cambial (02/12): Euro e Dólar PTAX",
-   "category": "mercados",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15594,53 +15401,26 @@
    "ai": false
   },
   {
-   "id": "4242e7dfe28e",
-   "title": "Os motivos que levaram Lula a adiar indicação ao STF para 2027",
-   "link": "https://www.infomoney.com.br/politica/os-motivos-que-levaram-lula-a-adiar-indicacao-ao-stf-para-2027/",
-   "published": "2026-12-02T21:49:53+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/politica/os-motivos-que-levaram-lula-a-adiar-indicacao-ao-stf-para-2027/",
-     "title": "Os motivos que levaram Lula a adiar indicação ao STF para 2027"
-    }
-   ],
-   "ids": [
-    "4242e7dfe28e"
-   ],
-   "snippet": "Presidente recua de decisão após não conseguir costurar um entendimento The post Os motivos que levaram Lula a adiar indicação ao STF para 2027 appeared first on InfoMoney .",
-   "prescore": 3.2,
-   "headline": "Os motivos que levaram Lula a adiar indicação ao STF para 2027",
-   "category": "politica",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Presidente recua de decisão após não conseguir costurar um entendimento The post Os motivos que levaram Lula a adiar indicação ao STF para 2027 appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "8a5c89ba600e",
    "title": "Economia em 2027: a virada de petróleo e IA na nova equação do PIB global",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYVZzNlNnOGFTbzQwRWxrd2VNaTRpdmtwSUU2Ym1xbnNfZkxEc1ItOE54QzFOdVl4aVFCNElzMkJseEtGZTdOaVBjMVRUY2NWWm5pdnRPNXB1bW44ckNfdHpEaE5tcnBGX01sSFZJb2hEa0FLLVpTZE5SX0dpUnlrelRZRFpYanVfQjlndGZ6Mm5mcFNpYnI3LU5tR19SeHFaaXgtZ3RhdUlGQmdwaE1YbnVHQm9wSVl4MXJwQm9FcFJTZ1NWOHB0aWx5Z3RicU5K?oc=5",
-   "published": "2026-12-02T21:05:18+00:00",
+   "published": "2026-12-02T21:00:00+00:00",
    "region": "BR",
    "outlets": [
     {
      "source": "Estadão",
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYVZzNlNnOGFTbzQwRWxrd2VNaTRpdmtwSUU2Ym1xbnNfZkxEc1ItOE54QzFOdVl4aVFCNElzMkJseEtGZTdOaVBjMVRUY2NWWm5pdnRPNXB1bW44ckNfdHpEaE5tcnBGX01sSFZJb2hEa0FLLVpTZE5SX0dpUnlrelRZRFpYanVfQjlndGZ6Mm5mcFNpYnI3LU5tR19SeHFaaXgtZ3RhdUlGQmdwaE1YbnVHQm9wSVl4MXJwQm9FcFJTZ1NWOHB0aWx5Z3RicU5K?oc=5",
      "title": "Economia em 2027: a virada de petróleo e IA na nova equação do PIB global"
+    },
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU2thb05tWDRjWkpiQnNrTW1WdHMwRFJPOFVpeW05LWxLTDRSbWZsbGQ1Mlh2WHhxTmJCcWtEOVI0YXh6ZWhaNVFrSHlDVm05TzN6Zk1qQ2RLb1lvR2Nua2FNZ0t3N01wRUNTLXBkcDlJazdBSnFVaTVGOGg1aUZwMlk4UmlQMEVmNmczeFUyWk1zUGk1RjNxb0U4RTlteWQtbGl6XzJYVTREemduWHlUZ0hGd1hXaXJCc2VKaXJWdGJnVFAzNVHSAcsBQVVfeXFMUGdCYnJ2QzBHNEd6emZaMU8wZWxuM1E2dS1STTJqbkZTbHdoamRTRk1XNFJBZWlnUzk4LS00THVxeFFfUUxOZl8wQWt3SW80b1JrM3pPTzJCQTNtcXRDMVo2SnlWYkYyS2o4VGRfTVEzSE4tZWJ1UU1PUGY0TlRUTTk3X0FqZ1REd20yekFOUXR3U25YSWtuMzltd0dqMmdiN3BjVWFJMzJMOVhlbTA2OW1BSlQtbEJONVQ1ZWgwdVY3SGstd2xoWURQZDg?oc=5",
+     "title": "Economia em 2027: a virada de petróleo e IA na nova equação do PIB global"
     }
    ],
    "ids": [
-    "8a5c89ba600e"
+    "8a5c89ba600e",
+    "6a875be9b714"
    ],
    "snippet": "",
    "prescore": 3.2,
@@ -15825,28 +15605,61 @@
    "ai": false
   },
   {
-   "id": "8d3f0724b4dc",
-   "title": "Petrobras to Buy 42% Stake in Neomille for R$2.8 Billion, Re-entering Ethanol and Eyeing SAF Feedstock - Avi-Go",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LYlpyV2NBdVlLS0JTdS1nWWlqaTF6MGNNQTR6Wi1iM1JBc0hVQ0wwdXNzUGVrNFU1cWlfblVKZnc3Y0dsWDJmS1FURGRfZU1pTHFRLXNSTTU0andDdkhjWnhqZndXSWxvRU9zNWJ4MC1NSDQ?oc=5",
-   "published": "2026-12-02T11:02:44+00:00",
+   "id": "d4e0fb67bcd5",
+   "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+   "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+   "published": "2026-12-02T23:16:08+00:00",
    "region": "INTL",
    "outlets": [
     {
-     "source": "Avi-Go",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LYlpyV2NBdVlLS0JTdS1nWWlqaTF6MGNNQTR6Wi1iM1JBc0hVQ0wwdXNzUGVrNFU1cWlfblVKZnc3Y0dsWDJmS1FURGRfZU1pTHFRLXNSTTU0andDdkhjWnhqZndXSWxvRU9zNWJ4MC1NSDQ?oc=5",
-     "title": "Petrobras to Buy 42% Stake in Neomille for R$2.8 Billion, Re-entering Ethanol and Eyeing SAF Feedstock - Avi-Go"
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+     "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’"
     }
    ],
    "ids": [
-    "8d3f0724b4dc"
+    "d4e0fb67bcd5"
    ],
-   "snippet": "",
-   "prescore": 3.2,
-   "headline": "Petrobras to Buy 42% Stake in Neomille for R$2.8 Billion, Re-entering Ethanol and Eyeing SAF Feedstock - Avi-Go",
+   "snippet": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
+   "prescore": 3.0,
+   "headline": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
+   "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "591fd058fbb3",
+   "title": "Quênia vira produtor de petróleo com início das operações de campo em Turkana",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/quenia-vira-produtor-de-petroleo-com-inicio-das-operacoes-de-campo-em-turkana.shtml",
+   "published": "2026-12-02T23:15:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/quenia-vira-produtor-de-petroleo-com-inicio-das-operacoes-de-campo-em-turkana.shtml",
+     "title": "Quênia vira produtor de petróleo com início das operações de campo em Turkana"
+    }
+   ],
+   "ids": [
+    "591fd058fbb3"
+   ],
+   "snippet": "O Quênia tornou-se oficialmente um país produtor de petróleo nesta quarta-feira (2), quando o presidente William Ruto deu início ao escoamento de petróleo bruto de um campo da Gulf Energy no estado de Turkana, no norte do país. Leia mais (12/02/2026 - 20h15)",
+   "prescore": 3.0,
+   "headline": "Quênia vira produtor de petróleo com início das operações de campo em Turkana",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O Quênia tornou-se oficialmente um país produtor de petróleo nesta quarta-feira (2), quando o presidente William Ruto deu início ao escoamento de petróleo bruto de um campo da Gulf Energy no estado de Turkana, no norte do país. Leia mais (12/02/2026 - 20h15)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15880,39 +15693,6 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Numa noite de outubro de 2008, Hank Paulson, então secretário do Tesouro dos EUA, estava dormindo depois de um longo dia de reuniões, até que recebeu um telefonema de um tal de Warren. Num primeiro momento, ele achou que era o Warren que prestava vários serviços para sua mãe. Mas não, era Warren Buffett, o mais respeitado investidor do planeta. Buffett trazia uma ideia que ajudaria os EUA a se rec",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "d4e0fb67bcd5",
-   "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
-   "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-   "published": "2026-12-02T23:01:25+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-     "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’"
-    }
-   ],
-   "ids": [
-    "d4e0fb67bcd5"
-   ],
-   "snippet": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
-   "prescore": 3.0,
-   "headline": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16519,7 +16299,7 @@
   },
   {
    "id": "c5672386ab41",
-   "title": "Lula deixa indicação do STF para 2027 após reunião com Alcolumbre",
+   "title": "Lula deixa indicação ao STF para 2027 e amplia desfalque recorde na corte",
    "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-avisa-aliados-que-deixara-indicacao-do-stf-para-2027.shtml",
    "published": "2026-12-02T15:14:00+00:00",
    "region": "BR",
@@ -16527,19 +16307,19 @@
     {
      "source": "Folha",
      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-avisa-aliados-que-deixara-indicacao-do-stf-para-2027.shtml",
-     "title": "Lula deixa indicação do STF para 2027 após reunião com Alcolumbre"
+     "title": "Lula deixa indicação ao STF para 2027 e amplia desfalque recorde na corte"
     }
    ],
    "ids": [
     "c5672386ab41"
    ],
-   "snippet": "O presidente Lula ( PT ) avisou a aliados que sua indicação para a vaga aberta no STF (Supremo Tribunal Federal) ficará para o ano que vem. A decisão foi comunicada após uma reunião com o presidente do Senado , Davi Alcolumbre ( União Brasil -AP) Leia mais (12/02/2026 - 12h14)",
+   "snippet": "Sem consenso sobre a vaga aberta há mais de um ano no STF (Supremo Tribunal Federal), o presidente Lula ( PT ) avisou a aliados que a indicação para o cargo ficará para o ano que vem. Leia mais (12/02/2026 - 12h14)",
    "prescore": 3.0,
-   "headline": "Lula deixa indicação do STF para 2027 após reunião com Alcolumbre",
+   "headline": "Lula deixa indicação ao STF para 2027 e amplia desfalque recorde na corte",
    "category": "politica",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "O presidente Lula ( PT ) avisou a aliados que sua indicação para a vaga aberta no STF (Supremo Tribunal Federal) ficará para o ano que vem. A decisão foi comunicada após uma reunião com o presidente do Senado , Davi Alcolumbre ( União Brasil -AP) Leia mais (12/02/2026 - 12h14)",
+   "summary": "Sem consenso sobre a vaga aberta há mais de um ano no STF (Supremo Tribunal Federal), o presidente Lula ( PT ) avisou a aliados que a indicação para o cargo ficará para o ano que vem. Leia mais (12/02/2026 - 12h14)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16617,6 +16397,270 @@
    "ai": false
   },
   {
+   "id": "f75122997ab4",
+   "title": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure",
+   "published": "2026-12-03T00:13:25+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure",
+     "title": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure"
+    }
+   ],
+   "ids": [
+    "f75122997ab4"
+   ],
+   "snippet": "Gold held a gain as weaker-than-expected US labor data eased some worries about further Federal Reserve interest-rate hikes, ahead of another key jobs report later this week.",
+   "prescore": 2.8,
+   "headline": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Gold held a gain as weaker-than-expected US labor data eased some worries about further Federal Reserve interest-rate hikes, ahead of another key jobs report later this week.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "a69ca17f011a",
+   "title": "Bank of Canada Too Hawkish As Tariffs Hit, RBC’s Lascelles Says",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/bank-of-canada-too-hawkish-as-tariffs-hit-rbc-s-lascelles-says",
+   "published": "2026-12-03T00:10:04+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-03/bank-of-canada-too-hawkish-as-tariffs-hit-rbc-s-lascelles-says",
+     "title": "Bank of Canada Too Hawkish As Tariffs Hit, RBC’s Lascelles Says"
+    }
+   ],
+   "ids": [
+    "a69ca17f011a"
+   ],
+   "snippet": "The Bank of Canada is raising interest rates “a bit more than they need to” amid signs of weakness in an economy facing US tariffs, RBC Global Asset Management Chief Economist Eric Lascelles said, a week ahead of the central bank’s final rate decision of 2026.",
+   "prescore": 2.8,
+   "headline": "Bank of Canada Too Hawkish As Tariffs Hit, RBC’s Lascelles Says",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "The Bank of Canada is raising interest rates “a bit more than they need to” amid signs of weakness in an economy facing US tariffs, RBC Global Asset Management Chief Economist Eric Lascelles said, a week ahead of the central bank’s final rate decision of 2026.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "6da7501a659d",
+   "title": "Canadian Banks Report Strong Earnings",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-03/canadian-banks-report-strong-earnings-video",
+   "published": "2026-12-03T00:02:44+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-03/canadian-banks-report-strong-earnings-video",
+     "title": "Canadian Banks Report Strong Earnings"
+    }
+   ],
+   "ids": [
+    "6da7501a659d"
+   ],
+   "snippet": "Canadian banks continue to turn in strong earnings reports. Christine Dobby, Canada finance reporter for Bloomberg News, talks about the sector's outlook at Bay Street Edition Live in Toronto, an exclusive event for Bloomberg.com subscribers. (Source: Bloomberg)",
+   "prescore": 2.8,
+   "headline": "Canadian Banks Report Strong Earnings",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Canadian banks continue to turn in strong earnings reports. Christine Dobby, Canada finance reporter for Bloomberg News, talks about the sector's outlook at Bay Street Edition Live in Toronto, an exclusive event for Bloomberg.com subscribers. (Source: Bloomberg)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "308b5d4e9f8a",
+   "title": "Singapore Swap Rate Gap Will Narrow From Record, Strategists Say",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/singapore-swap-rate-gap-will-narrow-from-record-strategists-say",
+   "published": "2026-12-03T00:00:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-03/singapore-swap-rate-gap-will-narrow-from-record-strategists-say",
+     "title": "Singapore Swap Rate Gap Will Narrow From Record, Strategists Say"
+    }
+   ],
+   "ids": [
+    "308b5d4e9f8a"
+   ],
+   "snippet": "Singapore’s swap rates are poised to rise from a record low relative to their US peers as tighter domestic liquidity and solid credit growth put upward pressure on local borrowing costs, according to strategists.",
+   "prescore": 2.8,
+   "headline": "Singapore Swap Rate Gap Will Narrow From Record, Strategists Say",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Singapore’s swap rates are poised to rise from a record low relative to their US peers as tighter domestic liquidity and solid credit growth put upward pressure on local borrowing costs, according to strategists.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "7141eda3fdb2",
+   "title": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUNHYTRDeHlxOGRYWUlpRHdUY2swREFSQXlBLTZ2czZGeDFsOTdUZXk5eURZX3d4cndmekFvUUlJdU9kbGluZXVBUUwzY0FubUZRRDRsRG5adHBCVW10cU84ZXRFT1lleDZtbDVLVnB0T01GRGFUUkRadGlRZFdXTXVLcUhQQVFDX0FZOXJJa05SYjM0RFVIZlphUlAzdnlqVzRHMjFtWUkzWFlRa3Rxd1dlYw?oc=5",
+   "published": "2026-12-02T23:57:40+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUNHYTRDeHlxOGRYWUlpRHdUY2swREFSQXlBLTZ2czZGeDFsOTdUZXk5eURZX3d4cndmekFvUUlJdU9kbGluZXVBUUwzY0FubUZRRDRsRG5adHBCVW10cU84ZXRFT1lleDZtbDVLVnB0T01GRGFUUkRadGlRZFdXTXVLcUhQQVFDX0FZOXJJa05SYjM0RFVIZlphUlAzdnlqVzRHMjFtWUkzWFlRa3Rxd1dlYw?oc=5",
+     "title": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise"
+    }
+   ],
+   "ids": [
+    "7141eda3fdb2"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "eef927967439",
+   "title": "Who Will Replace Bank of Canada Governor Macklem?",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/who-will-replace-bank-of-canada-governor-macklem-video",
+   "published": "2026-12-02T23:54:30+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-02/who-will-replace-bank-of-canada-governor-macklem-video",
+     "title": "Who Will Replace Bank of Canada Governor Macklem?"
+    }
+   ],
+   "ids": [
+    "eef927967439"
+   ],
+   "snippet": "The search to replace Bank of Canada Governor Tiff Macklem has begun. He'll step down when his term ends in June. Erik Hertzberg, our Bank of Canada and fiscal policy reporter, talks about who the leading candidates are at Bay Street Edition Live, an exclusive event for Bloomberg.com subscribers in Toronto. (Source: Bloomberg)",
+   "prescore": 2.8,
+   "headline": "Who Will Replace Bank of Canada Governor Macklem?",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "The search to replace Bank of Canada Governor Tiff Macklem has begun. He'll step down when his term ends in June. Erik Hertzberg, our Bank of Canada and fiscal policy reporter, talks about who the leading candidates are at Bay Street Edition Live, an exclusive event for Bloomberg.com subscribers in Toronto. (Source: Bloomberg)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "a629bce5c283",
+   "title": "Pictet Says US 10-Year Yield May Briefly Hit 5.5% Before Sliding",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/pictet-says-us-10-year-yield-may-briefly-hit-5-5-before-sliding",
+   "published": "2026-12-02T23:36:18+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-02/pictet-says-us-10-year-yield-may-briefly-hit-5-5-before-sliding",
+     "title": "Pictet Says US 10-Year Yield May Briefly Hit 5.5% Before Sliding"
+    }
+   ],
+   "ids": [
+    "a629bce5c283"
+   ],
+   "snippet": "Pictet Asset Management says the yield on the 10-year Treasury could “briefly” reach 5.5% next year, surpassing its peak at the height of the October selloff in US government debt.",
+   "prescore": 2.8,
+   "headline": "Pictet Says US 10-Year Yield May Briefly Hit 5.5% Before Sliding",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Pictet Asset Management says the yield on the 10-year Treasury could “briefly” reach 5.5% next year, surpassing its peak at the height of the October selloff in US government debt.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "ff201ba80b43",
+   "title": "Interest Rates May Be Higher Than Needed, Says RBC's Lascelles",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/rates-may-be-higher-than-needed-says-rbc-s-lascelles-video",
+   "published": "2026-12-02T23:09:37+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-02/rates-may-be-higher-than-needed-says-rbc-s-lascelles-video",
+     "title": "Interest Rates May Be Higher Than Needed, Says RBC's Lascelles"
+    }
+   ],
+   "ids": [
+    "ff201ba80b43"
+   ],
+   "snippet": "Eric Lascelles, chief economist for RBC Wealth Management, says the Bank of Canada may be raising interest rates more than they need to. He speaks to Bloomberg's Christine Dobby at Bay Street Edition Live in Toronto. (Source: Bloomberg)",
+   "prescore": 2.8,
+   "headline": "Interest Rates May Be Higher Than Needed, Says RBC's Lascelles",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Eric Lascelles, chief economist for RBC Wealth Management, says the Bank of Canada may be raising interest rates more than they need to. He speaks to Bloomberg's Christine Dobby at Bay Street Edition Live in Toronto. (Source: Bloomberg)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "f73f5098204a",
    "title": "Latest Oil Market News and Analysis for Dec. 3",
    "link": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3",
@@ -16632,13 +16676,13 @@
    "ids": [
     "f73f5098204a"
    ],
-   "snippet": "Oil extended a two-day advance after a report of an increase in clashes between the US and Iran over the Strait of Hormuz.",
+   "snippet": "Oil rose for a third day on signs of an escalation in clashes between the US and Iran over the Strait of Hormuz.",
    "prescore": 2.8,
    "headline": "Latest Oil Market News and Analysis for Dec. 3",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Oil extended a two-day advance after a report of an increase in clashes between the US and Iran over the Strait of Hormuz.",
+   "summary": "Oil rose for a third day on signs of an escalation in clashes between the US and Iran over the Strait of Hormuz.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16815,41 +16859,8 @@
    "ai": false
   },
   {
-   "id": "7141eda3fdb2",
-   "title": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUNHYTRDeHlxOGRYWUlpRHdUY2swREFSQXlBLTZ2czZGeDFsOTdUZXk5eURZX3d4cndmekFvUUlJdU9kbGluZXVBUUwzY0FubUZRRDRsRG5adHBCVW10cU84ZXRFT1lleDZtbDVLVnB0T01GRGFUUkRadGlRZFdXTXVLcUhQQVFDX0FZOXJJa05SYjM0RFVIZlphUlAzdnlqVzRHMjFtWUkzWFlRa3Rxd1dlYw?oc=5",
-   "published": "2026-12-02T22:24:31+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUNHYTRDeHlxOGRYWUlpRHdUY2swREFSQXlBLTZ2czZGeDFsOTdUZXk5eURZX3d4cndmekFvUUlJdU9kbGluZXVBUUwzY0FubUZRRDRsRG5adHBCVW10cU84ZXRFT1lleDZtbDVLVnB0T01GRGFUUkRadGlRZFdXTXVLcUhQQVFDX0FZOXJJa05SYjM0RFVIZlphUlAzdnlqVzRHMjFtWUkzWFlRa3Rxd1dlYw?oc=5",
-     "title": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise"
-    }
-   ],
-   "ids": [
-    "7141eda3fdb2"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "680027007132",
-   "title": "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap",
+   "title": "Stocks in Asia Post Modest Gains, Oil Advances: Markets Wrap",
    "link": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
    "published": "2026-12-02T22:03:46+00:00",
    "region": "INTL",
@@ -16857,19 +16868,19 @@
     {
      "source": "Bloomberg",
      "link": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
-     "title": "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap"
+     "title": "Stocks in Asia Post Modest Gains, Oil Advances: Markets Wrap"
     }
    ],
    "ids": [
     "680027007132"
    ],
-   "snippet": "Asian stocks were poised for modest gains Thursday after a mixed session on Wall Street, where investors rotated out of chipmakers and into other sectors as optimism over the US economy supported sentiment.",
+   "snippet": "Asian stocks saw a modest gain in early trading following a divergent session on Wall Street, where a shift away from chipmakers stalled the rebound in the artificial intelligence trade. Oil climbed.",
    "prescore": 2.8,
-   "headline": "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap",
+   "headline": "Stocks in Asia Post Modest Gains, Oil Advances: Markets Wrap",
    "category": "mercados",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Asian stocks were poised for modest gains Thursday after a mixed session on Wall Street, where investors rotated out of chipmakers and into other sectors as optimism over the US economy supported sentiment.",
+   "summary": "Asian stocks saw a modest gain in early trading following a divergent session on Wall Street, where a shift away from chipmakers stalled the rebound in the artificial intelligence trade. Oil climbed.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -17046,39 +17057,6 @@
    "ai": false
   },
   {
-   "id": "c4b21ce8b73f",
-   "title": "Salesforce Slides 13% on Weak Revenue Outlook as AI Disruption Fears Grow | Closing Bell",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-02/salesforce-slides-on-weak-outlook-closing-bell-video",
-   "published": "2026-12-02T21:28:08+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-02/salesforce-slides-on-weak-outlook-closing-bell-video",
-     "title": "Salesforce Slides 13% on Weak Revenue Outlook as AI Disruption Fears Grow | Closing Bell"
-    }
-   ],
-   "ids": [
-    "c4b21ce8b73f"
-   ],
-   "snippet": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Carol Massar and Tim Stenovec. (Source: Bloomberg)",
-   "prescore": 2.8,
-   "headline": "Salesforce Slides 13% on Weak Revenue Outlook as AI Disruption Fears Grow | Closing Bell",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Carol Massar and Tim Stenovec. (Source: Bloomberg)",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "4a00aeb885f6",
    "title": "Cintas-UniFirst $5.5 Billion Deal to Face FTC Antitrust Suit",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajkwLTZsYS1FaERGcl9iRGozalllc0pBRmktQUp6LThVMVIybjlLR3J2VEVOSk1hbUdUcjA3UDdoVlhwVGFHMmRwd1M0akNZcWRxckZycDdjcHEzY0t6cHRMQXVQNHAtVmN6c3FKekVQWS1ta25FRWx1MUY5LTdPV2V0MHNZb3RpZXJ6aG1CbE9FQ3RwQjZ3SFZaZE92ckUzakV5VEVUckc4U1ZDOGlv?oc=5",
@@ -17098,6 +17076,72 @@
    "prescore": 2.8,
    "headline": "Cintas-UniFirst $5.5 Billion Deal to Face FTC Antitrust Suit",
    "category": "mna",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "090614b3a8a4",
+   "title": "Brazil’s Patria Buys UnitedHealth Assets in $1 Billion Deal",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWU1DSURwUUNGNUFhVVlhWnBYTkV3M0trcFExWEFKaUNON1N6WUN5X0d0SE4ydk9HdEppZ2hYUnluSzN1aHVuck9jYVBzVE9lZDVFbFgzclZkRW02bGJuOUxxUnBvMHNyaWhHa3F2R3QycW1xSHBubWkyWWRDeTlwb2hWemR4Nm1JTl9Na0xSQ2M0VlNXOUp0dHRBYzF1N2xMSVBkR0FVb1lsSjZzaGc?oc=5",
+   "published": "2026-12-02T21:26:24+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWU1DSURwUUNGNUFhVVlhWnBYTkV3M0trcFExWEFKaUNON1N6WUN5X0d0SE4ydk9HdEppZ2hYUnluSzN1aHVuck9jYVBzVE9lZDVFbFgzclZkRW02bGJuOUxxUnBvMHNyaWhHa3F2R3QycW1xSHBubWkyWWRDeTlwb2hWemR4Nm1JTl9Na0xSQ2M0VlNXOUp0dHRBYzF1N2xMSVBkR0FVb1lsSjZzaGc?oc=5",
+     "title": "Brazil’s Patria Buys UnitedHealth Assets in $1 Billion Deal"
+    }
+   ],
+   "ids": [
+    "090614b3a8a4"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Brazil’s Patria Buys UnitedHealth Assets in $1 Billion Deal",
+   "category": "mna",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "0a8c18273a2a",
+   "title": "Databricks in Talks for $232 Billion Value With New Funding",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlFQZDYxMmFuWEY1bFRRSl81WlJ3Z2V2cjV6dm53cEFaSVBocndTMTFUUmFmRzkwS1ZlVGRvVVpGM0dhb1RrM09fZkJMeUdsQUp4RWVKeko5NVdvdFdXeDVTdlhjaEdpRkFwVnlPU2dMTUtpS2dtR3MzQ2pMOHFtMjYwbmVCd29MN2JVVzFCdzl0Qld1M3Bpa2hRcjktQmNobVpmY1ZTMVRPR0lFNVE?oc=5",
+   "published": "2026-12-02T21:14:26+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlFQZDYxMmFuWEY1bFRRSl81WlJ3Z2V2cjV6dm53cEFaSVBocndTMTFUUmFmRzkwS1ZlVGRvVVpGM0dhb1RrM09fZkJMeUdsQUp4RWVKeko5NVdvdFdXeDVTdlhjaEdpRkFwVnlPU2dMTUtpS2dtR3MzQ2pMOHFtMjYwbmVCd29MN2JVVzFCdzl0Qld1M3Bpa2hRcjktQmNobVpmY1ZTMVRPR0lFNVE?oc=5",
+     "title": "Databricks in Talks for $232 Billion Value With New Funding"
+    }
+   ],
+   "ids": [
+    "0a8c18273a2a"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Databricks in Talks for $232 Billion Value With New Funding",
+   "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -17134,6 +17178,45 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "A escolha de Luiz Carlos Trabuco para o Ministério da Fazenda no quarto mandato do presidente Luiz Inácio Lula da Silva (PT) agradou ao mercado financeiro, mas também provocou críticas de grupos da esquerda, diante da perspectiva de um ajuste fiscal mais rigoroso. Para alguns críticos, a indicação representaria um “estelionato eleitoral”. Na avaliação de […]",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "d4ff9ca86e44",
+   "title": "Shutdown Talks Pick Up as Democrats Press to Limit Iran War",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0t5dUhyeWwxZHdmX2NsbzRIZ1pid25HNUFGdnl4emdOc0tlVmR4d3hHdHFqV2ZuQU1Na09MWjZtVzNXU2pxU2VwZlNpdzl4ZGVXNDdDREdtTzdoQ2NHaWp1YzJMbk4yMG5GYXRtLWxaOTF4YlJVRWNhcHF4cmRndXV4ZnYtOVRUT29MTkRUeDNxM1JhdVpiX3JlQjVhaFF5ODJTLVNWR01wWFNLeVVB?oc=5",
+   "published": "2026-12-02T21:07:49+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0t5dUhyeWwxZHdmX2NsbzRIZ1pid25HNUFGdnl4emdOc0tlVmR4d3hHdHFqV2ZuQU1Na09MWjZtVzNXU2pxU2VwZlNpdzl4ZGVXNDdDREdtTzdoQ2NHaWp1YzJMbk4yMG5GYXRtLWxaOTF4YlJVRWNhcHF4cmRndXV4ZnYtOVRUT29MTkRUeDNxM1JhdVpiX3JlQjVhaFF5ODJTLVNWR01wWFNLeVVB?oc=5",
+     "title": "Shutdown Talks Pick Up as Democrats Press to Limit Iran War"
+    },
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-02/shutdown-talks-pick-up-as-democrats-press-to-limit-iran-war",
+     "title": "Shutdown Talks Pick Up as Democrats Press to Limit Iran War"
+    }
+   ],
+   "ids": [
+    "d4ff9ca86e44",
+    "e2498f495272"
+   ],
+   "snippet": "Congressional talks aimed at averting a looming government shutdown intensified Wednesday as Democrats pressed for restrictions on US military action against Iran.",
+   "prescore": 2.8,
+   "headline": "Shutdown Talks Pick Up as Democrats Press to Limit Iran War",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Congressional talks aimed at averting a looming government shutdown intensified Wednesday as Democrats pressed for restrictions on US military action against Iran.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -17200,39 +17283,6 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Fundo soberano dos Emirados Árabes ofereceu R$ 7,50 por ação para fazer uma OPA da companhia e elevar sua participação para cerca de 45% The post Acionista da Kepler Weber (KEPL3) considera oferta do Mubadala baixa e aponta risco de short squeeze da ação na Bolsa appeared first on Seu Dinheiro .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "87d9a3f4f4ff",
-   "title": "Virtu Scraps Sale of Brokerage Unit After Weighing Offers From PE Banks",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/virtu-scraps-sale-of-brokerage-unit-after-weighing-offers-from-pe-banks",
-   "published": "2026-12-02T20:31:03+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/virtu-scraps-sale-of-brokerage-unit-after-weighing-offers-from-pe-banks",
-     "title": "Virtu Scraps Sale of Brokerage Unit After Weighing Offers From PE Banks"
-    }
-   ],
-   "ids": [
-    "87d9a3f4f4ff"
-   ],
-   "snippet": "Virtu Financial Inc. has opted against offloading its agency brokerage arm, Virtu Execution Services, following a sale process conducted by Morgan Stanley, according to people with knowledge of the situation.",
-   "prescore": 2.8,
-   "headline": "Virtu Scraps Sale of Brokerage Unit After Weighing Offers From PE Banks",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Virtu Financial Inc. has opted against offloading its agency brokerage arm, Virtu Execution Services, following a sale process conducted by Morgan Stanley, according to people with knowledge of the situation.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -17675,28 +17725,28 @@
    "ai": false
   },
   {
-   "id": "c47ae44d9a53",
-   "title": "Justiça bloqueia R$ 1,5 milhão de leilão do triplex no Guarujá para ressarcir família de Lula",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/02/justica-bloqueia-r-15-milhao-de-leilao-do-triplex-no-guaruja-para-ressarcir-familia-de-lula.ghtml",
-   "published": "2026-12-02T17:28:11+00:00",
-   "region": "BR",
+   "id": "8b446986dacc",
+   "title": "Buffett’s Recipe for 96 Years: Coke, McDonald’s and Soft Serve",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdTlFUEJoYk5BVC1sdmFIMllkUU9OVEV5bjRuMkV0NnRCZnpObUJSeG5yd1NMNjJ6VFd1TFpOWFRVbVZPOHcwODhMYTRKVUpZeEVTLWVxSFBuQUQ5bEZWWWVQbEJyaW5WVzBtcUdaRkUwVzdNTWRGRXdSR0djSFFhTTdXcHJzZTVvdXNpR1c3dENta3RQTkgtWFllZXlaUlByUTdZUWVMbnlFNmFKZzFPbQ?oc=5",
+   "published": "2026-12-02T17:20:41+00:00",
+   "region": "INTL",
    "outlets": [
     {
-     "source": "g1",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/02/justica-bloqueia-r-15-milhao-de-leilao-do-triplex-no-guaruja-para-ressarcir-familia-de-lula.ghtml",
-     "title": "Justiça bloqueia R$ 1,5 milhão de leilão do triplex no Guarujá para ressarcir família de Lula"
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdTlFUEJoYk5BVC1sdmFIMllkUU9OVEV5bjRuMkV0NnRCZnpObUJSeG5yd1NMNjJ6VFd1TFpOWFRVbVZPOHcwODhMYTRKVUpZeEVTLWVxSFBuQUQ5bEZWWWVQbEJyaW5WVzBtcUdaRkUwVzdNTWRGRXdSR0djSFFhTTdXcHJzZTVvdXNpR1c3dENta3RQTkgtWFllZXlaUlByUTdZUWVMbnlFNmFKZzFPbQ?oc=5",
+     "title": "Buffett’s Recipe for 96 Years: Coke, McDonald’s and Soft Serve"
     }
    ],
    "ids": [
-    "c47ae44d9a53"
+    "8b446986dacc"
    ],
-   "snippet": "A Justiça de São Paulo determinou o bloqueio de R$ 1,5 milhão destinado ao Grupo Metha, antiga Construtora OAS, referente ao leilão do tríplex do Guarujá, no litoral paulista. O imóvel foi alvo de uma ação da Operação Lava Jato contra o presidente Luiz Inácio Lula da Silva (PT). A decisão atendeu a um pedido da defesa de Lula, que representa o espólio, ou seja, o patrimônio deixado pela ex-primeira-dama Marisa Letícia Lula da Silva, morta em fevereiro de 2017. O objetivo é garantir a devolução de valores pagos por Marisa Letícia por um apartamento no mesmo condomínio. A Justiça já havia determ",
+   "snippet": "",
    "prescore": 2.8,
-   "headline": "Justiça bloqueia R$ 1,5 milhão de leilão do triplex no Guarujá para ressarcir família de Lula",
-   "category": "politica",
+   "headline": "Buffett’s Recipe for 96 Years: Coke, McDonald’s and Soft Serve",
+   "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "A Justiça de São Paulo determinou o bloqueio de R$ 1,5 milhão destinado ao Grupo Metha, antiga Construtora OAS, referente ao leilão do tríplex do Guarujá, no litoral paulista. O imóvel foi alvo de uma ação da Operação Lava Jato contra o presidente Luiz Inácio Lula da Silva (PT). A decisão atendeu a um pedido da defesa de Lula, que representa o espólio, ou seja, o patrimônio deixado pela ex-primeir",
+   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -17937,204 +17987,6 @@
    "is_deal": false,
    "deal": null,
    "ai": false
-  },
-  {
-   "id": "4e2406c185f2",
-   "title": "Northern Star Is Said to Mull Rejecting Gold Fields’ New Offer",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlNxd2F2VGI4UWZscWFvY204LUxiMGVfRGFxNlI5c3BlNGdGVGlHQnFBUk9UcnFNNXJFc2p2VUtIN1kzQ3h4aEk1X3M3SFZUTFEtZjZaT3BMUm10eUlmQ2lRdDBfMTA3WlJKMTA0TzlFQ2pOdzVGT0hYN1d3X0FCVE5ZOENFNzFlMDZzQ1EzT1BWSmhoeUl5bnNpWC13UDNjdW1XUXhtS253RDdlbzdWVEZB?oc=5",
-   "published": "2026-12-02T16:25:50+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlNxd2F2VGI4UWZscWFvY204LUxiMGVfRGFxNlI5c3BlNGdGVGlHQnFBUk9UcnFNNXJFc2p2VUtIN1kzQ3h4aEk1X3M3SFZUTFEtZjZaT3BMUm10eUlmQ2lRdDBfMTA3WlJKMTA0TzlFQ2pOdzVGT0hYN1d3X0FCVE5ZOENFNzFlMDZzQ1EzT1BWSmhoeUl5bnNpWC13UDNjdW1XUXhtS253RDdlbzdWVEZB?oc=5",
-     "title": "Northern Star Is Said to Mull Rejecting Gold Fields’ New Offer"
-    }
-   ],
-   "ids": [
-    "4e2406c185f2"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Northern Star Is Said to Mull Rejecting Gold Fields’ New Offer",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "976acaf818e0",
-   "title": "Emirados deixam grupo pela paz no Sudão em meio à disputa por comando da ONU",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRGcxcnNrMVh5bjNOLW4yal9SMlV0RjVUWnlyclBURDdfS1ZIbmU0Umo4ZGItQ0NZQmZkTEZuNURjc2NEYXNqRHZrRThHMk94OERKanpKa3JPNmY4aFZ6TEtkb2lULUhXdmFNa2lETmhwOGxuWkVTVTZoZkN2cndac0EyaTkwY2tUaWRzOWRCTnpsWmFOcThEOERjcFMzYU9uSVZKQndXV2lkMklkS0NPUi16Tnk0Q0d6RTF2ZHVkSFBPRHlud3RR0gHWAUFVX3lxTFA0WlU1UGdocTNLdWlKa0kwTTlHLW9LTDBtRS04dGFoNkVaMG5KMUNuRnVoWXdWY1F2UGhWeV9QT2tjRXRxUFdLbmw5WlVSZW1OWDdRLXRka2hvZmVLZ1dzYUh5V2llQzdCOHdOV2s5bXRqckUzNlBmTy00NXFmWGYwZk1pZFpPOGo4WXNNTExmOERwcnp3bTJfdl9LdVVaQ1p4RmNPVHlPNmFCLU83dWNTZ3hFUml6TUU0SEx5TFhXalJ5VklNTTlacDZNSnU2R3lLWGxMNmc?oc=5",
-   "published": "2026-12-02T16:19:16+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRGcxcnNrMVh5bjNOLW4yal9SMlV0RjVUWnlyclBURDdfS1ZIbmU0Umo4ZGItQ0NZQmZkTEZuNURjc2NEYXNqRHZrRThHMk94OERKanpKa3JPNmY4aFZ6TEtkb2lULUhXdmFNa2lETmhwOGxuWkVTVTZoZkN2cndac0EyaTkwY2tUaWRzOWRCTnpsWmFOcThEOERjcFMzYU9uSVZKQndXV2lkMklkS0NPUi16Tnk0Q0d6RTF2ZHVkSFBPRHlud3RR0gHWAUFVX3lxTFA0WlU1UGdocTNLdWlKa0kwTTlHLW9LTDBtRS04dGFoNkVaMG5KMUNuRnVoWXdWY1F2UGhWeV9QT2tjRXRxUFdLbmw5WlVSZW1OWDdRLXRka2hvZmVLZ1dzYUh5V2llQzdCOHdOV2s5bXRqckUzNlBmTy00NXFmWGYwZk1pZFpPOGo4WXNNTExmOERwcnp3bTJfdl9LdVVaQ1p4RmNPVHlPNmFCLU83dWNTZ3hFUml6TUU0SEx5TFhXalJ5VklNTTlacDZNSnU2R3lLWGxMNmc?oc=5",
-     "title": "Emirados deixam grupo pela paz no Sudão em meio à disputa por comando da ONU"
-    }
-   ],
-   "ids": [
-    "976acaf818e0"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Emirados deixam grupo pela paz no Sudão em meio à disputa por comando da ONU",
-   "category": "empresas",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "4e94facd67f8",
-   "title": "Mercado volta a especular sobre a possibilidade de uma nova intervenção cambial no Japão",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWXVFRHhKR3B5dm1XNWdJVk1NUERIUnhzMnBRSUp1aEZTbVBvLTJEREZKZ0U4S21KelFPaUVSaWRtaDNUZy1ZRDMzV1dWM0lPcW1vRUZicWFTLURmQ2VKQkZpRko3dUlBWjhnQlJxbEJDdFMzdERRVDM4YzRRa19YOWtwcFV6Wl9fWUNlZ1BOWkY4S29Ga2FoeklrV0Q2VXhid1NNNHFJNHlmOTU2Z3RqM25QU3Z3LVY2N3RIMFh1aFVyMHZKNmFiQVNPRTBZRXRseHZrWGxJalJTOUXSAeoBQVVfeXFMTWRfRUpPX1dtYWVrOFNMdEc1c2pjWmRkRUt5LU5hVEMyOFN4MTlYZTN2MVZWM3IwUkJlU0h3XzRlWjF5WVFidnJXczZTVDdmZWZJVEY3Z3JJaEZibWEtQTNCZXRXX2xTSjlCajZFMkVKVUNBRWt0SUx1bUw2YUVRUjVCRjF1TnhLQVF3Y2dDQ09rQ0dWYXRoY01uZ3JxWTlPRHRoRkNMRWlBWjZ3R180OVAyN1Fqek1HOGhNbTVWZTlsNWQxSmlvUVlUaHpDaE9BUXhqWUpJOUZPT2hzTl8xUTg4MldIbm5VVjBR?oc=5",
-   "published": "2026-12-02T15:46:51+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWXVFRHhKR3B5dm1XNWdJVk1NUERIUnhzMnBRSUp1aEZTbVBvLTJEREZKZ0U4S21KelFPaUVSaWRtaDNUZy1ZRDMzV1dWM0lPcW1vRUZicWFTLURmQ2VKQkZpRko3dUlBWjhnQlJxbEJDdFMzdERRVDM4YzRRa19YOWtwcFV6Wl9fWUNlZ1BOWkY4S29Ga2FoeklrV0Q2VXhid1NNNHFJNHlmOTU2Z3RqM25QU3Z3LVY2N3RIMFh1aFVyMHZKNmFiQVNPRTBZRXRseHZrWGxJalJTOUXSAeoBQVVfeXFMTWRfRUpPX1dtYWVrOFNMdEc1c2pjWmRkRUt5LU5hVEMyOFN4MTlYZTN2MVZWM3IwUkJlU0h3XzRlWjF5WVFidnJXczZTVDdmZWZJVEY3Z3JJaEZibWEtQTNCZXRXX2xTSjlCajZFMkVKVUNBRWt0SUx1bUw2YUVRUjVCRjF1TnhLQVF3Y2dDQ09rQ0dWYXRoY01uZ3JxWTlPRHRoRkNMRWlBWjZ3R180OVAyN1Fqek1HOGhNbTVWZTlsNWQxSmlvUVlUaHpDaE9BUXhqWUpJOUZPT2hzTl8xUTg4MldIbm5VVjBR?oc=5",
-     "title": "Mercado volta a especular sobre a possibilidade de uma nova intervenção cambial no Japão"
-    }
-   ],
-   "ids": [
-    "4e94facd67f8"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Mercado volta a especular sobre a possibilidade de uma nova intervenção cambial no Japão",
-   "category": "empresas",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "30c9f4bddd58",
-   "title": "Plataforma de publicidade da Globo para PMEs ganha campanha nacional",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNjhwb0FLSzUyWmNLUGQ5SjRsa2JELUFrZWlGZ0FqUkwwWllwdGdiQnltNUJwdldacXVxbzAxdGVicEhLemFzRGRhMzY1ZTloTVRGdGVkWlpacE9keWhUNnN3UnpvVTI4cm1acXZ3Z0Zlb1N0ZU16MlMwc0otSlc1RkxJd3JpTm9mbnhPLUtwRjhDTjdQaXIycHZ0eDJpeElqMk5CS1k3eU9OZG9jSU9DQkFzUWxfVHlwUzE2RTJ1NkN0UnREUjBrVEVYTWw3Rkd1M1HSAeABQVVfeXFMTTY2M0RiNmZid0Y1emRUa3pwZWdwaTl0dG9ZQzAwRFhIRDlONVNxMUxWaG84SW00dEJFMGJvS1RaRkRvNWZvVVg4YzdmSWtfSzJNS1dMQi1IZDFoRmhCVUJhNUFCbkJZOGNYa3pjTVBzUmtma3RJdjQzcHVzUndyV2htc1duV0pOeXR6cG9kZk9IRjZ5V2dlLVFFTFRGUnVKdjRRd0lvd2s2c2pTYTdhWDJpLUxsQVRTWmhEamg5RFNUUXRLaVZSbHJIZ0RMYnJYWnRnUFg4MXFZU0ZjWFJzeDI?oc=5",
-   "published": "2026-12-02T15:40:01+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNjhwb0FLSzUyWmNLUGQ5SjRsa2JELUFrZWlGZ0FqUkwwWllwdGdiQnltNUJwdldacXVxbzAxdGVicEhLemFzRGRhMzY1ZTloTVRGdGVkWlpacE9keWhUNnN3UnpvVTI4cm1acXZ3Z0Zlb1N0ZU16MlMwc0otSlc1RkxJd3JpTm9mbnhPLUtwRjhDTjdQaXIycHZ0eDJpeElqMk5CS1k3eU9OZG9jSU9DQkFzUWxfVHlwUzE2RTJ1NkN0UnREUjBrVEVYTWw3Rkd1M1HSAeABQVVfeXFMTTY2M0RiNmZid0Y1emRUa3pwZWdwaTl0dG9ZQzAwRFhIRDlONVNxMUxWaG84SW00dEJFMGJvS1RaRkRvNWZvVVg4YzdmSWtfSzJNS1dMQi1IZDFoRmhCVUJhNUFCbkJZOGNYa3pjTVBzUmtma3RJdjQzcHVzUndyV2htc1duV0pOeXR6cG9kZk9IRjZ5V2dlLVFFTFRGUnVKdjRRd0lvd2s2c2pTYTdhWDJpLUxsQVRTWmhEamg5RFNUUXRLaVZSbHJIZ0RMYnJYWnRnUFg4MXFZU0ZjWFJzeDI?oc=5",
-     "title": "Plataforma de publicidade da Globo para PMEs ganha campanha nacional"
-    }
-   ],
-   "ids": [
-    "30c9f4bddd58"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Plataforma de publicidade da Globo para PMEs ganha campanha nacional",
-   "category": "empresas",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "157a69793b01",
-   "title": "Lula manda avisar Alcolumbre e ministros do STF que deixará indicação para o tribunal para 2027",
-   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/lula-manda-avisar-alcolumbre-e-ministros-do-stf-que-deixara-indicacao-para-o-tribunal-para-2027.ghtml",
-   "published": "2026-12-02T15:28:20+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "g1",
-     "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/lula-manda-avisar-alcolumbre-e-ministros-do-stf-que-deixara-indicacao-para-o-tribunal-para-2027.ghtml",
-     "title": "Lula manda avisar Alcolumbre e ministros do STF que deixará indicação para o tribunal para 2027"
-    }
-   ],
-   "ids": [
-    "157a69793b01"
-   ],
-   "snippet": "O presidente Luiz Inácio Lula da Silva (PT) avisou o presidente do Senado, Davi Alcolumbre (União-AP), e ministros do Supremo Tribunal Federal (STF) que deixará para 2027 a indicação do substituto de Luís Roberto Barroso. Barroso se aposentou em outubro de 2025 e, até agora, não há um novo nome para ocupar sua cadeira. Interlocutores de Lula telefonaram nesta quarta-feira (2) para ministros do STF e indicaram que a escolha do novo integrante da Corte deve ficar para 2027. Segundo ministros ouvidos pelo blog, o entendimento é de que não haveria tempo hábil para a tramitação e aprovação da indic",
-   "prescore": 2.8,
-   "headline": "Lula manda avisar Alcolumbre e ministros do STF que deixará indicação para o tribunal para 2027",
-   "category": "mna",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "O presidente Luiz Inácio Lula da Silva (PT) avisou o presidente do Senado, Davi Alcolumbre (União-AP), e ministros do Supremo Tribunal Federal (STF) que deixará para 2027 a indicação do substituto de Luís Roberto Barroso. Barroso se aposentou em outubro de 2025 e, até agora, não há um novo nome para ocupar sua cadeira. Interlocutores de Lula telefonaram nesta quarta-feira (2) para ministros do STF",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "f41f5cf675f3",
-   "title": "PepsiCo Loses Another Customer as Regal Theaters Go With Coke",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS0VPYkVBQnNReV9DbFFuVjJQQ01keldVcHlTUk1LXzhnMXp2YWUxZjVEdFNPV0xuakkyS1ZRdi1CRDVBa3pNYVZPZFBhdm5XWGlHRVlRbkRBVTNsWWpwMGJWMEZDdWg2Rm8wbndIR1VENHlNcm40NE8ydFhUZzhlUWgyQ0lMODBYWHZ4bEpLT0tPRUxOd19MU19QZ3EzYm8wUEdGWDNTd1VnZTJlXzBBSWJB?oc=5",
-   "published": "2026-12-02T15:24:49+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS0VPYkVBQnNReV9DbFFuVjJQQ01keldVcHlTUk1LXzhnMXp2YWUxZjVEdFNPV0xuakkyS1ZRdi1CRDVBa3pNYVZPZFBhdm5XWGlHRVlRbkRBVTNsWWpwMGJWMEZDdWg2Rm8wbndIR1VENHlNcm40NE8ydFhUZzhlUWgyQ0lMODBYWHZ4bEpLT0tPRUxOd19MU19QZ3EzYm8wUEdGWDNTd1VnZTJlXzBBSWJB?oc=5",
-     "title": "PepsiCo Loses Another Customer as Regal Theaters Go With Coke"
-    }
-   ],
-   "ids": [
-    "f41f5cf675f3"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "PepsiCo Loses Another Customer as Regal Theaters Go With Coke",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
   }
  ],
  "sources": [
@@ -18212,14 +18064,14 @@
    "id": "folha-poder",
    "name": "Folha",
    "ok": true,
-   "count": 48,
+   "count": 47,
    "error": null
   },
   {
    "id": "folha-mundo",
    "name": "Folha",
    "ok": true,
-   "count": 40,
+   "count": 41,
    "error": null
   },
   {
@@ -18233,7 +18085,7 @@
    "id": "g1-politica",
    "name": "g1",
    "ok": true,
-   "count": 56,
+   "count": 54,
    "error": null
   },
   {
@@ -18247,7 +18099,7 @@
    "id": "bloomberglinea",
    "name": "Bloomberg Línea",
    "ok": true,
-   "count": 38,
+   "count": 39,
    "error": null
   },
   {
@@ -18310,14 +18162,14 @@
    "id": "q-mna-br",
    "name": "Radar M&A Brasil",
    "ok": true,
-   "count": 55,
+   "count": 54,
    "error": null
   },
   {
    "id": "q-ecm-br",
    "name": "Radar Mercado de Capitais",
    "ok": true,
-   "count": 41,
+   "count": 24,
    "error": null
   },
   {
@@ -18339,7 +18191,7 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (245 bytes; título: 'Request Rejected'; scripts: nenhum com id); do3: formato inesperado (247 bytes; título: 'Request Rejected'; scripts: nenhum com id)"
+   "error": "do1: formato inesperado (245 bytes; título: 'Request Rejected'; scripts: nenhum com id); do3: formato inesperado (245 bytes; título: 'Request Rejected'; scripts: nenhum com id)"
   },
   {
    "id": "bcb",
@@ -18559,7 +18411,7 @@
   },
   "cvm_through": "2026-12-01",
   "cvm_realtime": true,
-  "fetched_at": "2026-12-02T23:14",
+  "fetched_at": "2026-12-03T00:23",
   "complete": false,
   "v": 5
  },
@@ -18576,7 +18428,7 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (245 bytes; título: 'Request Rejected'; scripts: nenhum com id); do3: formato inesperado (247 bytes; título: 'Request Rejected'; scripts: nenhum com id)"
+   "error": "do1: formato inesperado (245 bytes; título: 'Request Rejected'; scripts: nenhum com id); do3: formato inesperado (245 bytes; título: 'Request Rejected'; scripts: nenhum com id)"
   },
   {
    "id": "bcb",
@@ -18587,11 +18439,11 @@
   }
  ],
  "stats": {
-  "raw": 979,
-  "unique": 397,
-  "unique_all": 933,
+  "raw": 960,
+  "unique": 381,
+  "unique_all": 909,
   "sources_ok": 27,
   "sources_total": 27,
-  "seconds": 25.9
+  "seconds": 27.3
  }
 }
