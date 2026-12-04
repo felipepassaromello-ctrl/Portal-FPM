@@ -500,7 +500,7 @@
   // Deal no Brasil ou no exterior: comprador ou alvo é companhia aberta brasileira da base, grupo brasileiro conhecido,
   // valor em reais ou menção ao Brasil, a estado, ao Cade, à B3 ou à CVM. O campo region das notícias diz onde está o
   // veículo, não o negócio, e por isso não serve. Conferido na semana de 07 a 13/11: 46 de 129 deals no Brasil.
-  const BR_GROUPS = /\b(jbs|j&f|csn|votorantim|btg|xp|ig4|souza aguiar|ra[ií]zen|cosan|ita[uú]|bradesco|ambev|gerdau|embraer|marfrig|minerva|brf|suzano|eletrobras|axia|sabesp|copel|cemig|magalu|americanas|nubank|pagbank|totvs|localiza|rede d'or|hapvida|klabin|ultrapar|vibra|prio|equatorial|energisa|neoenergia|cpfl|taesa|p[aá]tria|vinci|kinea|spx|g[aá]vea|conasa|odebrecht|novonor|andrade gutierrez|camargo corr[eê]a|safra|caixa|bndes|petrobras|vale s\.?a|conta azul)\b/;
+  const BR_GROUPS = /\b(jbs|j&f|csn|votorantim|btg|xp|ig4|souza aguiar|ra[ií]zen|cosan|ita[uú]|bradesco|ambev|gerdau|embraer|marfrig|minerva|brf|suzano|eletrobras|axia|sabesp|copel|cemig|magalu|americanas|nubank|pagbank|totvs|localiza|rede d'or|hapvida|klabin|ultrapar|vibra|prio|equatorial|energisa|neoenergia|cpfl|taesa|p[aá]tria|vinci|kinea|spx|qi tech|ifood|porto (?:seguro|sa[uú]de)|azzas|creditas|ebanx|g[aá]vea|conasa|odebrecht|novonor|andrade gutierrez|camargo corr[eê]a|safra|caixa|bndes|petrobras|vale s\.?a|conta azul)\b/;
   const BR_TEXT = /r\$|brasil|brasileir|\bcade\b|\bb3\b|\bcvm\b|s[aã]o paulo|rio de janeiro|minas gerais|goi[aá]s|mato grosso|paran[aá]|bahia|pernambuco|cear[aá]|santa catarina|rio grande do sul|esp[ií]rito santo|amazonas|\bbr-\d|recupera[cç][aã]o (extra)?judicial|deb[eê]ntures?/;
   const brCache = new Map();
   // "mineradora em MG", "ativos em MS": sigla de estado, em maiúsculas, depois de preposição
@@ -1272,7 +1272,8 @@
 
   function renderDeals() {
     // mesmo critério da Base de deals: os do Brasil primeiro, entre os de mesma nota; os do exterior ficam marcados
-    const br = (i) => isBrDeal({ key: `ed:${i.id}`, buyer: i.deal?.buyer, target: i.deal?.target, value: i.deal?.value, headline: i.headline, why: `${i.importance_reason || ""} ${i.involves || ""}` });
+    // a análise só preenche o lead quando a transação envolve empresa brasileira
+    const br = (i) => Boolean(i.lead) || isBrDeal({ key: `ed:${i.id}`, buyer: i.deal?.buyer, target: i.deal?.target, value: i.deal?.value, headline: i.headline, why: `${i.importance_reason || ""} ${i.involves || ""}` });
     const deals = [...state.digest.deals].sort((a, z) => z.importance - a.importance || br(z) - br(a));
     const nBr = deals.filter(br).length;
     $("#deals-count").textContent = `${deals.length} transações identificadas · ${nBr} no Brasil`;
