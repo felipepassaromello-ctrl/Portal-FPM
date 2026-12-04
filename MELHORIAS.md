@@ -47,6 +47,7 @@ O portal não pode ficar parado. Todo dia às 21h17 (Brasília), uma rotina do C
 
 ## Feito
 
+- 03/12 (noite) — Mais deals do Brasil reconhecidos como Brasil (#123). Na aba Deals da edição, o deal com lead conta como Brasil, porque a análise só preenche o lead quando a transação envolve empresa brasileira: a venda da Farm e o aporte do IFC na Porto Saúde apareciam como exterior. Na lista de grupos brasileiros entraram QI Tech, iFood, Porto Seguro/Porto Saúde, Azzas, Creditas e Ebanx. Na Base de deals, 4 de 1.150 passaram a Brasil, todos certos (QI Tech/Finaxis, iFood/Caju, iFood/fintech de benefícios, Azzas). Testei também usar todas as manchetes da linha do tempo do deal, mas a IPO da Anthropic virava Brasil por causa dos BDRs, e ficou de fora.
 - 02/12 (noite) — Repercussão de um fato grande entra no cartão principal (#122):
   - a morte de Warren Buffett teve 19 cartões na edição de 02/12, quase todos perfis, homenagens e listas de conselhos com nota 1 a 3;
   - agora a notícia de nota até 3 que tem a entidade principal de um cartão de nota 6 ou mais (entre as entidades dela ou, sem análise, no título) entra nele, em "Mais N matérias sobre <nome>". O sobrenome sozinho ("Buffett", "Trabuco") só vale para o assunto do dia, com o nome em 3 ou mais notícias; nome de uma palavra só conta com maiúscula ("Vale", não "vale a pena"); países, governos, moedas e temas largos ficam de fora;
