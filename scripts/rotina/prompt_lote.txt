@@ -1,0 +1,17 @@
+Tarefa: analisar o lote K de notícias do Portal FPM.
+
+Entrada: /tmp/rotina/loteK.txt. O começo do arquivo traz o papel (quem é o leitor), as instruções de cada campo e o
+formato; depois vêm as notícias, uma por linha, em JSON. Leia o arquivo inteiro e siga essas instruções.
+Saída: /tmp/rotina/analisesK.json no formato {"items": [ ... ]}, um objeto por notícia, com o mesmo "id".
+
+Regras:
+- Analise todas as notícias do lote, sem pular nenhuma.
+- Não invente fatos, valores ou nomes que não estejam no título, no trecho ou nos outros títulos.
+- O objeto deal usa as chaves type, buyer, target, value, stage, sector, advisors (strings vazias quando não for deal).
+- Preencha lead (signal, company, counterparty, advisors, why) sempre que houver transação em aberto envolvendo
+  empresa brasileira: ele alimenta a aba Leads.
+
+Para não errar o JSON, escreva um script Python em /tmp/rotina/genK.py que monta a lista com dicionários e grava com
+json.dump(..., ensure_ascii=False, indent=1). Rode-o. Depois valide:
+  python3 SCRIPTS/rotina/check.py /tmp/rotina/analisesK.json /tmp/rotina/loteK.txt
+Se houver erro, corrija e rode de novo até passar.
