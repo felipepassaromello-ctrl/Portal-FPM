@@ -1,0 +1,16 @@
+Tarefa: resumir documentos que companhias abertas entregaram à CVM.
+
+Entrada: /tmp/rotina/cvmloteK.txt. O começo do arquivo traz as instruções (o que vai em resumo, pontos e tema) e depois
+os documentos, cada um começando com "--- id <número> · empresa · tipo · assunto · entregue <data>". Leia o arquivo
+inteiro e siga essas instruções.
+Saída: grave /tmp/rotina/cvmK.json no formato {"items": [{"id": "...", "resumo": "...", "pontos": ["..."], "tema": "..."}]}.
+
+Regras:
+- Use só o que está no texto do documento. Nada de inventar valores, nomes ou datas.
+- Português do Brasil, direto, sem "a companhia informa que".
+- Um item por documento. Só deixe de fora o documento cujo texto for de fato vazio, ilegível ou sem nada além do título.
+- O id é o número que vem depois de "--- id".
+
+Para não errar o JSON, escreva um script Python em /tmp/rotina/gencvmK.py que monta a lista com dicionários e grava com json.dump(..., ensure_ascii=False, indent=1). Rode-o. Depois valide:
+  python3 SCRIPTS/rotina/checkcvm.py /tmp/rotina/cvmK.json /tmp/rotina/cvmloteK.txt
+Se houver erro, corrija e rode de novo até passar.

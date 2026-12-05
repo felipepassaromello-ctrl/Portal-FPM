@@ -47,6 +47,7 @@ O portal não pode ficar parado. Todo dia às 21h17 (Brasília), uma rotina do C
 
 ## Feito
 
+- 04/12 (noite) — Auxiliares da rotina da manhã no repositório (#124). Em 04/12, à tarde, o servidor da sessão do Claude foi recriado e apagou o /tmp, junto com os scripts que dividem a fila em lotes, os prompts dos subagentes e as checagens. Recriei e guardei em scripts/rotina/: split.py e splitcvm.py (lotes), check.py (usa o mesmo esquema do merge-analyses) e checkcvm.py, os prompts dos lotes de notícias e da CVM e um README com os comandos. O ROUTINE.md aponta para eles. Testado com a fila real.
 - 03/12 (noite) — Mais deals do Brasil reconhecidos como Brasil (#123). Na aba Deals da edição, o deal com lead conta como Brasil, porque a análise só preenche o lead quando a transação envolve empresa brasileira: a venda da Farm e o aporte do IFC na Porto Saúde apareciam como exterior. Na lista de grupos brasileiros entraram QI Tech, iFood, Porto Seguro/Porto Saúde, Azzas, Creditas e Ebanx. Na Base de deals, 4 de 1.150 passaram a Brasil, todos certos (QI Tech/Finaxis, iFood/Caju, iFood/fintech de benefícios, Azzas). Testei também usar todas as manchetes da linha do tempo do deal, mas a IPO da Anthropic virava Brasil por causa dos BDRs, e ficou de fora.
 - 02/12 (noite) — Repercussão de um fato grande entra no cartão principal (#122):
   - a morte de Warren Buffett teve 19 cartões na edição de 02/12, quase todos perfis, homenagens e listas de conselhos com nota 1 a 3;
