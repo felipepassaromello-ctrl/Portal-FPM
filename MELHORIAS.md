@@ -47,6 +47,10 @@ O portal não pode ficar parado. Todo dia às 21h17 (Brasília), uma rotina do C
 
 ## Feito
 
+- 05/12 (noite) — Deal repetido na Base de deals com nomes diferentes (#125):
+  - a compra da Lumiar pela Air Liquide aparecia 3 vezes, Lufthansa/TAP 2, MMG/níquel da Anglo American 5, porque a chave do deal é comprador + alvo escritos do jeito de cada matéria ("Lumiar Healthcare", "Grupo Lumiar");
+  - agora a base junta os registros em que os nomes de um lado estão contidos nos do outro, no comprador e no alvo, com a linha do tempo junta. Não junta quando o nome maior lista mais de uma empresa ("Anthropic e OpenAI" não vira "OpenAI"), e deal sem comprador conhecido (oferta pública, credores) só junta com o mesmo alvo e o mesmo tipo;
+  - conferido na base inteira: de 1.190 para 1.104 deals, 86 junções, todas o mesmo negócio. A coleta seguinte usa o registro juntado, sem contar a mesma matéria de novo.
 - 04/12 (noite) — Auxiliares da rotina da manhã no repositório (#124). Em 04/12, à tarde, o servidor da sessão do Claude foi recriado e apagou o /tmp, junto com os scripts que dividem a fila em lotes, os prompts dos subagentes e as checagens. Recriei e guardei em scripts/rotina/: split.py e splitcvm.py (lotes), check.py (usa o mesmo esquema do merge-analyses) e checkcvm.py, os prompts dos lotes de notícias e da CVM e um README com os comandos. O ROUTINE.md aponta para eles. Testado com a fila real.
 - 03/12 (noite) — Mais deals do Brasil reconhecidos como Brasil (#123). Na aba Deals da edição, o deal com lead conta como Brasil, porque a análise só preenche o lead quando a transação envolve empresa brasileira: a venda da Farm e o aporte do IFC na Porto Saúde apareciam como exterior. Na lista de grupos brasileiros entraram QI Tech, iFood, Porto Seguro/Porto Saúde, Azzas, Creditas e Ebanx. Na Base de deals, 4 de 1.150 passaram a Brasil, todos certos (QI Tech/Finaxis, iFood/Caju, iFood/fintech de benefícios, Azzas). Testei também usar todas as manchetes da linha do tempo do deal, mas a IPO da Anthropic virava Brasil por causa dos BDRs, e ficou de fora.
 - 02/12 (noite) — Repercussão de um fato grande entra no cartão principal (#122):
