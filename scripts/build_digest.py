@@ -630,6 +630,8 @@ def update_deals_db(items: list[dict], edition_date: str) -> dict:
         k = deal_key(d)
         if not k:
             continue
+        if k not in deals:  # o deal pode ter sido juntado a outro registro (dedupe_deals): usa o que tem k como apelido
+            k = next((x for x, v in deals.items() if k in v.get("aliases", [])), k)
         e = deals.setdefault(k, {"key": k, "first_seen": edition_date, "timeline": [], "mentions": 0, "ids": []})
         if it["id"] in e["ids"]:
             continue  # a mesma matéria já foi contada numa coleta anterior
@@ -651,12 +653,79 @@ def update_deals_db(items: list[dict], edition_date: str) -> dict:
             e["timeline"].append({"date": edition_date, "stage": d.get("stage", ""), "headline": it["headline"],
                                   "link": it["link"], "source": it["outlets"][0]["source"]})
             e["stage"] = d.get("stage", "")
+    dedupe_deals(deals)
     if len(deals) > 1500:  # guarda os mais recentes
         keep = sorted(deals.values(), key=lambda x: x.get("last_seen", ""), reverse=True)[:1500]
         db["deals"] = {x["key"]: x for x in keep}
     db["updated_at"] = datetime.now(BRT).isoformat()
     write_json(DEALS_DB, db)
     return db
+
+
+DEAL_GENERIC = {"credores", "credor", "investidores", "investidor", "acionistas", "oferta", "publica", "ipo", "emissao",
+                "primaria", "devedor", "emissora", "destino", "minoritaria", "participacao", "fatia", "ate", "group",
+                "grupo", "ag", "inc", "corp", "holdings", "the", "of", "nao", "divulgado", "informado", "identificado"}
+
+
+def deal_words(name: str) -> set[str]:
+    """Palavras que identificam a parte de um deal, sem parênteses, conectivos e termos genéricos
+    ("Lumiar (Lumiar Healthcare)" -> {lumiar}; "Credores da Braskem" -> {braskem})."""
+    if is_unknown(name):
+        return set()
+    words = re.findall(r"[a-z0-9&+]+", fold(re.sub(r"\(.*?\)", " ", name or "")))
+    return {w for w in words if w not in LEAD_GENERIC and w not in DEAL_GENERIC and len(w) >= 2}
+
+
+def same_deal(a: dict, b: dict) -> bool:
+    """O mesmo deal escrito de outro jeito: os nomes de um lado estão contidos nos do outro, no comprador e no alvo
+    ("Air Liquide -> Grupo Lumiar" e "Air Liquide -> Lumiar Healthcare"; "Claro -> Desktop" e "Claro NXT
+    Telecomunicações -> Desktop"). Comprador sem nome (credores, investidores) só junta com o mesmo tipo de deal."""
+    ta, tb = deal_words(a.get("target", "")), deal_words(b.get("target", ""))
+    small = min(ta, tb, key=len)
+    if not small or not (ta <= tb or tb <= ta) or not any(len(w) >= 4 for w in small):
+        return False
+    if ta != tb:
+        # "OpenAI" dentro de "Anthropic e OpenAI" é outro deal: o nome maior lista mais de uma empresa
+        big = a.get("target", "") if len(ta) > len(tb) else b.get("target", "")
+        if re.search(r"\s(?:e|and)\s|[/,;&]", re.sub(r"\(.*?\)", " ", big)):
+            return False
+    ba, bb = deal_words(a.get("buyer", "")), deal_words(b.get("buyer", ""))
+    if not ba and not bb:
+        # sem comprador conhecido (oferta pública, credores): só com o mesmo alvo e o mesmo tipo de deal
+        same_type = (fold(a.get("type", "")).split() or [""])[0] == (fold(b.get("type", "")).split() or [""])[0]
+        return ta == tb and same_type
+    return bool(ba) and bool(bb) and (ba <= bb or bb <= ba)
+
+
+def _merge_deal(into: dict, other: dict) -> None:
+    into["first_seen"] = min(into.get("first_seen", ""), other.get("first_seen", "")) or into.get("first_seen", "")
+    into["last_seen"] = max(into.get("last_seen", ""), other.get("last_seen", ""))
+    into["importance"] = max(into.get("importance", 0), other.get("importance", 0))
+    into["mentions"] = into.get("mentions", 0) + other.get("mentions", 0)
+    into["ids"] = list(dict.fromkeys(into.get("ids", []) + other.get("ids", [])))[-30:]
+    tl = {(t.get("date"), norm_stage(t.get("stage", ""))): t for t in into.get("timeline", []) + other.get("timeline", [])}
+    into["timeline"] = sorted(tl.values(), key=lambda t: t.get("date", ""))
+    if into["timeline"]:
+        into["stage"] = into["timeline"][-1].get("stage", into.get("stage", ""))
+    for f in ("value", "advisors"):
+        if is_unknown(into.get(f)) and not is_unknown(other.get(f)):
+            into[f] = other[f]
+    into["aliases"] = sorted(set(into.get("aliases", [])) | set(other.get("aliases", [])) | {other["key"]})
+
+
+def dedupe_deals(deals: dict) -> int:
+    """Junta os deals da base que são o mesmo com nomes escritos de outro jeito; fica a chave do mais antigo."""
+    order = sorted(deals, key=lambda k: (deals[k].get("first_seen", ""), k))
+    kept: list[str] = []
+    merged = 0
+    for k in order:
+        target = next((x for x in kept if same_deal(deals[x], deals[k])), None)
+        if target:
+            _merge_deal(deals[target], deals.pop(k))
+            merged += 1
+        else:
+            kept.append(k)
+    return merged
 
 
 EARLY_STAGES = {"rumor", "em negociacao", "em negociacoes", "negociacao", "em analise", "em estudo", "processo de venda"}
