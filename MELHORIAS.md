@@ -47,6 +47,7 @@ O portal não pode ficar parado. Todo dia às 21h17 (Brasília), uma rotina do C
 
 ## Feito
 
+- 06/12 (noite) — Lead que virou deal com outro nome (#126). Quando a Base de deals junta o mesmo deal escrito de jeitos diferentes (#125), os outros nomes do alvo se perdiam, e a aba Leads não achava o deal pelo nome do lead: "Unidade de níquel da Anglo American no Brasil" seguia em aberto, embora a venda à MMG tenha sido anunciada. Agora o registro guarda os nomes alternativos do alvo, a aba Leads procura por eles, e os 44 registros já juntados ganharam esses nomes a partir da versão anterior da base. Testei também uma ligação mais solta entre lead e deal, mas ela juntava casos diferentes (Raízen, projetos de níquel distintos) e ficou de fora.
 - 05/12 (noite) — Deal repetido na Base de deals com nomes diferentes (#125):
   - a compra da Lumiar pela Air Liquide aparecia 3 vezes, Lufthansa/TAP 2, MMG/níquel da Anglo American 5, porque a chave do deal é comprador + alvo escritos do jeito de cada matéria ("Lumiar Healthcare", "Grupo Lumiar");
   - agora a base junta os registros em que os nomes de um lado estão contidos nos do outro, no comprador e no alvo, com a linha do tempo junta. Não junta quando o nome maior lista mais de uma empresa ("Anthropic e OpenAI" não vira "OpenAI"), e deal sem comprador conhecido (oferta pública, credores) só junta com o mesmo alvo e o mesmo tipo;

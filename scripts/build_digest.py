@@ -711,6 +711,9 @@ def _merge_deal(into: dict, other: dict) -> None:
         if is_unknown(into.get(f)) and not is_unknown(other.get(f)):
             into[f] = other[f]
     into["aliases"] = sorted(set(into.get("aliases", [])) | set(other.get("aliases", [])) | {other["key"]})
+    # os outros nomes do alvo ("Unidade de níquel da Anglo American no Brasil"): a aba Leads acha o lead por eles
+    names = {into.get("target", "")} | set(into.get("target_aliases", [])) | {other.get("target", "")} | set(other.get("target_aliases", []))
+    into["target_aliases"] = sorted(n for n in names if n and n != into.get("target"))
 
 
 def dedupe_deals(deals: dict) -> int:
@@ -773,6 +776,9 @@ def _merge_lead(into: dict, other: dict) -> None:
     ev = {(e.get("date"), e.get("link")): e for e in into.get("events", []) + other.get("events", [])}
     into["events"] = sorted(ev.values(), key=lambda e: e.get("date", ""))[-12:]
     into["aliases"] = sorted(set(into.get("aliases", [])) | set(other.get("aliases", [])) | {other["key"]})
+    # os outros nomes do alvo ("Unidade de níquel da Anglo American no Brasil"): a aba Leads acha o lead por eles
+    names = {into.get("target", "")} | set(into.get("target_aliases", [])) | {other.get("target", "")} | set(other.get("target_aliases", []))
+    into["target_aliases"] = sorted(n for n in names if n and n != into.get("target"))
     if other.get("last_seen", "") >= into.get("last_seen", "") or not into.get("why"):
         for f in ("signal", "why", "sector"):
             if other.get(f):
@@ -881,7 +887,8 @@ def update_leads_db(items: list[dict], edition_date: str, deals_db: dict) -> dic
     for d in (deals_db or {}).get("deals", {}).values():
         st = norm_stage(d.get("stage", ""))
         if st in CLOSED_STAGES or st == "cancelado":
-            closed[lead_key(d.get("target", ""))] = ("Cancelado" if st == "cancelado" else "Virou deal", d.get("last_seen", ""))
+            for t in [d.get("target", ""), *d.get("target_aliases", [])]:
+                closed[lead_key(t)] = ("Cancelado" if st == "cancelado" else "Virou deal", d.get("last_seen", ""))
     for k, e in leads.items():
         st = closed.get(k) or next((closed[a] for a in e.get("aliases", []) if a in closed), None)
         e["status"] = st[0] if st and st[1] >= e.get("first_seen", "") else "Em aberto"
