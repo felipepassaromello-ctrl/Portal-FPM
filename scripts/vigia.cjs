@@ -52,12 +52,21 @@ async function checkData() {
     // 09/11), mas se persistir o feed pode ter mudado de endereço
     const down = (d) => new Set((d?.sources || []).filter((x) => !x.ok).map((x) => x.id || x.name));
     const nowDown = down(digest);
+    // a edição anterior que conta é a do dia útil anterior: fonte oficial sem expediente no fim de semana aparece como
+    // "ok" no sábado e no domingo, e a falha do Diário Oficial, fora desde 27/11, sumia do alerta toda segunda-feira
     if (nowDown.size && digest.date) {
-      const prev = new Date(`${digest.date}T12:00:00`); prev.setDate(prev.getDate() - 1);
-      const before = await getJson(`${SITE}data/archive/${iso(prev)}.json`).catch(() => null);
-      const both = [...nowDown].filter((id) => down(before).has(id));
       const name = (id) => (digest.sources.find((x) => (x.id || x.name) === id) || {}).name || id;
-      if (both.length) warn("fontes", `fora do ar há duas edições: ${both.map((id) => `${name(id)} (${id}): ${(digest.sources.find((x) => (x.id || x.name) === id) || {}).error || "sem detalhe"}`).join("; ")}`);
+      const err = (id) => (digest.sources.find((x) => (x.id || x.name) === id) || {}).error || "sem detalhe";
+      const streak = Object.fromEntries([...nowDown].map((id) => [id, { n: 1, since: digest.date }]));
+      const day = new Date(`${digest.date}T12:00:00`);
+      for (let k = 0, open = [...nowDown]; k < 12 && open.length; k++) {
+        day.setDate(day.getDate() - 1);
+        if (day.getDay() === 0 || day.getDay() === 6) continue;
+        const prev = down(await getJson(`${SITE}data/archive/${iso(day)}.json`).catch(() => null));
+        open = open.filter((id) => prev.has(id) && (streak[id].n++, (streak[id].since = iso(day)), true));
+      }
+      const long = [...nowDown].filter((id) => streak[id].n >= 2);
+      if (long.length) warn("fontes", long.map((id) => `fora do ar há ${streak[id].n} edições de dia útil (desde ${streak[id].since.slice(8, 10)}/${streak[id].since.slice(5, 7)}): ${name(id)} (${id}): ${err(id)}`).join("; "));
     }
     const audio = await getJson(`${SITE}audio/briefing.json`).catch(() => null);
     if (digest.brief?.headline && (!audio || audio.headline !== digest.brief.headline))
