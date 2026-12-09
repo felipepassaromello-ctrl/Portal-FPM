@@ -1,0 +1,14 @@
+{
+  "name": "portal-fpm-relogio",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker que dispara as coletas e o e-mail do Portal FPM nos horários da grade.",
+  "scripts": {
+    "test": "node --test",
+    "deploy": "wrangler deploy",
+    "dry-run": "wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
