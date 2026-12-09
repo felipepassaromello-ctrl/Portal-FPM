@@ -1,13 +1,13 @@
 # Portal FPM
 
-**Site:** https://felipepassaromello-ctrl.github.io/Portal-FPM/
+**Site:** https://portal-fpm.pages.dev/ (Cloudflare Pages, só para os e-mails aprovados no Cloudflare Access)
 
 Portal de notícias pessoal que se atualiza sozinho: M&A e deals, mercados, macro, política, internacional e empresas, com resumo, nota de importância, como interpretar e impacto de cada notícia, além de um briefing do dia escrito por IA.
 
 ## Como funciona
 
 ```
-GitHub Actions (de hora em hora)
+GitHub Actions (4 coletas por dia útil e 3 no fim de semana, mais a cada push das rotinas)
   └─ scripts/build_digest.py
        1. baixa ~28 feeds (Valor, Pipeline, Brazil Journal, InfoMoney, NeoFeed, Exame, The News,
           Estadão, Folha, g1, Bloomberg Línea, Bloomberg, WSJ, FT, Reuters, CNBC, PR Newswire M&A
@@ -24,7 +24,7 @@ GitHub Actions (de hora em hora)
        FCA, Formulário de Referência, DFP e ITR → ficha, acionistas, administração, financeiro de cada companhia;
        ofertas públicas da Resolução 160; liga notícias, deals e leads às companhias (config/aliases.json)
   └─ scripts/cias.py: todos os documentos entregues à CVM (IPE), com resumo
-  └─ publica o site no GitHub Pages
+  └─ publica o site no Cloudflare Pages (atrás do Cloudflare Access)
 ```
 
 **Edições:** cada edição cobre as 24h até as 08h do seu dia (horário de Brasília). A edição de terça tem tudo o
@@ -50,24 +50,112 @@ O site (`site/`) é HTML/CSS/JS puro, sem build. Ele confere a cada 5 minutos se
 
 ## Análise por IA: dois modos
 
-- **Rotina do Claude Code (modo atual, sem custo extra):** uma sessão agendada do Claude Code, que usa o plano do usuário, roda nos dias úteis por volta das 08:15. Ela segue o [`ROUTINE.md`](ROUTINE.md): lê as notícias coletadas, escreve a análise e o briefing com `scripts/routine.py` e publica `site/data/claude_analysis.json`. A coleta continua de hora em hora no GitHub Actions, e as notícias que chegam depois da rotina aparecem com nota por palavras-chave e a etiqueta "sem análise".
+- **Rotina do Claude Code (modo atual, sem custo extra):** uma sessão agendada do Claude Code, que usa o plano do usuário, roda nos dias úteis por volta das 08:15. Ela segue o [`ROUTINE.md`](ROUTINE.md): lê as notícias coletadas, escreve a análise e o briefing com `scripts/routine.py` e publica `site/data/claude_analysis.json`. A coleta continua pela grade (05:40, 08:01, 13:07 e 18:07), e as notícias que chegam depois da rotina aparecem com nota por palavras-chave e a etiqueta "sem análise".
 - **API da Anthropic (opcional, pago à parte):** cadastre o segredo `ANTHROPIC_API_KEY` no repositório e o workflow passa a analisar tudo a cada execução, sem depender da rotina.
 
-## Como colocar no ar
+## Acesso ao site, publicação e horários
 
-1. **GitHub Pages**: em *Settings → Pages → Build and deployment*, escolha **Source: GitHub Actions**.
-2. **Branch**: faça o merge desta branch na `main`. O workflow `Atualizar portal` só roda agendado a partir da branch padrão.
-3. **Primeira edição**: em *Actions → Atualizar portal → Run workflow*. Em 2–4 minutos o endereço aparece no resumo da execução (algo como `https://<seu-usuario>.github.io/<repositório>/`). Salve como página inicial do navegador do escritório.
+O repositório é **privado** e o site fica no **Cloudflare Pages**, com o **Cloudflare Access** na frente: quem abre o
+endereço informa o e-mail, recebe um código e entra. Só entram os e-mails da lista aprovada, e a sessão dura 1 mês.
+Nenhum endereço de e-mail fica no repositório: a lista mora no painel da Cloudflare.
 
-Até a primeira execução, o site mostra **dados de exemplo fictícios**, com um aviso no topo.
+```
+Cloudflare Worker (worker-relogio/, Cron Triggers)
+  └─ dispara o "Atualizar portal" e o "Enviar edição por e-mail" nos horários da grade
+GitHub Actions (update.yml)
+  └─ coleta, monta o site e publica no Cloudflare Pages por Direct Upload (wrangler)
+Cloudflare Access
+  └─ só deixa passar os e-mails aprovados e os Service Tokens (vigia, Radar de Ganchos)
+```
 
-### Horários
+A publicação sai do Actions, e não da integração Git da Cloudflare, porque `site/data/cias/` e `site/pdf/` não estão
+no repositório: vêm do cache do Actions.
 
-Definidos em `.github/workflows/update.yml`, no horário de Brasília: 05:40 (edição da manhã), de hora em hora das 06h às 20h em dias úteis, e 09h, 15h e 19h nos fins de semana. O GitHub pode atrasar execuções agendadas em alguns minutos.
+### Grade de coletas (horário de Brasília)
+
+| Dia | Horários |
+|---|---|
+| Segunda a sexta | 05:40 · 08:01 (fecha a edição do dia, antes da análise das 08:15) · 13:07 · 18:07 |
+| Sábado e domingo | 09:07 · 15:07 · 19:07 |
+
+Além da grade, o site é republicado a cada push das rotinas (análise da manhã, resumos da CVM, melhorias). Entre uma
+coleta e outra o dado fica parado de propósito. Para atualizar fora de hora: *Actions → Atualizar portal → Run workflow*.
+
+Quem marca a hora é o Worker `worker-relogio/` ([passo a passo](worker-relogio/README.md)), e não o agendador do
+GitHub, que atrasa horas e pula execuções. Ficam dois agendamentos de reserva no GitHub, um por dia útil cada: coleta
+às 08:20 (só roda se a das 08:01 não aconteceu) e e-mail às 09:40 (só envia se ainda não saiu).
+
+### Orçamento de minutos do GitHub Actions
+
+Repositório privado no plano Free tem **2.000 minutos por mês** (Linux; cada job é arredondado para cima, por minuto).
+A conta, com as durações medidas de 02 a 09/12/2026:
+
+| Item | Por mês |
+|---|---|
+| Coletas da grade: 4 por dia útil e 3 por dia de fim de semana, 5 min cada | ~565 min |
+| Textos da CVM concentrados em menos coletas (+6 min por dia útil) | ~130 min |
+| Pushes das rotinas em dia útil: manhã (7 min), resumos da CVM depois das coletas das 13h e das 18h (10 min), noite (6 min) | ~500 min |
+| Pushes de fim de semana e de melhorias à mão (~10 por semana, 5 min cada) | ~260 min |
+| E-mail (08:52, 09:32 e reserva das 09:40) e reserva de coleta das 08:20, 1 min cada | ~85 min |
+| Republicação depois de falha, backfill e diagnósticos ocasionais | ~30 min |
+| **Total estimado** | **~1.570 min** |
+| **Folga** | **~430 min (cerca de 85 publicações extras)** |
+
+Cada execução completa custa de 3 a 5 minutos (média medida de 3,8 sem a etapa de cópias de PDF repetidas, corrigida;
+a conta usa 5, com folga para a publicação na Cloudflare). O que pode estourar: muitos pushes na `main` em
+`site/`, `config/` ou `scripts/` (5 minutos cada). Acompanhe em *GitHub → Settings → Billing and plans → Actions*; se
+passar de 1.700 no mês, o primeiro corte é a coleta das 05:40.
+
+O que **não** pode voltar: job que espera dentro do Actions (`sleep`), agendamento de hora em hora e upload de
+artefato a cada execução.
+
+### Passos manuais (na ordem)
+
+Fase 1 (o site antigo continua no ar; nada muda para quem usa):
+
+1. **Cloudflare, projeto Pages**: *Workers & Pages → Create → Pages → Direct Upload*, nome `portal-fpm`, branch de
+   produção `main`. (Com outro nome, cadastre a variável `CF_PAGES_PROJECT` no GitHub e ajuste os endereços abaixo.)
+2. **Cloudflare, Access, antes de qualquer publicação**: *Zero Trust → Access → Applications → Add → Self-hosted*,
+   cobrindo `portal-fpm.pages.dev` **e** `*.portal-fpm.pages.dev` (sem o curinga, o endereço próprio de cada
+   publicação fica aberto). Login por código no e-mail (*One-time PIN*), sessão de 1 mês, política *Allow* com os
+   três e-mails.
+3. **Cloudflare, token de API** para a publicação: permissão *Account → Cloudflare Pages → Edit*.
+4. **GitHub → Settings → Secrets and variables → Actions**: segredos `CLOUDFLARE_API_TOKEN` e
+   `CLOUDFLARE_ACCOUNT_ID`. A partir daí cada execução publica também na Cloudflare.
+5. **Cloudflare, Service Tokens** (*Zero Trust → Access → Service Auth → Create Service Token*): um para o **vigia** e
+   outro para o **Radar de Ganchos**, e uma política *Service Auth* na aplicação do passo 2 incluindo os dois. Cada
+   token tem um *Client ID* e um *Client Secret*, mostrados uma única vez.
+6. **Ambiente das rotinas do Claude Code** (vigia, melhorias): variáveis `CF_ACCESS_CLIENT_ID`,
+   `CF_ACCESS_CLIENT_SECRET` e `PORTAL_URL=https://portal-fpm.pages.dev/`, e o endereço do site liberado na rede do
+   ambiente.
+7. Conferir o site novo (ver "Como testar" no PR) por alguns dias.
+
+Fase 2 (o corte, fora da janela das 07:30 às 09:30):
+
+8. **Worker do relógio**: token fine-grained do GitHub (só este repositório, só *Actions: Read and write*),
+   `npx wrangler deploy` e `npx wrangler secret put GITHUB_TOKEN` em `worker-relogio/`
+   ([detalhes](worker-relogio/README.md)).
+9. **Merge do commit da fase 2** (sai o `relogio.yml`, o GitHub Pages e o job de e-mail dentro do `update.yml`).
+   Cancele a execução do "Relógio das coletas" que estiver dormindo (*Actions → Relógio das coletas → Cancel run*).
+   Faça os passos 8 e 9 na mesma tarde: com o Worker no ar e o commit da fase 2 ainda fora da `main`, o e-mail do
+   dia seguinte sairia às 08:51 em vez de 08:52.
+10. **Variável `PORTAL_URL`** no GitHub (*Variables*), só se o endereço não for `https://portal-fpm.pages.dev/`.
+11. **Radar de Ganchos**: trocar `https://felipepassaromello-ctrl.github.io/Portal-FPM/data/` por
+    `https://portal-fpm.pages.dev/data/` e mandar os cabeçalhos `CF-Access-Client-Id` e `CF-Access-Client-Secret`
+    do Service Token dele em cada pedido. Sem os cabeçalhos, a resposta é a tela de login do Access, não o JSON.
+12. **Repositório privado**: *Settings → General → Danger Zone → Change visibility → Private*.
+13. **Despublicar o GitHub Pages**: *Settings → Pages → ⋯ → Unpublish site*, e conferir que o endereço antigo dá 404.
+    (No plano Free o Pages de repositório privado é desligado de qualquer jeito; despublicar à mão garante.)
+
+### Vigia e Service Token
+
+`scripts/vigia.cjs` manda os cabeçalhos do Service Token só para a origem do portal (fontes, cotações e GitHub não
+recebem). Se cair na tela de login do Access, ele registra `[acesso] o vigia não conseguiu entrar (Service Token)` e
+para por aí, em vez de acusar o site fora do ar: quase sempre é o token vencido ou fora da política.
 
 ## E-mail diário
 
-O workflow `Enviar edição por e-mail` manda a edição do dia nos dias úteis, por volta das 9h, pela conta do Gmail cadastrada. Ele só envia depois que a análise do dia é publicada, tenta de novo às 09:32 se ela atrasar e nunca envia duas vezes no mesmo dia. Endereços e senha ficam em segredos do repositório: `GMAIL_USER`, `GMAIL_APP_PASSWORD` (senha de app do Google), `MAIL_TO` e, opcionalmente, `MAIL_CC`. Para testar, rode o workflow manualmente com `eu` no campo de teste.
+O workflow `Enviar edição por e-mail` manda a edição do dia nos dias úteis, às 08:52, pela conta do Gmail cadastrada. Quem dispara é o relógio da Cloudflare (`worker-relogio/`), às 08:51 e, de reserva, às 09:32. Ele só envia depois que a análise do dia é publicada, nunca envia duas vezes no mesmo dia nem depois das 10:30. O link do e-mail usa a variável `PORTAL_URL` (padrão `https://portal-fpm.pages.dev/`). Endereços e senha ficam em segredos do repositório: `GMAIL_USER`, `GMAIL_APP_PASSWORD` (senha de app do Google), `MAIL_TO` e, opcionalmente, `MAIL_CC`. Para testar, rode o workflow manualmente com `eu` no campo de teste.
 
 ## Personalização
 
@@ -79,7 +167,7 @@ O workflow `Enviar edição por e-mail` manda a edição do dia nos dias úteis,
 
 ## Custo
 
-Coleta e site são gratuitos em repositório público. A rotina do Claude Code consome a cota do plano do Claude. Só o modo API tem custo à parte, descrito a seguir.
+Coleta e site cabem na franquia gratuita: 2.000 minutos por mês do GitHub Actions em repositório privado (orçamento acima) e os planos gratuitos do Cloudflare Pages, Access (até 50 usuários) e Workers. A rotina do Claude Code consome a cota do plano do Claude. Só o modo API tem custo à parte, descrito a seguir.
 
 No modo API, cada notícia é analisada uma única vez. As análises ficam em cache, e as execuções seguintes só processam o que é novo. Quando não há nada novo, o briefing anterior é reaproveitado e nenhuma chamada é feita. A ordem de grandeza com Opus 5.5 é de alguns dólares por dia, e o custo depende do volume de notícias. Acompanhe pelo console da Anthropic e, se quiser reduzir, mude `CLAUDE_MODEL` para Sonnet 5.5, diminua `MAX_ANALYZE` ou espace os horários.
 

@@ -88,7 +88,7 @@ PDF_BACKFILL = 30  # cópias de documentos já lidos antes (sem cópia) baixadas
 # minutos por execução, com "0 novas" cópias em quase todas. Fica em site/pdf (cache do Actions) e não é publicada.
 PDF_SKIP = PDF_DIR / "sem_copia.json"
 PDF_TRIES = 3
-TEXT_MINUTES = 8  # teto do download dos textos na execução de hora em hora: o resto fica para a próxima
+TEXT_MINUTES = 8  # teto do download dos textos em cada coleta: o resto fica para a próxima
 DOWN_STOP = 3  # downloads seguidos sem resposta da CVM (tempo esgotado, conexão recusada) que encerram a rodada
 # página de aviso legal: o título vem no alto da página ("Aviso legal", "Disclaimer"...)
 BOILERPLATE = re.compile(r"aviso legal|disclaimer|declarações prospectivas|declarações sobre o futuro|"
@@ -628,7 +628,7 @@ def _fetch_text(d: dict, chars: int) -> dict | str | None:
 def cmd_textos(args) -> None:
     """Baixa o PDF dos documentos ainda sem resumo e guarda o texto na fila.
 
-    Modo normal (workflow de hora em hora): últimos dias, poucos por vez, em cvm_fila.json.
+    Modo normal (coletas do update.yml): últimos dias, poucos por vez, em cvm_fila.json.
     Modo --hist (workflow cvm-backfill): histórico dos 5 anos, em lotes grandes, em cvm_fila_hist.json."""
     from concurrent.futures import ThreadPoolExecutor
     now = datetime.now(BRT).replace(tzinfo=None)
