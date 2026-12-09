@@ -13,6 +13,10 @@ on:
         description: Refazer os perfis das companhias agora (em vez de esperar a rodada diária)
         type: boolean
         default: false
+      origem:
+        description: Quem disparou (o relógio da Cloudflare preenche "relogio"; à mão, deixe vazio)
+        type: string
+        default: ""
   push:
     branches: [main]
     paths: ["site/**", "config/**", "scripts/**", ".github/workflows/update.yml"]
@@ -29,7 +33,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 40   # folga para a segunda tentativa de publicação (10 minutos no máximo cada)
+    timeout-minutes: 55   # folga para a segunda tentativa de publicação (10 minutos no máximo cada) e para a Cloudflare
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
@@ -154,6 +158,7 @@ jobs:
         run: |
           rm -rf _site && cp -a site _site
           rm -rf _site/data/cias/base
+          rm -f _site/pdf/sem_copia.json   # controle interno das cópias de PDF (scripts/cias.py)
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -169,6 +174,58 @@ jobs:
       - id: deploy_retry
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+      # Fase 1 da mudança para o Cloudflare Pages (com o Cloudflare Access na frente): o mesmo _site é publicado lá
+      # também, em paralelo. O envio é por Direct Upload a partir daqui, e não pela integração Git da Cloudflare, porque
+      # site/data/cias e site/pdf não estão no repositório: vêm do cache do Actions.
+      # Segredos: CLOUDFLARE_API_TOKEN e CLOUDFLARE_ACCOUNT_ID. Sem eles, as duas etapas são puladas sem falhar.
+      # Nesta fase, falha na Cloudflare não derruba a execução nem o e-mail: fica marcada na etapa e no resumo.
+      # Limites do Cloudflare Pages: 20.000 arquivos por publicação e 25 MiB por arquivo. O log traz só a contagem e o
+      # tamanho do maior arquivo, nunca nomes ou conteúdo.
+      - name: Conferir os limites do Cloudflare Pages
+        id: cf_limites
+        continue-on-error: true
+        run: |
+          n=$(find _site -type f | wc -l)
+          maior=$(find _site -type f -printf '%s\n' | sort -n | tail -1)
+          echo "Arquivos: $n (limite 19.000). Maior arquivo: $(( ${maior:-0} / 1024 )) KiB (limite 25 MiB)."
+          if [ "$n" -gt 19000 ]; then echo "::error::Arquivos demais para o Cloudflare Pages ($n)."; exit 1; fi
+          if [ "${maior:-0}" -gt $(( 25 * 1024 * 1024 )) ]; then echo "::error::Há arquivo com mais de 25 MiB."; exit 1; fi
+      # Duas tentativas, com 30 s entre elas. A saída do wrangler não vai para o log (traz endereços de publicação);
+      # em caso de erro, só as últimas linhas, com endereços apagados. A mensagem do commit vai sem acentos, que o
+      # wrangler às vezes recusa.
+      - name: Publicar no Cloudflare Pages
+        id: cf
+        if: steps.cf_limites.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_PAGES_PROJECT: ${{ vars.CF_PAGES_PROJECT || 'portal-fpm' }}
+          WRANGLER_SEND_METRICS: "false"
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "Sem os segredos CLOUDFLARE_API_TOKEN e CLOUDFLARE_ACCOUNT_ID: publicação na Cloudflare pulada."
+            exit 0
+          fi
+          for tentativa in 1 2; do
+            if timeout 420 npx --yes wrangler@4 pages deploy _site --project-name="$CF_PAGES_PROJECT" --branch=main \
+                 --commit-hash="$GITHUB_SHA" --commit-message="Edicao ${GITHUB_SHA::7}" --commit-dirty=true \
+                 > "$RUNNER_TEMP/wrangler.log" 2>&1; then
+              echo "Publicado no Cloudflare Pages (tentativa $tentativa)."
+              exit 0
+            fi
+            echo "Tentativa $tentativa falhou. Fim da saída do wrangler:"
+            tail -n 15 "$RUNNER_TEMP/wrangler.log" | sed -E 's#https?://[^[:space:]]+#<endereço>#g; s#[[:alnum:]._%+-]+@[[:alnum:].-]+#<e-mail>#g'
+            [ "$tentativa" = 1 ] && sleep 30
+          done
+          exit 1
+      - name: Avisar se a Cloudflare falhou
+        if: steps.cf_limites.outcome == 'failure' || steps.cf.outcome == 'failure'
+        run: |
+          echo "::warning::A publicação no Cloudflare Pages falhou (o GitHub Pages foi publicado normalmente)."
+          echo "⚠️ A publicação no Cloudflare Pages falhou nesta execução; o GitHub Pages foi publicado normalmente." >> "$GITHUB_STEP_SUMMARY"
 
   # E-mail da manhã: sai logo depois da publicação que leva a análise do dia (o push da rotina), às 08:52, sem
   # depender do agendador do GitHub, que às vezes atrasa horas. Nas outras execuções termina na hora: o envio do dia já
@@ -193,6 +250,7 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
           MAIL_CC: ${{ secrets.MAIL_CC }}
+          PORTAL_URL: ${{ vars.PORTAL_URL }}
         run: python scripts/send_email.py --wait-until 08:52
       - name: Registrar envio
         run: |
