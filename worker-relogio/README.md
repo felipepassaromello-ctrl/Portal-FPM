@@ -70,7 +70,11 @@ O token não entra no repositório, nem em `wrangler.toml`, nem nos segredos do 
 - **O GitHub não responde ou devolve erro passageiro:** o Worker tenta de novo 3 vezes (depois de 5, 15 e 45 segundos).
 - **Token vencido ou sem permissão (401, 403, 404, 422):** a execução do Worker termina com erro, que fica nos logs.
   Nesse dia, o `update.yml` tem um agendamento de reserva do próprio GitHub às 08:20 (que só coleta se a das 08:01
-  não aconteceu), o `email.yml` tem um às 09:40, e o vigia avisa que a coleta do horário não rodou.
+  não aconteceu), o `email.yml` tem dois, às 08:52 e às 09:32 (que só enviam se o e-mail ainda não saiu), e o vigia
+  avisa que a coleta do horário não rodou. O que acontece em cada caso está no README da raiz, em "Se o Worker ou o
+  token dele estiverem fora".
+- **A coleta disparada pelo relógio falha na publicação:** o `republicar.yml` dispara de novo uma vez, 5 minutos
+  depois (as execuções do relógio aparecem como "Atualizar portal (relogio)").
 - **Duas coletas quase juntas** (o relógio e um push de rotina): o `update.yml` percebe que acabou de coletar e a
   segunda termina em segundos, sem gastar a coleta.
 

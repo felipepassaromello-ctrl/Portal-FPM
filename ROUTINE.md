@@ -111,11 +111,16 @@ hora. Regras para a rotina da manhã, o vigia e a rotina de melhorias:
 - **Dado "velho" não é falha.** Entre duas coletas da grade (por exemplo, das 08:01 às 13:07) o portal fica parado de
   propósito. Não dispare o **Atualizar portal** por causa do horário da última atualização.
 - **Só dispare coleta à mão em falha real:** `scripts/vigia.cjs` acusou que a coleta de um horário da grade não rodou,
-  uma execução falhou ou travou, ou a edição do dia não existe depois das 08:25. Uma vez, e confira o resultado.
+  uma execução falhou ou travou, ou o site ainda mostra a edição de ontem depois das 08:40 (o horário a partir do
+  qual o `vigia.cjs` acusa). A rotina da manhã age antes, às 08:25 (passo 1), porque é ela que precisa da edição
+  para a análise chegar ao e-mail das 08:52. Uma vez, e confira o resultado.
 - **Junte os pushes.** Cada push na `main` em `site/`, `config/` ou `scripts/` republica o site (3 a 5 minutos da
   franquia). Resumos da CVM do vigia: um push por rodada, e só quando há resumo novo. A fila da CVM
-  (`site/data/cvm_fila.json`) só enche nas coletas da grade: rodar o vigia logo depois das coletas das 13:07 e das
-  18:07 pega tudo; fora disso a fila está vazia.
+  (`site/data/cvm_fila.json`) só enche nas coletas da grade: a rodada das 10h resume o que as coletas das 05:40 e
+  das 08:01 enfileiraram depois da rotina da manhã, e as rodadas depois das 13:07 e das 18:07 pegam o resto. Entre
+  uma coleta e outra a fila não ganha documento novo.
+- **E-mail do dia:** o registro do envio (`site/data/email_sent.json`) é lido da `main`, não do site: o site só
+  mostra o envio das 08:52 depois da coleta das 13:07. O `vigia.cjs` já faz isso.
 - **Nada de espera dentro do Actions.** Nenhum workflow novo com `sleep`, agendamento de hora em hora ou job que fica
   esperando horário. Quem marca a hora é o relógio da Cloudflare (`worker-relogio/`).
 - **Site atrás do Cloudflare Access.** Para abrir `https://portal-fpm.pages.dev/` a sessão precisa das variáveis

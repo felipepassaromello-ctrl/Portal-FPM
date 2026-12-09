@@ -12,7 +12,7 @@
 //   - páginas (index e abas, cias, perfil, mundo) no computador e no iPhone: erro de JavaScript, requisição do próprio
 //     site falhando, conteúdo escapando da tela;
 //   - edição do dia: digest de hoje (dias úteis, depois das 08:40), com briefing e análise;
-//   - e-mail da manhã enviado (dias úteis, depois das 09:00);
+//   - e-mail da manhã enviado (dias úteis, depois das 09:00), pelo registro na main (API do GitHub);
 //   - áudio do briefing igual ao briefing publicado;
 //   - PDFs: cada fato relevante dos últimos 2 dias, entregue antes da última coleta, tem cópia no site
 //     (pdf/<protocolo>.pdf) e a cópia abre como PDF;
@@ -79,11 +79,11 @@ const ultimaColeta = (now, folga = 45) => {
 };
 const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 const { execFileSync } = require("child_process");
-const getJson = async (url) => {
+const getJson = async (url, accept = "application/vnd.github+json") => {
   if (url.startsWith(API)) {
     // a API do GitHub vai pelo curl: na sessão do vigia, o curl passa pelo proxy autenticado; o fetch do Node sai direto e
     // cai no limite de 60 pedidos por hora sem autenticação (403 "API rate limit exceeded")
-    const out = execFileSync("curl", ["-sS", "--max-time", "30", "-H", "Accept: application/vnd.github+json", "-w", "\n%{http_code}", url], { encoding: "utf8" });
+    const out = execFileSync("curl", ["-sS", "--max-time", "30", "-H", `Accept: ${accept}`, "-w", "\n%{http_code}", url], { encoding: "utf8" });
     const cut = out.lastIndexOf("\n"), code = out.slice(cut + 1).trim();
     if (code !== "200") throw new Error(`${code} em ${url}`);
     return JSON.parse(out.slice(0, cut));
@@ -135,8 +135,17 @@ async function checkData() {
     feriado = execFileSync("python3", ["-c", "import sys; sys.path.insert(0, 'scripts'); from datetime import date; from holidays import holiday_name; print(holiday_name(date.fromisoformat(sys.argv[1])) or '')", today], { cwd: require("path").join(__dirname, ".."), encoding: "utf8" }).trim();
   } catch { /* sem Python: confere o e-mail como em qualquer dia útil */ }
   if (weekday && hhmm >= 900 && !feriado) {
-    const sent = await getJson(`${SITE}data/email_sent.json`).catch(() => null);
-    if (!sent || sent.date !== today) warn("e-mail", `o e-mail de hoje não consta como enviado (último: ${sent?.date || "nenhum"})`);
+    // O registro do envio é lido da main, pela API do GitHub, e não do site: o "Registrar envio" do email.yml comita
+    // com o token do workflow, que não dispara publicação, e a próxima coleta depois das 08:52 é a das 13:07. Lendo do
+    // site, o vigia acusaria "e-mail não enviado" toda manhã. O site fica de reserva, se a API não responder.
+    let erroApi = "";
+    const naMain = await getJson(`${API}/contents/site/data/email_sent.json?ref=main`, "application/vnd.github.raw").catch((e) => { erroApi = e.message.split(" em ")[0]; return null; });
+    const noSite = naMain?.date === today ? null : await getJson(`${SITE}data/email_sent.json`).catch(() => null);
+    const sent = [naMain, noSite].find((x) => x?.date === today) || naMain || noSite;
+    if (sent?.date !== today) {
+      if (naMain) warn("e-mail", `o e-mail de hoje não consta como enviado (último: ${naMain.date || "nenhum"})`);
+      else warn("vigia", `não consegui conferir na main se o e-mail de hoje saiu (API do GitHub: ${erroApi || "sem resposta"}); no site o último envio é de ${noSite?.date || "nenhum"}`);
+    }
   }
   // PDFs: fatos relevantes dos últimos 2 dias, entregues até 15 minutos antes da última coleta da grade (o que chegou
   // depois só ganha cópia na próxima coleta: não é falha)
