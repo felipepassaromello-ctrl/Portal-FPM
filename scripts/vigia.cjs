@@ -28,7 +28,8 @@ const problems = [];
 const warn = (area, msg) => problems.push(`[${area}] ${msg}`);
 
 // Cloudflare Access: com o Service Token, o vigia entra sem o código por e-mail. Sem ele (ou com ele vencido), o Access
-// redireciona para a tela de login em *.cloudflareaccess.com: isso é "o vigia não entrou", não "o site caiu".
+// redireciona para a tela de login em *.cloudflareaccess.com ou responde 401/403: isso é "o vigia não entrou", não
+// "o site caiu".
 const ACCESS = process.env.CF_ACCESS_CLIENT_ID && process.env.CF_ACCESS_CLIENT_SECRET
   ? { "CF-Access-Client-Id": process.env.CF_ACCESS_CLIENT_ID, "CF-Access-Client-Secret": process.env.CF_ACCESS_CLIENT_SECRET } : null;
 // o token só vai para a origem do portal (comparação pela origem, não pelo começo do texto do endereço)
@@ -45,6 +46,8 @@ const siteFetch = async (url, init = {}) => {
   for (let hop = 0, u = url; hop < 5; hop++) {
     r = await fetch(u, { ...init, redirect: "manual", headers: { ...(init.headers || {}), ...(ACCESS && doPortal(u) ? ACCESS : {}) } });
     const loc = r.status >= 300 && r.status < 400 ? r.headers.get("location") : null;
+    // com o Service Token, 401 ou 403 da origem do portal é o Access recusando o token (vencido ou fora da política)
+    if (ACCESS && doPortal(u) && (r.status === 401 || r.status === 403)) { barrar(); throw new Barrado("sem acesso"); }
     if (!loc) break;
     u = new URL(loc, u).href;
     if (isLogin(u)) { barrar(); throw new Barrado("sem acesso"); }
@@ -159,7 +162,10 @@ async function checkPages(pdf) {
   const fr = pdf.frs.find((d) => pdf.idx?.[d.id]);
   if (fr) pages.push(`cias.html#cia/${fr.k}`);
   for (const [dev, opts] of [["computador", { viewport: { width: 1440, height: 900 } }], ["iPhone", { ...devices["iPhone 13"], deviceScaleFactor: 1 }]]) {
-    const ctx = await b.newContext(opts);
+    // Sem service worker: depois de instalado, o sw.js do portal refaz os pedidos por conta própria, fora do route()
+    // abaixo, e eles sairiam sem o Service Token (cairiam na tela de login do Access). O vigia testa o site no ar, a
+    // cada visita com o navegador limpo; o modo offline, que é o que o service worker dá, nunca foi conferido aqui.
+    const ctx = await b.newContext({ ...opts, serviceWorkers: "block" });
     // o Service Token vai só nos pedidos ao portal (extraHTTPHeaders no contexto mandaria também para fontes e cotações)
     if (ACCESS) await ctx.route((u) => u.origin === ORIGEM, (route) => route.continue({ headers: { ...route.request().headers(), ...ACCESS } }));
     for (const url of pages) {
@@ -171,9 +177,9 @@ async function checkPages(pdf) {
       p.on("console", (m) => { if (m.type() === "error" && !/Failed to load resource|ERR_|CERT|fonts\.g|brapi/.test(m.text())) errs.push(m.text().slice(0, 140)); });
       p.on("response", (r) => { if (r.url().startsWith(SITE) && r.status() >= 400) failed.push([r.status(), r.url()]); });
       try {
-        await p.goto(SITE + url, { waitUntil: "load", timeout: 45000 });
+        const resp = await p.goto(SITE + url, { waitUntil: "load", timeout: 45000 });
         await p.waitForTimeout(3500);
-        if (isLogin(p.url())) { barrar(); await p.close(); break; }
+        if (isLogin(p.url()) || (ACCESS && resp && (resp.status() === 401 || resp.status() === 403))) { barrar(); await p.close(); break; }
       } catch (e) {
         warn("página", `${url} (${dev}) não carregou: ${e.message.slice(0, 100)}`);
         await p.close();

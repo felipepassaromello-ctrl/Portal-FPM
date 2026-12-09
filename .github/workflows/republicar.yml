@@ -3,9 +3,11 @@ name: Republicar depois de falha no GitHub Pages
 # Quando o "Atualizar portal" cai porque o GitHub Pages deixou a publicação presa na fila (as duas tentativas do
 # deploy-pages estouram os 10 minutos, como em 06/11, 08/11 e 09/11), a edição já está salva no repositório, mas o site
 # fica com a edição anterior até a próxima execução, que com o agendador do GitHub atrasado pode levar horas.
-# Aqui, 15 minutos depois, a atualização é disparada de novo, com as mesmas regras de sempre. Só uma vez: uma execução
-# disparada à mão ou por aqui (workflow_dispatch) que falhe não gera outra tentativa, e nada é feito se uma execução
-# mais nova já estiver rodando ou tiver publicado nesse meio-tempo.
+# Aqui, 15 minutos depois, a atualização é disparada de novo, com as mesmas regras de sempre. Só uma vez: a execução
+# disparada por aqui sai com origem=republicar e, se falhar, não gera outra tentativa. Também não gera nova tentativa a
+# execução disparada à mão, e nada é feito se uma execução mais nova já estiver rodando ou tiver publicado nesse
+# meio-tempo. Vale para push, agendamento e para as coletas do relógio da Cloudflare, que chegam como workflow_dispatch
+# com origem=relogio: o update.yml põe a origem no nome da execução ("Atualizar portal (relogio)").
 on:
   workflow_run:
     workflows: ["Atualizar portal"]
@@ -16,7 +18,9 @@ permissions:
 
 jobs:
   republicar:
-    if: github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.event != 'workflow_dispatch'
+    if: >-
+      github.event.workflow_run.conclusion == 'failure' &&
+      (github.event.workflow_run.event != 'workflow_dispatch' || contains(github.event.workflow_run.display_title, '(relogio)'))
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
@@ -48,5 +52,5 @@ jobs:
             echo "Já há uma execução mais nova do Atualizar portal ($newer): nada a fazer."
             exit 0
           fi
-          gh workflow run update.yml --repo "$REPO" --ref main
+          gh workflow run update.yml --repo "$REPO" --ref main -f origem=republicar
           echo "Atualização disparada de novo."
