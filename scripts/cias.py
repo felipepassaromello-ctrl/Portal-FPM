@@ -677,7 +677,7 @@ def _fetch_text(d: dict, chars: int) -> dict | str | None:
 def cmd_textos(args) -> None:
     """Baixa o PDF dos documentos ainda sem resumo e guarda o texto na fila.
 
-    Modo normal (workflow de hora em hora): últimos dias, poucos por vez, em cvm_fila.json.
+    Modo normal (coletas do update.yml): últimos dias, poucos por vez, em cvm_fila.json.
     Modo --hist (workflow cvm-backfill): histórico dos 5 anos, em lotes grandes, em cvm_fila_hist.json."""
     from concurrent.futures import ThreadPoolExecutor
     now = datetime.now(BRT).replace(tzinfo=None)

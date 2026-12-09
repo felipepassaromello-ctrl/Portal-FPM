@@ -12,15 +12,21 @@
 //   - páginas (index e abas, cias, perfil, mundo) no computador e no iPhone: erro de JavaScript, requisição do próprio
 //     site falhando, conteúdo escapando da tela;
 //   - edição do dia: digest de hoje (dias úteis, depois das 08:40), com briefing e análise;
-//   - e-mail da manhã enviado (dias úteis, depois das 09:00);
+//   - e-mail da manhã enviado (dias úteis, depois das 09:00), pelo registro na main (API do GitHub);
 //   - áudio do briefing igual ao briefing publicado;
-//   - PDFs: cada fato relevante dos últimos 2 dias tem cópia no site (pdf/<protocolo>.pdf) e a cópia abre como PDF;
+//   - PDFs: cada fato relevante dos últimos 2 dias, entregue antes da última coleta, tem cópia no site
+//     (pdf/<protocolo>.pdf) e a cópia abre como PDF;
 //   - links "PDF" das companhias apontam para a cópia quando ela existe;
 //   - fontes de notícia fora do ar em duas edições seguidas;
-//   - execuções recentes do "Atualizar portal" e do e-mail sem falha, e o portal atualizado nas últimas 2h30 em dia útil.
+//   - execuções recentes do "Atualizar portal" e do e-mail sem falha, e a última coleta da grade feita.
+//
+// O portal não é mais atualizado de hora em hora. A grade (Brasília) é: dia útil 05:40, 08:01, 13:07 e 18:07; fim de
+// semana 09:07, 15:07 e 19:07 (relógio da Cloudflare, worker-relogio/). Entre uma coleta e a próxima o dado fica
+// "velho" de propósito: isso não é problema e não é motivo para disparar coleta. O vigia só acusa quando uma coleta
+// da grade não aconteceu, falhou ou travou.
 const { chromium, devices } = require("playwright");
 
-const PORTAL_PADRAO = "https://felipepassaromello-ctrl.github.io/Portal-FPM";
+const PORTAL_PADRAO = "https://portal-fpm.pages.dev";
 const SITE = ((process.env.PORTAL_URL || "").trim().replace(/\/+$/, "") || PORTAL_PADRAO) + "/";
 const ORIGEM = new URL(SITE).origin;
 const API = "https://api.github.com/repos/felipepassaromello-ctrl/Portal-FPM";
@@ -56,13 +62,28 @@ const siteFetch = async (url, init = {}) => {
 };
 
 const brt = () => new Date(new Date().toLocaleString("en-US", { timeZone: "America/Sao_Paulo" }));
+// Grade das coletas, em horário de Brasília: a mesma de worker-relogio/src/index.js. Se mudar lá, mude aqui.
+const GRADE = { util: ["05:40", "08:01", "13:07", "18:07"], fds: ["09:07", "15:07", "19:07"] };
+// a coleta mais recente da grade que já teve tempo de terminar (folga em minutos), no relógio de Brasília (como brt())
+const ultimaColeta = (now, folga = 45) => {
+  for (let back = 0; back < 4; back++) {
+    const dia = new Date(now.getFullYear(), now.getMonth(), now.getDate() - back);
+    const slots = dia.getDay() === 0 || dia.getDay() === 6 ? GRADE.fds : GRADE.util;
+    for (const hm of [...slots].reverse()) {
+      const [h, m] = hm.split(":").map(Number);
+      const t = new Date(dia.getFullYear(), dia.getMonth(), dia.getDate(), h, m);
+      if (t.getTime() + folga * 6e4 <= now.getTime()) return t;
+    }
+  }
+  return null;
+};
 const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 const { execFileSync } = require("child_process");
-const getJson = async (url) => {
+const getJson = async (url, accept = "application/vnd.github+json") => {
   if (url.startsWith(API)) {
     // a API do GitHub vai pelo curl: na sessão do vigia, o curl passa pelo proxy autenticado; o fetch do Node sai direto e
     // cai no limite de 60 pedidos por hora sem autenticação (403 "API rate limit exceeded")
-    const out = execFileSync("curl", ["-sS", "--max-time", "30", "-H", "Accept: application/vnd.github+json", "-w", "\n%{http_code}", url], { encoding: "utf8" });
+    const out = execFileSync("curl", ["-sS", "--max-time", "30", "-H", `Accept: ${accept}`, "-w", "\n%{http_code}", url], { encoding: "utf8" });
     const cut = out.lastIndexOf("\n"), code = out.slice(cut + 1).trim();
     if (code !== "200") throw new Error(`${code} em ${url}`);
     return JSON.parse(out.slice(0, cut));
@@ -114,15 +135,26 @@ async function checkData() {
     feriado = execFileSync("python3", ["-c", "import sys; sys.path.insert(0, 'scripts'); from datetime import date; from holidays import holiday_name; print(holiday_name(date.fromisoformat(sys.argv[1])) or '')", today], { cwd: require("path").join(__dirname, ".."), encoding: "utf8" }).trim();
   } catch { /* sem Python: confere o e-mail como em qualquer dia útil */ }
   if (weekday && hhmm >= 900 && !feriado) {
-    const sent = await getJson(`${SITE}data/email_sent.json`).catch(() => null);
-    if (!sent || sent.date !== today) warn("e-mail", `o e-mail de hoje não consta como enviado (último: ${sent?.date || "nenhum"})`);
+    // O registro do envio é lido da main, pela API do GitHub, e não do site: o "Registrar envio" do email.yml comita
+    // com o token do workflow, que não dispara publicação, e a próxima coleta depois das 08:52 é a das 13:07. Lendo do
+    // site, o vigia acusaria "e-mail não enviado" toda manhã. O site fica de reserva, se a API não responder.
+    let erroApi = "";
+    const naMain = await getJson(`${API}/contents/site/data/email_sent.json?ref=main`, "application/vnd.github.raw").catch((e) => { erroApi = e.message.split(" em ")[0]; return null; });
+    const noSite = naMain?.date === today ? null : await getJson(`${SITE}data/email_sent.json`).catch(() => null);
+    const sent = [naMain, noSite].find((x) => x?.date === today) || naMain || noSite;
+    if (sent?.date !== today) {
+      if (naMain) warn("e-mail", `o e-mail de hoje não consta como enviado (último: ${naMain.date || "nenhum"})`);
+      else warn("vigia", `não consegui conferir na main se o e-mail de hoje saiu (API do GitHub: ${erroApi || "sem resposta"}); no site o último envio é de ${noSite?.date || "nenhum"}`);
+    }
   }
-  // PDFs: fatos relevantes dos últimos 2 dias, entregues há mais de 2 horas (tempo para a coleta pegar)
+  // PDFs: fatos relevantes dos últimos 2 dias, entregues até 15 minutos antes da última coleta da grade (o que chegou
+  // depois só ganha cópia na próxima coleta: não é falha)
   const idx = await getJson(`${SITE}pdf/index.json`).catch(() => null);
   if (!idx) warn("pdf", "pdf/index.json não existe: o site não tem cópias dos PDFs da CVM");
   const month = await getJson(`${SITE}data/cias/mes/${today.slice(0, 7)}.json`).catch(() => []);
   const since = iso(new Date(now.getTime() - 2 * 864e5));
-  const limit = new Date(now.getTime() - 2 * 36e5);
+  const coleta = ultimaColeta(now, 30);
+  const limit = new Date((coleta ? coleta.getTime() : now.getTime() - 12 * 36e5) - 15 * 6e4);
   const frs = month.filter((d) => d.c === "Fato Relevante" && d.d >= since && new Date(`${d.d}T${d.h || "00:00"}:00`) < limit);
   const missing = frs.filter((d) => !idx || !idx[d.id]);
   if (idx && missing.length) warn("pdf", `${missing.length} de ${frs.length} fatos relevantes recentes sem cópia no site: ${missing.slice(0, 8).map((d) => `${d.n} ${d.id}`).join("; ")}`);
@@ -137,19 +169,23 @@ async function checkData() {
 
 async function checkRuns() {
   for (const wf of ["update.yml", "email.yml"]) {
-    const j = await getJson(`${API}/actions/workflows/${wf}/runs?per_page=6`).catch((e) => { warn("vigia", `não consegui ler as execuções de ${wf}: ${e.message}`); return null; });
+    const j = await getJson(`${API}/actions/workflows/${wf}/runs?per_page=20`).catch((e) => { warn("vigia", `não consegui ler as execuções de ${wf}: ${e.message}`); return null; });
     if (!j) continue;
     const bad = j.workflow_runs.filter((r) => r.conclusion === "failure" && Date.now() - new Date(r.created_at) < 864e5);
     for (const r of bad) warn("execução", `${r.name} #${r.run_number} falhou (${r.html_url})`);
     const stuck = j.workflow_runs.filter((r) => r.status !== "completed" && Date.now() - new Date(r.created_at) > 45 * 6e4);
     for (const r of stuck) warn("execução", `${r.name} #${r.run_number} está há mais de 45 minutos sem terminar (${r.html_url})`);
     if (wf === "update.yml") {
-      // o agendador do GitHub atrasa horas: em dia útil, das 09h às 21h, o portal não pode ficar mais de 2h30 sem atualizar
-      const now = brt(), h = now.getHours(), weekday = now.getDay() >= 1 && now.getDay() <= 5;
-      const last = j.workflow_runs.find((r) => r.conclusion === "success");
-      const age = last ? (Date.now() - new Date(last.created_at)) / 6e4 : Infinity;
-      if (weekday && h >= 9 && h < 21 && age > 150 && !j.workflow_runs.some((r) => r.status !== "completed"))
-        warn("execução", `o portal não é atualizado há ${Math.round(age / 60 * 10) / 10} h (agendador do GitHub atrasado): dispare o update.yml`);
+      // A última coleta da grade aconteceu? Vale qualquer execução criada desde 10 minutos antes do horário (a do
+      // relógio, a de um push de rotina ou uma à mão) que deu certo ou ainda está rodando. Dado "velho" entre duas
+      // coletas da grade não é problema: só a coleta que não rodou é.
+      const now = brt(), slot = ultimaColeta(now);
+      if (slot) {
+        const desde = Date.now() - (now.getTime() - slot.getTime()) - 10 * 6e4;
+        const rodou = j.workflow_runs.some((r) => new Date(r.created_at).getTime() >= desde && (r.status !== "completed" || r.conclusion === "success"));
+        const quando = `${iso(slot) === iso(now) ? "" : `de ${String(slot.getDate()).padStart(2, "0")}/${String(slot.getMonth() + 1).padStart(2, "0")} `}das ${String(slot.getHours()).padStart(2, "0")}:${String(slot.getMinutes()).padStart(2, "0")}`;
+        if (!rodou) warn("execução", `a coleta ${quando} não rodou (relógio da Cloudflare ou GitHub Actions com problema): dispare o update.yml à mão`);
+      }
     }
   }
 }

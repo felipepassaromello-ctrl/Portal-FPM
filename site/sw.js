@@ -1,4 +1,4 @@
-/* Portal FPM — service worker: rede primeiro (o portal muda a cada hora) e, sem conexão, a última versão vista. */
+/* Portal FPM — service worker: rede primeiro (o portal muda várias vezes ao dia) e, sem conexão, a última versão vista. */
 const CACHE = "fpm-v9";
 const SHELL = ["./", "index.html", "cias.html", "styles.css", "portal.css", "app.js", "cias.js", "assistente.js", "assistente.css", "manifest.webmanifest", "icons/icon-192.png?v=2"];
 
@@ -16,7 +16,7 @@ self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET" || url.origin !== location.origin) return;
   // os dados vêm com ?t=… para furar cache; guarda sem a query, para achar de volta offline
   const key = url.pathname.includes("/data/") ? url.origin + url.pathname : e.request;
-  // páginas sempre revalidadas no servidor: o cache HTTP do GitHub Pages (10 min) não pode segurar uma versão velha
+  // páginas sempre revalidadas no servidor: o cache HTTP da hospedagem não pode segurar uma versão velha
   const page = e.request.mode === "navigate" || url.pathname.endsWith(".html") || url.pathname.endsWith("/");
   e.respondWith(
     fetch(page ? new Request(e.request, { cache: "no-cache" }) : e.request)

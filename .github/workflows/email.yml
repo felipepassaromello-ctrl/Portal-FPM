@@ -1,11 +1,19 @@
 name: Enviar edição por e-mail
 
+# Quem dispara, nos dias úteis:
+#   - o relógio da Cloudflare (worker-relogio/), por workflow_dispatch: 08:51, para o envio sair às 08:52 em ponto (o
+#     script espera até lá), e 09:32, de reserva (campo reserva);
+#   - o agendador do próprio GitHub, nos mesmos dois horários (08:52 e 09:32), para o e-mail não depender só do Worker
+#     e do token dele. Cada execução só envia se o e-mail do dia ainda não saiu: quando o relógio funcionou, as duas
+#     execuções agendadas terminam em segundos ("A edição de hoje já foi enviada").
+# As regras do envio estão em scripts/send_email.py e não mudaram: só envia com a análise do dia publicada, nunca duas
+# vezes no mesmo dia, nunca depois das 10:30, nunca em feriado.
 on:
   schedule:
-    # Reserva: o envio normal sai da publicação da manhã (update.yml, job email). Dias úteis, horário de Brasília = UTC-3.
-    # Cada execução só envia se o e-mail do dia ainda não saiu, e nunca depois das 10:30 (agendamento atrasado).
+    # UTC; Brasília = UTC-3. O agendador do GitHub atrasa (e já adiantou): a etapa "Esperar a publicação" não deixa
+    # uma execução agendada enviar antes das 08:52, e o script não envia depois das 10:30.
     - cron: "52 11 * * 1-5"   # 08:52
-    - cron: "32 12 * * 1-5"   # 09:32 (caso a análise do dia atrase)
+    - cron: "32 12 * * 1-5"   # 09:32 (reserva; avisa a própria conta se a edição de hoje não saiu)
   workflow_dispatch:
     inputs:
       test_to:
@@ -23,6 +31,7 @@ on:
 
 permissions:
   contents: write
+  actions: read   # para ver se a publicação da edição terminou
 
 concurrency:
   group: email
@@ -31,9 +40,55 @@ concurrency:
 jobs:
   send:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
-      # a versão mais nova da main: se o envio do dia já saiu pela publicação da manhã, não manda de novo
+      # O e-mail só sai com a edição publicada no site. Antes isso era garantido porque o envio era um job do
+      # update.yml, depois da publicação. Agora: se há uma publicação em andamento ou na fila, espera ela terminar (até
+      # 12 minutos); no envio das 08:52, se a última publicação falhou, não envia e deixa para a reserva das 09:32.
+      # A reserva, o teste e o envio forçado não exigem a publicação com sucesso (como a reserva de antes).
+      # Execução agendada que o GitHub entregar antes das 08:52 não envia (e não fica esperando num job pago).
+      - name: Esperar a publicação da edição
+        id: pub
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          EVENTO: ${{ github.event_name }}
+          LIVRE: ${{ github.event.schedule == '32 12 * * 1-5' || inputs.reserva || inputs.force || inputs.test_to != '' }}
+          AVISAR: ${{ github.event_name == 'schedule' || inputs.reserva }}
+        run: |
+          if [ "$EVENTO" = schedule ] && [ "$((10#$(TZ=America/Sao_Paulo date +%H%M)))" -lt 852 ]; then
+            echo "Execução agendada entregue antes das 08:52: não envia."
+            echo "enviar=0" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          runs() { gh api "repos/$REPO/actions/workflows/update.yml/runs?branch=main&per_page=10" --jq "$1" 2>/dev/null; }
+          for i in $(seq 1 36); do
+            n=$(runs '[.workflow_runs[] | select(.status != "completed")] | length' || echo 0)
+            [ "${n:-0}" -eq 0 ] && break
+            [ "$i" = 1 ] && echo "Há publicação em andamento: esperando terminar."
+            sleep 20
+          done
+          ultima=$(runs '[.workflow_runs[] | select(.status == "completed" and .conclusion != "cancelled" and .conclusion != "skipped")][0].conclusion' || true)
+          echo "Última publicação: ${ultima:-não consegui consultar}."
+          if [ "$ultima" = failure ] && [ "$LIVRE" != true ]; then
+            echo "A última publicação falhou: o envio fica para a reserva das 09:32."
+            echo "enviar=0" >> "$GITHUB_OUTPUT"
+          else
+            echo "enviar=1" >> "$GITHUB_OUTPUT"
+          fi
+          # Aviso de "edição não saiu" (send_email.py --alert-if-missing; o script só avisa depois das 09:20): vale na
+          # reserva do relógio e nas execuções agendadas. Para não mandar o aviso duas vezes, a execução agendada não
+          # avisa se a reserva do relógio (um workflow_dispatch deste workflow) rodou nos últimos 20 minutos.
+          avisar=0; [ "$AVISAR" = true ] && avisar=1
+          if [ "$avisar" = 1 ] && [ "$EVENTO" = schedule ]; then
+            desde=$(date -u -d '20 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
+            ja=$(gh api "repos/$REPO/actions/workflows/email.yml/runs?event=workflow_dispatch&per_page=10" \
+              --jq "[.workflow_runs[] | select(.created_at > \"$desde\" and .id != $GITHUB_RUN_ID)] | length" 2>/dev/null || echo 0)
+            if [ "${ja:-0}" -gt 0 ]; then echo "A reserva do relógio já rodou: sem aviso repetido."; avisar=0; fi
+          fi
+          echo "avisar=$avisar" >> "$GITHUB_OUTPUT"
+
+      # a versão mais nova da main: se o envio do dia já saiu, não manda de novo
       - uses: actions/checkout@v4
         with:
           ref: main
@@ -43,6 +98,7 @@ jobs:
           python-version: "3.12"
 
       - name: Enviar
+        if: steps.pub.outputs.enviar == '1'
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
@@ -52,9 +108,10 @@ jobs:
           PORTAL_URL: ${{ vars.PORTAL_URL }}
         run: |
           EXTRA=""
-          # Na segunda tentativa (09:32), se a edição ainda não saiu, avisa o dono da conta.
-          if [ "${{ github.event.schedule }}" = "32 12 * * 1-5" ] || [ "${{ inputs.reserva }}" = "true" ]; then EXTRA="--alert-if-missing"; fi
-          python scripts/send_email.py ${{ inputs.force && '--force' || '' }} $EXTRA
+          # Na reserva das 09:32 (e nas execuções agendadas), se a edição ainda não saiu, avisa o dono da conta.
+          if [ "${{ steps.pub.outputs.avisar }}" = "1" ]; then EXTRA="--alert-if-missing"; fi
+          # o relógio dispara às 08:51; o script espera até 08:52 em ponto (depois desse horário, envia na hora)
+          python scripts/send_email.py --wait-until 08:52 ${{ inputs.force && '--force' || '' }} $EXTRA
 
       - name: Registrar envio
         run: |
