@@ -83,12 +83,18 @@ PDF_TOTAL = 80_000_000  # teto do conjunto publicado: acima disso saem as cópia
 PDF_MAX = {"Fato Relevante": 6_000_000}
 PDF_MAX_OTHER = 1_500_000
 PDF_BACKFILL = 30  # cópias de documentos já lidos antes (sem cópia) baixadas por execução
-# Documentos que não viram cópia: grandes demais (definitivo) ou que a CVM não entregou em PDF_TRIES execuções. Sem esta
-# lista, cada execução baixava de novo os mesmos arquivos para descartá-los em seguida: de 02 a 09/12 foram de 5 a 10
-# minutos por execução, com "0 novas" cópias em quase todas. Fica em site/pdf (cache do Actions) e não é publicada.
+# Documentos que não viram cópia. Sem esta lista, cada execução baixava de novo os mesmos arquivos para descartá-los em
+# seguida: de 02 a 09/12 foram de 5 a 10 minutos por execução, com "0 novas" cópias em quase todas. Fica em site/pdf
+# (cache do Actions) e não é publicada. Regras (save_pdfs):
+#   - PDF acima do tamanho que vale a cópia: definitivo, não é baixado de novo;
+#   - 404 ou 410 da CVM: definitivo;
+#   - erro passageiro (5xx, 429, página HTML no lugar do PDF, arquivo inválido, CVM sem responder): conta no máximo uma
+#     tentativa por dia, e o documento só é abandonado depois de PDF_TRIES dias diferentes com erro;
+#   - documento com menos de 24 horas é tentado em toda coleta, e Fato Relevante com menos de 24 horas nunca é
+#     abandonado (a não ser por tamanho).
 PDF_SKIP = PDF_DIR / "sem_copia.json"
 PDF_TRIES = 3
-TEXT_MINUTES = 8  # teto do download dos textos na execução de hora em hora: o resto fica para a próxima
+TEXT_MINUTES = 8  # teto do download dos textos em cada coleta: o resto fica para a próxima
 DOWN_STOP = 3  # downloads seguidos sem resposta da CVM (tempo esgotado, conexão recusada) que encerram a rodada
 # página de aviso legal: o título vem no alto da página ("Aviso legal", "Disclaimer"...)
 BOILERPLATE = re.compile(r"aviso legal|disclaimer|declarações prospectivas|declarações sobre o futuro|"
@@ -540,46 +546,89 @@ def keep_pdf(d: dict, pdf: bytes) -> bool:
     return True
 
 
+def _recente(d: dict, now: datetime) -> bool:
+    """Documento entregue há menos de 24 horas (sem a hora, vale o fim do dia da entrega)."""
+    try:
+        quando = datetime.strptime(f"{d.get('d', '')} {d.get('h') or '23:59'}", "%Y-%m-%d %H:%M")
+    except ValueError:
+        return False
+    return now - quando < timedelta(hours=24)
+
+
+def _sem_copia(rec: dict, d: dict, now: datetime) -> bool:
+    """O documento foi abandonado: não vale baixar de novo."""
+    if rec.get("g"):
+        return True
+    if d.get("c") == "Fato Relevante" and _recente(d, now):
+        return False
+    return bool(rec.get("f")) or rec.get("n", 0) >= PDF_TRIES
+
+
 def save_pdfs(candidates: list[dict], deadline: float) -> None:
     """Cópias que faltam (documentos lidos antes de haver a cópia) e limpeza das velhas; grava o índice."""
     idx = pdf_index()
-    cutoff = (datetime.now(BRT) - timedelta(days=PDF_DAYS)).strftime("%Y-%m-%d")
+    now = datetime.now(BRT).replace(tzinfo=None)
+    today = now.strftime("%Y-%m-%d")
+    cutoff = (now - timedelta(days=PDF_DAYS)).strftime("%Y-%m-%d")
     skip = {k: v for k, v in load_json(PDF_SKIP, {}).items() if v.get("d", "") >= cutoff and k not in idx}
-    gave_up = {k for k, v in skip.items() if v.get("g") or v.get("n", 0) >= PDF_TRIES}
+
+    def tentar(d: dict) -> bool:
+        rec = skip.get(str(d.get("id")))
+        if not rec:
+            return True
+        if _sem_copia(rec, d, now):
+            return False
+        return rec.get("t") != today or _recente(d, now)  # erro passageiro: uma tentativa por dia, salvo documento novo
+
     want = [d for d in candidates if d.get("u") and str(d.get("id")) not in idx and d.get("d", "") >= cutoff
-            and str(d.get("id")) not in gave_up
-            and (d.get("c") in PDF_MAX or d.get("c") in SUMMARY_CATS or is_release(d))]
+            and (d.get("c") in PDF_MAX or d.get("c") in SUMMARY_CATS or is_release(d)) and tentar(d)]
     want.sort(key=lambda d: d.get("d", ""), reverse=True)
     want.sort(key=lambda d: d.get("c") != "Fato Relevante")
     got = 0
-    streak: list[str] = []  # downloads seguidos sem resposta da CVM
+    streak: list[tuple[str, dict | None]] = []  # downloads seguidos sem resposta da CVM, com o registro de antes
+
+    def falhou(key: str, d: dict, **marca) -> None:
+        rec = skip.setdefault(key, {"d": d.get("d", ""), "n": 0})
+        if rec.get("t") != today:  # no máximo uma tentativa contada por dia
+            rec["n"] = rec.get("n", 0) + 1
+            rec["t"] = today
+        rec.update(marca)
+
     for d in want[:PDF_BACKFILL]:
         if time.time() > deadline:
             break
         key = str(d["id"])
-        rec = skip.setdefault(key, {"d": d.get("d", ""), "n": 0})
-        rec["n"] = rec.get("n", 0) + 1
+        antes = dict(skip[key]) if key in skip else None
         try:
             pdf, _ = unpack_pdf(get(d["u"], timeout=40, tries=2))
         except Exception as exc:  # noqa: BLE001
             if network_error(exc):
-                streak.append(key)
+                falhou(key, d)
+                streak.append((key, antes))
                 if len(streak) >= DOWN_STOP:
                     # a CVM está fora do ar: para por aqui, e estas tentativas não contam contra os documentos
-                    for k in streak:
-                        skip[k]["n"] -= 1
+                    for k, old in streak:
+                        if old is None:
+                            skip.pop(k, None)
+                        else:
+                            skip[k] = old
                     log(f"A CVM não respondeu a {len(streak)} downloads seguidos; as cópias ficam para a próxima execução.")
                     break
+                continue
+            streak = []
+            if isinstance(exc, urllib.error.HTTPError) and exc.code in (404, 410):
+                falhou(key, d, f=1)  # o documento não existe na CVM: definitivo
             else:
-                streak = []
+                falhou(key, d)  # 5xx, 429 e afins: passageiro
             continue
         streak = []
         if pdf and keep_pdf(d, pdf):
             got += 1
             skip.pop(key, None)
         elif pdf:
-            rec["g"] = 1  # PDF acima do tamanho que vale a cópia: não adianta baixar de novo
-    skip = {k: v for k, v in skip.items() if v.get("n", 0) > 0}
+            falhou(key, d, g=1)  # PDF acima do tamanho que vale a cópia: não adianta baixar de novo
+        else:
+            falhou(key, d)  # veio outra coisa no lugar do PDF (página "em processamento", zip sem PDF): passageiro
     for k in [k for k, v in idx.items() if v.get("d", "") < cutoff]:
         idx.pop(k)
     total = 0
@@ -595,9 +644,9 @@ def save_pdfs(candidates: list[dict], deadline: float) -> None:
         save_json(PDF_INDEX, idx)
         save_json(PDF_SKIP, skip)
     mb = sum(v.get("b", 0) for v in idx.values()) / 1e6
-    desist = sum(1 for v in skip.values() if v.get("g") or v.get("n", 0) >= PDF_TRIES)
+    desist = sum(1 for v in skip.values() if v.get("g") or v.get("f") or v.get("n", 0) >= PDF_TRIES)
     log(f"Cópias de PDF: {got} novas de documentos já lidos; {len(idx)} no site ({mb:.1f} MB); {desist} sem cópia "
-        f"(grandes demais ou a CVM não entrega), {len(skip) - desist} para tentar de novo.")
+        f"(grandes demais ou que a CVM não entrega), {len(skip) - desist} com erro passageiro, para tentar de novo.")
 
 
 def _fetch_text(d: dict, chars: int) -> dict | str | None:
