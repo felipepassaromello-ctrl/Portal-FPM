@@ -1,0 +1,25 @@
+name: Diagnóstico do DOU
+
+# Roda à mão: mostra no log o que o portal da Imprensa Nacional devolve, para adaptar o coletor do Cade.
+on:
+  workflow_dispatch:
+    inputs:
+      dia:
+        description: "Dia (AAAA-MM-DD); vazio = hoje"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r scripts/requirements.txt
+      - run: cd scripts && python diag_dou.py "${{ inputs.dia }}"
