@@ -3,6 +3,11 @@
 //
 //   node scripts/vigia.cjs            # imprime os problemas; sai com código 1 se houver algum
 //
+// Variáveis de ambiente (opcionais):
+//   PORTAL_URL                 endereço do portal (o padrão está logo abaixo)
+//   CF_ACCESS_CLIENT_ID        Service Token do Cloudflare Access, para o vigia entrar no site protegido;
+//   CF_ACCESS_CLIENT_SECRET    os dois cabeçalhos só são mandados para a origem do portal
+//
 // O que confere:
 //   - páginas (index e abas, cias, perfil, mundo) no computador e no iPhone: erro de JavaScript, requisição do próprio
 //     site falhando, conteúdo escapando da tela;
@@ -15,10 +20,40 @@
 //   - execuções recentes do "Atualizar portal" e do e-mail sem falha, e o portal atualizado nas últimas 2h30 em dia útil.
 const { chromium, devices } = require("playwright");
 
-const SITE = "https://felipepassaromello-ctrl.github.io/Portal-FPM/";
+const PORTAL_PADRAO = "https://felipepassaromello-ctrl.github.io/Portal-FPM";
+const SITE = ((process.env.PORTAL_URL || "").trim().replace(/\/+$/, "") || PORTAL_PADRAO) + "/";
+const ORIGEM = new URL(SITE).origin;
 const API = "https://api.github.com/repos/felipepassaromello-ctrl/Portal-FPM";
 const problems = [];
 const warn = (area, msg) => problems.push(`[${area}] ${msg}`);
+
+// Cloudflare Access: com o Service Token, o vigia entra sem o código por e-mail. Sem ele (ou com ele vencido), o Access
+// redireciona para a tela de login em *.cloudflareaccess.com ou responde 401/403: isso é "o vigia não entrou", não
+// "o site caiu".
+const ACCESS = process.env.CF_ACCESS_CLIENT_ID && process.env.CF_ACCESS_CLIENT_SECRET
+  ? { "CF-Access-Client-Id": process.env.CF_ACCESS_CLIENT_ID, "CF-Access-Client-Secret": process.env.CF_ACCESS_CLIENT_SECRET } : null;
+// o token só vai para a origem do portal (comparação pela origem, não pelo começo do texto do endereço)
+const doPortal = (u) => { try { return new URL(u).origin === ORIGEM; } catch { return false; } };
+const isLogin = (u) => { try { return /(^|\.)cloudflareaccess\.com$/.test(new URL(u).hostname); } catch { return false; } };
+let barrado = false;
+const barrar = () => { if (!barrado) { barrado = true; warn("acesso", "o vigia não conseguiu entrar (Service Token)"); } };
+class Barrado extends Error {}
+// todo pedido ao site passa por aqui: leva o Service Token (só para o portal) e reconhece a tela de login do Access.
+// O redirecionamento é seguido à mão: o fetch repassaria os cabeçalhos do token ao endereço para onde for mandado.
+const siteFetch = async (url, init = {}) => {
+  if (barrado) throw new Barrado("sem acesso");
+  let r;
+  for (let hop = 0, u = url; hop < 5; hop++) {
+    r = await fetch(u, { ...init, redirect: "manual", headers: { ...(init.headers || {}), ...(ACCESS && doPortal(u) ? ACCESS : {}) } });
+    const loc = r.status >= 300 && r.status < 400 ? r.headers.get("location") : null;
+    // com o Service Token, 401 ou 403 da origem do portal é o Access recusando o token (vencido ou fora da política)
+    if (ACCESS && doPortal(u) && (r.status === 401 || r.status === 403)) { barrar(); throw new Barrado("sem acesso"); }
+    if (!loc) break;
+    u = new URL(loc, u).href;
+    if (isLogin(u)) { barrar(); throw new Barrado("sem acesso"); }
+  }
+  return r;
+};
 
 const brt = () => new Date(new Date().toLocaleString("en-US", { timeZone: "America/Sao_Paulo" }));
 const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -32,14 +67,15 @@ const getJson = async (url) => {
     if (code !== "200") throw new Error(`${code} em ${url}`);
     return JSON.parse(out.slice(0, cut));
   }
-  const r = await fetch(`${url}${url.includes("?") ? "&" : "?"}t=${Date.now()}`, { cache: "no-store" });
+  const r = await siteFetch(`${url}${url.includes("?") ? "&" : "?"}t=${Date.now()}`, { cache: "no-store" });
   if (!r.ok) throw new Error(`${r.status} em ${url}`);
   return r.json();
 };
 
 async function checkData() {
   const now = brt(), today = iso(now), hhmm = now.getHours() * 100 + now.getMinutes(), weekday = now.getDay() >= 1 && now.getDay() <= 5;
-  const digest = await getJson(`${SITE}data/digest.json`).catch((e) => warn("dados", `digest não abre: ${e.message}`));
+  const digest = await getJson(`${SITE}data/digest.json`).catch((e) => { if (!(e instanceof Barrado)) warn("dados", `digest não abre: ${e.message}`); });
+  if (barrado) return { frs: [], idx: null }; // sem entrar no site, o resto só geraria alarme falso
   if (digest) {
     const ed = String(digest.edition || digest.generated_at || digest.date || "").slice(0, 10);
     if (weekday && hhmm >= 840 && ed && ed < today) warn("edição", `o site ainda mostra a edição de ${ed}`);
@@ -91,7 +127,8 @@ async function checkData() {
   const missing = frs.filter((d) => !idx || !idx[d.id]);
   if (idx && missing.length) warn("pdf", `${missing.length} de ${frs.length} fatos relevantes recentes sem cópia no site: ${missing.slice(0, 8).map((d) => `${d.n} ${d.id}`).join("; ")}`);
   for (const d of frs.filter((d) => idx?.[d.id]).slice(0, 5)) {
-    const r = await fetch(`${SITE}pdf/${d.id}.pdf`).catch(() => null);
+    const r = await siteFetch(`${SITE}pdf/${d.id}.pdf`).catch(() => null);
+    if (barrado) break;
     const head = r?.ok ? Buffer.from(await r.arrayBuffer()).subarray(0, 5).toString() : "";
     if (head !== "%PDF-") warn("pdf", `a cópia de ${d.n} (${d.id}) não abre como PDF (HTTP ${r?.status ?? "sem resposta"})`);
   }
@@ -118,13 +155,19 @@ async function checkRuns() {
 }
 
 async function checkPages(pdf) {
+  if (barrado) return;
   const b = await chromium.launch({ args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
   const pages = ["index.html", "index.html#feed", "index.html#deals", "index.html#leads", "index.html#ofertas", "index.html#base",
     "index.html#official", "index.html#agenda", "cias.html", "cias.html#cia/9512", "mundo.html", "mundo.html#n/k9512"];
   const fr = pdf.frs.find((d) => pdf.idx?.[d.id]);
   if (fr) pages.push(`cias.html#cia/${fr.k}`);
   for (const [dev, opts] of [["computador", { viewport: { width: 1440, height: 900 } }], ["iPhone", { ...devices["iPhone 13"], deviceScaleFactor: 1 }]]) {
-    const ctx = await b.newContext(opts);
+    // Sem service worker: depois de instalado, o sw.js do portal refaz os pedidos por conta própria, fora do route()
+    // abaixo, e eles sairiam sem o Service Token (cairiam na tela de login do Access). O vigia testa o site no ar, a
+    // cada visita com o navegador limpo; o modo offline, que é o que o service worker dá, nunca foi conferido aqui.
+    const ctx = await b.newContext({ ...opts, serviceWorkers: "block" });
+    // o Service Token vai só nos pedidos ao portal (extraHTTPHeaders no contexto mandaria também para fontes e cotações)
+    if (ACCESS) await ctx.route((u) => u.origin === ORIGEM, (route) => route.continue({ headers: { ...route.request().headers(), ...ACCESS } }));
     for (const url of pages) {
       // o Mundo é pesado sem placa de vídeo: uma carga por aparelho (o mapa no computador, o link de companhia no iPhone)
       if (url.startsWith("mundo.html") && (url.includes("#n/") ? dev !== "iPhone" : dev === "iPhone")) continue;
@@ -134,8 +177,9 @@ async function checkPages(pdf) {
       p.on("console", (m) => { if (m.type() === "error" && !/Failed to load resource|ERR_|CERT|fonts\.g|brapi/.test(m.text())) errs.push(m.text().slice(0, 140)); });
       p.on("response", (r) => { if (r.url().startsWith(SITE) && r.status() >= 400) failed.push([r.status(), r.url()]); });
       try {
-        await p.goto(SITE + url, { waitUntil: "load", timeout: 45000 });
+        const resp = await p.goto(SITE + url, { waitUntil: "load", timeout: 45000 });
         await p.waitForTimeout(3500);
+        if (isLogin(p.url()) || (ACCESS && resp && (resp.status() === 401 || resp.status() === 403))) { barrar(); await p.close(); break; }
       } catch (e) {
         warn("página", `${url} (${dev}) não carregou: ${e.message.slice(0, 100)}`);
         await p.close();
@@ -162,11 +206,12 @@ async function checkPages(pdf) {
         else if (url.includes("#n/") && !m.panel) warn("mundo", `${url} (${dev}): o link da companhia não abriu o painel`);
       }
       if (errs.length) warn("página", `${url} (${dev}): erro de JavaScript: ${[...new Set(errs)].slice(0, 2).join(" | ")}`);
-      // o GitHub Pages às vezes devolve 503 por um instante: só vale a falha que se repete numa segunda tentativa
+      // a hospedagem às vezes devolve 503 por um instante: só vale a falha que se repete numa segunda tentativa
       const still = [];
       for (const [code, u] of failed) {
         await new Promise((ok) => setTimeout(ok, 5000));
-        const r2 = await fetch(u, { cache: "no-store" }).catch(() => null);
+        const r2 = await siteFetch(u, { cache: "no-store" }).catch(() => null);
+        if (barrado) break;
         if (!r2 || r2.status >= 400) still.push(`${r2 ? r2.status : code} ${u.replace(SITE, "")}`);
       }
       if (still.length) warn("página", `${url} (${dev}): ${[...new Set(still)].slice(0, 3).join(", ")}`);
@@ -185,6 +230,7 @@ async function checkPages(pdf) {
       await p.close();
     }
     await ctx.close();
+    if (barrado) break;
   }
   await b.close();
 }

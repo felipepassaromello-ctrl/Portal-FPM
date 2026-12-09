@@ -16,6 +16,10 @@ on:
         description: "Enviar mesmo se a análise de hoje ainda não tiver sido publicada"
         type: boolean
         default: false
+      reserva:
+        description: "Envio de reserva das 09:32: se a edição de hoje não saiu, avisa a própria conta (o relógio da Cloudflare marca)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -45,10 +49,11 @@ jobs:
           MAIL_TO: ${{ secrets.MAIL_TO }}
           MAIL_CC: ${{ secrets.MAIL_CC }}
           MAIL_TO_OVERRIDE: ${{ inputs.test_to }}
+          PORTAL_URL: ${{ vars.PORTAL_URL }}
         run: |
           EXTRA=""
           # Na segunda tentativa (09:32), se a edição ainda não saiu, avisa o dono da conta.
-          if [ "${{ github.event.schedule }}" = "32 12 * * 1-5" ]; then EXTRA="--alert-if-missing"; fi
+          if [ "${{ github.event.schedule }}" = "32 12 * * 1-5" ] || [ "${{ inputs.reserva }}" = "true" ]; then EXTRA="--alert-if-missing"; fi
           python scripts/send_email.py ${{ inputs.force && '--force' || '' }} $EXTRA
 
       - name: Registrar envio

@@ -1,0 +1,30 @@
+# Relógio do Portal FPM: Cloudflare Worker com Cron Triggers que dispara as coletas e o e-mail no GitHub Actions.
+# Passo a passo em README.md (nesta pasta).
+name = "portal-fpm-relogio"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Sem endereço público: o Worker só roda pelos Cron Triggers.
+workers_dev = false
+preview_urls = false
+
+[observability]
+enabled = true   # guarda os logs (só horário, tarefa e código de resposta do GitHub)
+
+[vars]
+GITHUB_REPO = "felipepassaromello-ctrl/Portal-FPM"
+GITHUB_REF = "main"
+
+# O segredo GITHUB_TOKEN não fica aqui: `npx wrangler secret put GITHUB_TOKEN` (ver README.md).
+
+# Cron da Cloudflare é sempre em UTC. Brasília = UTC-3, sem horário de verão: UTC = Brasília + 3h.
+# As expressões abaixo só ACORDAM o Worker; o que cada horário faz está na tabela GRADE de src/index.js, em horário de
+# Brasília (um horário acordado que não está na tabela não faz nada). Se mudar a grade, mude os dois lugares:
+# `npm test` confere se batem.
+# São 3 expressões para caber com folga no limite de Cron Triggers do plano gratuito (5 por conta).
+[triggers]
+crons = [
+  "40 8 * * MON-FRI",            # 05:40 coleta da manhã
+  "1,32,51 11,12 * * MON-FRI",   # 08:01 coleta que fecha a edição · 08:51 e-mail (sai às 08:52) · 09:32 e-mail reserva
+  "7 12,16,18,21,22 * * *",      # dia útil: 13:07 e 18:07 · fim de semana: 09:07, 15:07 e 19:07
+]
