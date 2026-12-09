@@ -8,6 +8,14 @@ on:
         description: "Dia (AAAA-MM-DD); vazio = hoje"
         required: false
         default: ""
+      urls:
+        description: "Endereços extras para testar, separados por espaço"
+        required: false
+        default: ""
+      padrao:
+        description: "Regex de endereços a listar na página nova"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -23,3 +31,6 @@ jobs:
           python-version: "3.12"
       - run: pip install -q -r scripts/requirements.txt
       - run: cd scripts && python diag_dou.py "${{ inputs.dia }}"
+        env:
+          DIAG_URLS: ${{ inputs.urls }}
+          DIAG_PADRAO: ${{ inputs.padrao }}

@@ -56,3 +56,16 @@ for m in re.finditer(r">\s*(\{.{2000,}?\}|\[.{2000,}?\])\s*</script>", page, re.
         print("\nJSON embutido:", type(obj).__name__, list(obj)[:15] if isinstance(obj, dict) else len(obj))
     except Exception:  # noqa: BLE001
         print("\nbloco tipo JSON que não abre:", blob[:200])
+
+# endereços e padrão extras, passados pelo workflow (DIAG_URLS separados por espaço; DIAG_PADRAO é uma regex)
+import os  # noqa: E402
+
+pad = os.environ.get("DIAG_PADRAO", "").strip() or r"https?:[\\/\w.%-]*(?:dou|diario|leitura|pesquisa|inlabs|jornal)[\\/\w.%?=&-]*"
+urls = sorted(set(u.replace("\\u002F", "/").replace("\\/", "/") for u in re.findall(pad, page, re.I)))
+print(f"\n=== endereços na página nova que casam com o padrão ({len(urls)}) ===")
+for u in urls[:150]:
+    print(" ", u[:200])
+labels = sorted(set(re.findall(r'"title":"([^"]{3,80})","(?:description|@id|url|href)', page)))
+print(f"\n=== títulos de itens na página nova ({len(labels)}) ===\n ", " | ".join(labels[:120])[:4000])
+for u in os.environ.get("DIAG_URLS", "").split():
+    show(u, 600)
