@@ -48,6 +48,7 @@ O portal não pode ficar parado. Todo dia às 21h17 (Brasília), uma rotina do C
 
 ## Feito
 
+- 10/12 — Linha do tempo da Base de deals com texto vazando para a esquerda (#135). O Felipe mandou foto. A célula usava a classe "tl", a mesma da linha do tempo dos perfis, que desenha um traço vertical à esquerda por cima do texto. A célula ganhou classe própria, e cada evento fica numa linha, com texto longo quebrando alinhado dentro da coluna.
 - 10/12 — Base de deals com filtros e ordenação, a pedido do Felipe (#134). Ele queria trabalhar a base como no TTR. Entraram:
   - filtros de tipo (famílias: aquisição, fusão, venda de ativo, IPO e follow-on, dívida, investimento/PE/VC, reestruturação, JV), estágio (rumor ou negociação, anunciado, aprovado, concluído, cancelado), período (últimos 7, 30 ou 90 dias, cada mês, ou datas escolhidas) e faixa de valor (acima de R$ 5 bi, de R$ 500 mi a R$ 5 bi, até R$ 500 mi, com ou sem valor divulgado), somados aos de onde, setor e busca, com "Limpar filtros";
   - ordenação clicando no cabeçalho de cada coluna (de novo, inverte) e um seletor de ordem (mais recentes, mais antigos, maior e menor valor) para o celular;

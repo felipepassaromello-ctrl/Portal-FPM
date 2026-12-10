@@ -368,8 +368,8 @@ table.deals { width: 100%; border-collapse: collapse; font-size: 14px; min-width
 #view-deals .deals td:nth-child(3), #view-deals .deals td:nth-child(4), #view-base .deals td:nth-child(3), #view-base .deals td:nth-child(4) { min-width: 120px; max-width: 240px; }
 .deals a { color: var(--accent); text-decoration: none; font-weight: 500; }
 @media (hover: hover) and (pointer: fine) { .deals a:hover { text-decoration: underline; } }
-.deals td.tl { font-size: 12.5px; min-width: 150px; }
-.deals td.tl a { color: var(--ink-2); }
+.deals td.tl-cell { font-size: 12.5px; min-width: 150px; }
+.deals td.tl-cell a { color: var(--ink-2); }
 .stage { display: inline-block; font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: var(--rz, 6px); background: var(--accent-soft); color: var(--accent); }
 #view-deals .deals td:nth-child(6), #view-base .deals td:nth-child(6) { min-width: 120px; max-width: 190px; }
 .week-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-bottom: 22px; }

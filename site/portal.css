@@ -234,7 +234,7 @@ table.deals { font-size: 15px; }
 .deals td { padding: 14px 20px 14px 0; border-bottom: 1px solid var(--sep); }
 .deals th:last-child, .deals td:last-child { padding-right: 0; }
 .deals a { color: var(--ink); font-weight: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: var(--faint); }
-.deals td.tl { font-size: 14px; }
+.deals td.tl-cell { font-size: 14px; }
 .stage { padding: 0; border-radius: 0; background: none; color: var(--ink); font-size: 15px; font-weight: 600; }
 @media (hover: hover) and (pointer: fine) { .deals tbody tr:hover td { background: var(--bg-2); } }
 
@@ -586,3 +586,8 @@ th[aria-sort="ascending"] .th-sort::after { border-top-width: 0; border-bottom: 
   #view-base #base-count { grid-column: 1 / -1; }
   #view-base #base-export { grid-column: 1 / -1; justify-self: start; }
 }
+
+/* linha do tempo na tabela de deals: um evento por linha; texto longo quebra alinhado, sem passar da coluna */
+.deals td.tl-cell { min-width: 170px; max-width: 240px; }
+.deals td.tl-cell a { display: block; width: fit-content; max-width: 100%; overflow-wrap: anywhere; line-height: 1.35; }
+.deals td.tl-cell a + a { margin-top: 6px; }
