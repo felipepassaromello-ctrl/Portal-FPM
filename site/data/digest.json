@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:10:29.436093-03:00",
+ "generated_at": "2026-12-10T10:16:51.625803-03:00",
  "date": "2026-12-10",
  "window": {
   "start": "2026-12-09T08:00:00-03:00",
@@ -10,7 +10,7 @@
  "analysis": {
   "by": "rotina",
   "updated_at": "2026-12-10T08:18:57.139337-03:00",
-  "analyzed": 259
+  "analyzed": 257
  },
  "categories": {
   "mna": "M&A e Deals",
@@ -109,41 +109,42 @@
    "symbol": "^BVSP",
    "name": "Ibovespa",
    "unit": "pts",
-   "price": 168112.33,
-   "change_pct": 0.23033399711434033,
+   "price": 168040.27,
+   "change_pct": -0.04266798324926713,
    "spark": [
     170285.0,
     168867.0,
     167726.0,
-    168112.0
+    168112.0,
+    168040.265625
    ]
   },
   {
    "symbol": "BRL=X",
    "name": "Dólar",
    "unit": "R$",
-   "price": 5.7158,
-   "change_pct": 0.08930542443907896,
+   "price": 5.728,
+   "change_pct": 0.30293947849593383,
    "spark": [
     5.6585001945495605,
     5.7006001472473145,
     5.688399791717529,
     5.710700035095215,
-    5.715799808502197
+    5.728000164031982
    ]
   },
   {
    "symbol": "EURBRL=X",
    "name": "Euro",
    "unit": "R$",
-   "price": 6.1938,
-   "change_pct": -0.09400364663876282,
+   "price": 6.2094,
+   "change_pct": 0.1576243592885218,
    "spark": [
     6.11246919631958,
     6.169031143188477,
     6.180469989776611,
     6.199627876281738,
-    6.19379997253418
+    6.209400177001953
    ]
   },
   {
@@ -192,40 +193,40 @@
    "symbol": "BZ=F",
    "name": "Brent",
    "unit": "US$",
-   "price": 90.28,
-   "change_pct": 0.6466032012158118,
+   "price": 90.38,
+   "change_pct": 0.7580859251870242,
    "spark": [
     89.88999938964844,
     90.75,
     89.69999694824219,
-    90.27999877929688
+    90.37999725341797
    ]
   },
   {
    "symbol": "GC=F",
    "name": "Ouro",
    "unit": "US$",
-   "price": 3800.7,
-   "change_pct": -0.028934946972403175,
+   "price": 3812.6,
+   "change_pct": 0.2840746760262691,
    "spark": [
     3784.800048828125,
     3797.10009765625,
     3801.800048828125,
-    3800.699951171875
+    3812.60009765625
    ]
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "unit": "US$",
-   "price": 48380.59,
-   "change_pct": -4.045088639186689,
+   "price": 48435.45,
+   "change_pct": -3.9362828880113887,
    "spark": [
     46408.94921875,
     47403.43359375,
     47297.51953125,
     50420.12890625,
-    48380.58984375
+    48435.44921875
    ]
   }
  ],
@@ -1903,55 +1904,6 @@
    "ai": true
   },
   {
-   "id": "74be949b647a",
-   "title": "Constellation Oil Services Agrees to All-Share Merger With Foresea, Creating Combined Fleet of 12 Owned Rigs",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR3NLNkt0d194RkxlZXVVbkdIdWhXdWpsVUFXQWxkQzFteWZfNy1PeVc5REpvQ2tuOXZCTUpVSEM0TmhNRTQyTHU0U0ttMVdOZTBuSEd2ZWZkbzh5LWN1TE01ZGRfSGIwMXlWTU1JR19sbk9SR3J0cEpNckktR3Q0VUY3N092bVc5OHdsZS1FWV9hZjFV?oc=5",
-   "published": "2026-12-10T07:53:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wisevoter",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR3NLNkt0d194RkxlZXVVbkdIdWhXdWpsVUFXQWxkQzFteWZfNy1PeVc5REpvQ2tuOXZCTUpVSEM0TmhNRTQyTHU0U0ttMVdOZTBuSEd2ZWZkbzh5LWN1TE01ZGRfSGIwMXlWTU1JR19sbk9SR3J0cEpNckktR3Q0VUY3N092bVc5OHdsZS1FWV9hZjFV?oc=5",
-     "title": "Constellation Oil Services Agrees to All-Share Merger With Foresea, Creating Combined Fleet of 12 Owned Rigs"
-    }
-   ],
-   "ids": [
-    "74be949b647a"
-   ],
-   "snippet": "",
-   "prescore": 5.2,
-   "headline": "Constellation Oil Services acerta fusão em ações com a Foresea, com 12 sondas próprias",
-   "category": "mna",
-   "importance": 7,
-   "importance_reason": "Mesmo deal do item anterior, com mais detalhe.",
-   "summary": "A Constellation Oil Services concordou com fusão totalmente em ações com a Foresea, criando frota combinada de 12 sondas próprias.",
-   "involves": "Constellation Oil Services, Foresea",
-   "interpretation": "Estrutura só em ações, sem caixa.",
-   "impact": "Reduz concorrência em sondas no Brasil.",
-   "sentiment": "positivo",
-   "entities": [
-    "Constellation Oil Services",
-    "Foresea"
-   ],
-   "tags": [
-    "fusão",
-    "sondas",
-    "offshore"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Fusão",
-    "buyer": "Constellation Oil Services",
-    "target": "Foresea",
-    "value": "não divulgado (fusão só em ações)",
-    "stage": "Anunciado",
-    "sector": "Óleo e gás / sondas",
-    "advisors": "não divulgado"
-   },
-   "ai": true,
-   "dup_of": "ae12f3e46657"
-  },
-  {
    "id": "8af7852229c5",
    "title": "Brazilian competition authority clears Huaxin’s CSN Cimentos acquisition",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQXFjNGpVUHdsMXpmejZXaV9PRDZtWFYyRjRycThCc0NlWXRwbnZteXBaeG9DSkYzN2ZTWFdIelJwSGxIRU1zdW04LWFrTFlubkJsbEdCREZzOWRkY3JBUHZhMUdLcG1uUnJNN0xCcjRnUkVNT1FfTldOanlReXVRUHVDWk5CQURCYWhtb2FIT3VSemNVcDJFXzZ0Smc2cUVDN21PMExhbWtVb3c?oc=5",
@@ -2217,6 +2169,59 @@
    ],
    "is_deal": false,
    "deal": null,
+   "ai": true
+  },
+  {
+   "id": "5b7fb2a7e5ee",
+   "title": "Weg compra distribuidora canadense por R 481 milhões e amplia presença na América do Norte",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazRTUnhqaVNHUHB0eGFESG1sZXI4Y3ZTdHpySTlZZXNMeENmUlZ1UURTb1NBYkVLc093cmhnWmdvOFlPZDlvcElDblk4cU16RzNfRHBtdVlTRUJPZ05hVkdsZVJLY0Z6Y3NyX3JsYkc4V1JNU0s0b2FGZ09Sek80MThKZ1E0R2JKdjVqcnVfS0JQTEZ4LVFZRWE1WFlJME9TeGtteXdvaEY1SW05ZTFVSlNLY0xNYkh2bTlObS10bi1qTEFZN3pnY2RtZFYwbjg?oc=5",
+   "published": "2026-12-09T14:21:01+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "bra1.com.br",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazRTUnhqaVNHUHB0eGFESG1sZXI4Y3ZTdHpySTlZZXNMeENmUlZ1UURTb1NBYkVLc093cmhnWmdvOFlPZDlvcElDblk4cU16RzNfRHBtdVlTRUJPZ05hVkdsZVJLY0Z6Y3NyX3JsYkc4V1JNU0s0b2FGZ09Sek80MThKZ1E0R2JKdjVqcnVfS0JQTEZ4LVFZRWE1WFlJME9TeGtteXdvaEY1SW05ZTFVSlNLY0xNYkh2bTlObS10bi1qTEFZN3pnY2RtZFYwbjg?oc=5",
+     "title": "Weg compra distribuidora canadense por R 481 milhões e amplia presença na América do Norte"
+    },
+    {
+     "source": "MT HOJE",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRWVBa2FRZlUtUUxPVWxOdENoV2lsTXVYZk95RXNRV2t4RFFiS2cwUTFfend1YkNTamE4VzlLWjU1czloOHc1QXBzWWZxODQyc2JIdnM0Q3NzaXYzTElZa0FyYk9XLTJtaHNjUXZOaEU0d3V5VXNZd3FCZjFYemJhcnBHNlo1akJrSXE5M1ctZ3I3STZnRldjUUhEWTFIU3BuYzBuY0VwaGh3RWxJeGhac2ZsWE05U0xWVy05RE1CSDExNWpKeGwwMjBSVndSUWNnUVE?oc=5",
+     "title": "Weg compra distribuidora canadense por R 481 milhões e amplia presença na América do Norte"
+    }
+   ],
+   "ids": [
+    "5b7fb2a7e5ee",
+    "e166cba98ef4"
+   ],
+   "snippet": "",
+   "prescore": 3.9,
+   "headline": "Weg compra distribuidora canadense por R$ 481 milhões e amplia presença na América do Norte",
+   "category": "mna",
+   "importance": 7,
+   "importance_reason": "Aquisição de empresa listada brasileira no exterior.",
+   "summary": "A Weg comprou uma distribuidora canadense por R$ 481 milhões, ampliando presença na América do Norte. O título não traz o nome da alvo; assessores não foram divulgados.",
+   "involves": "Weg, distribuidora canadense, América do Norte",
+   "interpretation": "Expansão da cadeia de distribuição na região, com ticket moderado para o porte da Weg.",
+   "impact": "Reforça a estratégia de crescimento internacional da Weg; sem efeito setorial relevante (análise).",
+   "sentiment": "positivo",
+   "entities": [
+    "Weg"
+   ],
+   "tags": [
+    "Weg",
+    "aquisição",
+    "Canadá"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Aquisição",
+    "buyer": "Weg",
+    "target": "Distribuidora canadense (nome não divulgado)",
+    "value": "R$ 481 milhões",
+    "stage": "Anunciado",
+    "sector": "Equipamentos elétricos",
+    "advisors": "não divulgado"
+   },
    "ai": true
   },
   {
@@ -3064,53 +3069,6 @@
    ],
    "is_deal": false,
    "deal": null,
-   "ai": true
-  },
-  {
-   "id": "5b7fb2a7e5ee",
-   "title": "Weg compra distribuidora canadense por R 481 milhões e amplia presença na América do Norte",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazRTUnhqaVNHUHB0eGFESG1sZXI4Y3ZTdHpySTlZZXNMeENmUlZ1UURTb1NBYkVLc093cmhnWmdvOFlPZDlvcElDblk4cU16RzNfRHBtdVlTRUJPZ05hVkdsZVJLY0Z6Y3NyX3JsYkc4V1JNU0s0b2FGZ09Sek80MThKZ1E0R2JKdjVqcnVfS0JQTEZ4LVFZRWE1WFlJME9TeGtteXdvaEY1SW05ZTFVSlNLY0xNYkh2bTlObS10bi1qTEFZN3pnY2RtZFYwbjg?oc=5",
-   "published": "2026-12-09T14:21:01+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "bra1.com.br",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazRTUnhqaVNHUHB0eGFESG1sZXI4Y3ZTdHpySTlZZXNMeENmUlZ1UURTb1NBYkVLc093cmhnWmdvOFlPZDlvcElDblk4cU16RzNfRHBtdVlTRUJPZ05hVkdsZVJLY0Z6Y3NyX3JsYkc4V1JNU0s0b2FGZ09Sek80MThKZ1E0R2JKdjVqcnVfS0JQTEZ4LVFZRWE1WFlJME9TeGtteXdvaEY1SW05ZTFVSlNLY0xNYkh2bTlObS10bi1qTEFZN3pnY2RtZFYwbjg?oc=5",
-     "title": "Weg compra distribuidora canadense por R 481 milhões e amplia presença na América do Norte"
-    }
-   ],
-   "ids": [
-    "5b7fb2a7e5ee"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "Weg compra distribuidora canadense por R$ 481 milhões e amplia presença na América do Norte",
-   "category": "mna",
-   "importance": 7,
-   "importance_reason": "Aquisição de empresa listada brasileira no exterior.",
-   "summary": "A Weg comprou uma distribuidora canadense por R$ 481 milhões, ampliando presença na América do Norte. O título não traz o nome da alvo; assessores não foram divulgados.",
-   "involves": "Weg, distribuidora canadense, América do Norte",
-   "interpretation": "Expansão da cadeia de distribuição na região, com ticket moderado para o porte da Weg.",
-   "impact": "Reforça a estratégia de crescimento internacional da Weg; sem efeito setorial relevante (análise).",
-   "sentiment": "positivo",
-   "entities": [
-    "Weg"
-   ],
-   "tags": [
-    "Weg",
-    "aquisição",
-    "Canadá"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Weg",
-    "target": "Distribuidora canadense (nome não divulgado)",
-    "value": "R$ 481 milhões",
-    "stage": "Anunciado",
-    "sector": "Equipamentos elétricos",
-    "advisors": "não divulgado"
-   },
    "ai": true
   },
   {
@@ -4187,7 +4145,7 @@
    "ids": [
     "61c5894941e1"
    ],
-   "snippet": "Representantes das empresas de tecnologia reuniram-se na tarde desta quarta-feira (9) com integrantes do governo Lula (PT) e argumentaram que o Brasil terá o maior tributo sobre serviços digitais do mundo se a Cide (Contribuição de Intervenção no Domínio Econômico) Digital com alíquota de 5% for aprovada. Leia mais (12/09/2026 - 20h57)",
+   "snippet": "Representantes das empresas de tecnologia reuniram-se na tarde desta quarta-feira (9) com integrantes do governo Lula (PT) e argumentaram que o Brasil terá o maior tributo sobre serviços digitais do mundo se a Cide (Contribuição de Intervenção no Domínio Econômico) Digital com alíquota de 5% for aprovada. O projeto de lei passou na Câmara e será analisado pelo Senado . Leia mais (12/09/2026 - 20h57)",
    "prescore": 3.0,
    "headline": "Big techs dizem ao governo que Brasil teria o maior tributo digital do mundo com Cide de 5%",
    "category": "macro",
@@ -4248,46 +4206,6 @@
     "China",
     "automotivo",
     "comércio"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "62763fe9eaa3",
-   "title": "PEC de ajuste de Lula trava repasses a estados e municípios mesmo que a arrecadação suba",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-de-ajuste-de-lula-trava-repasses-a-estados-e-municipios-mesmo-que-a-arrecadacao-suba.shtml",
-   "published": "2026-12-09T18:31:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-de-ajuste-de-lula-trava-repasses-a-estados-e-municipios-mesmo-que-a-arrecadacao-suba.shtml",
-     "title": "PEC de ajuste de Lula trava repasses a estados e municípios mesmo que a arrecadação suba"
-    }
-   ],
-   "ids": [
-    "62763fe9eaa3"
-   ],
-   "snippet": "A PEC (proposta de emenda à Constituição) de ajuste do governo Luiz Inácio Lula da Silva (PT) prevê uma trava para os repasses constitucionais devidos a estados e municípios ficarão limitados aos valores previstos no Orçamento, mesmo que a arrecadação federal suba ao longo do ano. Leia mais (12/09/2026 - 15h31)",
-   "prescore": 3.0,
-   "headline": "PEC do ajuste trava repasses a estados e municípios aos valores do Orçamento, mesmo com alta da arrecadação",
-   "category": "macro",
-   "importance": 6,
-   "importance_reason": "Muda a regra de repasses federativos e afeta o jogo político.",
-   "summary": "A PEC de ajuste prevê que repasses constitucionais a estados e municípios fiquem limitados aos valores previstos no Orçamento, mesmo que a arrecadação federal suba.",
-   "involves": "PEC do ajuste, governo federal, estados e municípios.",
-   "interpretation": "Medida de contenção que tende a gerar resistência de governadores e prefeitos.",
-   "impact": "Positiva para o caixa da União e negativa para entes subnacionais.",
-   "sentiment": "misto",
-   "entities": [
-    "Governo federal",
-    "PEC do ajuste"
-   ],
-   "tags": [
-    "PEC",
-    "repasses",
-    "estados e municípios"
    ],
    "is_deal": false,
    "deal": null,
@@ -4786,39 +4704,6 @@
    "is_deal": false,
    "deal": null,
    "ai": true
-  },
-  {
-   "id": "d1f530e6a53b",
-   "title": "Ibovespa futuro oscila e mercado aguarda decisões do Fed e Copom",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUjhCVlJ4eS1yX1k2Yk51VTUtMDdEMndWd1NmZWhmWl9mVjVBbktRMy0wVkJWNGYtZmZtdy1nRzFjcW9jVFhqUmxvZ05YQUsyXzJHME9icDM5THFsZEhoYlFWekRyZnZ2VmRKcGpxUTBqQklzTTBDZ1YydWx6WF9uaTNRN0pPVVJDcldEZTB1MzlPekJpdk80bXdXajJtQWoySUN6M05WTG9MOTFKYTd3OTI3dkk?oc=5",
-   "published": "2026-12-09T12:33:37+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Agora Litoral",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUjhCVlJ4eS1yX1k2Yk51VTUtMDdEMndWd1NmZWhmWl9mVjVBbktRMy0wVkJWNGYtZmZtdy1nRzFjcW9jVFhqUmxvZ05YQUsyXzJHME9icDM5THFsZEhoYlFWekRyZnZ2VmRKcGpxUTBqQklzTTBDZ1YydWx6WF9uaTNRN0pPVVJDcldEZTB1MzlPekJpdk80bXdXajJtQWoySUN6M05WTG9MOTFKYTd3OTI3dkk?oc=5",
-     "title": "Ibovespa futuro oscila e mercado aguarda decisões do Fed e Copom"
-    }
-   ],
-   "ids": [
-    "d1f530e6a53b"
-   ],
-   "snippet": "",
-   "prescore": 8.4,
-   "headline": "Ibovespa futuro oscila e mercado aguarda decisões do Fed e Copom",
-   "category": "mercados",
-   "importance": 5,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
   },
   {
    "id": "5539444e7268",
@@ -6867,6 +6752,52 @@
    "ai": true
   },
   {
+   "id": "40b40e9ea3d8",
+   "title": "Empresa na B3 aprova grupamento de ações na proporção de 10 para 1",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPclNBeVRLcGF0NXlWSmVGOVFEcy1odVMzc3dKU1luZzhTWlJBZ1Z3U3duX2ZyQUZVQzdxWHc4c2gyYW9qVTBweE9Oc1JfS3Q3bjRkUkRhMDF2NVQteE5QSGFnUU1yUUxxTG1UVTVCTFEzSTc2V3h3SDNDeU1LektzMFdGT29aMW9DdFNvV2ZaWklJWG5jeWEtR0NOckpQRHp0QlpyY0VhRHgyZjB2Z2JIcEtRMS16UdIBtgFBVV95cUxPclNBeVRLcGF0NXlWSmVGOVFEcy1odVMzc3dKU1luZzhTWlJBZ1Z3U3duX2ZyQUZVQzdxWHc4c2gyYW9qVTBweE9Oc1JfS3Q3bjRkUkRhMDF2NVQteE5QSGFnUU1yUUxxTG1UVTVCTFEzSTc2V3h3SDNDeU1LektzMFdGT29aMW9DdFNvV2ZaWklJWG5jeWEtR0NOckpQRHp0QlpyY0VhRHgyZjB2Z2JIcEtRMS16UQ?oc=5",
+   "published": "2026-12-09T17:35:21+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Investidor10",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPclNBeVRLcGF0NXlWSmVGOVFEcy1odVMzc3dKU1luZzhTWlJBZ1Z3U3duX2ZyQUZVQzdxWHc4c2gyYW9qVTBweE9Oc1JfS3Q3bjRkUkRhMDF2NVQteE5QSGFnUU1yUUxxTG1UVTVCTFEzSTc2V3h3SDNDeU1LektzMFdGT29aMW9DdFNvV2ZaWklJWG5jeWEtR0NOckpQRHp0QlpyY0VhRHgyZjB2Z2JIcEtRMS16UdIBtgFBVV95cUxPclNBeVRLcGF0NXlWSmVGOVFEcy1odVMzc3dKU1luZzhTWlJBZ1Z3U3duX2ZyQUZVQzdxWHc4c2gyYW9qVTBweE9Oc1JfS3Q3bjRkUkRhMDF2NVQteE5QSGFnUU1yUUxxTG1UVTVCTFEzSTc2V3h3SDNDeU1LektzMFdGT29aMW9DdFNvV2ZaWklJWG5jeWEtR0NOckpQRHp0QlpyY0VhRHgyZjB2Z2JIcEtRMS16UQ?oc=5",
+     "title": "Empresa na B3 aprova grupamento de ações na proporção de 10 para 1"
+    },
+    {
+     "source": "Acionista.com.br",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd20wNE1Xc3RsLUd6eFR6SU4zODBRWVhhSWwyT0VEZ0R3NGt6ZzZScnFqcEdja3VzUlFOX1VOYURsQkVOSWRpb0ItOXVRUml6Nm8wd0h2MTlZd1RqUWtoaVdNTlhWc3lCQ2Jwck1xeXJ5bUVrZlRWU1BXV09OZVRCVTR2bUJoRE9OZEtSUk1Zb2FoYXBvUExURFloTl83UQ?oc=5",
+     "title": "Paranapanema (PMAM3): Aprova grupamento de ações na proporção de 10 para 1"
+    }
+   ],
+   "ids": [
+    "40b40e9ea3d8",
+    "7cca829b95fc"
+   ],
+   "snippet": "",
+   "prescore": 4.9,
+   "headline": "Paranapanema (PMAM3) aprova grupamento de ações na proporção de 10 para 1",
+   "category": "empresas",
+   "importance": 4,
+   "importance_reason": "Evento societário de empresa listada; relevante para quem acompanha a companhia.",
+   "summary": "A Paranapanema (PMAM3) aprovou grupamento de ações na proporção de 10 para 1, segundo Acionista.com.br e Investidor10. Prazos e demais detalhes não constam no material.",
+   "involves": "Paranapanema (PMAM3), acionistas.",
+   "interpretation": "Grupamento é operação contábil que reduz o número de ações e eleva a cotação unitária, sem alterar o valor da companhia. Costuma ser usado para ajustar papel de baixa cotação.",
+   "impact": "Efeito neutro sobre valor; pode melhorar liquidez e adequação à regra de cotação mínima da B3.",
+   "sentiment": "neutro",
+   "entities": [
+    "Paranapanema",
+    "B3"
+   ],
+   "tags": [
+    "grupamento",
+    "PMAM3",
+    "B3"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
    "id": "6c175f1ac1df",
    "title": "Gold Reverses Gain as Hawkish Fed Signals More Rate Hikes Ahead",
    "link": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
@@ -7183,52 +7114,6 @@
     "Tesouro",
     "renda fixa",
     "inflação"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "7cca829b95fc",
-   "title": "Paranapanema (PMAM3): Aprova grupamento de ações na proporção de 10 para 1",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd20wNE1Xc3RsLUd6eFR6SU4zODBRWVhhSWwyT0VEZ0R3NGt6ZzZScnFqcEdja3VzUlFOX1VOYURsQkVOSWRpb0ItOXVRUml6Nm8wd0h2MTlZd1RqUWtoaVdNTlhWc3lCQ2Jwck1xeXJ5bUVrZlRWU1BXV09OZVRCVTR2bUJoRE9OZEtSUk1Zb2FoYXBvUExURFloTl83UQ?oc=5",
-   "published": "2026-12-09T17:35:21+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Acionista.com.br",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd20wNE1Xc3RsLUd6eFR6SU4zODBRWVhhSWwyT0VEZ0R3NGt6ZzZScnFqcEdja3VzUlFOX1VOYURsQkVOSWRpb0ItOXVRUml6Nm8wd0h2MTlZd1RqUWtoaVdNTlhWc3lCQ2Jwck1xeXJ5bUVrZlRWU1BXV09OZVRCVTR2bUJoRE9OZEtSUk1Zb2FoYXBvUExURFloTl83UQ?oc=5",
-     "title": "Paranapanema (PMAM3): Aprova grupamento de ações na proporção de 10 para 1"
-    },
-    {
-     "source": "Investidor10",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPclNBeVRLcGF0NXlWSmVGOVFEcy1odVMzc3dKU1luZzhTWlJBZ1Z3U3duX2ZyQUZVQzdxWHc4c2gyYW9qVTBweE9Oc1JfS3Q3bjRkUkRhMDF2NVQteE5QSGFnUU1yUUxxTG1UVTVCTFEzSTc2V3h3SDNDeU1LektzMFdGT29aMW9DdFNvV2ZaWklJWG5jeWEtR0NOckpQRHp0QlpyY0VhRHgyZjB2Z2JIcEtRMS16UdIBtgFBVV95cUxPclNBeVRLcGF0NXlWSmVGOVFEcy1odVMzc3dKU1luZzhTWlJBZ1Z3U3duX2ZyQUZVQzdxWHc4c2gyYW9qVTBweE9Oc1JfS3Q3bjRkUkRhMDF2NVQteE5QSGFnUU1yUUxxTG1UVTVCTFEzSTc2V3h3SDNDeU1LektzMFdGT29aMW9DdFNvV2ZaWklJWG5jeWEtR0NOckpQRHp0QlpyY0VhRHgyZjB2Z2JIcEtRMS16UQ?oc=5",
-     "title": "Empresa na B3 aprova grupamento de ações na proporção de 10 para 1"
-    }
-   ],
-   "ids": [
-    "7cca829b95fc",
-    "40b40e9ea3d8"
-   ],
-   "snippet": "",
-   "prescore": 3.9,
-   "headline": "Paranapanema (PMAM3) aprova grupamento de ações na proporção de 10 para 1",
-   "category": "empresas",
-   "importance": 4,
-   "importance_reason": "Evento societário de empresa listada; relevante para quem acompanha a companhia.",
-   "summary": "A Paranapanema (PMAM3) aprovou grupamento de ações na proporção de 10 para 1, segundo Acionista.com.br e Investidor10. Prazos e demais detalhes não constam no material.",
-   "involves": "Paranapanema (PMAM3), acionistas.",
-   "interpretation": "Grupamento é operação contábil que reduz o número de ações e eleva a cotação unitária, sem alterar o valor da companhia. Costuma ser usado para ajustar papel de baixa cotação.",
-   "impact": "Efeito neutro sobre valor; pode melhorar liquidez e adequação à regra de cotação mínima da B3.",
-   "sentiment": "neutro",
-   "entities": [
-    "Paranapanema",
-    "B3"
-   ],
-   "tags": [
-    "grupamento",
-    "PMAM3",
-    "B3"
    ],
    "is_deal": false,
    "deal": null,
@@ -8575,20 +8460,20 @@
    "ai": false
   },
   {
-   "id": "6d26a1a36a01",
+   "id": "c46ec64bcc7c",
    "title": "BC sugere Selic estável à frente com atividade fraca e IPCA alto, segundo economistas",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2d4b1JldlhVcVNrTjJMT0pacGNhRXhJYUpOcm8tMDhrSkRwSlhCYUpvdm8wbTJ6QV9IcFVtVHdYQ2Ztdmo3UlYtVWRocmx5V1E2akFKd1Vzb0Q3V3ZhZUpjTjVTRnlDRWtQcXhhc3V3QUhOWFpFUElCcFVUYWZaY3laVHpFa3UzWXNrVzB6WjVTdmRHVjZoNE82SU1NZjM1dXhCOTlKMEkxbHM0RGZXZnV6OUkzRWlPU0FUckJ2UUtBTWRDNWxR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2d4b1JldlhVcVNrTjJMT0pacGNhRXhJYUpOcm8tMDhrSkRwSlhCYUpvdm8wbTJ6QV9IcFVtVHdYQ2Ztdmo3UlYtVWRocmx5V1E2akFKd1Vzb0Q3V3ZhZUpjTjVTRnlDRWtQcXhhc3V3QUhOWFpFUElCcFVUYWZaY3laVHpFa3UzWXNrVzB6WjVTdmRHVjZoNE82SU1NZjM1dXhCOTlKMEkxbHM0RGZXZnV6OUkzRWlPU0FUckJ2UUtBTWRDNWxR0gHbAUFVX3lxTE9iVnY3RHRrZVhNRVlZRExQOHlfYTJiSXlSdDc0WjNyNkNJS05fZngzdGF6aHlkQ3EySjd4RDlIXzcwODRRc01ranZSb1QtczlSMl9HLVBUSjFaZWlxUHVlNFRTOXhtTG5DVEUtOFVLRkZ1b3lMNlRFcE5xZzdCaHBOYmh3T2xIcmpJdHoyWVFRdW4tSjgtS1o0bnY4QzVNbDVTYUFxSjJLcFpCYXNPbkxfaUN2bnJVdThHU0FLWVBLY291VzFfU05Yblh3Z2xVcEVJZTVzVTNvOGZfOA?oc=5",
    "published": "2026-12-10T10:19:14+00:00",
    "region": "BR",
    "outlets": [
     {
      "source": "Bloomberg Línea",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2d4b1JldlhVcVNrTjJMT0pacGNhRXhJYUpOcm8tMDhrSkRwSlhCYUpvdm8wbTJ6QV9IcFVtVHdYQ2Ztdmo3UlYtVWRocmx5V1E2akFKd1Vzb0Q3V3ZhZUpjTjVTRnlDRWtQcXhhc3V3QUhOWFpFUElCcFVUYWZaY3laVHpFa3UzWXNrVzB6WjVTdmRHVjZoNE82SU1NZjM1dXhCOTlKMEkxbHM0RGZXZnV6OUkzRWlPU0FUckJ2UUtBTWRDNWxR?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2d4b1JldlhVcVNrTjJMT0pacGNhRXhJYUpOcm8tMDhrSkRwSlhCYUpvdm8wbTJ6QV9IcFVtVHdYQ2Ztdmo3UlYtVWRocmx5V1E2akFKd1Vzb0Q3V3ZhZUpjTjVTRnlDRWtQcXhhc3V3QUhOWFpFUElCcFVUYWZaY3laVHpFa3UzWXNrVzB6WjVTdmRHVjZoNE82SU1NZjM1dXhCOTlKMEkxbHM0RGZXZnV6OUkzRWlPU0FUckJ2UUtBTWRDNWxR0gHbAUFVX3lxTE9iVnY3RHRrZVhNRVlZRExQOHlfYTJiSXlSdDc0WjNyNkNJS05fZngzdGF6aHlkQ3EySjd4RDlIXzcwODRRc01ranZSb1QtczlSMl9HLVBUSjFaZWlxUHVlNFRTOXhtTG5DVEUtOFVLRkZ1b3lMNlRFcE5xZzdCaHBOYmh3T2xIcmpJdHoyWVFRdW4tSjgtS1o0bnY4QzVNbDVTYUFxSjJLcFpCYXNPbkxfaUN2bnJVdThHU0FLWVBLY291VzFfU05Yblh3Z2xVcEVJZTVzVTNvOGZfOA?oc=5",
      "title": "BC sugere Selic estável à frente com atividade fraca e IPCA alto, segundo economistas"
     }
    ],
    "ids": [
-    "6d26a1a36a01"
+    "c46ec64bcc7c"
    ],
    "snippet": "",
    "prescore": 5.2,
@@ -9139,6 +9024,45 @@
    "ai": true
   },
   {
+   "id": "ca12a127557f",
+   "title": "Princess Diana's 'revenge' dress sells for record $7.2 million at auction",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSVRyd3h3YkpacFNseGZBMW9aN21TeklCWldjaDVfR085dTVsQm05SDlzX2l3WldkVldqOGNjS3ZfQXNNam44VVVDZjJ1bktCZ3BDU1BCMTQtMTZnSllnZ3dFUnptRVNBRHNKb2lnV0hXUE5vNmRJTkdET1BhaGpud09FWUIwT0hOdXh6TkFiSWZGd0hnX3g1cVFqUmMtMGIyZHc?oc=5",
+   "published": "2026-12-10T04:38:54+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSVRyd3h3YkpacFNseGZBMW9aN21TeklCWldjaDVfR085dTVsQm05SDlzX2l3WldkVldqOGNjS3ZfQXNNam44VVVDZjJ1bktCZ3BDU1BCMTQtMTZnSllnZ3dFUnptRVNBRHNKb2lnV0hXUE5vNmRJTkdET1BhaGpud09FWUIwT0hOdXh6TkFiSWZGd0hnX3g1cVFqUmMtMGIyZHc?oc=5",
+     "title": "Princess Diana's 'revenge' dress sells for record $7.2 million at auction"
+    },
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+     "title": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record"
+    }
+   ],
+   "ids": [
+    "ca12a127557f",
+    "9ca37db79ced"
+   ],
+   "snippet": "Princess Diana’s black “revenge dress,” worn the night Prince Charles admitted to infidelity on TV, sold for a record $7.2 million at Sotheby's.",
+   "prescore": 4.1,
+   "headline": "Princess Diana's 'revenge' dress sells for record $7.2 million at auction",
+   "category": "internacional",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Princess Diana’s black “revenge dress,” worn the night Prince Charles admitted to infidelity on TV, sold for a record $7.2 million at Sotheby's.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "acac3fe71ce5",
    "title": "Milei arranca letreiro do Banco Central argentino e sanciona reforma no órgão",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/milei-arranca-letreiro-do-banco-central-argentino-e-promulga-reforma-no-orgao.shtml",
@@ -9288,6 +9212,44 @@
    "tags": [
     "imobiliário",
     "leilão"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "b7051bcbc1ce",
+   "title": "Entre a alta e a queda do dólar: como o Brasil pode transformar volatilidade em competitividade?",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPalZLVklGS05Cb1JtRXFSaEZIZ0RJbXFyV2ZvX211NzIzaVpFcDVUVlcydTZiX0ZBQndkWDhIblJqNlEzbzE0OHEwc1BFWjc1NTY5X09SMXkyTHdkUU1kd0JyeVFkR0xoTDhxWkFta0k2eXNoMkxuOG5ERkYyWHNEbGNaZWNJU296Y3BQS0JwQVI4RmNGQ3FRQnFEY09lejlwcmN0V3VRV2JidXdyVXFBSWZIcmhPOEk5WVZlcUlaOHdGalptd3N1SGx5ZmNSZVdiWER4TGp2a3NlS3lCSldXdTFhVWl6SGc?oc=5",
+   "published": "2026-12-09T18:41:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Gazeta de São Paulo",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPalZLVklGS05Cb1JtRXFSaEZIZ0RJbXFyV2ZvX211NzIzaVpFcDVUVlcydTZiX0ZBQndkWDhIblJqNlEzbzE0OHEwc1BFWjc1NTY5X09SMXkyTHdkUU1kd0JyeVFkR0xoTDhxWkFta0k2eXNoMkxuOG5ERkYyWHNEbGNaZWNJU296Y3BQS0JwQVI4RmNGQ3FRQnFEY09lejlwcmN0V3VRV2JidXdyVXFBSWZIcmhPOEk5WVZlcUlaOHdGalptd3N1SGx5ZmNSZVdiWER4TGp2a3NlS3lCSldXdTFhVWl6SGc?oc=5",
+     "title": "Entre a alta e a queda do dólar: como o Brasil pode transformar volatilidade em competitividade?"
+    }
+   ],
+   "ids": [
+    "b7051bcbc1ce"
+   ],
+   "snippet": "",
+   "prescore": 3.4,
+   "headline": "Entre alta e queda do dólar: volatilidade como competitividade",
+   "category": "mercados",
+   "importance": 3,
+   "importance_reason": "Artigo de opinião sem fatos novos.",
+   "summary": "O texto discute como o Brasil pode transformar volatilidade cambial em competitividade.",
+   "involves": "Brasil, dólar",
+   "interpretation": "Opinião.",
+   "impact": "Baixo.",
+   "sentiment": "neutro",
+   "entities": [
+    "Gazeta de São Paulo"
+   ],
+   "tags": [
+    "dólar",
+    "câmbio"
    ],
    "is_deal": false,
    "deal": null,
@@ -9932,6 +9894,45 @@
     "óleo e gás",
     "Texas",
     "M&A"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "5385a4fb2965",
+   "title": "How Looming US Government Shutdowns Became Routine",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMU5FdVg5ZHN5UkJESEVUZGlTUjMzMTRfMVlrRzllMHFNb3ZPU2c0Rlo1bG1hMlJYLU02UHVGRlpBUXM3b08zYzBZMXAxQWxnQzZ6TG9vak1IUmNoYjk1MWlXaER1Rzk2bjhnZGxjbTU5N3dhdEhBSzJ6eDlvazZ2MEJ6b2M2Vlc3cmM1QlI3Vm80Y3R1YmV3cVNReTkzQzl5QUNGRDVjS1pGZw?oc=5",
+   "published": "2026-12-09T16:15:15+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMU5FdVg5ZHN5UkJESEVUZGlTUjMzMTRfMVlrRzllMHFNb3ZPU2c0Rlo1bG1hMlJYLU02UHVGRlpBUXM3b08zYzBZMXAxQWxnQzZ6TG9vak1IUmNoYjk1MWlXaER1Rzk2bjhnZGxjbTU5N3dhdEhBSzJ6eDlvazZ2MEJ6b2M2Vlc3cmM1QlI3Vm80Y3R1YmV3cVNReTkzQzl5QUNGRDVjS1pGZw?oc=5",
+     "title": "How Looming US Government Shutdowns Became Routine"
+    }
+   ],
+   "ids": [
+    "5385a4fb2965"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Como paralisações do governo dos EUA se tornaram rotina",
+   "category": "internacional",
+   "importance": 3,
+   "importance_reason": "Matéria explicativa sobre risco fiscal-político nos EUA.",
+   "summary": "A Bloomberg explica como ameaças de shutdown se tornaram rotina nos EUA. Sem detalhes no material.",
+   "involves": "Governo dos EUA, Congresso americano.",
+   "interpretation": "Texto de contexto.",
+   "impact": "Risco pontual para mercados.",
+   "sentiment": "neutro",
+   "entities": [
+    "Congresso dos EUA"
+   ],
+   "tags": [
+    "shutdown",
+    "EUA",
+    "fiscal"
    ],
    "is_deal": false,
    "deal": null,
@@ -11276,46 +11277,6 @@
    "ai": false
   },
   {
-   "id": "c3fce9503987",
-   "title": "\"Cultural Fluency\" New Edge in Private Banking: HSBC's Liu",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-10/-cultural-fluency-edge-in-private-banking-hsbc-s-liu-video",
-   "published": "2026-12-10T10:05:27+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-10/-cultural-fluency-edge-in-private-banking-hsbc-s-liu-video",
-     "title": "\"Cultural Fluency\" New Edge in Private Banking: HSBC's Liu"
-    }
-   ],
-   "ids": [
-    "c3fce9503987"
-   ],
-   "snippet": "“Cultural fluency is the new alpha in wealth management.” Managing top clients means managing their global needs, according to HSBC Private Bank CEO Ida Liu. (Source: Bloomberg)",
-   "prescore": 2.8,
-   "headline": "\"Fluência cultural\" é o novo diferencial no private banking, diz Ida Liu, do HSBC",
-   "category": "outros",
-   "importance": 2,
-   "importance_reason": "Comentário de executiva sobre gestão de fortunas, sem fato novo.",
-   "summary": "Ida Liu, CEO do HSBC Private Bank, afirmou que fluência cultural é o novo alfa em gestão de patrimônio, pois atender grandes clientes exige gerir necessidades globais.",
-   "involves": "HSBC Private Bank, Ida Liu.",
-   "interpretation": "Declaração de posicionamento comercial.",
-   "impact": "Efeito indireto sobre private banks e wealth no Brasil.",
-   "sentiment": "neutro",
-   "entities": [
-    "HSBC",
-    "Ida Liu"
-   ],
-   "tags": [
-    "private banking",
-    "HSBC",
-    "wealth"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "13f12172ab3a",
    "title": "Blue Owl Said to Shelve $25 Billion Stack Data Centers Sale",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTA0bVYzM1c2TTJuNVpEUHJuRFdRQkZsWkFBUDdvX0VFa1NUeGtKa2E1UmlqRGwtME92dGVCeDk0Q3Z0NmtYNFZ0OGkyQ29sSjU3aV9ELVlHV3dfQjdCNmlhYjg2ZHhFNm93bWtaV1UzbE5iVl8zdDdtYmd2bEVrNmVwVFlIaWJKQnJZZ1FNam13OUwwc2o3UjlvVEY0NGFYMUNiSlp6S3RLLXRvNWVvblBB?oc=5",
@@ -11506,77 +11467,6 @@
    "prescore": 2.8,
    "headline": "Rubio Says Trade Deals with Canada, India Likely Need More Time",
    "category": "mna",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "35d5421e69d3",
-   "title": "What If the Stocks Are Fake?",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOWZxTnBoVDBKeG9sdWlUcjFydFhMT1VWaWNibVJKMEk3cGxoVldoY2lFLXhjN3NBOUQ3UnhScFpFb2RkNzluVk00ZnZUTVU2bWFvYzhCV0p6RldDQUFLaGJpNzNJNHBUSWtnRzAyNWpZVFVCUllybDJpcHhCRnJZYmxta2xpSnZRU1cteg?oc=5",
-   "published": "2026-12-09T19:39:08+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOWZxTnBoVDBKeG9sdWlUcjFydFhMT1VWaWNibVJKMEk3cGxoVldoY2lFLXhjN3NBOUQ3UnhScFpFb2RkNzluVk00ZnZUTVU2bWFvYzhCV0p6RldDQUFLaGJpNzNJNHBUSWtnRzAyNWpZVFVCUllybDJpcHhCRnJZYmxta2xpSnZRU1cteg?oc=5",
-     "title": "What If the Stocks Are Fake?"
-    }
-   ],
-   "ids": [
-    "35d5421e69d3"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "'E se as ações forem falsas?' (Bloomberg)",
-   "category": "mercados",
-   "importance": 2,
-   "importance_reason": "Título sem conteúdo analisável.",
-   "summary": "A Bloomberg publica texto de opinião cujo trecho não está disponível.",
-   "involves": "Bloomberg.",
-   "interpretation": "Impossível interpretar sem o trecho.",
-   "impact": "Sem impacto avaliável.",
-   "sentiment": "neutro",
-   "entities": [
-    "Bloomberg"
-   ],
-   "tags": [
-    "opinião",
-    "ações"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "b394023c55e9",
-   "title": "Criadora de Assassin’s Creed acerta acordo com Tencent para receber investimento de 448 mi de euros",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZldSa1RWNXBzb1JxWHRHV09hM1lSajRtckhCUExkVmxJa09rSTc0enJxVXVobjZZTTlia3ZFSExfWEZCVDI1MlRIYmpIYk85T3NlYkh6UDUtU0IyQmxUeHlSUGV5eGFYZ0E0NzVPSlNMbUdPcElCYW1taDYxRlh6RzBjTU1GSXhZeFB3RzVxVVhGeGxoYXlGdFJCLWdLNFpjUUFOSWRRbWY4VG85aG5wU2ZxQTZtbzdQWW5LTkQyNktqQmJkbFd1REVSSkoxY0otNFpHa0VqUEFFdVBBUUh4ZWV6SzRvWG9wU0RsVtIB-wFBVV95cUxOVktMaFVTVllrbWEySDNDSHI2b1FRR3BLRHpZZm9vZlVyOWhyeTF3OTNwcEVlYnRvZ016SUpVdk93cFZRZDJJdm0xcEh3SG5qcDhlSmczN1BKQ3VxRmhtc1pVcEtOTGlsQnhVR0hlNWdKNlF0SVlVeThGVENuRkhhRnVWbldWekRCNUl1M2NPMVNBY2NQbjZscXhVUV9jeFM0SFpHTGZmd3I4SXlwQjFJU1Vac0s2TVBWbWx1cWR4T3pQb3F0TzJGaV9mTkQzREJ5bXlnU0I2UlpEUjdfVTVxZGVETFZKRmlwS21oN1pUQlU0eFlLeDdEV21zcw?oc=5",
-   "published": "2026-12-09T18:23:38+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZldSa1RWNXBzb1JxWHRHV09hM1lSajRtckhCUExkVmxJa09rSTc0enJxVXVobjZZTTlia3ZFSExfWEZCVDI1MlRIYmpIYk85T3NlYkh6UDUtU0IyQmxUeHlSUGV5eGFYZ0E0NzVPSlNMbUdPcElCYW1taDYxRlh6RzBjTU1GSXhZeFB3RzVxVVhGeGxoYXlGdFJCLWdLNFpjUUFOSWRRbWY4VG85aG5wU2ZxQTZtbzdQWW5LTkQyNktqQmJkbFd1REVSSkoxY0otNFpHa0VqUEFFdVBBUUh4ZWV6SzRvWG9wU0RsVtIB-wFBVV95cUxOVktMaFVTVllrbWEySDNDSHI2b1FRR3BLRHpZZm9vZlVyOWhyeTF3OTNwcEVlYnRvZ016SUpVdk93cFZRZDJJdm0xcEh3SG5qcDhlSmczN1BKQ3VxRmhtc1pVcEtOTGlsQnhVR0hlNWdKNlF0SVlVeThGVENuRkhhRnVWbldWekRCNUl1M2NPMVNBY2NQbjZscXhVUV9jeFM0SFpHTGZmd3I4SXlwQjFJU1Vac0s2TVBWbWx1cWR4T3pQb3F0TzJGaV9mTkQzREJ5bXlnU0I2UlpEUjdfVTVxZGVETFZKRmlwS21oN1pUQlU0eFlLeDdEV21zcw?oc=5",
-     "title": "Criadora de Assassin’s Creed acerta acordo com Tencent para receber investimento de 448 mi de euros"
-    }
-   ],
-   "ids": [
-    "b394023c55e9"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Criadora de Assassin’s Creed acerta acordo com Tencent para receber investimento de 448 mi de euros",
-   "category": "empresas",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -11832,6 +11722,39 @@
    "prescore": 2.6,
    "headline": "AI Selloff Creates Opportunity in Uranium Stocks",
    "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "1783276a3e11",
+   "title": "EU proposes product act to block unsafe goods online",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVm9SYmFJaXNiLXJSSF9BSVZVbjFkb1hnYnpnQTIzdHNON1RtVTB4SUZ5b04wVVFnaF96dzlkWkY3TU1xSWJRQTNSLURpekFnbWFLejJueGIyMUhwMnZVc1hLcUozZ2lULURWNTB1SmJJeDBVVjlmZHB1Ql9pWk9rTE5Lb1hqVndEeFZibVNnN0tpV0tPTzNHTTBUdURLdUdIV2hVWEtNazJ3cGlkUGJJ?oc=5",
+   "published": "2026-12-10T09:52:59+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVm9SYmFJaXNiLXJSSF9BSVZVbjFkb1hnYnpnQTIzdHNON1RtVTB4SUZ5b04wVVFnaF96dzlkWkY3TU1xSWJRQTNSLURpekFnbWFLejJueGIyMUhwMnZVc1hLcUozZ2lULURWNTB1SmJJeDBVVjlmZHB1Ql9pWk9rTE5Lb1hqVndEeFZibVNnN0tpV0tPTzNHTTBUdURLdUdIV2hVWEtNazJ3cGlkUGJJ?oc=5",
+     "title": "EU proposes product act to block unsafe goods online"
+    }
+   ],
+   "ids": [
+    "1783276a3e11"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "EU proposes product act to block unsafe goods online",
+   "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -12481,6 +12404,72 @@
    "is_deal": false,
    "deal": null,
    "ai": false
+  },
+  {
+   "id": "7c2520a38d53",
+   "title": "PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn’t Work.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN2M1ekpObUllSU9JVU01N25tVWkwN0U0cW9ScU43czZlcHRKalZhcU8tQkRMWDNuR1I0aDNjOXhISkp6ejhJSGpFZ0tEY3hHZlduY3dTSklGbm9Ca2RVdlI5aVlMM3ZINnFNWTJVNHNJZ191amhQWDAxbjJZZ0RtRU9USGt2RGw2aFNpd0FfbEdqV3Nkc05ES1VVSGtNMjM1N19HRmVYTEFNQXM5Q0lVVTlxc1lKS29ITHZ1dHpxMA?oc=5",
+   "published": "2026-12-09T19:41:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN2M1ekpObUllSU9JVU01N25tVWkwN0U0cW9ScU43czZlcHRKalZhcU8tQkRMWDNuR1I0aDNjOXhISkp6ejhJSGpFZ0tEY3hHZlduY3dTSklGbm9Ca2RVdlI5aVlMM3ZINnFNWTJVNHNJZ191amhQWDAxbjJZZ0RtRU9USGt2RGw2aFNpd0FfbEdqV3Nkc05ES1VVSGtNMjM1N19HRmVYTEFNQXM5Q0lVVTlxc1lKS29ITHZ1dHpxMA?oc=5",
+     "title": "PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn’t Work."
+    }
+   ],
+   "ids": [
+    "7c2520a38d53"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn’t Work.",
+   "category": "tech",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "7443a0c3003d",
+   "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
+   "published": "2026-12-09T19:35:04+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
+     "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party"
+    }
+   ],
+   "ids": [
+    "7443a0c3003d"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party",
+   "category": "mna",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   }
  ],
  "deals": [
@@ -12822,6 +12811,59 @@
    "ai": true
   },
   {
+   "id": "5b7fb2a7e5ee",
+   "title": "Weg compra distribuidora canadense por R 481 milhões e amplia presença na América do Norte",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazRTUnhqaVNHUHB0eGFESG1sZXI4Y3ZTdHpySTlZZXNMeENmUlZ1UURTb1NBYkVLc093cmhnWmdvOFlPZDlvcElDblk4cU16RzNfRHBtdVlTRUJPZ05hVkdsZVJLY0Z6Y3NyX3JsYkc4V1JNU0s0b2FGZ09Sek80MThKZ1E0R2JKdjVqcnVfS0JQTEZ4LVFZRWE1WFlJME9TeGtteXdvaEY1SW05ZTFVSlNLY0xNYkh2bTlObS10bi1qTEFZN3pnY2RtZFYwbjg?oc=5",
+   "published": "2026-12-09T14:21:01+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "bra1.com.br",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazRTUnhqaVNHUHB0eGFESG1sZXI4Y3ZTdHpySTlZZXNMeENmUlZ1UURTb1NBYkVLc093cmhnWmdvOFlPZDlvcElDblk4cU16RzNfRHBtdVlTRUJPZ05hVkdsZVJLY0Z6Y3NyX3JsYkc4V1JNU0s0b2FGZ09Sek80MThKZ1E0R2JKdjVqcnVfS0JQTEZ4LVFZRWE1WFlJME9TeGtteXdvaEY1SW05ZTFVSlNLY0xNYkh2bTlObS10bi1qTEFZN3pnY2RtZFYwbjg?oc=5",
+     "title": "Weg compra distribuidora canadense por R 481 milhões e amplia presença na América do Norte"
+    },
+    {
+     "source": "MT HOJE",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRWVBa2FRZlUtUUxPVWxOdENoV2lsTXVYZk95RXNRV2t4RFFiS2cwUTFfend1YkNTamE4VzlLWjU1czloOHc1QXBzWWZxODQyc2JIdnM0Q3NzaXYzTElZa0FyYk9XLTJtaHNjUXZOaEU0d3V5VXNZd3FCZjFYemJhcnBHNlo1akJrSXE5M1ctZ3I3STZnRldjUUhEWTFIU3BuYzBuY0VwaGh3RWxJeGhac2ZsWE05U0xWVy05RE1CSDExNWpKeGwwMjBSVndSUWNnUVE?oc=5",
+     "title": "Weg compra distribuidora canadense por R 481 milhões e amplia presença na América do Norte"
+    }
+   ],
+   "ids": [
+    "5b7fb2a7e5ee",
+    "e166cba98ef4"
+   ],
+   "snippet": "",
+   "prescore": 3.9,
+   "headline": "Weg compra distribuidora canadense por R$ 481 milhões e amplia presença na América do Norte",
+   "category": "mna",
+   "importance": 7,
+   "importance_reason": "Aquisição de empresa listada brasileira no exterior.",
+   "summary": "A Weg comprou uma distribuidora canadense por R$ 481 milhões, ampliando presença na América do Norte. O título não traz o nome da alvo; assessores não foram divulgados.",
+   "involves": "Weg, distribuidora canadense, América do Norte",
+   "interpretation": "Expansão da cadeia de distribuição na região, com ticket moderado para o porte da Weg.",
+   "impact": "Reforça a estratégia de crescimento internacional da Weg; sem efeito setorial relevante (análise).",
+   "sentiment": "positivo",
+   "entities": [
+    "Weg"
+   ],
+   "tags": [
+    "Weg",
+    "aquisição",
+    "Canadá"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Aquisição",
+    "buyer": "Weg",
+    "target": "Distribuidora canadense (nome não divulgado)",
+    "value": "R$ 481 milhões",
+    "stage": "Anunciado",
+    "sector": "Equipamentos elétricos",
+    "advisors": "não divulgado"
+   },
+   "ai": true
+  },
+  {
    "id": "a9e0a96513ba",
    "title": "Turbi levanta R$ 750 milhões e negocia JV com montadoras",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQjRNaTRiWjByLVhsZnBCbzgwb2hkWEhtLUtEbksxbklIQXVZZTlvR1lQdDBfSDBLclJfb2NiZnlETkotNDJ2bUNBdmM0MHoxSGZ0aDdmS2QwMjY3NWFWLUFPNEcyZkg2c1Z1Y1hCbkxvaGxJM0F1OEZ4X2wzb1VsSVo5LWxjSnRHZ3VmN3lhYm4zRER6TUhNTFdtMXlCOWJvVy1mazNxNXptMkhWYmdz0gG-AUFVX3lxTE9zZjRCT0ZCdTMybG9qRGFVZDM5djlNSnJrcnFLcWZZMHhrYnI4Z3hob2I2LWU0MDZXX1hiSEVnaG44ZFRZbWZKUmdJclF2X0FPYkctY0lsRkVRN1FYMnQyTDB3LXNQV0Q3STh4Rzh5WWJsQUZiODN5d3JWdk5VbVpQQXNHbUxMWlc3OUxzTEtlUGNiekFXbGZzTjZkQUpaU1FqdVRpQV9OUFpldzk4YU0wd19YR0ZHaWstZlJEUmc?oc=5",
@@ -12874,53 +12916,6 @@
     "counterparty": "Montadoras (não identificadas)",
     "advisors": "não divulgado",
     "why": "A Turbi negocia JV com montadoras, fase em que a estruturação societária e contratual é decisiva. Faz sentido abordar a Turbi e os investidores da rodada."
-   },
-   "ai": true
-  },
-  {
-   "id": "5b7fb2a7e5ee",
-   "title": "Weg compra distribuidora canadense por R 481 milhões e amplia presença na América do Norte",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazRTUnhqaVNHUHB0eGFESG1sZXI4Y3ZTdHpySTlZZXNMeENmUlZ1UURTb1NBYkVLc093cmhnWmdvOFlPZDlvcElDblk4cU16RzNfRHBtdVlTRUJPZ05hVkdsZVJLY0Z6Y3NyX3JsYkc4V1JNU0s0b2FGZ09Sek80MThKZ1E0R2JKdjVqcnVfS0JQTEZ4LVFZRWE1WFlJME9TeGtteXdvaEY1SW05ZTFVSlNLY0xNYkh2bTlObS10bi1qTEFZN3pnY2RtZFYwbjg?oc=5",
-   "published": "2026-12-09T14:21:01+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "bra1.com.br",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazRTUnhqaVNHUHB0eGFESG1sZXI4Y3ZTdHpySTlZZXNMeENmUlZ1UURTb1NBYkVLc093cmhnWmdvOFlPZDlvcElDblk4cU16RzNfRHBtdVlTRUJPZ05hVkdsZVJLY0Z6Y3NyX3JsYkc4V1JNU0s0b2FGZ09Sek80MThKZ1E0R2JKdjVqcnVfS0JQTEZ4LVFZRWE1WFlJME9TeGtteXdvaEY1SW05ZTFVSlNLY0xNYkh2bTlObS10bi1qTEFZN3pnY2RtZFYwbjg?oc=5",
-     "title": "Weg compra distribuidora canadense por R 481 milhões e amplia presença na América do Norte"
-    }
-   ],
-   "ids": [
-    "5b7fb2a7e5ee"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "Weg compra distribuidora canadense por R$ 481 milhões e amplia presença na América do Norte",
-   "category": "mna",
-   "importance": 7,
-   "importance_reason": "Aquisição de empresa listada brasileira no exterior.",
-   "summary": "A Weg comprou uma distribuidora canadense por R$ 481 milhões, ampliando presença na América do Norte. O título não traz o nome da alvo; assessores não foram divulgados.",
-   "involves": "Weg, distribuidora canadense, América do Norte",
-   "interpretation": "Expansão da cadeia de distribuição na região, com ticket moderado para o porte da Weg.",
-   "impact": "Reforça a estratégia de crescimento internacional da Weg; sem efeito setorial relevante (análise).",
-   "sentiment": "positivo",
-   "entities": [
-    "Weg"
-   ],
-   "tags": [
-    "Weg",
-    "aquisição",
-    "Canadá"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Weg",
-    "target": "Distribuidora canadense (nome não divulgado)",
-    "value": "R$ 481 milhões",
-    "stage": "Anunciado",
-    "sector": "Equipamentos elétricos",
-    "advisors": "não divulgado"
    },
    "ai": true
   },
@@ -14063,6 +14058,57 @@
  ],
  "upcoming": [
   {
+   "id": "8414cc5a2b45",
+   "title": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0NIMGt2MUFVWkVqaEJJekFRNjE3b3VKeDRRVWsyaGlPbVVwZVNuWlZxUjZkNnVzNHIyX1lCVWdvYlhHWGItV19KYXJQOWdwUnlZZDJpVFNUSWY1UWdmdGVEcEJjdmRkRThabU9hcGVsZVo3RUFOUF9hU3JucWoyazdhSmZVZU1ZaUNvTUx0UzQtTDF4U3EtVFdqQdIBoAFBVV95cUxNbDkxYi1CeXBDQUpkdzRMWkpUdko1VVhqNXM5UGNZYnozTnEybnpNQWNaeXJfemVNTWVxWXFUTlM3akFQbm9lcnYzMlVNRVd6SUpqRUhoZVpodVRIdXBISE9vUHdOZ1h6SXlZRXlXSDhDYTRIMzRtZUxNUTNERmxxUkpwNkV3aWhIQm5wclpLUVFwaUJQWmN2OW05eFN0SjhD?oc=5",
+   "published": "2026-12-10T11:49:24+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0NIMGt2MUFVWkVqaEJJekFRNjE3b3VKeDRRVWsyaGlPbVVwZVNuWlZxUjZkNnVzNHIyX1lCVWdvYlhHWGItV19KYXJQOWdwUnlZZDJpVFNUSWY1UWdmdGVEcEJjdmRkRThabU9hcGVsZVo3RUFOUF9hU3JucWoyazdhSmZVZU1ZaUNvTUx0UzQtTDF4U3EtVFdqQdIBoAFBVV95cUxNbDkxYi1CeXBDQUpkdzRMWkpUdko1VVhqNXM5UGNZYnozTnEybnpNQWNaeXJfemVNTWVxWXFUTlM3akFQbm9lcnYzMlVNRVd6SUpqRUhoZVpodVRIdXBISE9vUHdOZ1h6SXlZRXlXSDhDYTRIMzRtZUxNUTNERmxxUkpwNkV3aWhIQm5wclpLUVFwaUJQWmN2OW05eFN0SjhD?oc=5",
+     "title": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões"
+    },
+    {
+     "source": "BPMoney",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUHZpazRVWkhuUlQyVXNlRTBUekFFb2FCMHdadU9FTGxJU1g5akk5NFhYRnVJdG1CYTNMcWNjMllHeGRVdld3UjUwWGk4eXp4dG03cVVLelYwSmc4SkEwdWJnMmI0SVY0QmdFeS1meGM1SHhCLVVNNEJzNHc1bFJSSWtpN3BPaDZGM1k0LWN3bWZ0LXZQc0JDaER6SEpfaW8?oc=5",
+     "title": "DeepSeek prepara IPO em Xangai mirando avaliação de US$ 250 bilhões"
+    },
+    {
+     "source": "ISTOÉ DINHEIRO",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSZE9fWUp1akNrT21zUWpSX1BIWVJheEZsZzU3ejVhV3dGQzNtMUlnUk5MdU1EZlJ6UjRJRk1mUjFpZjRFeVdrSGFOLVA1OW1xS2M2NWY2Yks0dnpKSGRZeTlxbW02blFfNHpLVzhISnUycHEtbmhRTE9R?oc=5",
+     "title": "DeepSeek planeja IPO em Xangai e mira avaliação de US$ 250 bilhões"
+    },
+    {
+     "source": "SpaceMoney",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTUFBNjd6dS0yODhBaEQ3TVFLaWNaemtpZ25vNWR1YUNiZUt4MmhWU1dDYU9OSlJ4OW05dlFEZjhWUUtqWTJ2b3NaalpDaDFyZjhCUldQaWJnT1g1OVg5ajhPdTJ3ZTQ2R1RVRE1NbXhLa1VvUFFpTmJrRjVlcy1fZkFwX0tIM1ZweGZGLTBOcTNXMWd0Tk90bXVidE1lUHJjNXc?oc=5",
+     "title": "DeepSeek planeja IPO com avaliação de US$ 250 bilhões"
+    }
+   ],
+   "ids": [
+    "8414cc5a2b45",
+    "8bf01d6de7c8",
+    "708d643dd733",
+    "b6e838a3b9e0"
+   ],
+   "snippet": "",
+   "prescore": 9.9,
+   "headline": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões",
+   "category": "mna",
+   "importance": 6,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "c16489d82cfe",
    "title": "Dólar avança após decisões de Fed e Copom e aprovação de projeto fiscal na Câmara",
    "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-10122026/",
@@ -14091,51 +14137,6 @@
    "importance": 5,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Fed e Copom mantêm juros em linha com o esperado, mas perspectiva de taxas elevadas nas duas economias reduz o apetite por risco e pressiona moedas emergentes. The post Dólar avança após decisões de Fed e Copom e aprovação de projeto fiscal na Câmara appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "8414cc5a2b45",
-   "title": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0NIMGt2MUFVWkVqaEJJekFRNjE3b3VKeDRRVWsyaGlPbVVwZVNuWlZxUjZkNnVzNHIyX1lCVWdvYlhHWGItV19KYXJQOWdwUnlZZDJpVFNUSWY1UWdmdGVEcEJjdmRkRThabU9hcGVsZVo3RUFOUF9hU3JucWoyazdhSmZVZU1ZaUNvTUx0UzQtTDF4U3EtVFdqQdIBoAFBVV95cUxNbDkxYi1CeXBDQUpkdzRMWkpUdko1VVhqNXM5UGNZYnozTnEybnpNQWNaeXJfemVNTWVxWXFUTlM3akFQbm9lcnYzMlVNRVd6SUpqRUhoZVpodVRIdXBISE9vUHdOZ1h6SXlZRXlXSDhDYTRIMzRtZUxNUTNERmxxUkpwNkV3aWhIQm5wclpLUVFwaUJQWmN2OW05eFN0SjhD?oc=5",
-   "published": "2026-12-10T11:49:24+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0NIMGt2MUFVWkVqaEJJekFRNjE3b3VKeDRRVWsyaGlPbVVwZVNuWlZxUjZkNnVzNHIyX1lCVWdvYlhHWGItV19KYXJQOWdwUnlZZDJpVFNUSWY1UWdmdGVEcEJjdmRkRThabU9hcGVsZVo3RUFOUF9hU3JucWoyazdhSmZVZU1ZaUNvTUx0UzQtTDF4U3EtVFdqQdIBoAFBVV95cUxNbDkxYi1CeXBDQUpkdzRMWkpUdko1VVhqNXM5UGNZYnozTnEybnpNQWNaeXJfemVNTWVxWXFUTlM3akFQbm9lcnYzMlVNRVd6SUpqRUhoZVpodVRIdXBISE9vUHdOZ1h6SXlZRXlXSDhDYTRIMzRtZUxNUTNERmxxUkpwNkV3aWhIQm5wclpLUVFwaUJQWmN2OW05eFN0SjhD?oc=5",
-     "title": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões"
-    },
-    {
-     "source": "ISTOÉ DINHEIRO",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSZE9fWUp1akNrT21zUWpSX1BIWVJheEZsZzU3ejVhV3dGQzNtMUlnUk5MdU1EZlJ6UjRJRk1mUjFpZjRFeVdrSGFOLVA1OW1xS2M2NWY2Yks0dnpKSGRZeTlxbW02blFfNHpLVzhISnUycHEtbmhRTE9R?oc=5",
-     "title": "DeepSeek planeja IPO com avaliação de US$ 250 bilhões"
-    },
-    {
-     "source": "SpaceMoney",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTUFBNjd6dS0yODhBaEQ3TVFLaWNaemtpZ25vNWR1YUNiZUt4MmhWU1dDYU9OSlJ4OW05dlFEZjhWUUtqWTJ2b3NaalpDaDFyZjhCUldQaWJnT1g1OVg5ajhPdTJ3ZTQ2R1RVRE1NbXhLa1VvUFFpTmJrRjVlcy1fZkFwX0tIM1ZweGZGLTBOcTNXMWd0Tk90bXVidE1lUHJjNXc?oc=5",
-     "title": "DeepSeek planeja IPO com avaliação de US$ 250 bilhões"
-    }
-   ],
-   "ids": [
-    "8414cc5a2b45",
-    "708d643dd733",
-    "b6e838a3b9e0"
-   ],
-   "snippet": "",
-   "prescore": 8.4,
-   "headline": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões",
-   "category": "mna",
-   "importance": 5,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14245,6 +14246,39 @@
    "prescore": 6.7,
    "headline": "Helius Minerals says Brazil acquisition process delayed but ongoing",
    "category": "mna",
+   "importance": 4,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "c43e008a37bb",
+   "title": "Ibovespa abre em queda com mercado repercutindo a manutenção da Selic e a alta de juros nos EUA",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NLVR6OFp6RWgtQXA0V2QtTGJVZG9KM1gyc3FMYnM2SXhsd2h1MGxiel9mQ2xJTXpoTnBrWGhyUFk0Sjk1VEl0V3FaWFFXODNoNDlMczZNRlU?oc=5",
+   "published": "2026-12-10T13:07:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "trademap.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NLVR6OFp6RWgtQXA0V2QtTGJVZG9KM1gyc3FMYnM2SXhsd2h1MGxiel9mQ2xJTXpoTnBrWGhyUFk0Sjk1VEl0V3FaWFFXODNoNDlMczZNRlU?oc=5",
+     "title": "Ibovespa abre em queda com mercado repercutindo a manutenção da Selic e a alta de juros nos EUA"
+    }
+   ],
+   "ids": [
+    "c43e008a37bb"
+   ],
+   "snippet": "",
+   "prescore": 6.4,
+   "headline": "Ibovespa abre em queda com mercado repercutindo a manutenção da Selic e a alta de juros nos EUA",
+   "category": "mercados",
    "importance": 4,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -15126,28 +15160,28 @@
    "ai": false
   },
   {
-   "id": "284236888d47",
-   "title": "China sinaliza cortes de juros em 2027 e promete política fiscal mais proativa",
-   "link": "https://www.infomoney.com.br/mercados/china-sinaliza-cortes-de-juros-em-2027-e-promete-politica-fiscal-mais-proativa/",
-   "published": "2026-12-10T12:27:03+00:00",
+   "id": "7ec6925a15ae",
+   "title": "Última turma do ano: curso gratuito de IA abre inscrições por tempo limitado",
+   "link": "https://www.infomoney.com.br/carreira/ultima-turma-do-ano-curso-gratuito-de-ia-abre-inscricoes-por-tempo-limitado/",
+   "published": "2026-12-10T13:14:40+00:00",
    "region": "BR",
    "outlets": [
     {
      "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/mercados/china-sinaliza-cortes-de-juros-em-2027-e-promete-politica-fiscal-mais-proativa/",
-     "title": "China sinaliza cortes de juros em 2027 e promete política fiscal mais proativa"
+     "link": "https://www.infomoney.com.br/carreira/ultima-turma-do-ano-curso-gratuito-de-ia-abre-inscricoes-por-tempo-limitado/",
+     "title": "Última turma do ano: curso gratuito de IA abre inscrições por tempo limitado"
     }
    ],
    "ids": [
-    "284236888d47"
+    "7ec6925a15ae"
    ],
-   "snippet": "Pequim dará prioridade à expansão da demanda doméstica e à geração de empregos, com medidas para elevar a renda das famílias, estimular o consumo e reverter a queda dos investimentos The post China sinaliza cortes de juros em 2027 e promete política fiscal mais proativa appeared first on InfoMoney .",
+   "snippet": "Formação da XP Educação ensina como utilizar inteligência artificial no trabalho e ainda pode liberar até R$ 1.497 em cursos gratuitos para os participantes elegíveis The post Última turma do ano: curso gratuito de IA abre inscrições por tempo limitado appeared first on InfoMoney .",
    "prescore": 3.2,
-   "headline": "China sinaliza cortes de juros em 2027 e promete política fiscal mais proativa",
-   "category": "macro",
+   "headline": "Última turma do ano: curso gratuito de IA abre inscrições por tempo limitado",
+   "category": "tech",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Pequim dará prioridade à expansão da demanda doméstica e à geração de empregos, com medidas para elevar a renda das famílias, estimular o consumo e reverter a queda dos investimentos The post China sinaliza cortes de juros em 2027 e promete política fiscal mais proativa appeared first on InfoMoney .",
+   "summary": "Formação da XP Educação ensina como utilizar inteligência artificial no trabalho e ainda pode liberar até R$ 1.497 em cursos gratuitos para os participantes elegíveis The post Última turma do ano: curso gratuito de IA abre inscrições por tempo limitado appeared first on InfoMoney .",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15214,6 +15248,39 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "O senador Camilo Santana (PT-CE), líder do partido do presidente Lula no Senado, retirou da PEC (proposta de emenda à Constituição) do ajuste fiscal o trecho que propunha alterar o fim da escala 6x1 e determinar que o descanso semanal extra não será mais remunerado. Leia mais (12/10/2026 - 08h51)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "52f9caf8e3ce",
+   "title": "Europe’s Energy Market Has Little Room for Weather Surprises",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/europe-s-energy-market-has-little-room-for-weather-surprises",
+   "published": "2026-12-10T13:09:10+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/europe-s-energy-market-has-little-room-for-weather-surprises",
+     "title": "Europe’s Energy Market Has Little Room for Weather Surprises"
+    }
+   ],
+   "ids": [
+    "52f9caf8e3ce"
+   ],
+   "snippet": "Unexpected fog in France and frozen wind turbines in Germany show how weather upsets can trigger big price spikes when gas supplies are tight.",
+   "prescore": 2.8,
+   "headline": "Europe’s Energy Market Has Little Room for Weather Surprises",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Unexpected fog in France and frozen wind turbines in Germany show how weather upsets can trigger big price spikes when gas supplies are tight.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15544,6 +15611,39 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Fuel shortages in Russia won’t become critical, President Vladimir Putin said, citing swift repairs to drone-hit refineries, continued imports and increased efforts to shore up plant defenses.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "668937dda844",
+   "title": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project: documents",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5",
+   "published": "2026-12-10T12:52:45+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5",
+     "title": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project: documents"
+    }
+   ],
+   "ids": [
+    "668937dda844"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project: documents",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16056,39 +16156,6 @@
    "ai": false
   },
   {
-   "id": "a1c2c0b26e2c",
-   "title": "5 melhores ações para investir em 2027",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53WmxmWXFuUmVZN1hTVUdncFZXYmdrRHRGNG1WMlpHakpsamIxcjZEV3A2cjNjMC1MS05ycTFKeElIMkdrR0xGaHBiS2Z2bWh6VVVOWWhzOTR0SjFsWGQ1T3FWSVNDVWIwZ1diUURqTlRKTS1VMGJuV0pSd9IBgAFBVV95cUxQcmQzdG5KUkF1R28yOUNacVFBSmtXbnh4eEEzWWVUMnNkU3c3QmNoenByMGRxdDlFUmJHdS1CQkR2RjAyWVhYSWdMOU0ySk5INktQMk5HenVzQmJPbHlfc3NKV2x0dzNwTmxzMkc0anpMR2pFQlBHR3d4MGYxbjNabw?oc=5",
-   "published": "2026-12-10T11:28:47+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Nord Investimentos",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53WmxmWXFuUmVZN1hTVUdncFZXYmdrRHRGNG1WMlpHakpsamIxcjZEV3A2cjNjMC1MS05ycTFKeElIMkdrR0xGaHBiS2Z2bWh6VVVOWWhzOTR0SjFsWGQ1T3FWSVNDVWIwZ1diUURqTlRKTS1VMGJuV0pSd9IBgAFBVV95cUxQcmQzdG5KUkF1R28yOUNacVFBSmtXbnh4eEEzWWVUMnNkU3c3QmNoenByMGRxdDlFUmJHdS1CQkR2RjAyWVhYSWdMOU0ySk5INktQMk5HenVzQmJPbHlfc3NKV2x0dzNwTmxzMkc0anpMR2pFQlBHR3d4MGYxbjNabw?oc=5",
-     "title": "5 melhores ações para investir em 2027"
-    }
-   ],
-   "ids": [
-    "a1c2c0b26e2c"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "5 melhores ações para investir em 2027",
-   "category": "mercados",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "401718231742",
    "title": "Macron Urges Use of European AI Frontier Models for Defense",
    "link": "https://www.bloomberg.com/news/articles/2026-12-10/macron-urges-use-of-european-ai-frontier-models-for-defense",
@@ -16144,6 +16211,39 @@
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "6d6754ff5fd7",
+   "title": "JPMorgan mantém cautela com autopeças e corta Marcopolo (POMO4) para venda",
+   "link": "https://www.infomoney.com.br/mercados/jpmorgan-mantem-cautela-com-autopecas-e-corta-marcopolo-pomo4-para-venda/",
+   "published": "2026-12-10T13:13:53+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/mercados/jpmorgan-mantem-cautela-com-autopecas-e-corta-marcopolo-pomo4-para-venda/",
+     "title": "JPMorgan mantém cautela com autopeças e corta Marcopolo (POMO4) para venda"
+    }
+   ],
+   "ids": [
+    "6d6754ff5fd7"
+   ],
+   "snippet": "Setor continua pressionado pelo cenário macroeconômico desafiador do Brasil, marcado por juros elevados por mais tempo e baixo crescimento do PIB The post JPMorgan mantém cautela com autopeças e corta Marcopolo (POMO4) para venda appeared first on InfoMoney .",
+   "prescore": 2.2,
+   "headline": "JPMorgan mantém cautela com autopeças e corta Marcopolo (POMO4) para venda",
+   "category": "macro",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Setor continua pressionado pelo cenário macroeconômico desafiador do Brasil, marcado por juros elevados por mais tempo e baixo crescimento do PIB The post JPMorgan mantém cautela com autopeças e corta Marcopolo (POMO4) para venda appeared first on InfoMoney .",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16306,6 +16406,39 @@
    "prescore": 2.2,
    "headline": "Por que aposentar o Falcon 9 cedo demais seria um erro para a SpaceX e para os EUA",
    "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "5e8d2f864a04",
+   "title": "Viking Global Investors Acquires 5.56% Stake in Brazil's Azul",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRWV4cU1NQ2FNVXlBRHE1SktYZk52NWFjQ0MxWjRsT1A0WXpBTWVKWWdKYkZxeTI2d0ViSVFHSnp6elNNMHFNZEItenZzNUwxN0kyWDRGUzRvQkJ0ZDR0LXdNZ0FHU2pPRlV6Nm1Kakl3SmtyRW50NkR0N0t5amwteXRBTjJBWnpScllDQTl3bW9zd1QwLTd0dlZWcENXVVpoVnpSU204V3dzYkxxaDJaSElEQWc3TUlxQVg5WFJabFgtOHBETHNGUTJn?oc=5",
+   "published": "2026-12-10T12:49:53+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRWV4cU1NQ2FNVXlBRHE1SktYZk52NWFjQ0MxWjRsT1A0WXpBTWVKWWdKYkZxeTI2d0ViSVFHSnp6elNNMHFNZEItenZzNUwxN0kyWDRGUzRvQkJ0ZDR0LXdNZ0FHU2pPRlV6Nm1Kakl3SmtyRW50NkR0N0t5amwteXRBTjJBWnpScllDQTl3bW9zd1QwLTd0dlZWcENXVVpoVnpSU204V3dzYkxxaDJaSElEQWc3TUlxQVg5WFJabFgtOHBETHNGUTJn?oc=5",
+     "title": "Viking Global Investors Acquires 5.56% Stake in Brazil's Azul"
+    }
+   ],
+   "ids": [
+    "5e8d2f864a04"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Viking Global Investors Acquires 5.56% Stake in Brazil's Azul",
+   "category": "mna",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -16485,39 +16618,6 @@
    "ai": false
   },
   {
-   "id": "0f74b9e46aa9",
-   "title": "Taxa de desemprego na OCDE fica estável em 5% em outubro, mas recua entre jovens",
-   "link": "https://www.infomoney.com.br/economia/taxa-de-desemprego-na-ocde-fica-estavel-em-5-em-outubro-mas-recua-entre-jovens/",
-   "published": "2026-12-10T12:28:38+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/economia/taxa-de-desemprego-na-ocde-fica-estavel-em-5-em-outubro-mas-recua-entre-jovens/",
-     "title": "Taxa de desemprego na OCDE fica estável em 5% em outubro, mas recua entre jovens"
-    }
-   ],
-   "ids": [
-    "0f74b9e46aa9"
-   ],
-   "snippet": "O indicador tem oscilado em torno desse nível desde março de 2022 The post Taxa de desemprego na OCDE fica estável em 5% em outubro, mas recua entre jovens appeared first on InfoMoney .",
-   "prescore": 2.2,
-   "headline": "Taxa de desemprego na OCDE fica estável em 5% em outubro, mas recua entre jovens",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "O indicador tem oscilado em torno desse nível desde março de 2022 The post Taxa de desemprego na OCDE fica estável em 5% em outubro, mas recua entre jovens appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "481b5820a6ff",
    "title": "Citi alerta que 2027 colocará à prova os novos governos da América Latina",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPajhUUzY4UkxVNEZTRGlIdXBzak5tNkJTSG90REV4TG51WGlwZ2dmN1FMajJJcU54enhvMldFMFFobmdRTDZYMlBSdzVqZFYyVlNBS1g1ZnBwT0xZd0VWeW8yZGRRd2lEazVTOEk3LXJmUEpTaWgtbTdaQ0QybFV3b2NLY3lMc0N3ZkZ1YVJWOG1YUmFkTTlDT0g4RkZBZHJVVmxzQXlsSmtJaFlqQkNmZUloUWRteHM3Q2hr0gHPAUFVX3lxTE44ZEM5ckM0QzNJSWVOcG1uZG5mYlYyV01NQlNDWk52M0FUN0hONmxQRmU3YVVpOS1PQmxGQzRBOUVEbTRWNHpDeFlOb2tsRXFtdnJMckxDZExMZGNZeEhnVnM1X3d0S2dUcDZ1ZlVxWW1CUE5tVy1OVUlLWjhjdTl1TkRvai0zZHBuR0RyWkV4NHdWTFI0S0N3QVhieFFZWHBMSnZsNGl2SG90ZGw3WWNjbURxWWkwXzMyQmVRd3VIdnA2bXFpRE5Pb295eTRuZw?oc=5",
@@ -16606,6 +16706,39 @@
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "aa5d64fd40fe",
+   "title": "Hackers atacam sistema do seguro-desemprego dos EUA, dados da Nestlé e de aeroporto em Singapura",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/hackers-atacam-sistema-do-seguro-desemprego-dos-eua-dados-da-nestle-e-de-aeroporto-em-singapura.shtml",
+   "published": "2026-12-10T13:09:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/hackers-atacam-sistema-do-seguro-desemprego-dos-eua-dados-da-nestle-e-de-aeroporto-em-singapura.shtml",
+     "title": "Hackers atacam sistema do seguro-desemprego dos EUA, dados da Nestlé e de aeroporto em Singapura"
+    }
+   ],
+   "ids": [
+    "aa5d64fd40fe"
+   ],
+   "snippet": "Os sites de seguro-desemprego de ao menos oito estados dos EUA ficaram fora do ar nesta quarta-feira (9), e um dos estados afetados afirmou que a interrupção foi causada por um incidente de segurança cibernética . Leia mais (12/10/2026 - 10h09)",
+   "prescore": 2.0,
+   "headline": "Hackers atacam sistema do seguro-desemprego dos EUA, dados da Nestlé e de aeroporto em Singapura",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Os sites de seguro-desemprego de ao menos oito estados dos EUA ficaram fora do ar nesta quarta-feira (9), e um dos estados afetados afirmou que a interrupção foi causada por um incidente de segurança cibernética . Leia mais (12/10/2026 - 10h09)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -17444,7 +17577,7 @@
   },
   {
    "id": "720bd4270274",
-   "title": "Nestlé confirma ataque hacker contra a empresa; criminosos pediram resgate de 80 milhões de dólares",
+   "title": "Nestlé confirma ataque hacker que comprometeu dados de funcionários, consumidores e parceiros",
    "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/10/nestle-confirma-ataque-hacker-contra-a-empresa-criminosos-pediram-resgate-de-80-milhoes-de-dolares.ghtml",
    "published": "2026-12-10T12:56:42+00:00",
    "region": "BR",
@@ -17452,19 +17585,19 @@
     {
      "source": "g1",
      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/10/nestle-confirma-ataque-hacker-contra-a-empresa-criminosos-pediram-resgate-de-80-milhoes-de-dolares.ghtml",
-     "title": "Nestlé confirma ataque hacker contra a empresa; criminosos pediram resgate de 80 milhões de dólares"
+     "title": "Nestlé confirma ataque hacker que comprometeu dados de funcionários, consumidores e parceiros"
     }
    ],
    "ids": [
     "720bd4270274"
    ],
-   "snippet": "Ataques cibernéticos param fábricas na Ásia A Nestlé anunciou nesta quinta-feira (10), que foi alvo de um ataque cibernético. Os hackers tiveram acesso a dados da empresa, informações sobre consumidores, parceiros comerciais e dos próprios funcionários. A companhia comunicou na segunda (7) que não tinham sido identificados impactos nas operações, que continuam funcionando normalmente. A empresa também acionou especialistas externos para ajudar na investigação. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 Em comunicado, a empresa suíça afirmou que tomará as medidas necessárias à medida",
+   "snippet": "Ataques cibernéticos param fábricas na Ásia A Nestlé confirmou, nesta quinta-feira (10), que foi vítima de um ataque hacker que permitiu o acesso não autorizado a dados da empresa, incluindo informações de funcionários, consumidores e parceiros comerciais. A multinacional suíça afirmou que adotou medidas para conter o incidente e que suas operações continuam funcionando normalmente. Em comunicado publicado em seu site oficial, a companhia informou que contratou especialistas externos em segurança cibernética para investigar o ataque e avaliar a extensão do vazamento de informações. 🗒️ Tem algu",
    "prescore": 1.8,
-   "headline": "Nestlé confirma ataque hacker contra a empresa; criminosos pediram resgate de 80 milhões de dólares",
+   "headline": "Nestlé confirma ataque hacker que comprometeu dados de funcionários, consumidores e parceiros",
    "category": "mercados",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Ataques cibernéticos param fábricas na Ásia A Nestlé anunciou nesta quinta-feira (10), que foi alvo de um ataque cibernético. Os hackers tiveram acesso a dados da empresa, informações sobre consumidores, parceiros comerciais e dos próprios funcionários. A companhia comunicou na segunda (7) que não tinham sido identificados impactos nas operações, que continuam funcionando normalmente. A empresa ta",
+   "summary": "Ataques cibernéticos param fábricas na Ásia A Nestlé confirmou, nesta quinta-feira (10), que foi vítima de um ataque hacker que permitiu o acesso não autorizado a dados da empresa, incluindo informações de funcionários, consumidores e parceiros comerciais. A multinacional suíça afirmou que adotou medidas para conter o incidente e que suas operações continuam funcionando normalmente. Em comunicado ",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -17477,7 +17610,7 @@
   },
   {
    "id": "7939126ead0b",
-   "title": "Dario Amodei, criador do Claude, é eleito a Pessoa do Ano pela revista 'Time'",
+   "title": "Dario Amodei, criador da IA Claude, é eleito a Pessoa do Ano pela revista 'Time'",
    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/dario-amodei-e-eleito-a-pessoa-do-ano-pela-revista-time.ghtml",
    "published": "2026-12-10T12:50:50+00:00",
    "region": "BR",
@@ -17485,20 +17618,20 @@
     {
      "source": "g1",
      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/dario-amodei-e-eleito-a-pessoa-do-ano-pela-revista-time.ghtml",
-     "title": "Dario Amodei, criador do Claude, é eleito a Pessoa do Ano pela revista 'Time'"
+     "title": "Dario Amodei, criador da IA Claude, é eleito a Pessoa do Ano pela revista 'Time'"
     }
    ],
    "ids": [
     "7939126ead0b",
     "7939126ead0b"
    ],
-   "snippet": "Por que tanta gente está falando do Claude? Conheça a IA mais perigosa do mundo Dario Amodei, CEO da Anthropic, foi eleito a Pessoa do Ano de 2026 pela revista norte-americana \"Time\" nesta quinta-feira (10). Ele fundou a empresa que criou o Claude em 2021, ao lado da irmã, Daniela Amodei, e de outros ex-executivos da OpenAI. Segundo a \"Time\", Amodei \"é um empresário relutante que lidera uma das empresas de crescimento mais rápido do mundo, um magnata da tecnologia que não gosta de magnatas da tecnologia, um cientista treinando os sistemas de IA mais poderosos do mundo mesmo enquanto alerta que",
+   "snippet": "Por que tanta gente está falando do Claude? Conheça a IA mais perigosa do mundo Dario Amodei, CEO da Anthropic, foi eleito a Pessoa do Ano de 2026 pela revista norte-americana \"Time\". O resultado foi divulgado nesta quinta-feira (10). Amodei fundou a empresa que criou o Claude em 2021, ao lado da irmã, Daniela Amodei, e de outros ex-executivos da OpenAI, dona do ChatGPT. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 Em um longo texto sobre Amodei, a \"Time\" o descreve como \"um empresário relutante que lidera uma das empresas de crescimento mais rápido do mundo, um magnata da tecnologia ",
    "prescore": 1.8,
-   "headline": "Dario Amodei, criador do Claude, é eleito a Pessoa do Ano pela revista 'Time'",
+   "headline": "Dario Amodei, criador da IA Claude, é eleito a Pessoa do Ano pela revista 'Time'",
    "category": "tech",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Por que tanta gente está falando do Claude? Conheça a IA mais perigosa do mundo Dario Amodei, CEO da Anthropic, foi eleito a Pessoa do Ano de 2026 pela revista norte-americana \"Time\" nesta quinta-feira (10). Ele fundou a empresa que criou o Claude em 2021, ao lado da irmã, Daniela Amodei, e de outros ex-executivos da OpenAI. Segundo a \"Time\", Amodei \"é um empresário relutante que lidera uma das em",
+   "summary": "Por que tanta gente está falando do Claude? Conheça a IA mais perigosa do mundo Dario Amodei, CEO da Anthropic, foi eleito a Pessoa do Ano de 2026 pela revista norte-americana \"Time\". O resultado foi divulgado nesta quinta-feira (10). Amodei fundou a empresa que criou o Claude em 2021, ao lado da irmã, Daniela Amodei, e de outros ex-executivos da OpenAI, dona do ChatGPT. 🗒️ Tem alguma sugestão de ",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -17709,7 +17842,7 @@
   },
   {
    "id": "7740eea518f1",
-   "title": "'Risco de ficar em situação complicada': chefe do Exército dos EUA fez apelo urgente a Trump dias antes de guerra do Irã, diz jornal",
+   "title": "'Risco de ficar em uma situação complicada': chefe do Exército dos EUA fez apelo urgente a Trump dias antes de guerra do Irã, diz jornal",
    "link": "https://g1.globo.com/mundo/noticia/2026/12/10/risco-de-ficar-em-situacao-complicada-chefe-do-exercito-dos-eua-fez-apelo-urgente-a-trump-dias-antes-de-guerra-do-ira-diz-jornal.ghtml",
    "published": "2026-12-10T13:06:23+00:00",
    "region": "BR",
@@ -17717,7 +17850,7 @@
     {
      "source": "g1",
      "link": "https://g1.globo.com/mundo/noticia/2026/12/10/risco-de-ficar-em-situacao-complicada-chefe-do-exercito-dos-eua-fez-apelo-urgente-a-trump-dias-antes-de-guerra-do-ira-diz-jornal.ghtml",
-     "title": "'Risco de ficar em situação complicada': chefe do Exército dos EUA fez apelo urgente a Trump dias antes de guerra do Irã, diz jornal"
+     "title": "'Risco de ficar em uma situação complicada': chefe do Exército dos EUA fez apelo urgente a Trump dias antes de guerra do Irã, diz jornal"
     }
    ],
    "ids": [
@@ -17725,7 +17858,7 @@
    ],
    "snippet": "O presidente dos EUA, Donald Trump, conversa com membros da imprensa antes de embarcar no helicóptero Marine One, com destino a Phoenix, Arizona, e Simi Valley, Califórnia, no gramado sul da Casa Branca, em Washington, DC, EUA, em 4 de dezembro de 2026 REUTERS/Kylie Cooper O chefe das Forças Armadas dos Estados Unidos fez um apelo urgente ao presidente Donald Trump dias antes da guerra contra o Irã pedindo mais planejamento antes de qualquer ataque e alertando para o risco do país \"ficar em uma situação complicada\", revelou nesta quinta-feira (10) o jornal norte-americano \"The New York Times\".",
    "prescore": 1.6,
-   "headline": "'Risco de ficar em situação complicada': chefe do Exército dos EUA fez apelo urgente a Trump dias antes de guerra do Irã, diz jornal",
+   "headline": "'Risco de ficar em uma situação complicada': chefe do Exército dos EUA fez apelo urgente a Trump dias antes de guerra do Irã, diz jornal",
    "category": "internacional",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -17819,7 +17952,7 @@
    "id": "pipeline",
    "name": "Pipeline (Valor)",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "error": null
   },
   {
@@ -17917,7 +18050,7 @@
    "id": "bloomberglinea",
    "name": "Bloomberg Línea",
    "ok": true,
-   "count": 46,
+   "count": 45,
    "error": null
   },
   {
@@ -17987,14 +18120,14 @@
    "id": "q-ecm-br",
    "name": "Radar Mercado de Capitais",
    "ok": true,
-   "count": 51,
+   "count": 50,
    "error": null
   },
   {
    "id": "q-mna-latam",
    "name": "Radar M&A LatAm",
    "ok": true,
-   "count": 55,
+   "count": 54,
    "error": null
   },
   {
@@ -18009,7 +18142,7 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (334748 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334746 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
+   "error": "do1: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
   },
   {
    "id": "bcb",
@@ -18173,7 +18306,7 @@
   },
   "cvm_through": "2026-12-09",
   "cvm_realtime": true,
-  "fetched_at": "2026-12-10T13:10",
+  "fetched_at": "2026-12-10T13:17",
   "complete": false,
   "v": 5
  },
@@ -18190,7 +18323,7 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (334748 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334746 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
+   "error": "do1: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
   },
   {
    "id": "bcb",
@@ -18201,11 +18334,11 @@
   }
  ],
  "stats": {
-  "raw": 1047,
-  "unique": 596,
-  "unique_all": 982,
+  "raw": 1045,
+  "unique": 588,
+  "unique_all": 978,
   "sources_ok": 27,
   "sources_total": 27,
-  "seconds": 29.0
+  "seconds": 29.9
  }
 }
