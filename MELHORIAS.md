@@ -48,6 +48,13 @@ O portal não pode ficar parado. Todo dia às 21h17 (Brasília), uma rotina do C
 
 ## Feito
 
+- 10/12 — Menus novos no computador (#136). O Felipe achou os menus de filtro feios, "de computação de 10 anos atrás": eram o menu nativo do navegador, cinza e com cara de sistema. Entrou um menu próprio (site/menu.js) em todos os filtros do portal, da Base de deals, dos Leads, das Ofertas, de Companhias e no seletor de edição:
+  - abre do botão em 180 ms (opacidade e um leve deslocamento, saindo do ponto do botão), com a contagem alinhada à direita em vez de "(616)" no nome, um traço no item escolhido e o item sob o mouse realçado;
+  - filtro ligado fica em negrito, com o sublinhado cheio; a seta gira ao abrir;
+  - teclado completo (setas, Enter, Esc, letra para pular) e campo para filtrar nas listas longas, como a de setores;
+  - no celular continua o seletor do próprio sistema, que é o melhor jeito de escolher com o dedo;
+  - botões respondem ao clique com um leve afundar. Os tipos de deal passam a vir do mais frequente para o menos frequente.
+  O Design Spells segue sem abrir daqui (bloqueio de acesso da sessão); a referência foi a de design de interface do repositório.
 - 10/12 — Linha do tempo da Base de deals com texto vazando para a esquerda (#135). O Felipe mandou foto. A célula usava a classe "tl", a mesma da linha do tempo dos perfis, que desenha um traço vertical à esquerda por cima do texto. A célula ganhou classe própria, e cada evento fica numa linha, com texto longo quebrando alinhado dentro da coluna.
 - 10/12 — Base de deals com filtros e ordenação, a pedido do Felipe (#134). Ele queria trabalhar a base como no TTR. Entraram:
   - filtros de tipo (famílias: aquisição, fusão, venda de ativo, IPO e follow-on, dívida, investimento/PE/VC, reestruturação, JV), estágio (rumor ou negociação, anunciado, aprovado, concluído, cancelado), período (últimos 7, 30 ou 90 dias, cada mês, ou datas escolhidas) e faixa de valor (acima de R$ 5 bi, de R$ 500 mi a R$ 5 bi, até R$ 500 mi, com ou sem valor divulgado), somados aos de onde, setor e busca, com "Limpar filtros";

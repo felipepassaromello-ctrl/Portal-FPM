@@ -591,3 +591,48 @@ th[aria-sort="ascending"] .th-sort::after { border-top-width: 0; border-bottom: 
 .deals td.tl-cell { min-width: 170px; max-width: 240px; }
 .deals td.tl-cell a { display: block; width: fit-content; max-width: 100%; overflow-wrap: anywhere; line-height: 1.35; }
 .deals td.tl-cell a + a { margin-top: 6px; }
+
+/* ---------------------------------------------------------------- menus (site/menu.js, só no computador)
+   O menu nativo do navegador saía cinza e com cara de sistema antigo. O menu próprio abre do botão em 180 ms,
+   com a contagem alinhada à direita, um traço no item escolhido e um campo para filtrar listas longas. */
+.mn-native { display: none !important; }
+.select-wrap.mn::after, .edition-pick.mn::after { display: none; }
+.mn-trigger { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: space-between; gap: 10px; min-width: 0;
+  padding: 5px 0; border-bottom: 1px solid var(--sep); font: 400 15px/1.3 var(--font); color: var(--ink); cursor: pointer; white-space: nowrap;
+  transition: border-color .15s ease, transform .16s var(--ease-out); }
+.mn-trigger .mn-label { overflow: hidden; text-overflow: ellipsis; }
+.mn-trigger.is-set { font-weight: 600; border-bottom-color: var(--ink); }
+.mn-trigger.is-open, .mn-trigger:focus-visible { border-bottom-color: var(--ink); }
+.mn-trigger:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+.mn-trigger:active { transform: scale(.98); }
+.mn-chev { flex: none; width: 12px; height: 12px; transition: transform .2s var(--ease-out); }
+.mn-trigger.is-open .mn-chev { transform: rotate(180deg); }
+@media (hover: hover) and (pointer: fine) { .mn-trigger:hover { border-bottom-color: var(--ink); } }
+.edition-pick .mn-trigger { border-bottom-color: var(--ink); padding: 6px 0; }
+
+.mn-pop { position: fixed; z-index: 1000; box-sizing: border-box; min-width: 200px; max-width: min(420px, calc(100vw - 24px)); overflow-y: auto; overscroll-behavior: contain;
+  padding: 6px; background: var(--bg-elev, var(--bg)); color: var(--ink); border: 1px solid var(--ink);
+  box-shadow: 0 24px 48px -24px rgba(20, 22, 26, .28);
+  opacity: 0; transform: translateY(-4px) scale(.98);
+  transition: opacity .14s ease-out, transform .18s var(--ease-out); }
+.mn-pop.in { opacity: 1; transform: none; }
+.mn-list { outline: none; }
+.mn-filter { all: unset; box-sizing: border-box; display: block; width: 100%; margin: 0 0 6px; padding: 8px 10px; border-bottom: 1px solid var(--sep); font: 400 15px var(--font); color: var(--ink); }
+.mn-filter::placeholder { color: var(--faint); }
+.mn-filter[hidden] { display: none; }
+.mn-item { display: grid; grid-template-columns: 14px 1fr auto; align-items: center; gap: 10px; padding: 8px 10px 8px 8px; font: 400 15px/1.3 var(--font); cursor: pointer; user-select: none; }
+.mn-item[hidden] { display: none; }
+.mn-item.active { background: var(--bg-2); }
+.mn-item.on { font-weight: 600; }
+.mn-item.mn-all { margin-bottom: 5px; position: relative; }
+.mn-item.mn-all::after { content: ""; position: absolute; left: 8px; right: 8px; bottom: -3px; height: 1px; background: var(--sep); }
+.mn-check { width: 14px; height: 14px; visibility: hidden; }
+.mn-item.on .mn-check { visibility: visible; }
+.mn-name { min-width: 0; }
+.mn-count { font-size: 13.5px; font-variant-numeric: tabular-nums; padding-left: 16px; }
+@media (prefers-reduced-motion: reduce) { .mn-pop, .mn-chev, .mn-trigger { transition: none; } .mn-pop { transform: none; } }
+
+/* botões: resposta ao toque, como um botão de verdade */
+.btn, .ctl, .link-btn, .th-sort { transition: transform .16s var(--ease-out), background-color .15s ease, color .15s ease; }
+.btn:active, .ctl:active { transform: scale(.97); }
+.mn-filter::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }

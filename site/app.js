@@ -638,7 +638,7 @@
     };
     const count = (fn) => deals.reduce((m, d) => m.set(fn(d), (m.get(fn(d)) || 0) + 1), new Map());
     const tc = count((d) => typeFamily(d.type));
-    opt($("#base-type"), [...TYPE_FAMILIES.map(([n]) => n), "Outros"].filter((n) => tc.get(n)).map((n) => [n, `${n} (${tc.get(n)})`]), "Todos os tipos");
+    opt($("#base-type"), [...TYPE_FAMILIES.map(([n]) => n).sort((a, z) => (tc.get(z) || 0) - (tc.get(a) || 0)), "Outros"].filter((n) => tc.get(n)).map((n) => [n, `${n} (${tc.get(n)})`]), "Todos os tipos");
     const sc = count((d) => stageFamily(d.stage));
     opt($("#base-stage"), STAGE_FAMILIES.map(([n]) => n).filter((n) => sc.get(n)).map((n) => [n, `${n} (${sc.get(n)})`]), "Todos os estágios");
     const months = [...new Set(deals.map((d) => (d.first_seen || "").slice(0, 7)).filter(Boolean))].sort().reverse();
