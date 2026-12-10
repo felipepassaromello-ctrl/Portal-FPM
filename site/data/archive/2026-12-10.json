@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:01:59.983087-03:00",
+ "generated_at": "2026-12-10T19:17:06.311052-03:00",
  "date": "2026-12-10",
  "window": {
   "start": "2026-12-09T08:00:00-03:00",
@@ -10,7 +10,7 @@
  "analysis": {
   "by": "rotina",
   "updated_at": "2026-12-10T08:18:57.139337-03:00",
-  "analyzed": 168
+  "analyzed": 167
  },
  "categories": {
   "mna": "M&A e Deals",
@@ -137,14 +137,14 @@
    "symbol": "EURBRL=X",
    "name": "Euro",
    "unit": "R$",
-   "price": 6.2084,
-   "change_pct": 0.1414943589085782,
+   "price": 6.2121,
+   "change_pct": 0.20117536031440952,
    "spark": [
     6.11246919631958,
     6.169031143188477,
     6.180469989776611,
     6.199627876281738,
-    6.208399772644043
+    6.212100028991699
    ]
   },
   {
@@ -193,40 +193,40 @@
    "symbol": "BZ=F",
    "name": "Brent",
    "unit": "US$",
-   "price": 89.63,
-   "change_pct": -0.07803450459712424,
+   "price": 89.59,
+   "change_pct": -0.1226275941855981,
    "spark": [
     89.88999938964844,
     90.75,
     89.69999694824219,
-    89.62999725341797
+    89.58999633789062
    ]
   },
   {
    "symbol": "GC=F",
    "name": "Ouro",
    "unit": "US$",
-   "price": 3703.6,
-   "change_pct": -2.58298825732286,
+   "price": 3705.4,
+   "change_pct": -2.535642263928095,
    "spark": [
     3784.800048828125,
     3797.10009765625,
     3801.800048828125,
-    3703.60009765625
+    3705.39990234375
    ]
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "unit": "US$",
-   "price": 47370.72,
-   "change_pct": -6.047999028165907,
+   "price": 47382.83,
+   "change_pct": -6.023980842844489,
    "spark": [
     46408.94921875,
     47403.43359375,
     47297.51953125,
     50420.12890625,
-    47370.71875
+    47382.828125
    ]
   }
  ],
@@ -2036,6 +2036,46 @@
    "ai": true
   },
   {
+   "id": "39a104780df0",
+   "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+   "published": "2026-12-09T21:46:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+     "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes"
+    }
+   ],
+   "ids": [
+    "39a104780df0"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Nvidia reduz salário de Huang a US$ 1 enquanto detalha problemas jurídicos crescentes",
+   "category": "empresas",
+   "importance": 7,
+   "importance_reason": "Governança da maior empresa de chips de IA, com efeito no setor.",
+   "summary": "A Reuters informa que a Nvidia reduziu o salário de Jensen Huang a US$ 1 ao detalhar problemas jurídicos crescentes. Outras matérias do lote citam fragilidades materiais e intimação no caso Megaspeed.",
+   "involves": "Nvidia; Jensen Huang.",
+   "interpretation": "A medida sugere resposta de governança a pressão jurídica e de investidores.",
+   "impact": "Risco para o sentimento com o trade de IA e para a empresa.",
+   "sentiment": "negativo",
+   "entities": [
+    "Nvidia",
+    "Jensen Huang"
+   ],
+   "tags": [
+    "Nvidia",
+    "governança",
+    "IA"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
    "id": "5b7fb2a7e5ee",
    "title": "Weg compra distribuidora canadense por R 481 milhões e amplia presença na América do Norte",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazRTUnhqaVNHUHB0eGFESG1sZXI4Y3ZTdHpySTlZZXNMeENmUlZ1UURTb1NBYkVLc093cmhnWmdvOFlPZDlvcElDblk4cU16RzNfRHBtdVlTRUJPZ05hVkdsZVJLY0Z6Y3NyX3JsYkc4V1JNU0s0b2FGZ09Sek80MThKZ1E0R2JKdjVqcnVfS0JQTEZ4LVFZRWE1WFlJME9TeGtteXdvaEY1SW05ZTFVSlNLY0xNYkh2bTlObS10bi1qTEFZN3pnY2RtZFYwbjg?oc=5",
@@ -2163,57 +2203,6 @@
    "is_deal": false,
    "deal": null,
    "ai": true
-  },
-  {
-   "id": "97f13f4e9629",
-   "title": "China Merchants Port Scraps US$596M Acquisition of Brazilian Oil Terminal Vast",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmVVRkgyTDNjeTFBZFVLVF8zRmlKbGVkai1uT1h5Ynh0MXF3NEZQZ0VjOHA3b29IRFhCUTE3NGtIWGFQWEpOa2lUekZmMGNFRUp1X0szU0oyNE54VTYwNE5MQUlNQnFiQzU2VjBWNkZuRG4za0dxUGpjeG96SXJLUy11WENCTFhmVlRId1ZQOXVPSmxzSlJDYzNFeE5OOFZQbDMw?oc=5",
-   "published": "2026-12-10T00:10:44+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "DredgeWire",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmVVRkgyTDNjeTFBZFVLVF8zRmlKbGVkai1uT1h5Ynh0MXF3NEZQZ0VjOHA3b29IRFhCUTE3NGtIWGFQWEpOa2lUekZmMGNFRUp1X0szU0oyNE54VTYwNE5MQUlNQnFiQzU2VjBWNkZuRG4za0dxUGpjeG96SXJLUy11WENCTFhmVlRId1ZQOXVPSmxzSlJDYzNFeE5OOFZQbDMw?oc=5",
-     "title": "China Merchants Port Scraps US$596M Acquisition of Brazilian Oil Terminal Vast"
-    }
-   ],
-   "ids": [
-    "97f13f4e9629"
-   ],
-   "snippet": "",
-   "prescore": 6.2,
-   "headline": "China Merchants Port desiste da compra do terminal brasileiro Vast por US$ 596 mi",
-   "category": "mna",
-   "importance": 6,
-   "importance_reason": "Cancelamento de aquisição chinesa de ativo portuário no Brasil; fonte única.",
-   "summary": "A China Merchants Port cancelou a aquisição, de US$ 596 milhões, do terminal de petróleo brasileiro Vast, segundo o DredgeWire. Os motivos não constam no trecho.",
-   "involves": "China Merchants Port, terminal Vast, setor portuário",
-   "interpretation": "Deal abandonado; as razões não foram divulgadas. O ativo pode voltar ao mercado.",
-   "impact": "Cria possibilidade de nova rodada de venda do terminal e de outros interessados; sinal de cautela em investimento chinês em portos.",
-   "sentiment": "negativo",
-   "entities": [
-    "China Merchants Port",
-    "Vast"
-   ],
-   "tags": [
-    "portos",
-    "cancelamento",
-    "China"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "China Merchants Port",
-    "target": "Terminal Vast",
-    "value": "US$ 596 milhões",
-    "stage": "Cancelado",
-    "sector": "Portos / terminais de petróleo",
-    "advisors": "não divulgado"
-   },
-   "ai": true,
-   "repeat": {
-    "date": "2026-12-08"
-   }
   },
   {
    "id": "c2a05d5b737c",
@@ -2631,47 +2620,6 @@
     "Trump",
     "Fed",
     "independência"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "861919402556",
-   "title": "Ant International, do Alibaba, tem autorização para funcionar como fintech de crédito no Brasil",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/ant-international-do-alibaba-vai-conceder-credito-no-brasil.shtml",
-   "published": "2026-12-10T07:00:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/ant-international-do-alibaba-vai-conceder-credito-no-brasil.shtml",
-     "title": "Ant International, do Alibaba, tem autorização para funcionar como fintech de crédito no Brasil"
-    }
-   ],
-   "ids": [
-    "861919402556"
-   ],
-   "snippet": "A Ant International, que tem o Alibaba como acionista, obteve autorização do Banco Central para conceder crédito, o que permite ao grupo asiático operar como uma fintech no Brasil. Em setembro, a empresa já havia recebido a licença de instituição de pagamento. Leia mais (12/10/2026 - 04h00)",
-   "prescore": 4.0,
-   "headline": "Ant International, do Alibaba, obtém autorização do BC para conceder crédito no Brasil",
-   "category": "empresas",
-   "importance": 6,
-   "importance_reason": "Entrada de grande grupo asiático em fintech no Brasil.",
-   "summary": "A Ant International, que tem o Alibaba como acionista, obteve do Banco Central autorização para conceder crédito, podendo operar como fintech no Brasil. Em setembro já havia recebido licença de instituição de pagamento.",
-   "involves": "Ant International, Alibaba, Banco Central.",
-   "interpretation": "Passo regulatório que amplia a presença da Ant no mercado de crédito brasileiro.",
-   "impact": "Mais concorrência para bancos e fintechs.",
-   "sentiment": "misto",
-   "entities": [
-    "Ant International",
-    "Alibaba",
-    "Banco Central"
-   ],
-   "tags": [
-    "fintech",
-    "crédito",
-    "Ant"
    ],
    "is_deal": false,
    "deal": null,
@@ -4085,44 +4033,6 @@
    "ai": true
   },
   {
-   "id": "5382f4177bac",
-   "title": "Oil settles $1 lower on hefty US crude stock build",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
-   "published": "2026-12-09T20:29:49+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
-     "title": "Oil settles $1 lower on hefty US crude stock build"
-    }
-   ],
-   "ids": [
-    "5382f4177bac"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Petróleo praticamente estável com alta de estoques dos EUA e riscos no transporte",
-   "category": "mercados",
-   "importance": 5,
-   "importance_reason": "Referência diária de commodities, relevante para Petrobras.",
-   "summary": "O petróleo ficou praticamente estável com alta dos estoques de petróleo dos EUA e riscos no transporte marítimo.",
-   "involves": "Petróleo; EUA.",
-   "interpretation": "Estoques maiores pressionam preços, riscos de frete sustentam.",
-   "impact": "Efeito neutro sobre Petrobras e petroleiras.",
-   "sentiment": "neutro",
-   "entities": [
-    "EUA"
-   ],
-   "tags": [
-    "petróleo",
-    "estoques"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "0544d944bf82",
    "title": "Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
@@ -4267,6 +4177,53 @@
    "is_deal": false,
    "deal": null,
    "ai": false
+  },
+  {
+   "id": "27afe53db88e",
+   "title": "WEG amplia presença internacional com aquisição no Canadá e reforça expansão no Norte de SC",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaWNWaXh1QWFUQmFNYkVkZ201cDJsMmd2Yncta2xobkUzVGJvUmgwTXZpOGV3WDAyTXM2SzNwSEtTNHJMTDZ1N2k0Vlg1NmVSTFJldVc4dFFBYmtsTzlZNFdDODF2aGZ3eHVjNVJwc2piekRPalVkR25yeE9wZmtpaElMMUZLeW9FNU5OdkxDb3dFVFItVWlaSU5yWGF5cEU0dzJqMEFWQzVUU1duREdoUEJSNWZHUkRGRDhVNQ?oc=5",
+   "published": "2026-12-09T13:14:54+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Portal RBN FM",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaWNWaXh1QWFUQmFNYkVkZ201cDJsMmd2Yncta2xobkUzVGJvUmgwTXZpOGV3WDAyTXM2SzNwSEtTNHJMTDZ1N2k0Vlg1NmVSTFJldVc4dFFBYmtsTzlZNFdDODF2aGZ3eHVjNVJwc2piekRPalVkR25yeE9wZmtpaElMMUZLeW9FNU5OdkxDb3dFVFItVWlaSU5yWGF5cEU0dzJqMEFWQzVUU1duREdoUEJSNWZHUkRGRDhVNQ?oc=5",
+     "title": "WEG amplia presença internacional com aquisição no Canadá e reforça expansão no Norte de SC"
+    }
+   ],
+   "ids": [
+    "27afe53db88e"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "WEG amplia presença internacional com aquisição no Canadá",
+   "category": "mna",
+   "importance": 4,
+   "importance_reason": "Aquisição de empresa listada, sem valor.",
+   "summary": "A WEG anunciou aquisição no Canadá, segundo o Portal RBN FM, e reforça a expansão no norte de SC. Alvo e valor não divulgados.",
+   "involves": "WEG, Canadá, Santa Catarina",
+   "interpretation": "Continuidade da estratégia de expansão internacional.",
+   "impact": "Positivo para a WEG.",
+   "sentiment": "positivo",
+   "entities": [
+    "WEG"
+   ],
+   "tags": [
+    "WEG",
+    "Canadá",
+    "aquisição"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Aquisição",
+    "buyer": "WEG",
+    "target": "Empresa no Canadá (não identificada)",
+    "value": "não divulgado",
+    "stage": "Anunciado",
+    "sector": "Equipamentos elétricos",
+    "advisors": "não divulgado"
+   },
+   "ai": true
   },
   {
    "id": "e73423b0c768",
@@ -5517,6 +5474,39 @@
    "ai": true
   },
   {
+   "id": "633c9838a4e3",
+   "title": "Aposta de Buffett em aquisição problemática finalmente começa a dar retorno",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaUJJamFnelk1dGdkcUpEa2pWSndMRmJoSXhmSXpGSFFOWlZIb1hLcUR3YXFVWWR5bUtJdkN0Yno1aDZMY2V4dmFTcDdXMkV6VGNUWnhvVmhBRjc1T1Q5T243c1F4RHR5Zjl1c2hDZ251cHFqR2pyVjQweEU5dC13UU5ISXNzSFNHelRLZDlrX2FtQTQwS2ppQmJNRjhZRDhqaGttTnF2ek9Rbngyelpj?oc=5",
+   "published": "2026-12-10T08:42:42+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Times Brasil | CNBC",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaUJJamFnelk1dGdkcUpEa2pWSndMRmJoSXhmSXpGSFFOWlZIb1hLcUR3YXFVWWR5bUtJdkN0Yno1aDZMY2V4dmFTcDdXMkV6VGNUWnhvVmhBRjc1T1Q5T243c1F4RHR5Zjl1c2hDZ251cHFqR2pyVjQweEU5dC13UU5ISXNzSFNHelRLZDlrX2FtQTQwS2ppQmJNRjhZRDhqaGttTnF2ek9Rbngyelpj?oc=5",
+     "title": "Aposta de Buffett em aquisição problemática finalmente começa a dar retorno"
+    }
+   ],
+   "ids": [
+    "633c9838a4e3"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "Aposta de Buffett em aquisição problemática finalmente começa a dar retorno",
+   "category": "mna",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "e99075014058",
    "title": "Cristina Junqueira e os 5 anos do IPO do Nubank",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SM3VNZkloZ3hUSmhmZktoNEJLdkNKTm10V0ZjTXZSYkZMejhLNlBLNTI1SFY1NkxSMXVrT0o2N0VWUWc2S1Z4NGpLWFBuZ0M4a1U3VC1Gb2dDWDZYTGRyd05SRlhFcWxTY0t5dERTQXRzRExNd09ESHZyMnFhZw?oc=5",
@@ -5783,10 +5773,16 @@
      "source": "PR Newswire (M&A)",
      "link": "https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962441.html",
      "title": "Factorial acquires Kenjo and Agyn to bring AI to German industry and launches the Factorial AI Lab"
+    },
+    {
+     "source": "PR Newswire (M&A)",
+     "link": "https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962436.html",
+     "title": "Factorial acquires Kenjo and Agyn to bring AI to German industry and launches the Factorial AI Lab"
     }
    ],
    "ids": [
-    "32841d9c61ab"
+    "32841d9c61ab",
+    "c365d3d31b88"
    ],
    "snippet": "Factorial has signed an agreement to acquire Kenjo, the Berlin-born HR software company founded by Spanish entrepreneurs David Padilla and Gonzalo Abruna. Kenjo serves around 1,100 customers, mostly in industrial sectors such as logistics and manufacturing. The deal increases Factorial's...",
    "prescore": 5.0,
@@ -5855,45 +5851,6 @@
    "ai": false
   },
   {
-   "id": "55d90f3e2e06",
-   "title": "Bolsas europeias sobem com suporte de ações de bancos e defesa, antes da decisão do Fed",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNGdfY0sweVcyTHYxTEFtcXQ4c0ZJaFZ4Wk4wamh5eTFRNkczcnRaYlF1ZUU1MHRkOUtneDVKNFZlLUlBZ25UZE1NRnFvVi1uS3JHeG5CVDNkRTB0R3NMNC15Q3NEQWlhQmpfejRXS0ptaThNSjkwV3dXZzZTbmVLazRKZHpsZGY2T0stWnZNckZqNXZrUzd5bWRQS21PR2ROYnY1cUJUeXA3T1M3RGt6di1IclpwRUNQa29rSHg2RXRyMC04SnprZ01qSzl0UmJ5MjYxaFZ3Sk4zMFMz0gHrAUFVX3lxTFBMTGk4bW1FSFRPVTBQbHd0dG5rQ2pzbEl3eXpCS1cxM0FRbGIwMmlTamRvMnFrTzdPNVRwS29YS2d4NUswTnZVYnZrc1czemNFc09BZHZoN0xNcHRvaGNCd3ViWTlueTliSUQ5UlM4SWVTWDJYSk1mOHFOMUM1empLNUkwWGFsNFRvaGtrcjVERVZSM2l2TUdSTFdSYzFkWUpUbl9DYzNrSW1LM1pHZE13d2ZmMDNQVDdDWEN2Q25hekhvaTRkZ2VzSHVMSWVjT2xIUE9UdnNJSElNbUJWWjhfMUdtYzFUR1ozWXM?oc=5",
-   "published": "2026-12-09T17:03:29+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNGdfY0sweVcyTHYxTEFtcXQ4c0ZJaFZ4Wk4wamh5eTFRNkczcnRaYlF1ZUU1MHRkOUtneDVKNFZlLUlBZ25UZE1NRnFvVi1uS3JHeG5CVDNkRTB0R3NMNC15Q3NEQWlhQmpfejRXS0ptaThNSjkwV3dXZzZTbmVLazRKZHpsZGY2T0stWnZNckZqNXZrUzd5bWRQS21PR2ROYnY1cUJUeXA3T1M3RGt6di1IclpwRUNQa29rSHg2RXRyMC04SnprZ01qSzl0UmJ5MjYxaFZ3Sk4zMFMz0gHrAUFVX3lxTFBMTGk4bW1FSFRPVTBQbHd0dG5rQ2pzbEl3eXpCS1cxM0FRbGIwMmlTamRvMnFrTzdPNVRwS29YS2d4NUswTnZVYnZrc1czemNFc09BZHZoN0xNcHRvaGNCd3ViWTlueTliSUQ5UlM4SWVTWDJYSk1mOHFOMUM1empLNUkwWGFsNFRvaGtrcjVERVZSM2l2TUdSTFdSYzFkWUpUbl9DYzNrSW1LM1pHZE13d2ZmMDNQVDdDWEN2Q25hekhvaTRkZ2VzSHVMSWVjT2xIUE9UdnNJSElNbUJWWjhfMUdtYzFUR1ozWXM?oc=5",
-     "title": "Bolsas europeias sobem com suporte de ações de bancos e defesa, antes da decisão do Fed"
-    }
-   ],
-   "ids": [
-    "55d90f3e2e06"
-   ],
-   "snippet": "",
-   "prescore": 4.8,
-   "headline": "Bolsas europeias sobem com bancos e defesa antes da decisão do Fed",
-   "category": "mercados",
-   "importance": 3,
-   "importance_reason": "Movimento diário de bolsas, sem fato novo.",
-   "summary": "As bolsas europeias subiram, apoiadas por ações de bancos e do setor de defesa, antes da decisão de juros do Fed.",
-   "involves": "Bolsas europeias, setores de bancos e defesa, Fed.",
-   "interpretation": "Alta cautelosa à espera do Fed; movimento de rotina.",
-   "impact": "Impacto indireto sobre o apetite global por risco.",
-   "sentiment": "positivo",
-   "entities": [
-    "Federal Reserve"
-   ],
-   "tags": [
-    "bolsas europeias",
-    "bancos",
-    "defesa"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "12a678443033",
    "title": "Fed se aproxima de debate crucial sobre futuro de seu balanço patrimonial",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdUZXU19FMHk1UnVYNXVjekZLSEJjbXBkUDE0SEd0VjlvT3RQYTRQem9aX2ltNW9RNzlieVNMTzVFdTRsWjBYSXJYUjd6SE9NaEY4bmZ0QzBpVXBPTEtmVlFKek0wUExscEl1NVl1MlU0dE0wZzJmMXZGNlRUS3JCTnVHQi1PalJKaTMwN2RqM21HanNtbWxlc1pOYXU2VkZzQl82Y3czbXdnUDJmUkE1TVdrZk1CYjlNdHVQZVczR2FxOHQ1OUNLV29n0gHYAUFVX3lxTE5DVVJVazc0ZnE5dmVyblpZMWtOT1doYVJJX2tHUnMxdldJYjRwbnNIbFpjbGRDRUpsWDc1YUQ5OEQzOG93Vl9jQllpbnBFNjcyUlRZYm00Qm9aYWdrNElVTFVRYWd0ZW5teWtJcU9QU2NPSGJhc3A2blNkcmhPcnZmcUp4UEpZeVlINTlPMGJOQjc2Ql9WVDNjTEl5enQ1d1hjeFZyT3h0ZDJSamNpRV8xQ1hIUFlmQ0VfUl9halprTGpaMXlSMXZBZlZJN25RXzA4cUdkYV9acA?oc=5",
@@ -5927,6 +5884,45 @@
    "ai": false
   },
   {
+   "id": "bed3df56e57b",
+   "title": "Spotify corta 5% dos postos de trabalho em reestruturação diante do avanço da IA | Empresas",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbFVONmhFUk9CLXVGN3JHQU5WRTNnY0l2akV2UjRCSkwtY0U4MW1xa1o5cFVaMTNXNU1iVnZwOTh1NjdQQlAxbVg5WGRDWG13dUxhUjEtY3lOaTBZY0RtS2MwdlhweWRpZGlwaGZQdHNhWU9fVl9IY3ZRZXNmSW5xaGNPNDV3YlV3dHRVQVJOUmRVMDh6TjlhM1BReV9XMURtM1JqZEhyU1VrY05CMHRuNk9LY3VVMW9rX1ZPUlp1RVdVT05PdVVpSjdSanY0UE1CNUNvbDB6bTBEVUFN?oc=5",
+   "published": "2026-12-09T11:59:59+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbFVONmhFUk9CLXVGN3JHQU5WRTNnY0l2akV2UjRCSkwtY0U4MW1xa1o5cFVaMTNXNU1iVnZwOTh1NjdQQlAxbVg5WGRDWG13dUxhUjEtY3lOaTBZY0RtS2MwdlhweWRpZGlwaGZQdHNhWU9fVl9IY3ZRZXNmSW5xaGNPNDV3YlV3dHRVQVJOUmRVMDh6TjlhM1BReV9XMURtM1JqZEhyU1VrY05CMHRuNk9LY3VVMW9rX1ZPUlp1RVdVT05PdVVpSjdSanY0UE1CNUNvbDB6bTBEVUFN?oc=5",
+     "title": "Spotify corta 5% dos postos de trabalho em reestruturação diante do avanço da IA | Empresas"
+    }
+   ],
+   "ids": [
+    "bed3df56e57b"
+   ],
+   "snippet": "",
+   "prescore": 4.8,
+   "headline": "Spotify corta 5% dos postos de trabalho em reestruturação diante do avanço da IA",
+   "category": "empresas",
+   "importance": 3,
+   "importance_reason": "Reestruturação de big tech global, sem ligação direta com o Brasil.",
+   "summary": "O Spotify vai cortar 5% dos postos de trabalho em uma reestruturação ligada ao avanço da IA, segundo o Valor Econômico.",
+   "involves": "Spotify, força de trabalho, inteligência artificial.",
+   "interpretation": "Segue a tendência de empresas de tecnologia reduzirem quadros ao incorporar IA.",
+   "impact": "Sinal de eficiência operacional no setor; efeito limitado no Brasil.",
+   "sentiment": "misto",
+   "entities": [
+    "Spotify"
+   ],
+   "tags": [
+    "Spotify",
+    "demissões",
+    "IA"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
    "id": "34861c35a117",
    "title": "VIEW Fed unanimously raises rates; Treasury yields pull back",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
@@ -5946,6 +5942,39 @@
    "prescore": 4.6,
    "headline": "VIEW Fed unanimously raises rates; Treasury yields pull back",
    "category": "mercados",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "acb075755a95",
+   "title": "Renda fixa após Copom: o desafio agora é dosar o risco",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV3k0Y2tYZkcxcEd6RU9IOC1YeTlTUEQzVHZqeVhXcl9QWDV0ellVU3Y0TTVweXljX0xNUGxaVzUzMjhxTXhiaFNDVkFmVGQ4UmRxdjM4LUFkejN0VndsUTVrekxhcUNvdjdiUWdmV1pQSEIzeVk3VjRQbFZ2S2tBdlFzeEJGQ2pNRC1FdTBibHc3WUdrWjI0ZkRwSjYzODM4a2JoLXh3Z0c?oc=5",
+   "published": "2026-12-10T09:20:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "SpaceMoney",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV3k0Y2tYZkcxcEd6RU9IOC1YeTlTUEQzVHZqeVhXcl9QWDV0ellVU3Y0TTVweXljX0xNUGxaVzUzMjhxTXhiaFNDVkFmVGQ4UmRxdjM4LUFkejN0VndsUTVrekxhcUNvdjdiUWdmV1pQSEIzeVk3VjRQbFZ2S2tBdlFzeEJGQ2pNRC1FdTBibHc3WUdrWjI0ZkRwSjYzODM4a2JoLXh3Z0c?oc=5",
+     "title": "Renda fixa após Copom: o desafio agora é dosar o risco"
+    }
+   ],
+   "ids": [
+    "acb075755a95"
+   ],
+   "snippet": "",
+   "prescore": 4.4,
+   "headline": "Renda fixa após Copom: o desafio agora é dosar o risco",
+   "category": "macro",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -6873,44 +6902,6 @@
    "ai": true
   },
   {
-   "id": "3a34feae3ee2",
-   "title": "EU strikes deal to speed troop movements across bloc",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWVdWckRCbUlSUjBkLVd3X1RiNTZZNWI3UmJwM2wtdWZXdWE4WTRSV3pyMGFzRHVVV1NQVG5SUnNmRGhIUkd5NHFLWVE1OTNZSV9lVE9NS1JzV3Fwd1VrMm1qVHZLakJ6dEo0dkdYTjdjYjRPNmh3WVU0RVRiSkZ6dWJDdG9XaTJlWXZkeWxrVllYdldiX2NWY25TWGQ1MUJLNWZHbnEzNWlZM1RHTnJXRkhLSk9UOUhBci1qdzB2dEQtalNIUDRYVkVB?oc=5",
-   "published": "2026-12-10T04:18:02+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWVdWckRCbUlSUjBkLVd3X1RiNTZZNWI3UmJwM2wtdWZXdWE4WTRSV3pyMGFzRHVVV1NQVG5SUnNmRGhIUkd5NHFLWVE1OTNZSV9lVE9NS1JzV3Fwd1VrMm1qVHZLakJ6dEo0dkdYTjdjYjRPNmh3WVU0RVRiSkZ6dWJDdG9XaTJlWXZkeWxrVllYdldiX2NWY25TWGQ1MUJLNWZHbnEzNWlZM1RHTnJXRkhLSk9UOUhBci1qdzB2dEQtalNIUDRYVkVB?oc=5",
-     "title": "EU strikes deal to speed troop movements across bloc"
-    }
-   ],
-   "ids": [
-    "3a34feae3ee2"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "UE fecha acordo para acelerar movimentação de tropas no bloco",
-   "category": "internacional",
-   "importance": 3,
-   "importance_reason": "Defesa europeia.",
-   "summary": "A Reuters informa que a UE fechou acordo para acelerar o deslocamento de tropas dentro do bloco.",
-   "involves": "União Europeia.",
-   "interpretation": "Passo na integração de defesa.",
-   "impact": "Positivo para o setor de defesa e logística.",
-   "sentiment": "positivo",
-   "entities": [
-    "UE"
-   ],
-   "tags": [
-    "UE",
-    "defesa"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "748803236132",
    "title": "American Bar Association Stripped of Ability to Accredit Law Schools",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ09fWm9BM0o5aDY0ZnBNa3Q3NC1JMGoxTkZKaUZITndPZkt1Q2o0MmVOOVMyQjZ6YzNGbTNBclRDUlg5MnpiNFdURlpEU0dKV0oyczRrdVExemNucXVXanNTR2VUZUFOZm9yWjZReDVuV1BVTUdKT0MzMVFNWFUyc3hFWW1Dbkx1SHktNE80eWZIdW85SHBNNnJxU1dycUtSNjBKUFMtRDlSb1UxNDFCRHJmUVR2Zw?oc=5",
@@ -6943,6 +6934,45 @@
    "tags": [
     "ABA",
     "faculdades de direito"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "595947500dde",
+   "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5",
+   "published": "2026-12-09T21:32:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5",
+     "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud"
+    }
+   ],
+   "ids": [
+    "595947500dde"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Governo Trump retira da ABA papel de credenciar faculdades de direito",
+   "category": "politica",
+   "importance": 3,
+   "importance_reason": "Disputa política nos EUA.",
+   "summary": "A Reuters informa que o governo Trump revogou o papel da American Bar Association no credenciamento de faculdades de direito.",
+   "involves": "Governo Trump; ABA.",
+   "interpretation": "Escalada de disputa institucional.",
+   "impact": "Efeito no ensino jurídico americano.",
+   "sentiment": "negativo",
+   "entities": [
+    "Trump",
+    "ABA"
+   ],
+   "tags": [
+    "ABA",
+    "Trump"
    ],
    "is_deal": false,
    "deal": null,
@@ -8407,6 +8437,39 @@
    "ai": true
   },
   {
+   "id": "18773cdc449a",
+   "title": "BOJ to raise rates in December and twice more to reach 2% next year - Reuters poll",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ?oc=5",
+   "published": "2026-12-10T05:22:06+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ?oc=5",
+     "title": "BOJ to raise rates in December and twice more to reach 2% next year - Reuters poll"
+    }
+   ],
+   "ids": [
+    "18773cdc449a"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "BOJ to raise rates in December and twice more to reach 2% next year - Reuters poll",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "2d7817720744",
    "title": "Vietnam opens its biggest defence fair to seek bigger role in arms supply chains",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLWtLZ0hNMnFCbnVTSzhiSEpnS3lHMEJWQ0dkSV9uVkx4b1oxNXNSc3p0NU5HSll2cXpkZGNsci1UNnc0UHIyalJPSTd6RFJtTkFBNURGY2ZjR2N4OFVsdno0bWhQS2NIa3FncnhSaE1LYVQ1MlhyTld6cTVaVDFXX0JqSVpJZDF1S0owZEJlQ2hKQVhPVHNRcGFqcXozdW5ycEdrSEtSWTRrdkJXeDllYXVfbWNTajNlbS1HWEJVaU9DUlVZX1E?oc=5",
@@ -8841,39 +8904,6 @@
    "ai": false
   },
   {
-   "id": "c06148724852",
-   "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDhYX0JsYWdSVUkxNVRpM3huZHNoc21tc1BDLW5jRGlSdl9rSmxNOGJUMDZlM0tSeDBIUW90ajJROUswdW9zdjh5Wk1YMW1ERWt0RFBBVnhQY1dLb2dyVjk0Sk5WeEFFcUFtWElqUm9KSkFBR3M0V3IzWWNmdVFGYXVqS3NVYjM0U3BUSWFqUHI0Rjlpc3FsaEJzQzVuZnhoSTlmWFpROThjY0JjeDVGSTZpOWlmQ2N5Qk8wVF9n?oc=5",
-   "published": "2026-12-09T21:45:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDhYX0JsYWdSVUkxNVRpM3huZHNoc21tc1BDLW5jRGlSdl9rSmxNOGJUMDZlM0tSeDBIUW90ajJROUswdW9zdjh5Wk1YMW1ERWt0RFBBVnhQY1dLb2dyVjk0Sk5WeEFFcUFtWElqUm9KSkFBR3M0V3IzWWNmdVFGYXVqS3NVYjM0U3BUSWFqUHI0Rjlpc3FsaEJzQzVuZnhoSTlmWFpROThjY0JjeDVGSTZpOWlmQ2N5Qk8wVF9n?oc=5",
-     "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue"
-    }
-   ],
-   "ids": [
-    "c06148724852"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
-   "category": "tech",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "605ebd9c7570",
    "title": "Vail Resorts Loss Widens as Management Hopes for Demand Resurgence",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSG9MLWNKSm1ZTXF2cXc2RlI4X0t0UU1ubDJNdmhFNTBpNmJDdjJRc2lYWTNXMFZBV3V2amNGdndZY1ppcXJ3c3ZYVHNHNkN2TlpGR1pKMzFReHFDTXkyNG15czdCaXBNbG5hb1NETFpRSHBpV0hNUldJQVYzbHlsSmhjdVV0aGJGeHZ4Q1REbEFNMXA3NFRucW53bGVCNFFkcElJOW8zb255Qm1BeEh6UQ?oc=5",
@@ -9174,7 +9204,7 @@
    "id": "b798025495e6",
    "title": "NYC Mayor Mamdani Tackles Street Homelessness After Complaints Over Encampments",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUDIyQmR6LW5jNVJIdks5UW1GUFJIQTBWXzBHaXcxMWVPZmswcEp1SnhUTVIycEpSS1lnbENONXVRNFd1RmtNblVXWGkwRXd1T1NIZzlBdUk0OXBETVNIRThqazl4Y3M5V0lheEhMOXh5RlFVYVpwRHZUR044cUY3Qk5RVHRtUlNGOEwzNTVIRERSbDZNX3JkV2FTb3VOd0lEelpEb0FtaTVLdw?oc=5",
-   "published": "2026-12-09T18:47:00+00:00",
+   "published": "2026-12-09T18:51:19+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -9691,39 +9721,6 @@
    "snippet": "",
    "prescore": 2.4,
    "headline": "Agesul contrata empresa por R$ 4,4 milhões para fornecer 14 retroescavadeiras",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "878d51505398",
-   "title": "Mercado Livre usa mailing de clientes para distorcer CIDE-Digital, taxação das big techs",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVWXc1dkpIdF9uQm5DVkFQNmRrQm02UkFYUWVheEtkcldiTFowOUhXemlFc0UzTjhGTVk0aWdBOXUzNzF5T0RjR3ZPY0pYRWtTTXdtZzRnOTFBUWdSaUFLMjFzcUQ1Rk9DRnh1cmE3c2J4dEhLcXlVcQ?oc=5",
-   "published": "2026-12-10T09:54:57+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Revista Fórum",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVWXc1dkpIdF9uQm5DVkFQNmRrQm02UkFYUWVheEtkcldiTFowOUhXemlFc0UzTjhGTVk0aWdBOXUzNzF5T0RjR3ZPY0pYRWtTTXdtZzRnOTFBUWdSaUFLMjFzcUQ1Rk9DRnh1cmE3c2J4dEhLcXlVcQ?oc=5",
-     "title": "Mercado Livre usa mailing de clientes para distorcer CIDE-Digital, taxação das big techs"
-    }
-   ],
-   "ids": [
-    "878d51505398"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "Mercado Livre usa mailing de clientes para distorcer CIDE-Digital, taxação das big techs",
    "category": "empresas",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -10735,39 +10732,6 @@
    "ai": false
   },
   {
-   "id": "21bd9d2e7f4e",
-   "title": "Missouri files antitrust suit against top fertilizer makers",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNajJEZ3h3U2ZaalFtVkFId2FwMGUtU3Bxc3I1d09uQVJ2empUcXJ4bXdSZE5XOXVwZnlvdlMyTGdiRW44dDRXcVp3MUpjNmRXcFRKbGVONEVSVGFQM2pTeFlHdllYNWJHLTRPci1TOXpXWk4yQVNVMEVQV0FhdEJvZmNqTlVhcEtpVEliLXBBeXo?oc=5",
-   "published": "2026-12-10T05:57:59+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Mining.com",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNajJEZ3h3U2ZaalFtVkFId2FwMGUtU3Bxc3I1d09uQVJ2empUcXJ4bXdSZE5XOXVwZnlvdlMyTGdiRW44dDRXcVp3MUpjNmRXcFRKbGVONEVSVGFQM2pTeFlHdllYNWJHLTRPci1TOXpXWk4yQVNVMEVQV0FhdEJvZmNqTlVhcEtpVEliLXBBeXo?oc=5",
-     "title": "Missouri files antitrust suit against top fertilizer makers"
-    }
-   ],
-   "ids": [
-    "21bd9d2e7f4e"
-   ],
-   "snippet": "",
-   "prescore": 2.2,
-   "headline": "Missouri files antitrust suit against top fertilizer makers",
-   "category": "internacional",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "a32bb50df712",
    "title": "Relator tira uso de Fundeb para transporte e merenda e votação da PEC do ajuste fiscal é adiada",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRUwzYXdNXy0tR0NFNlJyMHBndG1FUG9FMFBDQ2R0dGhyUlZBcVdsVTlDcWtYZXcxTFBVeU5pWjNhc2VoSmoyeGRuT1ZpUld5cjVoUnFPQUtHcHhiR2JfcURGZEZuUVlRT3JSblp4QVppWkpxWk0tWFNaaVdYS0VlODFlbnFZVEFYSVd0dFd2ekVuV0pVcGVocDZFbmFyNnQzX015V3ctNkpiODRkcFhDbUdxOXAxOGVoQV9wWG9aTGRnOENZTWhYb9IBzgFBVV95cUxQSVJmTjhMY2t5WGpNR0ZVSlRjWm1EUjdfWTB1RHZrZDRHLTdnZEMyRGJfcm5aQlFQUEhaVWhnWmMycFN6b0dXY3g0M3pkS0dtTWpTVVFJVjdOUzNacEdZZjFjeDl1RFhka3NUVnRyVm5XZ1NiQmFUWmczT25kQmFyQTJabnR0Wkc1T2NMRkd6QVpLY0kwX2xKTDBDT0pwVE5fWUdkUXgzRnowU3h2Nkp3d0JENFBzS2E3WmlfaW1xaHJtZl9PWXlPeDljUG9VQQ?oc=5",
@@ -10886,39 +10850,6 @@
    "prescore": 2.2,
    "headline": "Senado aprova projeto que tributa plataformas de streaming como Netflix, HBO e Prime em até 3%",
    "category": "politica",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "1e491f8b5bdb",
-   "title": "Criticar ‘juros exorbitantes’ é reclamar da quimioterapia, e não do câncer",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSE5tckhId2lFamhFMVFRa2RzWlMwdGtnd2QxSzhNeWJHNVkySmtCZVNCOXJwX3VyZHdteWQ1LTNNNHhIQ3FURmtGNzc0bWYxY0tuNjlQTlUzc0xiTlhha1FSanBPYjFfZ0UtWVUwa1FhV0VFVzU0Vkd6a1pwdVNVMzc4R2I5SE8tTU0wTWpBRTdRXzEtVklwQldNVUlIVlRVVFdhbm9IZGZWMDJkWkVjdE04bDl2ZG81bF9v0gHAAUFVX3lxTFB4NW1iXzJjd3RfRldVM1JlbTg1cER2LVVtdDQ5YmltWkkzdk1IdjJHWXdjMURBbUN2LVpDY2ZPRnpGUXFEc2ZQS3EzUnhyR0ZkQTdWV25vNVY1RVVkcVFXV2NZTEMtWEdIbHZrVmM4UWkzMzlrekY5N3NHWXgzR0pvT0hqSU5OeEpmcVFKNEdibkpkOE9BNFI5MXhYYmlsY0hsdWMxV0p1RGpCd0ZXVnVuRndrNXpyVjdxcGpGQVhFSw?oc=5",
-   "published": "2026-12-09T23:18:31+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSE5tckhId2lFamhFMVFRa2RzWlMwdGtnd2QxSzhNeWJHNVkySmtCZVNCOXJwX3VyZHdteWQ1LTNNNHhIQ3FURmtGNzc0bWYxY0tuNjlQTlUzc0xiTlhha1FSanBPYjFfZ0UtWVUwa1FhV0VFVzU0Vkd6a1pwdVNVMzc4R2I5SE8tTU0wTWpBRTdRXzEtVklwQldNVUlIVlRVVFdhbm9IZGZWMDJkWkVjdE04bDl2ZG81bF9v0gHAAUFVX3lxTFB4NW1iXzJjd3RfRldVM1JlbTg1cER2LVVtdDQ5YmltWkkzdk1IdjJHWXdjMURBbUN2LVpDY2ZPRnpGUXFEc2ZQS3EzUnhyR0ZkQTdWV25vNVY1RVVkcVFXV2NZTEMtWEdIbHZrVmM4UWkzMzlrekY5N3NHWXgzR0pvT0hqSU5OeEpmcVFKNEdibkpkOE9BNFI5MXhYYmlsY0hsdWMxV0p1RGpCd0ZXVnVuRndrNXpyVjdxcGpGQVhFSw?oc=5",
-     "title": "Criticar ‘juros exorbitantes’ é reclamar da quimioterapia, e não do câncer"
-    }
-   ],
-   "ids": [
-    "1e491f8b5bdb"
-   ],
-   "snippet": "",
-   "prescore": 2.2,
-   "headline": "Criticar ‘juros exorbitantes’ é reclamar da quimioterapia, e não do câncer",
-   "category": "empresas",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -11624,6 +11555,72 @@
    "is_deal": false,
    "deal": null,
    "ai": false
+  },
+  {
+   "id": "27b21a2802ee",
+   "title": "Bancos fecham só 0,03% das contas de políticos; projeto no Senado enfraquece combate a fraudes",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYUFoZmJXbmdhNlZmN1o5SEpITkFVYzhHTGZiQmkwWEFQYi1UUGtuR2F0SGhNUDZkeGJkVVVrVkw4MDg3RXFKQ1dfYzAyWlkyQ2UxdWhfSXYzQzA5RmZ2M2R0OHMtYnlvbS1SVENKVVRsNkR2VXUxZkZMYlFEQjh1RHlyUUtaTVdyT0Z2NWJPN0w0ZER3TjJ2WGFFRzRnRjllTnhsclNublMwVUlUVjBJY3ZkUlZlSjRMNVJFUzFPMVF1aDMwWXBkejE4Q18xRHNiaURNazJDQ2dOUTltNWdJ0gHkAUFVX3lxTE96LTRYLTNrN01IZi1XYm1OSkRtemtmSXhFT3ljYkFjV0sxYnh5M1lpQnZZRFUtVnFxUDJQM21tUUxJMFk5ZWQ3ZkZxc3YyM0JmMllNd1BRQ0otQTVoOTdoQXJheUdGUkxBZ0djcFNiTU04a1h5eWpYYnh0aUpuSnVDOGo2Y0hMVVRLaXRVOExEek1jTmJRMTdlV0kwWGZya1FhcUNfeEExTlBtU2J5QWZZeVRPblZ5SGNvUDY4dnFIbGZjNkRVU2ZhR0h6SncxN2ozdFNkYTJxV3VmcTZRdEg4allQaw?oc=5",
+   "published": "2026-12-09T17:33:05+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYUFoZmJXbmdhNlZmN1o5SEpITkFVYzhHTGZiQmkwWEFQYi1UUGtuR2F0SGhNUDZkeGJkVVVrVkw4MDg3RXFKQ1dfYzAyWlkyQ2UxdWhfSXYzQzA5RmZ2M2R0OHMtYnlvbS1SVENKVVRsNkR2VXUxZkZMYlFEQjh1RHlyUUtaTVdyT0Z2NWJPN0w0ZER3TjJ2WGFFRzRnRjllTnhsclNublMwVUlUVjBJY3ZkUlZlSjRMNVJFUzFPMVF1aDMwWXBkejE4Q18xRHNiaURNazJDQ2dOUTltNWdJ0gHkAUFVX3lxTE96LTRYLTNrN01IZi1XYm1OSkRtemtmSXhFT3ljYkFjV0sxYnh5M1lpQnZZRFUtVnFxUDJQM21tUUxJMFk5ZWQ3ZkZxc3YyM0JmMllNd1BRQ0otQTVoOTdoQXJheUdGUkxBZ0djcFNiTU04a1h5eWpYYnh0aUpuSnVDOGo2Y0hMVVRLaXRVOExEek1jTmJRMTdlV0kwWGZya1FhcUNfeEExTlBtU2J5QWZZeVRPblZ5SGNvUDY4dnFIbGZjNkRVU2ZhR0h6SncxN2ozdFNkYTJxV3VmcTZRdEg4allQaw?oc=5",
+     "title": "Bancos fecham só 0,03% das contas de políticos; projeto no Senado enfraquece combate a fraudes"
+    }
+   ],
+   "ids": [
+    "27b21a2802ee"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Bancos fecham só 0,03% das contas de políticos; projeto no Senado enfraquece combate a fraudes",
+   "category": "politica",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "d5be3ff547ec",
+   "title": "Como a Cogna surfou uma sequência de reveses — e começa a mostrar resultados",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeW9SakVXWVFkZ214dUZ6WDJTMkQ0TEl2M0hESUo5RDdJWllteDhJZVpER0VqNFpVZzZLaUFIN1c0X2F1M29iLWJzMTFpQkV3LWNxckhmRXY0M3phNnpJS2FqNUNsdll3dVRnYW1Yd0VEYnR3M1dNVWwySG5VMFdyM0JLT2l3MjYxWHdwLU44UnBveVhHOUR3WE81T2wwcDhWdlYtTk93OFFSdkNLVk5JRndrWHBEQdIBuwFBVV95cUxPREhqenlSbUw4SHhvS0kxc2RtOWFYTEhUU3ozOTcwczBwdTItR293b0s3d2tHTnF1NFRJa3hEUmF4UE1VdXUzNUFFYUZlbWJmZ3g3Z0pBOURuaElLbGR5eVhTS21zNjBZMXpuMFU5a3prZ3RSLXl3VXJ3ek91Vl8yWVVhODNoMjVGLVlYZkRJSHVuTVRreGhFU3g3YlBEalVKYjZGWTJ4LS10X1dtUVdyZzZKVWhSUG9HSHpF?oc=5",
+   "published": "2026-12-09T15:08:51+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeW9SakVXWVFkZ214dUZ6WDJTMkQ0TEl2M0hESUo5RDdJWllteDhJZVpER0VqNFpVZzZLaUFIN1c0X2F1M29iLWJzMTFpQkV3LWNxckhmRXY0M3phNnpJS2FqNUNsdll3dVRnYW1Yd0VEYnR3M1dNVWwySG5VMFdyM0JLT2l3MjYxWHdwLU44UnBveVhHOUR3WE81T2wwcDhWdlYtTk93OFFSdkNLVk5JRndrWHBEQdIBuwFBVV95cUxPREhqenlSbUw4SHhvS0kxc2RtOWFYTEhUU3ozOTcwczBwdTItR293b0s3d2tHTnF1NFRJa3hEUmF4UE1VdXUzNUFFYUZlbWJmZ3g3Z0pBOURuaElLbGR5eVhTS21zNjBZMXpuMFU5a3prZ3RSLXl3VXJ3ek91Vl8yWVVhODNoMjVGLVlYZkRJSHVuTVRreGhFU3g3YlBEalVKYjZGWTJ4LS10X1dtUVdyZzZKVWhSUG9HSHpF?oc=5",
+     "title": "Como a Cogna surfou uma sequência de reveses — e começa a mostrar resultados"
+    }
+   ],
+   "ids": [
+    "d5be3ff547ec"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Como a Cogna surfou uma sequência de reveses — e começa a mostrar resultados",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   }
  ],
  "deals": [
@@ -12198,6 +12195,53 @@
    "ai": true
   },
   {
+   "id": "27afe53db88e",
+   "title": "WEG amplia presença internacional com aquisição no Canadá e reforça expansão no Norte de SC",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaWNWaXh1QWFUQmFNYkVkZ201cDJsMmd2Yncta2xobkUzVGJvUmgwTXZpOGV3WDAyTXM2SzNwSEtTNHJMTDZ1N2k0Vlg1NmVSTFJldVc4dFFBYmtsTzlZNFdDODF2aGZ3eHVjNVJwc2piekRPalVkR25yeE9wZmtpaElMMUZLeW9FNU5OdkxDb3dFVFItVWlaSU5yWGF5cEU0dzJqMEFWQzVUU1duREdoUEJSNWZHUkRGRDhVNQ?oc=5",
+   "published": "2026-12-09T13:14:54+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Portal RBN FM",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaWNWaXh1QWFUQmFNYkVkZ201cDJsMmd2Yncta2xobkUzVGJvUmgwTXZpOGV3WDAyTXM2SzNwSEtTNHJMTDZ1N2k0Vlg1NmVSTFJldVc4dFFBYmtsTzlZNFdDODF2aGZ3eHVjNVJwc2piekRPalVkR25yeE9wZmtpaElMMUZLeW9FNU5OdkxDb3dFVFItVWlaSU5yWGF5cEU0dzJqMEFWQzVUU1duREdoUEJSNWZHUkRGRDhVNQ?oc=5",
+     "title": "WEG amplia presença internacional com aquisição no Canadá e reforça expansão no Norte de SC"
+    }
+   ],
+   "ids": [
+    "27afe53db88e"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "WEG amplia presença internacional com aquisição no Canadá",
+   "category": "mna",
+   "importance": 4,
+   "importance_reason": "Aquisição de empresa listada, sem valor.",
+   "summary": "A WEG anunciou aquisição no Canadá, segundo o Portal RBN FM, e reforça a expansão no norte de SC. Alvo e valor não divulgados.",
+   "involves": "WEG, Canadá, Santa Catarina",
+   "interpretation": "Continuidade da estratégia de expansão internacional.",
+   "impact": "Positivo para a WEG.",
+   "sentiment": "positivo",
+   "entities": [
+    "WEG"
+   ],
+   "tags": [
+    "WEG",
+    "Canadá",
+    "aquisição"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Aquisição",
+    "buyer": "WEG",
+    "target": "Empresa no Canadá (não identificada)",
+    "value": "não divulgado",
+    "stage": "Anunciado",
+    "sector": "Equipamentos elétricos",
+    "advisors": "não divulgado"
+   },
+   "ai": true
+  },
+  {
    "id": "972efe014415",
    "title": "Samsung compra Modexus por US$ 14,5 bilhões na maior aquisição da história",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNktQSHc4OFc0dm9fdzIzSDUtdUx4OFU5bmRLOFRrTjhCODNzOThJWncxLTlveXA2aVVrQml4X3lENWtnZGxDZUNKUThITEY2MFR5V3ZRangxS0ZkeUNSeFI5aGJpS3Q4ejFRVWQzZEFVc2U5MWw5RFdYZGxNLVRnaHFXOUNESXU3WS1DM3VaZXNvUGV3cEV5Qlg0aDhaUm15WnlpSdIBqgFBVV95cUxOOTlRTnBvbl93NUxXX1lNYllGbXZzSlh2dnAwNEZ6OHM0Vi02bzdjVG4wSkcyRDY3VzhhTDFTRmladVpMWHczWWQ5Umw2am5nb09JMGhZUHJQS05EV25abHZSanFBTUh4VEhZYnFpWmNKeFVNUXQwaTBIdDhMZDlZYUVmams4bFpCQWtIMTIxY2phc3lpYjdrOURRRUtqOGNPRTBhMTdsN2Ntdw?oc=5",
@@ -12260,10 +12304,16 @@
      "source": "PR Newswire (M&A)",
      "link": "https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962441.html",
      "title": "Factorial acquires Kenjo and Agyn to bring AI to German industry and launches the Factorial AI Lab"
+    },
+    {
+     "source": "PR Newswire (M&A)",
+     "link": "https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962436.html",
+     "title": "Factorial acquires Kenjo and Agyn to bring AI to German industry and launches the Factorial AI Lab"
     }
    ],
    "ids": [
-    "32841d9c61ab"
+    "32841d9c61ab",
+    "c365d3d31b88"
    ],
    "snippet": "Factorial has signed an agreement to acquire Kenjo, the Berlin-born HR software company founded by Spanish entrepreneurs David Padilla and Gonzalo Abruna. Kenjo serves around 1,100 customers, mostly in industrial sectors such as logistics and manufacturing. The deal increases Factorial's...",
    "prescore": 5.0,
@@ -12535,46 +12585,6 @@
    "ai": true
   },
   {
-   "id": "39a104780df0",
-   "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
-   "published": "2026-12-10T18:48:30+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
-     "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes"
-    }
-   ],
-   "ids": [
-    "39a104780df0"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Nvidia reduz salário de Huang a US$ 1 enquanto detalha problemas jurídicos crescentes",
-   "category": "empresas",
-   "importance": 7,
-   "importance_reason": "Governança da maior empresa de chips de IA, com efeito no setor.",
-   "summary": "A Reuters informa que a Nvidia reduziu o salário de Jensen Huang a US$ 1 ao detalhar problemas jurídicos crescentes. Outras matérias do lote citam fragilidades materiais e intimação no caso Megaspeed.",
-   "involves": "Nvidia; Jensen Huang.",
-   "interpretation": "A medida sugere resposta de governança a pressão jurídica e de investidores.",
-   "impact": "Risco para o sentimento com o trade de IA e para a empresa.",
-   "sentiment": "negativo",
-   "entities": [
-    "Nvidia",
-    "Jensen Huang"
-   ],
-   "tags": [
-    "Nvidia",
-    "governança",
-    "IA"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "0f709d89ed61",
    "title": "Ticketmaster conclui aquisição da Bilheteria Digital após aval do Cade",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZG9vbEYxRmliS3dYTDlpVExYSGJWdFFxbFRDQWN6REd0ek5ocXR2cmRhLVgxNXNhYzlPMEctWWUtdWJpWU41Uzk0c3dERV9vTk9rQjk2M2toYlQwVWRNV1J6SnRSZ3dicnA3S1hpMUoxOERvVUh0M0lGT2ZMeU5NeWpCSHN3RHpxZjRpVjdHOXljTWVjcTVlaXRMODR4b2IwX1dJUDF5ZHNqdGdCS1hHcjVrU0hJWW1Pd3BWYTlZa1NsMVI3dmlR0gHWAUFVX3lxTE9qNjJ3Nk9Ucnc2LUNoYkFIajEtdlJ6cGRqMDN6NDhKMVlGVVV0S09lVGVlQWZIOFl3TGtvVmYwZTIzb0dGaWlBSlkzQUtKd3pEZnN2a3VxRzd5S25BMkVJZXk5ckdjelhGUUY5aHNkcnBfZEtDY3M2eEFfZkNNcXl4b3NHajNCM3RrNXYzNWJkTUpoZXhVV1ZkaUpMYmhwUTkya01PaGVRRVd4Tkx2djhyTHVlaUNGcko2RFFWZXhqbVpxRWJIWEh0eWd0OHhYZjlHemw5Y2c?oc=5",
@@ -12789,39 +12799,6 @@
    "ai": false
   },
   {
-   "id": "e3983aa449f6",
-   "title": "Petróleo Brent sobe e WTI cai com tensões geopolíticas e perspectivas de oferta",
-   "link": "https://www.moneytimes.com.br/petroleo-fecha-sem-direcao-unica-com-tensoes-geopoliticas-e-perspectivas-de-oferta-davs/",
-   "published": "2026-12-10T20:35:27+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Money Times",
-     "link": "https://www.moneytimes.com.br/petroleo-fecha-sem-direcao-unica-com-tensoes-geopoliticas-e-perspectivas-de-oferta-davs/",
-     "title": "Petróleo Brent sobe e WTI cai com tensões geopolíticas e perspectivas de oferta"
-    }
-   ],
-   "ids": [
-    "e3983aa449f6"
-   ],
-   "snippet": "Os contratos futuros de petróleo fecharam sem direção única nesta quinta-feira (10), após recuarem na sessão anterior. Investidores avaliam as perspectivas para a oferta em meio à continuidade das tensões geopolíticas, bem como o aumento de juros pelo Federal Reserve (Fed, banco central dos EUA). Negociado na New York Mercantile Exchange (Nymex), o petróleo WTI, […]",
-   "prescore": 7.8,
-   "headline": "Petróleo Brent sobe e WTI cai com tensões geopolíticas e perspectivas de oferta",
-   "category": "mercados",
-   "importance": 5,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Os contratos futuros de petróleo fecharam sem direção única nesta quinta-feira (10), após recuarem na sessão anterior. Investidores avaliam as perspectivas para a oferta em meio à continuidade das tensões geopolíticas, bem como o aumento de juros pelo Federal Reserve (Fed, banco central dos EUA). Negociado na New York Mercantile Exchange (Nymex), o petróleo WTI, […]",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "7bfe37abee2b",
    "title": "Ibovespa perde mais de 1%, com pacote fiscal desidratado; dólar dispara a R$ 5,78",
    "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
@@ -12941,46 +12918,28 @@
    "ai": true
   },
   {
-   "id": "1f91d65075ec",
-   "title": "Ticketmaster compra Bilheteria Digital e amplia atuação no Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS01QYVd5eFRYaC1rOWY5MFU2MndEa2M0VXN6YnM0d1AteXhxcXNsWXpBZXhHdmF3RENYQ0VFSzZXMUhwRVJzRjc1TVE5VnBTWi1pdGNBVzVZa2ZHM284TXlmVDZHQmxWbmdBcS1zVkRQa2prbjNNNmh0SklCWXI1NGV3ODlmeGV5NE9vd1B2OHBYOTZiMXRXdVNMN0VDVmFla0dTb1FoakFuckpMSFFadjFJYmdDM1hOQ1A40gHAAUFVX3lxTFBwVlFHQnJZNHlnTUp3Y3Bvc3NLaDJLQnlISGFpaGFRRkFXMFpueTVaTTI1eTFfMHg5T2FvQ25qTEMwNEcxaFNmeTItUDZ1aWRCSDBtR1EyMjFyTlBYNGc1aGNEeGtBQlVHZFhieldvUVMyXy03bVEzcGlzZDdYR3FJbHZlN0dGTkhaeWpZUzh5NTlZM2ZZb3hXVDdUVXhiRzE3QUU0WDdWZktIaS1ibnY5NmpvSzFhSVQ3ZzhJZHA3Xw?oc=5",
-   "published": "2026-12-10T15:33:17+00:00",
+   "id": "d0dfa69aea21",
+   "title": "Wall Street fecha sessão em queda de 3% com perspectivas de um Fed mais agressivo em 2027",
+   "link": "https://www.moneytimes.com.br/wall-street-fecha-sessao-em-queda-de-cerca-de-3-com-perspectivas-de-um-fed-mais-agressivo-em-2027-davs/",
+   "published": "2026-12-10T22:10:45+00:00",
    "region": "BR",
    "outlets": [
     {
-     "source": "Mercado&Consumo",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS01QYVd5eFRYaC1rOWY5MFU2MndEa2M0VXN6YnM0d1AteXhxcXNsWXpBZXhHdmF3RENYQ0VFSzZXMUhwRVJzRjc1TVE5VnBTWi1pdGNBVzVZa2ZHM284TXlmVDZHQmxWbmdBcS1zVkRQa2prbjNNNmh0SklCWXI1NGV3ODlmeGV5NE9vd1B2OHBYOTZiMXRXdVNMN0VDVmFla0dTb1FoakFuckpMSFFadjFJYmdDM1hOQ1A40gHAAUFVX3lxTFBwVlFHQnJZNHlnTUp3Y3Bvc3NLaDJLQnlISGFpaGFRRkFXMFpueTVaTTI1eTFfMHg5T2FvQ25qTEMwNEcxaFNmeTItUDZ1aWRCSDBtR1EyMjFyTlBYNGc1aGNEeGtBQlVHZFhieldvUVMyXy03bVEzcGlzZDdYR3FJbHZlN0dGTkhaeWpZUzh5NTlZM2ZZb3hXVDdUVXhiRzE3QUU0WDdWZktIaS1ibnY5NmpvSzFhSVQ3ZzhJZHA3Xw?oc=5",
-     "title": "Ticketmaster compra Bilheteria Digital e amplia atuação no Brasil"
-    },
-    {
-     "source": "Live MKT News",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xVU85d0dtVTF4Z1FwWDNsN290VEJ3cTkxeXlWU0JLNjNjQkotVEZnUUtsdHFlVmU0cXRNczJLM3JsMUZzcG9ONFpqYVgxejJmU3NDUnFhaUplX19GblkwS0RKYXN2Y3RTc1FPTnBCWUd1LUgxaEE?oc=5",
-     "title": "Ticketmaster compra a Bilheteria Digital no Brasil"
-    },
-    {
-     "source": "bra1.com.br",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcVZtU3J2NzlkOE8wLXBnQWRENmtDVkNtUUtyM19yZVBQVHI3Zm1sM0lVMkVCd3pOMVBwV1JEaGJjR1ZpdlJpeHRDNVVxeklWYWtsQ1lUMGp0UHNLSC1laVJYLWMyQ3MtN3VzdEltQVNSS0xCVEtyVlVMY0ZjRlhmc1h3c3lnOVhWVXFScS10UlBKVUhyTHJwOWczR3hfT1MyZTZubE4xQ0oyVVVZNXZMNkZRQQ?oc=5",
-     "title": "Ticketmaster compra Bilheteria Digital e expande sua atuação no Brasil"
-    },
-    {
-     "source": "Money Report",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdFFTc2E3WVlxQzFndTZibWhSU1RjTC1WdVJCMmhmNFNPeXo2eGZDeEl2NjZlS2xBVDRvYWRUWDJWenVhVHgtcnZzUlhZMFhYMGxleXc2MWlOdEZ2X0RJaGtDaXBLdzAxcnlJbncwTlhZZzFLb1I4SnhyTG1VQi1hN1dkeHpoVDFQYmVyV2V4SDVjVzlveWNIem5lRUlMOTM0UUF2ZVVFSmFFOWtLdXk1WW1qTS16RjNiRFE?oc=5",
-     "title": "Ticketmaster compra Bilheteria Digital e amplia atuação no mercado brasileiro"
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/wall-street-fecha-sessao-em-queda-de-cerca-de-3-com-perspectivas-de-um-fed-mais-agressivo-em-2027-davs/",
+     "title": "Wall Street fecha sessão em queda de 3% com perspectivas de um Fed mais agressivo em 2027"
     }
    ],
    "ids": [
-    "1f91d65075ec",
-    "d09201880e72",
-    "eb2d993b0c96",
-    "0d6953b96dee"
+    "d0dfa69aea21"
    ],
-   "snippet": "",
-   "prescore": 6.9,
-   "headline": "Ticketmaster compra Bilheteria Digital e amplia atuação no Brasil",
-   "category": "empresas",
+   "snippet": "Temores sobre a expansão acelerada da inteligência artificial (IA) e a inflação persistente nos Estados Unidos abalaram Wall Street e levaram os principais índices de Nova York para o vermelho. As bolsas norte-americana fecharam a sessão desta quinta-feira (10) em queda de 3%, pressionadas pela perspectiva de que o Federal Reserve (Fed, banco central norte-americano) […]",
+   "prescore": 6.8,
+   "headline": "Wall Street fecha sessão em queda de 3% com perspectivas de um Fed mais agressivo em 2027",
+   "category": "mercados",
    "importance": 4,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
+   "summary": "Temores sobre a expansão acelerada da inteligência artificial (IA) e a inflação persistente nos Estados Unidos abalaram Wall Street e levaram os principais índices de Nova York para o vermelho. As bolsas norte-americana fecharam a sessão desta quinta-feira (10) em queda de 3%, pressionadas pela perspectiva de que o Federal Reserve (Fed, banco central norte-americano) […]",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -13562,45 +13521,6 @@
    "ai": true
   },
   {
-   "id": "e4312a1a5780",
-   "title": "A política de Trump para China não agrada ninguém",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0VySERZcGFZTjJjTWlJdk1BRmZCXzdiNXRiMUxvOGV1SjlqUThwa0w1UzN6WE5fSGR3Y1JGT1pSRFVyYzNNbmdFUmc5OGVFLUMyZmdQUlN5VEJzRHkxV2tCSklxSWdPQXNBY2ZSY0NTVkFoN0p4UUpVSERkam5qeVpDQjlGOF9xQjZXaE9rSGNrZFkwb3BUX0t4UVUxZFBQ?oc=5",
-   "published": "2026-12-10T20:53:54+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0VySERZcGFZTjJjTWlJdk1BRmZCXzdiNXRiMUxvOGV1SjlqUThwa0w1UzN6WE5fSGR3Y1JGT1pSRFVyYzNNbmdFUmc5OGVFLUMyZmdQUlN5VEJzRHkxV2tCSklxSWdPQXNBY2ZSY0NTVkFoN0p4UUpVSERkam5qeVpDQjlGOF9xQjZXaE9rSGNrZFkwb3BUX0t4UVUxZFBQ?oc=5",
-     "title": "A política de Trump para China não agrada ninguém"
-    }
-   ],
-   "ids": [
-    "e4312a1a5780"
-   ],
-   "snippet": "",
-   "prescore": 3.2,
-   "headline": "A política de Trump para a China não agrada ninguém",
-   "category": "internacional",
-   "importance": 4,
-   "importance_reason": "Opinião sobre geopolítica.",
-   "summary": "Artigo do Estadão avalia que a política de Trump para a China desagrada a todos.",
-   "involves": "Donald Trump, China",
-   "interpretation": "Opinião.",
-   "impact": "Incerteza comercial (análise).",
-   "sentiment": "negativo",
-   "entities": [
-    "Donald Trump",
-    "China"
-   ],
-   "tags": [
-    "Trump",
-    "China"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "57539711d2be",
    "title": "Stocks fall, dollar rises as rate-hike outlook in focus",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
@@ -13749,7 +13669,7 @@
    "id": "be6c704ae7c2",
    "title": "SpaceNow ao vivo (10/12): Ibovespa, dólar, bolsas e cripto hoje",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nQWZWMGszbi0wcVFsVFF4UXBfcE51LWV5ekx0cWZmaEhYZlpxZHB0VGp5d3B6WTNPNHdrRGpkMmVPZWZWQ2ViZWZSTTJJTVQzaHh1cWplbGh5anB2aWZZTUc5aVpQXzNHQTZFSEZTR0w3Rmdodnc?oc=5",
-   "published": "2026-12-10T21:48:00+00:00",
+   "published": "2026-12-10T21:51:17+00:00",
    "region": "BR",
    "outlets": [
     {
@@ -13930,6 +13850,51 @@
    "prescore": 5.4,
    "headline": "Constellation adquire Foresea e forma gigante global de perfuração offshore",
    "category": "mna",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "1f91d65075ec",
+   "title": "Ticketmaster compra Bilheteria Digital e amplia atuação no Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS01QYVd5eFRYaC1rOWY5MFU2MndEa2M0VXN6YnM0d1AteXhxcXNsWXpBZXhHdmF3RENYQ0VFSzZXMUhwRVJzRjc1TVE5VnBTWi1pdGNBVzVZa2ZHM284TXlmVDZHQmxWbmdBcS1zVkRQa2prbjNNNmh0SklCWXI1NGV3ODlmeGV5NE9vd1B2OHBYOTZiMXRXdVNMN0VDVmFla0dTb1FoakFuckpMSFFadjFJYmdDM1hOQ1A40gHAAUFVX3lxTFBwVlFHQnJZNHlnTUp3Y3Bvc3NLaDJLQnlISGFpaGFRRkFXMFpueTVaTTI1eTFfMHg5T2FvQ25qTEMwNEcxaFNmeTItUDZ1aWRCSDBtR1EyMjFyTlBYNGc1aGNEeGtBQlVHZFhieldvUVMyXy03bVEzcGlzZDdYR3FJbHZlN0dGTkhaeWpZUzh5NTlZM2ZZb3hXVDdUVXhiRzE3QUU0WDdWZktIaS1ibnY5NmpvSzFhSVQ3ZzhJZHA3Xw?oc=5",
+   "published": "2026-12-10T15:33:17+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Mercado&Consumo",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS01QYVd5eFRYaC1rOWY5MFU2MndEa2M0VXN6YnM0d1AteXhxcXNsWXpBZXhHdmF3RENYQ0VFSzZXMUhwRVJzRjc1TVE5VnBTWi1pdGNBVzVZa2ZHM284TXlmVDZHQmxWbmdBcS1zVkRQa2prbjNNNmh0SklCWXI1NGV3ODlmeGV5NE9vd1B2OHBYOTZiMXRXdVNMN0VDVmFla0dTb1FoakFuckpMSFFadjFJYmdDM1hOQ1A40gHAAUFVX3lxTFBwVlFHQnJZNHlnTUp3Y3Bvc3NLaDJLQnlISGFpaGFRRkFXMFpueTVaTTI1eTFfMHg5T2FvQ25qTEMwNEcxaFNmeTItUDZ1aWRCSDBtR1EyMjFyTlBYNGc1aGNEeGtBQlVHZFhieldvUVMyXy03bVEzcGlzZDdYR3FJbHZlN0dGTkhaeWpZUzh5NTlZM2ZZb3hXVDdUVXhiRzE3QUU0WDdWZktIaS1ibnY5NmpvSzFhSVQ3ZzhJZHA3Xw?oc=5",
+     "title": "Ticketmaster compra Bilheteria Digital e amplia atuação no Brasil"
+    },
+    {
+     "source": "bra1.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcVZtU3J2NzlkOE8wLXBnQWRENmtDVkNtUUtyM19yZVBQVHI3Zm1sM0lVMkVCd3pOMVBwV1JEaGJjR1ZpdlJpeHRDNVVxeklWYWtsQ1lUMGp0UHNLSC1laVJYLWMyQ3MtN3VzdEltQVNSS0xCVEtyVlVMY0ZjRlhmc1h3c3lnOVhWVXFScS10UlBKVUhyTHJwOWczR3hfT1MyZTZubE4xQ0oyVVVZNXZMNkZRQQ?oc=5",
+     "title": "Ticketmaster compra Bilheteria Digital e expande sua atuação no Brasil"
+    },
+    {
+     "source": "Live MKT News",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xVU85d0dtVTF4Z1FwWDNsN290VEJ3cTkxeXlWU0JLNjNjQkotVEZnUUtsdHFlVmU0cXRNczJLM3JsMUZzcG9ONFpqYVgxejJmU3NDUnFhaUplX19GblkwS0RKYXN2Y3RTc1FPTnBCWUd1LUgxaEE?oc=5",
+     "title": "Ticketmaster compra a Bilheteria Digital no Brasil"
+    }
+   ],
+   "ids": [
+    "1f91d65075ec",
+    "eb2d993b0c96",
+    "d09201880e72"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "Ticketmaster compra Bilheteria Digital e amplia atuação no Brasil",
+   "category": "empresas",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -15185,39 +15150,6 @@
    "ai": false
   },
   {
-   "id": "767a899e1969",
-   "title": "BofA vê Ibovespa a 190 mil pontos em 2027, mas com seleção",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObmpmX05oUXhQMWlIRk1BdjJpQ05UWUhZX01ROVloUF9sWmVTM2NsRTNYUk5JYWtjRHdrTXQyQ3RRNHA0MlVzdG1SbUlIeGROblA0cGQ0MTZ1allSQXlSbXlGMlUwMkl5TlBCQnFtNmJEVldHdzF2UzVoWHdBVm9uaVFkV3F4cXlxTDdvdTNEM25fN2FHVHp4NzM0Wlp1SGtzQjFVbS1mdklvRFlwNFJuR0VR?oc=5",
-   "published": "2026-12-10T15:20:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "SpaceMoney",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObmpmX05oUXhQMWlIRk1BdjJpQ05UWUhZX01ROVloUF9sWmVTM2NsRTNYUk5JYWtjRHdrTXQyQ3RRNHA0MlVzdG1SbUlIeGROblA0cGQ0MTZ1allSQXlSbXlGMlUwMkl5TlBCQnFtNmJEVldHdzF2UzVoWHdBVm9uaVFkV3F4cXlxTDdvdTNEM25fN2FHVHp4NzM0Wlp1SGtzQjFVbS1mdklvRFlwNFJuR0VR?oc=5",
-     "title": "BofA vê Ibovespa a 190 mil pontos em 2027, mas com seleção"
-    }
-   ],
-   "ids": [
-    "767a899e1969"
-   ],
-   "snippet": "",
-   "prescore": 4.4,
-   "headline": "BofA vê Ibovespa a 190 mil pontos em 2027, mas com seleção",
-   "category": "mercados",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "8e5a01e3a78e",
    "title": "Selic a 13,75%: CNI vê erro e cobra corte em 2027",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXdTQmtqMS1sMVlWUkIybko5cXB6UjR4aXJuMmgzaE43RXVvdWlZcG5mOWlqR1NUQVVfSG1iOUUxajJ3akRlSlRPVFJpcm95eUhjQkR4aVVnZS1KYmdvSzZ6amhTbUtrVFZ6RWhCQ0FhM3JaUUtjQkpfSzZpekYydGlNS2FzaF9Pb2ZFakpUMEstZ2xIcjFHM1UwYmE?oc=5",
@@ -15499,45 +15431,6 @@
    "tags": [
     "ouro",
     "Fed"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "595947500dde",
-   "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5",
-   "published": "2026-12-10T12:22:43+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5",
-     "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud"
-    }
-   ],
-   "ids": [
-    "595947500dde"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Governo Trump retira da ABA papel de credenciar faculdades de direito",
-   "category": "politica",
-   "importance": 3,
-   "importance_reason": "Disputa política nos EUA.",
-   "summary": "A Reuters informa que o governo Trump revogou o papel da American Bar Association no credenciamento de faculdades de direito.",
-   "involves": "Governo Trump; ABA.",
-   "interpretation": "Escalada de disputa institucional.",
-   "impact": "Efeito no ensino jurídico americano.",
-   "sentiment": "negativo",
-   "entities": [
-    "Trump",
-    "ABA"
-   ],
-   "tags": [
-    "ABA",
-    "Trump"
    ],
    "is_deal": false,
    "deal": null,
@@ -16504,28 +16397,61 @@
    "ai": false
   },
   {
-   "id": "68435619d86d",
-   "title": "Quem tem a maior taxa de inflação entre os países do G-20?",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjQxbEw1bjFaMUs1eUFQOFhBNW9KcjBZczZfZF9hN01ocDlocDVlYXZqeS1kNV9fS01CeENwZTBLRVctdUozMFVpUWZtb3EtcGZEN2VnTmE0S3QycWRZMU5zYWlMZk5GOWkxQ2l1bWZGbWhSRkZ5V0lJLV9qaUwxZlJNSFhZZDFQQU92TFJocHpfVmMzWHBKckxyTk1oNUFqbzlMeE1JcjNFb1ZabndnNWtQcVfSAboBQVVfeXFMTS1aUWNEdnZOdk5VazQ4X0s0M0xpSDNEZUs5MTl5eHhyTUNrdU9BNW42WTJOcDlBSHA0bWVhanFfSUVoaEJqZkJMczdmSjR6X2N4cTJFNXpvSjlkOU52cV9wTS1ndXpaOHVHazl0VDlRQ3duZFg5UkxyVXZlZXM5aUNkSFR3U2NjQzVkVEZzMmJTNG0xN1BfOGVJdFUtS0VvRERBY2xxaTBGOVFHLUJCSXhRajJ1TExrRENR?oc=5",
-   "published": "2026-12-10T21:37:22+00:00",
+   "id": "9412abcd845e",
+   "title": "Rafael Fonteles é convidado para o MEC e ganha espaço na sucessão de Lula",
+   "link": "https://www.infomoney.com.br/politica/rafael-fonteles-e-convidado-para-o-mec-e-ganha-espaco-na-sucessao-de-lula/",
+   "published": "2026-12-10T22:11:16+00:00",
    "region": "BR",
    "outlets": [
     {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjQxbEw1bjFaMUs1eUFQOFhBNW9KcjBZczZfZF9hN01ocDlocDVlYXZqeS1kNV9fS01CeENwZTBLRVctdUozMFVpUWZtb3EtcGZEN2VnTmE0S3QycWRZMU5zYWlMZk5GOWkxQ2l1bWZGbWhSRkZ5V0lJLV9qaUwxZlJNSFhZZDFQQU92TFJocHpfVmMzWHBKckxyTk1oNUFqbzlMeE1JcjNFb1ZabndnNWtQcVfSAboBQVVfeXFMTS1aUWNEdnZOdk5VazQ4X0s0M0xpSDNEZUs5MTl5eHhyTUNrdU9BNW42WTJOcDlBSHA0bWVhanFfSUVoaEJqZkJMczdmSjR6X2N4cTJFNXpvSjlkOU52cV9wTS1ndXpaOHVHazl0VDlRQ3duZFg5UkxyVXZlZXM5aUNkSFR3U2NjQzVkVEZzMmJTNG0xN1BfOGVJdFUtS0VvRERBY2xxaTBGOVFHLUJCSXhRajJ1TExrRENR?oc=5",
-     "title": "Quem tem a maior taxa de inflação entre os países do G-20?"
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/politica/rafael-fonteles-e-convidado-para-o-mec-e-ganha-espaco-na-sucessao-de-lula/",
+     "title": "Rafael Fonteles é convidado para o MEC e ganha espaço na sucessão de Lula"
     }
    ],
    "ids": [
-    "68435619d86d"
+    "9412abcd845e"
    ],
-   "snippet": "",
+   "snippet": "Mudança pode abrir disputa com Camilo Santana pela indicação do PT à Presidência em 2030 The post Rafael Fonteles é convidado para o MEC e ganha espaço na sucessão de Lula appeared first on InfoMoney .",
    "prescore": 3.2,
-   "headline": "Quem tem a maior taxa de inflação entre os países do G-20?",
-   "category": "macro",
+   "headline": "Rafael Fonteles é convidado para o MEC e ganha espaço na sucessão de Lula",
+   "category": "politica",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
+   "summary": "Mudança pode abrir disputa com Camilo Santana pela indicação do PT à Presidência em 2030 The post Rafael Fonteles é convidado para o MEC e ganha espaço na sucessão de Lula appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "8ae615fd72cb",
+   "title": "Lula é diplomado pelo TSE e diz que quarto mandato marca o “fim de um ciclo”",
+   "link": "https://www.infomoney.com.br/politica/lula-e-diplomado-pelo-tse-e-diz-que-quarto-mandato-marca-o-fim-de-um-ciclo/",
+   "published": "2026-12-10T22:03:35+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/politica/lula-e-diplomado-pelo-tse-e-diz-que-quarto-mandato-marca-o-fim-de-um-ciclo/",
+     "title": "Lula é diplomado pelo TSE e diz que quarto mandato marca o “fim de um ciclo”"
+    }
+   ],
+   "ids": [
+    "8ae615fd72cb"
+   ],
+   "snippet": "Em discurso, presidente relembrou sua trajetória política e defendeu mudanças no sistema político brasileiro The post Lula é diplomado pelo TSE e diz que quarto mandato marca o “fim de um ciclo” appeared first on InfoMoney .",
+   "prescore": 3.2,
+   "headline": "Lula é diplomado pelo TSE e diz que quarto mandato marca o “fim de um ciclo”",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Em discurso, presidente relembrou sua trajetória política e defendeu mudanças no sistema político brasileiro The post Lula é diplomado pelo TSE e diz que quarto mandato marca o “fim de um ciclo” appeared first on InfoMoney .",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16588,6 +16514,39 @@
    "snippet": "",
    "prescore": 3.2,
    "headline": "Senado aprova plano fiscal de Lula, mas reduz cortes de gastos previstos para 2027",
+   "category": "macro",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "68435619d86d",
+   "title": "Quem tem a maior taxa de inflação entre os países do G-20?",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjQxbEw1bjFaMUs1eUFQOFhBNW9KcjBZczZfZF9hN01ocDlocDVlYXZqeS1kNV9fS01CeENwZTBLRVctdUozMFVpUWZtb3EtcGZEN2VnTmE0S3QycWRZMU5zYWlMZk5GOWkxQ2l1bWZGbWhSRkZ5V0lJLV9qaUwxZlJNSFhZZDFQQU92TFJocHpfVmMzWHBKckxyTk1oNUFqbzlMeE1JcjNFb1ZabndnNWtQcVfSAboBQVVfeXFMTS1aUWNEdnZOdk5VazQ4X0s0M0xpSDNEZUs5MTl5eHhyTUNrdU9BNW42WTJOcDlBSHA0bWVhanFfSUVoaEJqZkJMczdmSjR6X2N4cTJFNXpvSjlkOU52cV9wTS1ndXpaOHVHazl0VDlRQ3duZFg5UkxyVXZlZXM5aUNkSFR3U2NjQzVkVEZzMmJTNG0xN1BfOGVJdFUtS0VvRERBY2xxaTBGOVFHLUJCSXhRajJ1TExrRENR?oc=5",
+   "published": "2026-12-10T20:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjQxbEw1bjFaMUs1eUFQOFhBNW9KcjBZczZfZF9hN01ocDlocDVlYXZqeS1kNV9fS01CeENwZTBLRVctdUozMFVpUWZtb3EtcGZEN2VnTmE0S3QycWRZMU5zYWlMZk5GOWkxQ2l1bWZGbWhSRkZ5V0lJLV9qaUwxZlJNSFhZZDFQQU92TFJocHpfVmMzWHBKckxyTk1oNUFqbzlMeE1JcjNFb1ZabndnNWtQcVfSAboBQVVfeXFMTS1aUWNEdnZOdk5VazQ4X0s0M0xpSDNEZUs5MTl5eHhyTUNrdU9BNW42WTJOcDlBSHA0bWVhanFfSUVoaEJqZkJMczdmSjR6X2N4cTJFNXpvSjlkOU52cV9wTS1ndXpaOHVHazl0VDlRQ3duZFg5UkxyVXZlZXM5aUNkSFR3U2NjQzVkVEZzMmJTNG0xN1BfOGVJdFUtS0VvRERBY2xxaTBGOVFHLUJCSXhRajJ1TExrRENR?oc=5",
+     "title": "Quem tem a maior taxa de inflação entre os países do G-20?"
+    }
+   ],
+   "ids": [
+    "68435619d86d"
+   ],
+   "snippet": "",
+   "prescore": 3.2,
+   "headline": "Quem tem a maior taxa de inflação entre os países do G-20?",
    "category": "macro",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -16691,6 +16650,105 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "ee2851d0bfa3",
+   "title": "Kassio diz que Lula tem 'experiência necessária' para enfrentar desafios e governar o país",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/kassio-diz-que-lula-tem-experiencia-necessaria-para-enfrentar-desafios-e-governar-o-pais.shtml",
+   "published": "2026-12-10T22:08:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/kassio-diz-que-lula-tem-experiencia-necessaria-para-enfrentar-desafios-e-governar-o-pais.shtml",
+     "title": "Kassio diz que Lula tem 'experiência necessária' para enfrentar desafios e governar o país"
+    }
+   ],
+   "ids": [
+    "ee2851d0bfa3"
+   ],
+   "snippet": "O presidente do TSE (Tribunal Superior Eleitoral), ministro Kassio Nunes Marques , afirmou nesta quinta-feira (10) que o presidente Luiz Inácio Lula da Silva (PT) tem a \"experiência necessária\" para governar o Brasil e enfrentar um cenário internacional desafiador. Leia mais (12/10/2026 - 19h08)",
+   "prescore": 3.0,
+   "headline": "Kassio diz que Lula tem 'experiência necessária' para enfrentar desafios e governar o país",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O presidente do TSE (Tribunal Superior Eleitoral), ministro Kassio Nunes Marques , afirmou nesta quinta-feira (10) que o presidente Luiz Inácio Lula da Silva (PT) tem a \"experiência necessária\" para governar o Brasil e enfrentar um cenário internacional desafiador. Leia mais (12/10/2026 - 19h08)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "8a06b8c5f65f",
+   "title": "Lula nomeará Gleisi para ministério do Bolsa Família e Reginaldo Lopes para Secom, dizem aliados",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-nomeara-gleisi-para-ministerio-do-bolsa-familia-e-reginaldo-lopes-para-secom-dizem-aliados.shtml",
+   "published": "2026-12-10T22:05:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-nomeara-gleisi-para-ministerio-do-bolsa-familia-e-reginaldo-lopes-para-secom-dizem-aliados.shtml",
+     "title": "Lula nomeará Gleisi para ministério do Bolsa Família e Reginaldo Lopes para Secom, dizem aliados"
+    }
+   ],
+   "ids": [
+    "8a06b8c5f65f"
+   ],
+   "snippet": "O presidente Lula ( PT ) deve nomear a deputada federal e ex-ministra Gleisi Hoffmann (PT-PR) para chefiar o Ministério do Desenvolvimento Social, em uma mudança de planos. Leia mais (12/10/2026 - 19h05)",
+   "prescore": 3.0,
+   "headline": "Lula nomeará Gleisi para ministério do Bolsa Família e Reginaldo Lopes para Secom, dizem aliados",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O presidente Lula ( PT ) deve nomear a deputada federal e ex-ministra Gleisi Hoffmann (PT-PR) para chefiar o Ministério do Desenvolvimento Social, em uma mudança de planos. Leia mais (12/10/2026 - 19h05)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "8742a5dae541",
+   "title": "'Não era jabuti, era elefante', diz ministro de Lula sobre tentativa de líder do PT de alterar 6x1 em PEC do ajuste",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/nao-era-jabuti-era-elefante-diz-ministro-de-lula-sobre-tentativa-de-lider-do-pt-de-alterar-6x1-em-pacote-de-ajuste.shtml",
+   "published": "2026-12-10T22:01:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/nao-era-jabuti-era-elefante-diz-ministro-de-lula-sobre-tentativa-de-lider-do-pt-de-alterar-6x1-em-pacote-de-ajuste.shtml",
+     "title": "'Não era jabuti, era elefante', diz ministro de Lula sobre tentativa de líder do PT de alterar 6x1 em PEC do ajuste"
+    }
+   ],
+   "ids": [
+    "8742a5dae541"
+   ],
+   "snippet": "O ministro do Trabalho, Luiz Marinho , criticou nesta quinta-feira (10) a tentativa de parlamentares de incluir na PEC (proposta de emenda à Constituição) do ajuste fiscal um jabuti que alteraria o fim da escala 6x1 . A emenda, proposta pelo líder do PT no Senado , Camilo Santana (CE), previa que o dia extra de descanso semanal não seria remunerado. Leia mais (12/10/2026 - 19h01)",
+   "prescore": 3.0,
+   "headline": "'Não era jabuti, era elefante', diz ministro de Lula sobre tentativa de líder do PT de alterar 6x1 em PEC do ajuste",
+   "category": "macro",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O ministro do Trabalho, Luiz Marinho , criticou nesta quinta-feira (10) a tentativa de parlamentares de incluir na PEC (proposta de emenda à Constituição) do ajuste fiscal um jabuti que alteraria o fim da escala 6x1 . A emenda, proposta pelo líder do PT no Senado , Camilo Santana (CE), previa que o dia extra de descanso semanal não seria remunerado. Leia mais (12/10/2026 - 19h01)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -17329,6 +17387,39 @@
    "ai": false
   },
   {
+   "id": "1efedc4f8e43",
+   "title": "Lula escolhe Rafael Fonteles para MEC e abre disputa por sua sucessão no PT",
+   "link": "https://www.moneytimes.com.br/lula-escolhe-rafael-fonteles-para-mec-e-abre-disputa-por-sua-sucessao-no-pt/",
+   "published": "2026-12-10T22:05:14+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/lula-escolhe-rafael-fonteles-para-mec-e-abre-disputa-por-sua-sucessao-no-pt/",
+     "title": "Lula escolhe Rafael Fonteles para MEC e abre disputa por sua sucessão no PT"
+    }
+   ],
+   "ids": [
+    "1efedc4f8e43"
+   ],
+   "snippet": "O presidente Luiz Inácio Lula da Silva convidou o governador reeleito do Piauí, Rafael Fonteles, para assumir o Ministério da Educação. O anúncio será feito por Lula nos próximos dias. A entrada de Fonteles na equipe do presidente abre caminho para que ele dispute com Camilo Santana (PT-CE), futuro ministro da Casa Civil, a vaga […]",
+   "prescore": 2.8,
+   "headline": "Lula escolhe Rafael Fonteles para MEC e abre disputa por sua sucessão no PT",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O presidente Luiz Inácio Lula da Silva convidou o governador reeleito do Piauí, Rafael Fonteles, para assumir o Ministério da Educação. O anúncio será feito por Lula nos próximos dias. A entrada de Fonteles na equipe do presidente abre caminho para que ele dispute com Camilo Santana (PT-CE), futuro ministro da Casa Civil, a vaga […]",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "716f698c8f53",
    "title": "Drahi’s Optimum Eyes Possible Bankruptcy as Soon as Next Week",
    "link": "https://www.bloomberg.com/news/articles/2026-12-10/drahi-s-optimum-eyes-possible-bankruptcy-as-soon-as-next-week",
@@ -17492,72 +17583,6 @@
    "is_deal": false,
    "deal": null,
    "ai": false
-  },
-  {
-   "id": "ce4a86928f7c",
-   "title": "Lula discursa no TSE de óculos escuros; presidente passou por cirurgia nas pálpebras",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/10/lula-discursa-no-tse-de-oculos-escuros-presidente-passou-por-cirurgia-nas-palpebras.ghtml",
-   "published": "2026-12-10T21:12:51+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "g1",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/10/lula-discursa-no-tse-de-oculos-escuros-presidente-passou-por-cirurgia-nas-palpebras.ghtml",
-     "title": "Lula discursa no TSE de óculos escuros; presidente passou por cirurgia nas pálpebras"
-    }
-   ],
-   "ids": [
-    "ce4a86928f7c"
-   ],
-   "snippet": "Lula discursa no TSE de óculos escuros; presidente passou por cirurgia nas pálpebras Reprodução/GloboNews O presidente reeleito Luiz Inácio Lula da Silva (PT) faz um discurso no Tribunal Superior Eleitoral nesta quinta-feira (10) usando óculos escuros. No último sábado (5), o petista passou por um procedimento cirúrgico para retirar excesso de pele nas pálpebras, chamado de blefaroplastia, no hospital Sírio-Libanês, em São Paulo. 📱Baixe o app do g1 para ver notícias em tempo real e de graça A fala ocorre após uma cerimônia em que ele e o vice-presidente Geraldo Alckmin (PSB) foram diplomados. ",
-   "prescore": 2.8,
-   "headline": "Lula discursa no TSE de óculos escuros; presidente passou por cirurgia nas pálpebras",
-   "category": "politica",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Lula discursa no TSE de óculos escuros; presidente passou por cirurgia nas pálpebras Reprodução/GloboNews O presidente reeleito Luiz Inácio Lula da Silva (PT) faz um discurso no Tribunal Superior Eleitoral nesta quinta-feira (10) usando óculos escuros. No último sábado (5), o petista passou por um procedimento cirúrgico para retirar excesso de pele nas pálpebras, chamado de blefaroplastia, no hosp",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "de731a4a98b7",
-   "title": "Para além da China: o que o Brasil está deixando escapar de oportunidades na Ásia?",
-   "link": "https://www.moneytimes.com.br/para-alem-da-china-o-que-o-brasil-esta-deixando-escapar-na-asia-jcav/",
-   "published": "2026-12-10T21:10:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Money Times",
-     "link": "https://www.moneytimes.com.br/para-alem-da-china-o-que-o-brasil-esta-deixando-escapar-na-asia-jcav/",
-     "title": "Para além da China: o que o Brasil está deixando escapar de oportunidades na Ásia?"
-    }
-   ],
-   "ids": [
-    "de731a4a98b7"
-   ],
-   "snippet": "Quando o assunto é a relação comercial do Brasil com a Ásia, a China costuma dominar as atenções. Mas, enquanto a segunda maior economia do mundo consolida sua posição como principal parceiro comercial brasileiro, outros mercados asiáticos avançam em ritmo acelerado e oferecem oportunidades ainda pouco exploradas pelo país. Da cooperação tecnológica com o Japão […]",
-   "prescore": 2.8,
-   "headline": "Para além da China: o que o Brasil está deixando escapar de oportunidades na Ásia?",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Quando o assunto é a relação comercial do Brasil com a Ásia, a China costuma dominar as atenções. Mas, enquanto a segunda maior economia do mundo consolida sua posição como principal parceiro comercial brasileiro, outros mercados asiáticos avançam em ritmo acelerado e oferecem oportunidades ainda pouco exploradas pelo país. Da cooperação tecnológica com o Japão […]",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
   }
  ],
  "sources": [
@@ -17635,14 +17660,14 @@
    "id": "folha-poder",
    "name": "Folha",
    "ok": true,
-   "count": 53,
+   "count": 55,
    "error": null
   },
   {
    "id": "folha-mundo",
    "name": "Folha",
    "ok": true,
-   "count": 44,
+   "count": 45,
    "error": null
   },
   {
@@ -17740,14 +17765,14 @@
    "id": "q-ecm-br",
    "name": "Radar Mercado de Capitais",
    "ok": true,
-   "count": 57,
+   "count": 58,
    "error": null
   },
   {
    "id": "q-mna-latam",
    "name": "Radar M&A LatAm",
    "ok": true,
-   "count": 58,
+   "count": 56,
    "error": null
   },
   {
@@ -17762,14 +17787,14 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (334750 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
+   "error": "do1: formato inesperado (334748 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334748 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
   },
   {
    "id": "bcb",
    "name": "Banco Central (Selic, IPCA, Focus)",
    "ok": false,
    "count": 3,
-   "error": "SGS 432: HTTPError"
+   "error": "SGS 432: JSONDecodeError; SGS 13522: JSONDecodeError; Focus IPCA: JSONDecodeError; Focus Selic: JSONDecodeError; Focus PIB Total: JSONDecodeError; Focus Câmbio: JSONDecodeError"
   }
  ],
  "official": {
@@ -17926,7 +17951,7 @@
   },
   "cvm_through": "2026-12-09",
   "cvm_realtime": true,
-  "fetched_at": "2026-12-10T22:02",
+  "fetched_at": "2026-12-10T22:17",
   "complete": false,
   "v": 5
  },
@@ -17943,22 +17968,22 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (334750 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
+   "error": "do1: formato inesperado (334748 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334748 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
   },
   {
    "id": "bcb",
    "name": "Banco Central (Selic, IPCA, Focus)",
    "ok": false,
    "count": 3,
-   "error": "SGS 432: HTTPError"
+   "error": "SGS 432: JSONDecodeError; SGS 13522: JSONDecodeError; Focus IPCA: JSONDecodeError; Focus Selic: JSONDecodeError; Focus PIB Total: JSONDecodeError; Focus Câmbio: JSONDecodeError"
   }
  ],
  "stats": {
-  "raw": 1053,
-  "unique": 436,
-  "unique_all": 973,
+  "raw": 1055,
+  "unique": 432,
+  "unique_all": 974,
   "sources_ok": 27,
   "sources_total": 27,
-  "seconds": 43.0
+  "seconds": 21.3
  }
 }
