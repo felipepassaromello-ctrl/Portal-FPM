@@ -586,29 +586,50 @@ def previous_deals(edition_date: str, days: int = 10) -> dict[str, dict]:
         for it in load_json(path, {}).get("deals", []):
             k = deal_key(it.get("deal"))
             if k and k not in seen:
-                seen[k] = {"date": path.stem, "stage": (it.get("deal") or {}).get("stage", "")}
+                deal = it.get("deal") or {}
+                seen[k] = {"date": path.stem, "stage": deal.get("stage", ""), "buyer": deal.get("buyer", ""),
+                           "target": deal.get("target", ""), "type": deal.get("type", "")}
     return seen
 
 
 def mark_deal_repeats(items: list[dict], prev: dict[str, dict]) -> list[dict]:
-    """Marca deals já noticiados (sem mudança de estágio) e devolve a lista de deals únicos desta edição."""
+    """Marca deals já noticiados (sem mudança de estágio) e devolve a lista de deals únicos desta edição.
+    O mesmo deal escrito de outro jeito também conta ("Uber -> Mottu" e "Uber (líder), Valor Capital -> Mottu"),
+    pela mesma regra que junta os registros da Base de deals (same_deal)."""
     best: dict[str, dict] = {}
-    for it in items:
-        if not it.get("is_deal") or not it.get("deal"):
-            continue
+    deals = [it for it in items if it.get("is_deal") and it.get("deal") and deal_key(it["deal"])]
+    for it in deals:
         k = deal_key(it["deal"])
-        if not k:
-            continue
-        old = prev.get(k)
+        old = prev.get(k) or next((p for p in prev.values() if p.get("target") and same_deal(p, it["deal"])), None)
         if old and norm_stage(old["stage"]) == norm_stage(it["deal"].get("stage", "")):
             it["repeat"] = {"date": old["date"]}
             continue
         if old:
             it["update"] = {"date": old["date"], "from": old["stage"]}
-        if k in best:  # mesmo deal em várias matérias desta edição: fica a de maior nota
-            it["dup_of"] = best[k]["id"]
+        same = k if k in best else next((x for x in best if same_deal(best[x]["deal"], it["deal"])), None)
+        if same:  # mesmo deal em várias matérias desta edição: fica a de maior nota
+            it["dup_of"] = best[same]["id"]
             continue
         best[k] = it
+    # alvo sem nome ("empresa brasileira (nome não divulgado)") com o mesmo comprador e o mesmo tipo de outro deal desta
+    # edição: é a mesma transação contada por um veículo que não deu o nome
+    first = lambda d: (fold(d.get("type", "")).split() or [""])[0]
+    for k, it in list(best.items()):
+        d = it["deal"]
+        buyer = deal_words(d.get("buyer", ""))
+        if not buyer or deal_words(d.get("target", "")):
+            continue
+        named = [o for o in deals if o is not it and deal_words(o["deal"].get("target", ""))
+                 and deal_words(o["deal"].get("buyer", "")) == buyer and first(o["deal"]) == first(d)]
+        if len(named) != 1 and len({deal_key(o["deal"]) for o in named}) != 1:
+            continue
+        o = named[0]
+        if o.get("repeat") and norm_stage(o["deal"].get("stage", "")) == norm_stage(d.get("stage", "")):
+            it["repeat"] = dict(o["repeat"])
+            it.pop("update", None)
+        else:
+            it["dup_of"] = o.get("dup_of") or o["id"]
+        del best[k]
     return list(best.values())
 
 
@@ -667,11 +688,16 @@ DEAL_GENERIC = {"credores", "credor", "investidores", "investidor", "acionistas"
                 "grupo", "ag", "inc", "corp", "holdings", "the", "of", "nao", "divulgado", "informado", "identificado"}
 
 
+SOVEREIGN_BR = re.compile(r"^(?:o |a )?(?:tesouro nacional|republica federativa do brasil|governo (?:federal|brasileiro|do brasil)|uniao)\b")
+
+
 def deal_words(name: str) -> set[str]:
     """Palavras que identificam a parte de um deal, sem parênteses, conectivos e termos genéricos
     ("Lumiar (Lumiar Healthcare)" -> {lumiar}; "Credores da Braskem" -> {braskem})."""
     if is_unknown(name):
         return set()
+    if SOVEREIGN_BR.search(fold(name or "")):  # emissão soberana: "Tesouro Nacional" e "República Federativa do Brasil"
+        return {"tesouro", "nacional"}
     words = re.findall(r"[a-z0-9&+]+", fold(re.sub(r"\(.*?\)", " ", name or "")))
     return {w for w in words if w not in LEAD_GENERIC and w not in DEAL_GENERIC and len(w) >= 2}
 
