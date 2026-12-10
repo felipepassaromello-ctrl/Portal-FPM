@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:52:44.767647-03:00",
+ "generated_at": "2026-12-10T09:15:31.186688-03:00",
  "date": "2026-12-10",
  "window": {
   "start": "2026-12-09T08:00:00-03:00",
@@ -10,7 +10,7 @@
  "analysis": {
   "by": "rotina",
   "updated_at": "2026-12-10T08:18:57.139337-03:00",
-  "analyzed": 284
+  "analyzed": 280
  },
  "categories": {
   "mna": "M&A e Deals",
@@ -123,28 +123,28 @@
    "symbol": "BRL=X",
    "name": "Dólar",
    "unit": "R$",
-   "price": 5.6842,
-   "change_pct": -0.4640417975442346,
+   "price": 5.7021,
+   "change_pct": -0.15059511167393458,
    "spark": [
     5.6585001945495605,
     5.7006001472473145,
     5.688399791717529,
     5.710700035095215,
-    5.684199810028076
+    5.702099800109863
    ]
   },
   {
    "symbol": "EURBRL=X",
    "name": "Euro",
    "unit": "R$",
-   "price": 6.1836,
-   "change_pct": -0.2585296505142942,
+   "price": 6.2015,
+   "change_pct": 0.030197356286887356,
    "spark": [
     6.11246919631958,
     6.169031143188477,
     6.180469989776611,
     6.199627876281738,
-    6.183599948883057
+    6.201499938964844
    ]
   },
   {
@@ -193,40 +193,40 @@
    "symbol": "BZ=F",
    "name": "Brent",
    "unit": "US$",
-   "price": 89.83,
-   "change_pct": 0.14493094334531165,
+   "price": 90.13,
+   "change_pct": 0.47937911525897103,
    "spark": [
     89.88999938964844,
     90.75,
     89.69999694824219,
-    89.83000183105469
+    90.12999725341797
    ]
   },
   {
    "symbol": "GC=F",
    "name": "Ouro",
    "unit": "US$",
-   "price": 3807.0,
-   "change_pct": 0.13677602990924687,
+   "price": 3799.9,
+   "change_pct": -0.04997761070340001,
    "spark": [
     3784.800048828125,
     3797.10009765625,
     3801.800048828125,
-    3807.0
+    3799.89990234375
    ]
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "unit": "US$",
-   "price": 48154.25,
-   "change_pct": -4.49399665451693,
+   "price": 48238.13,
+   "change_pct": -4.3276345253046795,
    "spark": [
     46408.94921875,
     47403.43359375,
     47297.51953125,
     50420.12890625,
-    48154.25
+    48238.12890625
    ]
   }
  ],
@@ -4428,55 +4428,6 @@
    "ai": true
   },
   {
-   "id": "4d2c615947f1",
-   "title": "Petrobras diz que Logum chegou a 'ponto de inflexão' após anos de prejuízo",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-diz-que-logum-chegou-a-ponto-de-inflexao-apos-anos-de-prejuizo.shtml",
-   "published": "2026-12-09T16:45:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-diz-que-logum-chegou-a-ponto-de-inflexao-apos-anos-de-prejuizo.shtml",
-     "title": "Petrobras diz que Logum chegou a 'ponto de inflexão' após anos de prejuízo"
-    }
-   ],
-   "ids": [
-    "4d2c615947f1"
-   ],
-   "snippet": "A Petrobras afirma que a Logum, empresa de transporte de etanol por dutos que comprou em novembro, já deixou para trás a fase mais pesada de investimentos e vai começar a colher os resultados. Em nota enviada nesta quarta-feira (9), a estatal diz que a companhia está em um \"ponto de inflexão\". Leia mais (12/09/2026 - 13h45)",
-   "prescore": 3.0,
-   "headline": "Petrobras diz que Logum, comprada em novembro, chegou a \"ponto de inflexão\" após anos de prejuízo",
-   "category": "mna",
-   "importance": 6,
-   "importance_reason": "Dá contexto à aquisição recente da Petrobras no setor de logística de etanol.",
-   "summary": "Em nota na quarta (9), a Petrobras afirmou que a Logum, de transporte de etanol por dutos, comprada em novembro, deixou para trás a fase mais pesada de investimentos e está em \"ponto de inflexão\". A empresa vinha de anos de prejuízo.",
-   "involves": "Petrobras, Logum, etanol, dutos.",
-   "interpretation": "Narrativa para justificar a compra; valor e termos não constam do trecho.",
-   "impact": "Reforça a estratégia de diversificação em biocombustíveis e logística da Petrobras.",
-   "sentiment": "positivo",
-   "entities": [
-    "Petrobras",
-    "Logum"
-   ],
-   "tags": [
-    "Petrobras",
-    "Logum",
-    "etanol",
-    "logística"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Petrobras",
-    "target": "Logum",
-    "value": "não divulgado",
-    "stage": "Concluído",
-    "sector": "Logística de etanol (dutos)",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
    "id": "df0d46576461",
    "title": "Governo oferece R$ 10 mi de verba da saúde a deputado por voto no pacote fiscal, dizem parlamentares",
    "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-oferece-r-10-mi-de-verba-da-saude-a-deputado-por-voto-no-pacote-fiscal-dizem-parlamentares.shtml",
@@ -4552,48 +4503,6 @@
     "data center",
     "IA",
     "caixa"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "c0ba2d78998c",
-   "title": "Congresso republicano corre para proibir carro chinês nos EUA antes de nova legislatura",
-   "link": "https://www.moneytimes.com.br/congresso-republicano-corre-para-proibir-carro-chines-nos-eua-antes-de-nova-legislatura-fets/",
-   "published": "2026-12-10T09:05:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Money Times",
-     "link": "https://www.moneytimes.com.br/congresso-republicano-corre-para-proibir-carro-chines-nos-eua-antes-de-nova-legislatura-fets/",
-     "title": "Congresso republicano corre para proibir carro chinês nos EUA antes de nova legislatura"
-    }
-   ],
-   "ids": [
-    "c0ba2d78998c"
-   ],
-   "snippet": "A Câmara dos Deputados dos Estados Unidos aprovou nesta quarta-feira (9), por unanimidade e por votação oral, um projeto de lei que proibiria carros chineses nos EUA até pelo menos 2042, a legislação automotiva mais significativa das últimas décadas, mas que ainda enfrenta um futuro incerto no Senado. Os parlamentares têm alertado que as montadoras […]",
-   "prescore": 2.8,
-   "headline": "Câmara dos EUA aprova projeto que proibiria carros chineses até 2042; Senado é incerto",
-   "category": "internacional",
-   "importance": 6,
-   "importance_reason": "Protecionismo automotivo EUA-China, com reflexo em montadoras e cadeia global.",
-   "summary": "A Câmara dos EUA aprovou na quarta (9), por unanimidade e votação oral, projeto que proibiria carros chineses no país até pelo menos 2042. O futuro no Senado é incerto, e a pressa republicana é antes da nova legislatura.",
-   "involves": "Câmara dos Deputados dos EUA, republicanos, montadoras, China.",
-   "interpretation": "Aprovação unânime indica consenso bipartidário contra veículos chineses, mas a passagem no Senado não está garantida.",
-   "impact": "Favorece montadoras americanas e aliadas; aumenta o risco de fragmentação comercial e pode reforçar o desvio de exportações chinesas para mercados como o Brasil.",
-   "sentiment": "misto",
-   "entities": [
-    "Câmara dos EUA",
-    "Senado dos EUA",
-    "China"
-   ],
-   "tags": [
-    "EUA",
-    "China",
-    "automotivo",
-    "tarifas"
    ],
    "is_deal": false,
    "deal": null,
@@ -4682,46 +4591,6 @@
     "bolsa EUA",
     "IA",
     "financiamento"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "c198f00bc9c6",
-   "title": "‘Está fácil consertar o Brasil’, diz Mansueto Almeida. Ele descarta necessidade de corte de gastos e vê juros de um dígito em 2028",
-   "link": "https://www.seudinheiro.com/2026/economia/esta-facil-consertar-o-brasil-diz-mansueto-almeida-ele-descarta-necessidade-de-corte-de-gastos-e-ve-juros-de-um-digito-em-2028-davs/",
-   "published": "2026-12-09T20:31:42+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Seu Dinheiro",
-     "link": "https://www.seudinheiro.com/2026/economia/esta-facil-consertar-o-brasil-diz-mansueto-almeida-ele-descarta-necessidade-de-corte-de-gastos-e-ve-juros-de-um-digito-em-2028-davs/",
-     "title": "‘Está fácil consertar o Brasil’, diz Mansueto Almeida. Ele descarta necessidade de corte de gastos e vê juros de um dígito em 2028"
-    }
-   ],
-   "ids": [
-    "c198f00bc9c6"
-   ],
-   "snippet": "O ex-secretário do Tesouro Nacional e economista-chefe do BTG Pactual contou o que levaria a uma queda rápida dos juros durante evento em São Paulo nesta quarta-feira (9) The post ‘Está fácil consertar o Brasil’, diz Mansueto Almeida. Ele descarta necessidade de corte de gastos e vê juros de um dígito em 2028 appeared first on Seu Dinheiro .",
-   "prescore": 2.8,
-   "headline": "Mansueto Almeida diz que 'está fácil consertar o Brasil', descarta corte de gastos e vê Selic de um dígito em 2028",
-   "category": "macro",
-   "importance": 6,
-   "importance_reason": "Visão do economista-chefe do BTG sobre fiscal e juros.",
-   "summary": "O economista-chefe do BTG Pactual e ex-secretário do Tesouro, Mansueto Almeida, disse em evento em São Paulo que descarta necessidade de corte de gastos e vê juros de um dígito em 2028.",
-   "involves": "Mansueto Almeida, BTG Pactual, juros.",
-   "interpretation": "Visão otimista de um economista de peso, contraposta ao pacote fiscal em debate.",
-   "impact": "Pode influenciar o debate sobre a curva de juros.",
-   "sentiment": "positivo",
-   "entities": [
-    "Mansueto Almeida",
-    "BTG Pactual"
-   ],
-   "tags": [
-    "juros",
-    "fiscal",
-    "BTG"
    ],
    "is_deal": false,
    "deal": null,
@@ -6570,45 +6439,6 @@
    "ai": true
   },
   {
-   "id": "887390148ede",
-   "title": "European Indexes Fall as Tech, Bank Stocks Weaken",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVHhkQU5RMjFmY2VLWmM4Mzdib0tKNl9uaFdudFlEVzVXb3YtU2FpVi1UeEhhLTh1Q0thLVlBOHhldWVMSWR0TlBqbzRadHhvWFJ4a1hPbEhHRHVscFE2ZVczTEJ2aXR1c1F3U3lhMWxxR0tzc2VoczdVdWNrb0dkczE4YXJOdw?oc=5",
-   "published": "2026-12-10T08:37:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVHhkQU5RMjFmY2VLWmM4Mzdib0tKNl9uaFdudFlEVzVXb3YtU2FpVi1UeEhhLTh1Q0thLVlBOHhldWVMSWR0TlBqbzRadHhvWFJ4a1hPbEhHRHVscFE2ZVczTEJ2aXR1c1F3U3lhMWxxR0tzc2VoczdVdWNrb0dkczE4YXJOdw?oc=5",
-     "title": "European Indexes Fall as Tech, Bank Stocks Weaken"
-    }
-   ],
-   "ids": [
-    "887390148ede"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Bolsas europeias caem com fraqueza de tecnologia e bancos",
-   "category": "mercados",
-   "importance": 5,
-   "importance_reason": "Reflete aversão a risco global.",
-   "summary": "O WSJ informa que os índices europeus fecham em queda com enfraquecimento de ações de tecnologia e bancos.",
-   "involves": "Índices europeus; setores de tecnologia e bancos.",
-   "interpretation": "Alinhado ao tom de cautela com juros globais.",
-   "impact": "Pressão sobre ativos de risco, inclusive emergentes.",
-   "sentiment": "negativo",
-   "entities": [
-    "Europa"
-   ],
-   "tags": [
-    "Europa",
-    "bolsa",
-    "bancos"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "9641a73ddc5f",
    "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
@@ -6685,6 +6515,47 @@
    "tags": [
     "Irã",
     "geopolítica"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "5ccdebfd7484",
+   "title": "Ukraine’s postwar defence to cost up to $900bn",
+   "link": "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55?syn-25a6b1a6=1",
+   "published": "2026-12-10T05:00:12+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55?syn-25a6b1a6=1",
+     "title": "Ukraine’s postwar defence to cost up to $900bn"
+    }
+   ],
+   "ids": [
+    "5ccdebfd7484"
+   ],
+   "snippet": "Estimate covering 10 years after a truce with Russia would halve if Kyiv joined Nato, according to scenarios agreed with western partners",
+   "prescore": 2.6,
+   "headline": "Defesa pós-guerra da Ucrânia pode custar até US$ 900 bilhões",
+   "category": "internacional",
+   "importance": 5,
+   "importance_reason": "Estimativa relevante para defesa e reconstrução.",
+   "summary": "O FT informa que a estimativa para 10 anos após trégua com a Rússia chegaria a até US$ 900 bilhões e cairia pela metade se Kiev entrasse na Otan, segundo cenários acordados com parceiros ocidentais.",
+   "involves": "Ucrânia; Rússia; Otan.",
+   "interpretation": "Mostra o custo fiscal da segurança europeia.",
+   "impact": "Favorece o setor de defesa europeu.",
+   "sentiment": "neutro",
+   "entities": [
+    "Ucrânia",
+    "Rússia",
+    "Otan"
+   ],
+   "tags": [
+    "Ucrânia",
+    "defesa",
+    "Otan"
    ],
    "is_deal": false,
    "deal": null,
@@ -7002,6 +6873,72 @@
    "is_deal": false,
    "deal": null,
    "ai": true
+  },
+  {
+   "id": "9e694b28f976",
+   "title": "DeepSeek Plans IPO at $250 Billion Valuation, Report Says",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTzlsZFNNVmFLRFVBYUxIY3NkWjdxaVZQN2UzUnhiTU5LelFENUtDemlSZVp6NzEzVmt5c3hjYXpZUUxpNS03UkN0OFhXeWNIZ3F3UG5TZ0tPZ2sxZEFtTkszSXRCc2hjOGkxaTBGb1N0YnlxOXhmamZYOGdUNUx6V3YxbmJTS3JsRzVWZ3Y0ZjFmQ0dPLVB2dGU1dFRINmt0NnotUm1VUzYtdTFJNTVv?oc=5",
+   "published": "2026-12-10T10:10:28+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTzlsZFNNVmFLRFVBYUxIY3NkWjdxaVZQN2UzUnhiTU5LelFENUtDemlSZVp6NzEzVmt5c3hjYXpZUUxpNS03UkN0OFhXeWNIZ3F3UG5TZ0tPZ2sxZEFtTkszSXRCc2hjOGkxaTBGb1N0YnlxOXhmamZYOGdUNUx6V3YxbmJTS3JsRzVWZ3Y0ZjFmQ0dPLVB2dGU1dFRINmt0NnotUm1VUzYtdTFJNTVv?oc=5",
+     "title": "DeepSeek Plans IPO at $250 Billion Valuation, Report Says"
+    }
+   ],
+   "ids": [
+    "9e694b28f976"
+   ],
+   "snippet": "",
+   "prescore": 5.8,
+   "headline": "DeepSeek Plans IPO at $250 Billion Valuation, Report Says",
+   "category": "mna",
+   "importance": 4,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "33522bb02367",
+   "title": "Ride-Hailing App InDrive Eyes New York IPO as Early as 2027",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRG9GVmVLaXo4RDZGemVqeEY2c2hfdXNxTUtRcGJUMmdsY2dZS1NTSk1oR1pEN1RvNVFyZUVBWEczdGhBemxublNvRV9WTHlCQXFJX1lWakNxSEd4Mm9rNW93aXE2VUxBeEJER083U3U1MDctOHdNT2hRZFphZkxnbU9sdVhyM1g4ZEFqLUhHU0NpRURGMVZiMC0tcXRraHEtSjNZOE0wWFhsUlhtbUNz?oc=5",
+   "published": "2026-12-10T09:24:59+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRG9GVmVLaXo4RDZGemVqeEY2c2hfdXNxTUtRcGJUMmdsY2dZS1NTSk1oR1pEN1RvNVFyZUVBWEczdGhBemxublNvRV9WTHlCQXFJX1lWakNxSEd4Mm9rNW93aXE2VUxBeEJER083U3U1MDctOHdNT2hRZFphZkxnbU9sdVhyM1g4ZEFqLUhHU0NpRURGMVZiMC0tcXRraHEtSjNZOE0wWFhsUlhtbUNz?oc=5",
+     "title": "Ride-Hailing App InDrive Eyes New York IPO as Early as 2027"
+    }
+   ],
+   "ids": [
+    "33522bb02367"
+   ],
+   "snippet": "",
+   "prescore": 5.8,
+   "headline": "Ride-Hailing App InDrive Eyes New York IPO as Early as 2027",
+   "category": "mna",
+   "importance": 4,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   },
   {
    "id": "7b301d902c30",
@@ -9013,10 +8950,8 @@
      "title": "Cristina Junqueira e os 5 anos do IPO do Nubank"
     }
    ],
-   "tags": [
-    "aquisição",
-    "Europa",
-    "consultoria"
+   "ids": [
+    "e99075014058"
    ],
    "snippet": "",
    "prescore": 5.4,
@@ -9040,58 +8975,6 @@
    "is_deal": false,
    "deal": null,
    "ai": true
-  },
-  {
-   "id": "972efe014415",
-   "title": "Samsung compra Modexus por US$ 14,5 bilhões na maior aquisição da história",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNktQSHc4OFc0dm9fdzIzSDUtdUx4OFU5bmRLOFRrTjhCODNzOThJWncxLTlveXA2aVVrQml4X3lENWtnZGxDZUNKUThITEY2MFR5V3ZRangxS0ZkeUNSeFI5aGJpS3Q4ejFRVWQzZEFVc2U5MWw5RFdYZGxNLVRnaHFXOUNESXU3WS1DM3VaZXNvUGV3cEV5Qlg0aDhaUm15WnlpSdIBqgFBVV95cUxOOTlRTnBvbl93NUxXX1lNYllGbXZzSlh2dnAwNEZ6OHM0Vi02bzdjVG4wSkcyRDY3VzhhTDFTRmladVpMWHczWWQ5Umw2am5nb09JMGhZUHJQS05EV25abHZSanFBTUh4VEhZYnFpWmNKeFVNUXQwaTBIdDhMZDlZYUVmams4bFpCQWtIMTIxY2phc3lpYjdrOURRRUtqOGNPRTBhMTdsN2Ntdw?oc=5",
-   "published": "2026-12-09T16:30:44+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "O Rebate",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNktQSHc4OFc0dm9fdzIzSDUtdUx4OFU5bmRLOFRrTjhCODNzOThJWncxLTlveXA2aVVrQml4X3lENWtnZGxDZUNKUThITEY2MFR5V3ZRangxS0ZkeUNSeFI5aGJpS3Q4ejFRVWQzZEFVc2U5MWw5RFdYZGxNLVRnaHFXOUNESXU3WS1DM3VaZXNvUGV3cEV5Qlg0aDhaUm15WnlpSdIBqgFBVV95cUxOOTlRTnBvbl93NUxXX1lNYllGbXZzSlh2dnAwNEZ6OHM0Vi02bzdjVG4wSkcyRDY3VzhhTDFTRmladVpMWHczWWQ5Umw2am5nb09JMGhZUHJQS05EV25abHZSanFBTUh4VEhZYnFpWmNKeFVNUXQwaTBIdDhMZDlZYUVmams4bFpCQWtIMTIxY2phc3lpYjdrOURRRUtqOGNPRTBhMTdsN2Ntdw?oc=5",
-     "title": "Samsung compra Modexus por US$ 14,5 bilhões na maior aquisição da história"
-    }
-   ],
-   "ids": [
-    "972efe014415"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "Samsung compra Modexus por US$ 14,5 bi, diz veículo de fonte única",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Alegação extraordinária em fonte pouco conhecida, sem confirmação.",
-   "summary": "O O Rebate afirma que a Samsung comprou a Modexus por US$ 14,5 bilhões, a maior aquisição da história. Não há outro veículo no lote; tratar com cautela.",
-   "involves": "Samsung, Modexus",
-   "interpretation": "Sem confirmação; pode ser erro ou conteúdo duvidoso.",
-   "impact": "Sem efeito até confirmação.",
-   "sentiment": "neutro",
-   "entities": [
-    "Samsung",
-    "Modexus"
-   ],
-   "tags": [
-    "Samsung",
-    "aquisição",
-    "não confirmado"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Samsung",
-    "target": "Modexus",
-    "value": "US$ 14,5 bilhões (não confirmado)",
-    "stage": "Não confirmado",
-    "sector": "Tecnologia",
-    "advisors": "não divulgado"
-   },
-   "ai": true,
-   "update": {
-    "date": "2026-12-07",
-    "from": "Anunciado"
-   }
   },
   {
    "id": "0b9d055ad7e9",
@@ -9179,6 +9062,39 @@
    "prescore": 5.2,
    "headline": "Constellation-Foresea merger giving birth to ‘world’s third-largest’ offshore floater driller with $4 billion in backlog",
    "category": "mna",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "abe08705ccbd",
+   "title": "BC sugere Selic estável à frente com atividade fraca e IPCA alto, segundo economistas",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYlZ2N0R0a2VYTUVZWURMUDh5X2EyYkl5UnQ3NFozcjZDSUtOX2Z4M3Rhemh5ZENxMko3eEQ5SF83MDg0UXNNa2p2Um9ULXM5UjJfRy1QVEoxWmVpcVB1ZTRUUzl4bUxuQ1RFLThVS0ZGdW95TDZURXBOcWc3QmhwTmJod09sSHJqSXR6MllRUXVuLUo4LUtaNG52OEM1TWw1U2FBcUoyS3BaQmFzT25MX2lDdm5yVXU4R1NBS1lQS2NvdVcxX1NOWG5Yd2dsVXBFSWU1c1UzbzhmXzjSAdsBQVVfeXFMT2JWdjdEdGtlWE1FWVlETFA4eV9hMmJJeVJ0NzRaM3I2Q0lLTl9meDN0YXpoeWRDcTJKN3hEOUhfNzA4NFFzTWtqdlJvVC1zOVIyX0ctUFRKMVplaXFQdWU0VFM5eG1MbkNURS04VUtGRnVveUw2VEVwTnFnN0JocE5iaHdPbEhyakl0ejJZUVF1bi1KOC1LWjRudjhDNU1sNVNhQXFKMktwWkJhc09uTF9pQ3ZuclV1OEdTQUtZUEtjb3VXMV9TTlhuWHdnbFVwRUllNXNVM284Zl84?oc=5",
+   "published": "2026-12-10T05:19:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Bloomberg Línea",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYlZ2N0R0a2VYTUVZWURMUDh5X2EyYkl5UnQ3NFozcjZDSUtOX2Z4M3Rhemh5ZENxMko3eEQ5SF83MDg0UXNNa2p2Um9ULXM5UjJfRy1QVEoxWmVpcVB1ZTRUUzl4bUxuQ1RFLThVS0ZGdW95TDZURXBOcWc3QmhwTmJod09sSHJqSXR6MllRUXVuLUo4LUtaNG52OEM1TWw1U2FBcUoyS3BaQmFzT25MX2lDdm5yVXU4R1NBS1lQS2NvdVcxX1NOWG5Yd2dsVXBFSWU1c1UzbzhmXzjSAdsBQVVfeXFMT2JWdjdEdGtlWE1FWVlETFA4eV9hMmJJeVJ0NzRaM3I2Q0lLTl9meDN0YXpoeWRDcTJKN3hEOUhfNzA4NFFzTWtqdlJvVC1zOVIyX0ctUFRKMVplaXFQdWU0VFM5eG1MbkNURS04VUtGRnVveUw2VEVwTnFnN0JocE5iaHdPbEhyakl0ejJZUVF1bi1KOC1LWjRudjhDNU1sNVNhQXFKMktwWkJhc09uTF9pQ3ZuclV1OEdTQUtZUEtjb3VXMV9TTlhuWHdnbFVwRUllNXNVM284Zl84?oc=5",
+     "title": "BC sugere Selic estável à frente com atividade fraca e IPCA alto, segundo economistas"
+    }
+   ],
+   "ids": [
+    "abe08705ccbd"
+   ],
+   "snippet": "",
+   "prescore": 5.2,
+   "headline": "BC sugere Selic estável à frente com atividade fraca e IPCA alto, segundo economistas",
+   "category": "macro",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -11448,45 +11364,6 @@
    "ai": true
   },
   {
-   "id": "a3fb6387e0f1",
-   "title": "Engie Brasil (EGIE3) aprova emissão de R$ 1,5 bi em debêntures da Graúna",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaDBxTHJXTTJaZUdZYS1DU3JUNWxZckM1blVoUFBTcFJnVDVWX0pjTUI3MDU2c0NYeFVEZUtMR19KVTkxcldJaDZVcXBhd0hrcEhkVWRXbEtZZnI1azdseElrTFhLUkJUdXZ2Y3VUaFJEX3EwTEdORTlnRUVEVHlydFo1TG1xUHlYWE5ocXpNVngxQWhXS2R6RS1tandFVTlaMVlGNXJ2YkdYQQ?oc=5",
-   "published": "2026-12-09T21:44:20+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Visno Invest",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaDBxTHJXTTJaZUdZYS1DU3JUNWxZckM1blVoUFBTcFJnVDVWX0pjTUI3MDU2c0NYeFVEZUtMR19KVTkxcldJaDZVcXBhd0hrcEhkVWRXbEtZZnI1azdseElrTFhLUkJUdXZ2Y3VUaFJEX3EwTEdORTlnRUVEVHlydFo1TG1xUHlYWE5ocXpNVngxQWhXS2R6RS1tandFVTlaMVlGNXJ2YkdYQQ?oc=5",
-     "title": "Engie Brasil (EGIE3) aprova emissão de R$ 1,5 bi em debêntures da Graúna"
-    },
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/mercados/engie-egie3-aprova-emissao-de-r-15-bi-em-debentures-da-grauna/",
-     "title": "Engie (EGIE3) aprova emissão de R$ 1,5 bi em debêntures da Graúna"
-    }
-   ],
-   "ids": [
-    "a3fb6387e0f1",
-    "d14dcb29cce9"
-   ],
-   "snippet": "Emissão será em série única The post Engie (EGIE3) aprova emissão de R$ 1,5 bi em debêntures da Graúna appeared first on InfoMoney .",
-   "prescore": 3.9,
-   "headline": "Engie Brasil (EGIE3) aprova emissão de R$ 1,5 bi em debêntures da Graúna",
-   "category": "empresas",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Emissão será em série única The post Engie (EGIE3) aprova emissão de R$ 1,5 bi em debêntures da Graúna appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "1a3e8197f622",
    "title": "China’s Teapot Refiners Swap Iraqi Crude to Beat Quota Cutoff",
    "link": "https://www.bloomberg.com/news/articles/2026-12-10/china-s-teapot-refiners-swap-iraqi-crude-to-beat-quota-cutoff",
@@ -11558,45 +11435,6 @@
    "ai": true
   },
   {
-   "id": "5cba03613317",
-   "title": "Brazil warns EU of retaliation if Anglo-MMG nickel deal is blocked, sources say",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNakJyZndXSmE3cTBlOUYtd2RhVzJkcUM5MTNRbkgxUVJPWWxhRFNzQkg0ZzJDZzRVSHdLdVVWM0M5Y1pJQ19MWmxUSnIxYTdEbVFUZDFBQU51RmRIWkp3THRZZExudGU1akxySVk3a296bEFMR2lHckdTWTVydE5uWkp6NkpwYVhleUNkNFlNaUdsempxMUZ3WnVFejd4OTR5bk0zMHdac1NKLUwzTTl6YXM1cnNNOEs5UzZadGZkeXV6VHVGZTNF?oc=5",
-   "published": "2026-12-09T21:03:37+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNakJyZndXSmE3cTBlOUYtd2RhVzJkcUM5MTNRbkgxUVJPWWxhRFNzQkg0ZzJDZzRVSHdLdVVWM0M5Y1pJQ19MWmxUSnIxYTdEbVFUZDFBQU51RmRIWkp3THRZZExudGU1akxySVk3a296bEFMR2lHckdTWTVydE5uWkp6NkpwYVhleUNkNFlNaUdsempxMUZ3WnVFejd4OTR5bk0zMHdac1NKLUwzTTl6YXM1cnNNOEs5UzZadGZkeXV6VHVGZTNF?oc=5",
-     "title": "Brazil warns EU of retaliation if Anglo-MMG nickel deal is blocked, sources say"
-    },
-    {
-     "source": "Mining.com",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdW9ncDdrNWFNa0JKQXlFck1LUW42QlFLYUJMbXo0MjUyYUlUbFFUQlpIN0FpSHNxV0lkLTNZaEh5NVY5RndKSVlNVEg4dG0zMVhsbTFFYmFXek9hN2NTQ2o2MDdXQW5PZEc5U0xrMlpGVDkzWU0xOURkY2RDYkFZTjRFSHlkakNYdUNsV3NfVm0yMk1RNk1ra2MtNElaWkphV0NORk50VnBpZw?oc=5",
-     "title": "Brazil warns EU of retaliation if Anglo-MMG nickel deal is blocked, sources say"
-    }
-   ],
-   "ids": [
-    "5cba03613317",
-    "11e131fa0691"
-   ],
-   "snippet": "",
-   "prescore": 3.7,
-   "headline": "Brazil warns EU of retaliation if Anglo-MMG nickel deal is blocked, sources say",
-   "category": "mna",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "8feff54f6ede",
    "title": "Boletim Cambial (09/12): Euro e Dólar PTAX",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15cTRCSVBzQWFoemdaSVFBS3pDZ29IR0VtX1pyS2lSY3p1dHpnRzNtZ09QS3ZMcjNDT1RQd2pwSGJuRjk3MjB1U2xINVRQSlZNODVCb21kRjc?oc=5",
@@ -11633,6 +11471,39 @@
    "is_deal": false,
    "deal": null,
    "ai": true
+  },
+  {
+   "id": "39ff7f0bce3d",
+   "title": "Por que a Bossa virou ‘o VC mais mal falado do Brasil’ – e rechaça a pecha",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRWlyejBHdXlQVkh1NVBLb2NlZk02OGhIajFfekZBdVRZcllINV9Bc3prbExwOTBQWV9UVFlPaVJvZVJFUm5GRnZxRGMwNEF4LW1DT1ppa2lHek9jWW1TdklWZnR3NE9Edi1aT0llODlVUmZKX0dESjk0VHVRWUk1cEx5c0ZIS044bHUxa0tHb1ZYLU91QXF3M01SUnVSenBvU2JmLUNtaGVfUTJXQ0J0dzhfLU43RzdsUXNvRVJ1bld3N2fSAdIBQVVfeXFMTlhzeHZ2RENGM0VGX1EyQVEzUW1aSEM5LXkwdzNXMlNjeUNHTzkxWmY2N1Z2am1KWVpsSU1wb1VFQUJtNEhrTGozRW94SGN0b2l5c09TeWZzRm5xbzk2X1B6ckU3MDViczNxS2o2VEFSV3IyYThMeFpwemR3d1BMeFBxR0U1ckhwT3h2bjBaX1FRV1EteXZpUURyUUJQTnBsUTZNOGdyVWpndmF0cmtzR1hpcTBwUTlLVUdJak9xYWs4d04zRFZYM0d0Z3Y4Q2xaRWJR?oc=5",
+   "published": "2026-12-10T10:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Pipeline (Valor)",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRWlyejBHdXlQVkh1NVBLb2NlZk02OGhIajFfekZBdVRZcllINV9Bc3prbExwOTBQWV9UVFlPaVJvZVJFUm5GRnZxRGMwNEF4LW1DT1ppa2lHek9jWW1TdklWZnR3NE9Edi1aT0llODlVUmZKX0dESjk0VHVRWUk1cEx5c0ZIS044bHUxa0tHb1ZYLU91QXF3M01SUnVSenBvU2JmLUNtaGVfUTJXQ0J0dzhfLU43RzdsUXNvRVJ1bld3N2fSAdIBQVVfeXFMTlhzeHZ2RENGM0VGX1EyQVEzUW1aSEM5LXkwdzNXMlNjeUNHTzkxWmY2N1Z2am1KWVpsSU1wb1VFQUJtNEhrTGozRW94SGN0b2l5c09TeWZzRm5xbzk2X1B6ckU3MDViczNxS2o2VEFSV3IyYThMeFpwemR3d1BMeFBxR0U1ckhwT3h2bjBaX1FRV1EteXZpUURyUUJQTnBsUTZNOGdyVWpndmF0cmtzR1hpcTBwUTlLVUdJak9xYWs4d04zRFZYM0d0Z3Y4Q2xaRWJR?oc=5",
+     "title": "Por que a Bossa virou ‘o VC mais mal falado do Brasil’ – e rechaça a pecha"
+    }
+   ],
+   "ids": [
+    "39ff7f0bce3d"
+   ],
+   "snippet": "",
+   "prescore": 3.0,
+   "headline": "Por que a Bossa virou ‘o VC mais mal falado do Brasil’ – e rechaça a pecha",
+   "category": "empresas",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   },
   {
    "id": "b29fd532e0ef",
@@ -11987,7 +11858,7 @@
   },
   {
    "id": "13f12172ab3a",
-   "title": "Blue Owl Said to Shelve $25 Billion Stack Data Centers Sale",
+   "title": "Blue Owl Said to Shelve $25 Billion Sale of Stack Data Centers",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTA0bVYzM1c2TTJuNVpEUHJuRFdRQkZsWkFBUDdvX0VFa1NUeGtKa2E1UmlqRGwtME92dGVCeDk0Q3Z0NmtYNFZ0OGkyQ29sSjU3aV9ELVlHV3dfQjdCNmlhYjg2ZHhFNm93bWtaV1UzbE5iVl8zdDdtYmd2bEVrNmVwVFlIaWJKQnJZZ1FNam13OUwwc2o3UjlvVEY0NGFYMUNiSlp6S3RLLXRvNWVvblBB?oc=5",
    "published": "2026-12-10T09:47:06+00:00",
    "region": "INTL",
@@ -11995,7 +11866,7 @@
     {
      "source": "Bloomberg",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTA0bVYzM1c2TTJuNVpEUHJuRFdRQkZsWkFBUDdvX0VFa1NUeGtKa2E1UmlqRGwtME92dGVCeDk0Q3Z0NmtYNFZ0OGkyQ29sSjU3aV9ELVlHV3dfQjdCNmlhYjg2ZHhFNm93bWtaV1UzbE5iVl8zdDdtYmd2bEVrNmVwVFlIaWJKQnJZZ1FNam13OUwwc2o3UjlvVEY0NGFYMUNiSlp6S3RLLXRvNWVvblBB?oc=5",
-     "title": "Blue Owl Said to Shelve $25 Billion Stack Data Centers Sale"
+     "title": "Blue Owl Said to Shelve $25 Billion Sale of Stack Data Centers"
     }
    ],
    "ids": [
@@ -12003,7 +11874,7 @@
    ],
    "snippet": "",
    "prescore": 2.8,
-   "headline": "Blue Owl Said to Shelve $25 Billion Stack Data Centers Sale",
+   "headline": "Blue Owl Said to Shelve $25 Billion Sale of Stack Data Centers",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -12012,18 +11883,11 @@
    "interpretation": "",
    "impact": "",
    "sentiment": "neutro",
-   "entities": [
-    "HSBC",
-    "Ida Liu"
-   ],
-   "tags": [
-    "private banking",
-    "HSBC",
-    "wealth"
-   ],
+   "entities": [],
+   "tags": [],
    "is_deal": false,
    "deal": null,
-   "ai": true
+   "ai": false
   },
   {
    "id": "7ae22d8a3a73",
@@ -12251,25 +12115,25 @@
    "ai": true
   },
   {
-   "id": "4b2c2f7765c6",
-   "title": "Trump Media mira imprensa, corretoras de varejo e agentes de IA em estratégia de expansão",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSGQ1cUZoR2JxOEg1UEhqcTd6NEJ3ZmMtUERPd1JwbElaUmI1U0FBRWZJSUJ2RU9DS3Z4SFAyOUhhZmR2U2tkSVBKOGR0UGU2dk5Ia3N5OGFVc24wRmhvVWJtalV6bG85ejBXb1ktQ3NZMnJJMWRvd24ycDA2LVdqbU1ZUmFkYTBoRXFvRFBpX09sZXc1UHNBazYxdHp1VzdSVlZfVmJ2Zzc5ODN6d19EZHJ6SHRnd0trZ0lHMF9BRDExSy1JcWZZckVfcUs0TmJtbFloTV84Zl9oRmtUSEpN0gHuAUFVX3lxTFBZUVloWkpIZHhMbGc5X2dwN0lRR3JPVUsxYWhQNnRyY1Y1UVhuMFJPaXFBQllpYV9SZ2VEMXZrV1ZZbDBRYWR3VXVOU0EwcHJPTmkxaVhoRXZYRC1zR2Q5YktJRmJWTHpEU3g2bDN1ZnI3NUpscGRWdDh3b0tYWFBTb052bE9BbUxRdF9UeEtjYklHZXdMVzZJRjRGS0o5QVBXa1JrQVRheWpFYk9COW9VeEZHVVZ1WlZUS1hXYllVeEhjMG1uZzNUMWF0VEowOGVjckNEMkV2LVMxUnZJd29kTENkTzBHa0N6dm13TkE?oc=5",
-   "published": "2026-12-09T16:14:45+00:00",
+   "id": "b394023c55e9",
+   "title": "Criadora de Assassin’s Creed acerta acordo com Tencent para receber investimento de 448 mi de euros",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZldSa1RWNXBzb1JxWHRHV09hM1lSajRtckhCUExkVmxJa09rSTc0enJxVXVobjZZTTlia3ZFSExfWEZCVDI1MlRIYmpIYk85T3NlYkh6UDUtU0IyQmxUeHlSUGV5eGFYZ0E0NzVPSlNMbUdPcElCYW1taDYxRlh6RzBjTU1GSXhZeFB3RzVxVVhGeGxoYXlGdFJCLWdLNFpjUUFOSWRRbWY4VG85aG5wU2ZxQTZtbzdQWW5LTkQyNktqQmJkbFd1REVSSkoxY0otNFpHa0VqUEFFdVBBUUh4ZWV6SzRvWG9wU0RsVtIB-wFBVV95cUxOVktMaFVTVllrbWEySDNDSHI2b1FRR3BLRHpZZm9vZlVyOWhyeTF3OTNwcEVlYnRvZ016SUpVdk93cFZRZDJJdm0xcEh3SG5qcDhlSmczN1BKQ3VxRmhtc1pVcEtOTGlsQnhVR0hlNWdKNlF0SVlVeThGVENuRkhhRnVWbldWekRCNUl1M2NPMVNBY2NQbjZscXhVUV9jeFM0SFpHTGZmd3I4SXlwQjFJU1Vac0s2TVBWbWx1cWR4T3pQb3F0TzJGaV9mTkQzREJ5bXlnU0I2UlpEUjdfVTVxZGVETFZKRmlwS21oN1pUQlU0eFlLeDdEV21zcw?oc=5",
+   "published": "2026-12-09T18:23:38+00:00",
    "region": "BR",
    "outlets": [
     {
      "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSGQ1cUZoR2JxOEg1UEhqcTd6NEJ3ZmMtUERPd1JwbElaUmI1U0FBRWZJSUJ2RU9DS3Z4SFAyOUhhZmR2U2tkSVBKOGR0UGU2dk5Ia3N5OGFVc24wRmhvVWJtalV6bG85ejBXb1ktQ3NZMnJJMWRvd24ycDA2LVdqbU1ZUmFkYTBoRXFvRFBpX09sZXc1UHNBazYxdHp1VzdSVlZfVmJ2Zzc5ODN6d19EZHJ6SHRnd0trZ0lHMF9BRDExSy1JcWZZckVfcUs0TmJtbFloTV84Zl9oRmtUSEpN0gHuAUFVX3lxTFBZUVloWkpIZHhMbGc5X2dwN0lRR3JPVUsxYWhQNnRyY1Y1UVhuMFJPaXFBQllpYV9SZ2VEMXZrV1ZZbDBRYWR3VXVOU0EwcHJPTmkxaVhoRXZYRC1zR2Q5YktJRmJWTHpEU3g2bDN1ZnI3NUpscGRWdDh3b0tYWFBTb052bE9BbUxRdF9UeEtjYklHZXdMVzZJRjRGS0o5QVBXa1JrQVRheWpFYk9COW9VeEZHVVZ1WlZUS1hXYllVeEhjMG1uZzNUMWF0VEowOGVjckNEMkV2LVMxUnZJd29kTENkTzBHa0N6dm13TkE?oc=5",
-     "title": "Trump Media mira imprensa, corretoras de varejo e agentes de IA em estratégia de expansão"
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZldSa1RWNXBzb1JxWHRHV09hM1lSajRtckhCUExkVmxJa09rSTc0enJxVXVobjZZTTlia3ZFSExfWEZCVDI1MlRIYmpIYk85T3NlYkh6UDUtU0IyQmxUeHlSUGV5eGFYZ0E0NzVPSlNMbUdPcElCYW1taDYxRlh6RzBjTU1GSXhZeFB3RzVxVVhGeGxoYXlGdFJCLWdLNFpjUUFOSWRRbWY4VG85aG5wU2ZxQTZtbzdQWW5LTkQyNktqQmJkbFd1REVSSkoxY0otNFpHa0VqUEFFdVBBUUh4ZWV6SzRvWG9wU0RsVtIB-wFBVV95cUxOVktMaFVTVllrbWEySDNDSHI2b1FRR3BLRHpZZm9vZlVyOWhyeTF3OTNwcEVlYnRvZ016SUpVdk93cFZRZDJJdm0xcEh3SG5qcDhlSmczN1BKQ3VxRmhtc1pVcEtOTGlsQnhVR0hlNWdKNlF0SVlVeThGVENuRkhhRnVWbldWekRCNUl1M2NPMVNBY2NQbjZscXhVUV9jeFM0SFpHTGZmd3I4SXlwQjFJU1Vac0s2TVBWbWx1cWR4T3pQb3F0TzJGaV9mTkQzREJ5bXlnU0I2UlpEUjdfVTVxZGVETFZKRmlwS21oN1pUQlU0eFlLeDdEV21zcw?oc=5",
+     "title": "Criadora de Assassin’s Creed acerta acordo com Tencent para receber investimento de 448 mi de euros"
     }
    ],
    "ids": [
-    "4b2c2f7765c6"
+    "b394023c55e9"
    ],
    "snippet": "",
    "prescore": 2.8,
-   "headline": "Trump Media mira imprensa, corretoras de varejo e agentes de IA em estratégia de expansão",
-   "category": "internacional",
+   "headline": "Criadora de Assassin’s Creed acerta acordo com Tencent para receber investimento de 448 mi de euros",
+   "category": "empresas",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -12440,6 +12304,39 @@
    "ai": true
   },
   {
+   "id": "fee460275143",
+   "title": "AI Selloff Creates Opportunity in Uranium Stocks",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMUVFZHdEanpidWdoT1BCSTVqQW8xa2F1bTVaaTQ1WjY2YWJ4SlFhMUZMcDlKNGZwaEhMOWNWdjZVWG9rNXZWUmlxWHBSZzd6NlcweGdPYWlNSnNpQUwzM3BLVHZBaUFrMGU4WmZfT3NrSDdXdjRFS2FsSXFYcGl1WXJ1SWxLbW9CamYzaGNoOE13WldHMzhLMXpBUQ?oc=5",
+   "published": "2026-12-10T10:30:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMUVFZHdEanpidWdoT1BCSTVqQW8xa2F1bTVaaTQ1WjY2YWJ4SlFhMUZMcDlKNGZwaEhMOWNWdjZVWG9rNXZWUmlxWHBSZzd6NlcweGdPYWlNSnNpQUwzM3BLVHZBaUFrMGU4WmZfT3NrSDdXdjRFS2FsSXFYcGl1WXJ1SWxLbW9CamYzaGNoOE13WldHMzhLMXpBUQ?oc=5",
+     "title": "AI Selloff Creates Opportunity in Uranium Stocks"
+    }
+   ],
+   "ids": [
+    "fee460275143"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "AI Selloff Creates Opportunity in Uranium Stocks",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "1783276a3e11",
    "title": "EU proposes product act to block unsafe goods online",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVm9SYmFJaXNiLXJSSF9BSVZVbjFkb1hnYnpnQTIzdHNON1RtVTB4SUZ5b04wVVFnaF96dzlkWkY3TU1xSWJRQTNSLURpekFnbWFLejJueGIyMUhwMnZVc1hLcUozZ2lULURWNTB1SmJJeDBVVjlmZHB1Ql9pWk9rTE5Lb1hqVndEeFZibVNnN0tpV0tPTzNHTTBUdURLdUdIV2hVWEtNazJ3cGlkUGJJ?oc=5",
@@ -12458,6 +12355,72 @@
    "snippet": "",
    "prescore": 2.6,
    "headline": "EU proposes product act to block unsafe goods online",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "cf5cb4bb33da",
+   "title": "Colombia president says he was target in attack which killed one person",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWkMxNXpKaEdQVy1HVS0tV0VCWTVyUHJ3ODNjTFNiUTliOXpOT1lGSjhVUHNqZ2tBaUFsU2V1TF9Zc2RESTJJMklwenFfbXVyVXc5Z0tMQ0Nla3NGRlZlQUFTQjdibzJKS2tkRkVSbUtodWM5T3k0UGZTMHJNNC1DeC1WN1RfZWwtMzB2Z3lfZUl1WURrMENoQmloMlF2WXdwSGFmLXVRN0NUNnJSdDRmSnc3OVhjRVdhRzdr?oc=5",
+   "published": "2026-12-10T07:01:09+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWkMxNXpKaEdQVy1HVS0tV0VCWTVyUHJ3ODNjTFNiUTliOXpOT1lGSjhVUHNqZ2tBaUFsU2V1TF9Zc2RESTJJMklwenFfbXVyVXc5Z0tMQ0Nla3NGRlZlQUFTQjdibzJKS2tkRkVSbUtodWM5T3k0UGZTMHJNNC1DeC1WN1RfZWwtMzB2Z3lfZUl1WURrMENoQmloMlF2WXdwSGFmLXVRN0NUNnJSdDRmSnc3OVhjRVdhRzdr?oc=5",
+     "title": "Colombia president says he was target in attack which killed one person"
+    }
+   ],
+   "ids": [
+    "cf5cb4bb33da"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Colombia president says he was target in attack which killed one person",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "d6a1e2c45d92",
+   "title": "Munich Re Expects Net Profit to Fall Next Year",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWHYtU3RGSnJKb3IxODB4UDZjYkdlZWRmdk1nXzh4RURURXhCZkh3QUpxVG0xMVVHeUl3TXlkNGxSQmhFQzNHUy1FZmtLVVBqbW9xbDg5VXgzVHY5eGx4aGdzNjluUUN6RG95N0pBTVNSX1JyOENiVy1sTGJnOHVXVEVpSW5qdEdrazMwRDU4MmVVUnBZM1NKbA?oc=5",
+   "published": "2026-12-10T07:01:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWHYtU3RGSnJKb3IxODB4UDZjYkdlZWRmdk1nXzh4RURURXhCZkh3QUpxVG0xMVVHeUl3TXlkNGxSQmhFQzNHUy1FZmtLVVBqbW9xbDg5VXgzVHY5eGx4aGdzNjluUUN6RG95N0pBTVNSX1JyOENiVy1sTGJnOHVXVEVpSW5qdEdrazMwRDU4MmVVUnBZM1NKbA?oc=5",
+     "title": "Munich Re Expects Net Profit to Fall Next Year"
+    }
+   ],
+   "ids": [
+    "d6a1e2c45d92"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Munich Re Expects Net Profit to Fall Next Year",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -12569,22 +12532,17 @@
    "headline": "Ukraine’s Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons",
    "category": "internacional",
    "importance": 2,
-   "importance_reason": "Pouca relevância.",
-   "summary": "A Reuters informa que o Vietnã abre sua maior feira de defesa para buscar papel maior nas cadeias de suprimento de armas.",
-   "involves": "Vietnã.",
-   "interpretation": "Busca de protagonismo.",
-   "impact": "Efeito nulo.",
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
    "sentiment": "neutro",
-   "entities": [
-    "Vietnã"
-   ],
-   "tags": [
-    "Vietnã",
-    "defesa"
-   ],
+   "entities": [],
+   "tags": [],
    "is_deal": false,
    "deal": null,
-   "ai": true
+   "ai": false
   },
   {
    "id": "467634166e68",
@@ -12672,39 +12630,6 @@
    "prescore": 2.6,
    "headline": "Opinion | AI Will Help Your Doctor Sort His Faxes",
    "category": "tech",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "16f6bbd59f5c",
-   "title": "Opinion | Iran’s Regime Isn’t Dead, but Neither Is It ‘Resilient’",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcE9CaDhXLTgwNExhOUhtSTg0Z3pOYXVfeHh5ZVU5dHJRN3VOdVozSE1LZjNaZDdWdEdrRFEtTEJfLUFRS19UQTlkQ2VQWm4taWpYd0lIbWJlLTZoU25wSFNHRmlyN0gwQzcwZDFPeVVDUG1MS3FISkxIUENLUnMtaW5DYWdzZ3NPZWstYlJVMUk?oc=5",
-   "published": "2026-12-09T22:05:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcE9CaDhXLTgwNExhOUhtSTg0Z3pOYXVfeHh5ZVU5dHJRN3VOdVozSE1LZjNaZDdWdEdrRFEtTEJfLUFRS19UQTlkQ2VQWm4taWpYd0lIbWJlLTZoU25wSFNHRmlyN0gwQzcwZDFPeVVDUG1MS3FISkxIUENLUnMtaW5DYWdzZ3NPZWstYlJVMUk?oc=5",
-     "title": "Opinion | Iran’s Regime Isn’t Dead, but Neither Is It ‘Resilient’"
-    }
-   ],
-   "ids": [
-    "16f6bbd59f5c"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Opinion | Iran’s Regime Isn’t Dead, but Neither Is It ‘Resilient’",
-   "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -13270,55 +13195,6 @@
    "ai": true
   },
   {
-   "id": "4d2c615947f1",
-   "title": "Petrobras diz que Logum chegou a 'ponto de inflexão' após anos de prejuízo",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-diz-que-logum-chegou-a-ponto-de-inflexao-apos-anos-de-prejuizo.shtml",
-   "published": "2026-12-09T16:45:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-diz-que-logum-chegou-a-ponto-de-inflexao-apos-anos-de-prejuizo.shtml",
-     "title": "Petrobras diz que Logum chegou a 'ponto de inflexão' após anos de prejuízo"
-    }
-   ],
-   "ids": [
-    "4d2c615947f1"
-   ],
-   "snippet": "A Petrobras afirma que a Logum, empresa de transporte de etanol por dutos que comprou em novembro, já deixou para trás a fase mais pesada de investimentos e vai começar a colher os resultados. Em nota enviada nesta quarta-feira (9), a estatal diz que a companhia está em um \"ponto de inflexão\". Leia mais (12/09/2026 - 13h45)",
-   "prescore": 3.0,
-   "headline": "Petrobras diz que Logum, comprada em novembro, chegou a \"ponto de inflexão\" após anos de prejuízo",
-   "category": "mna",
-   "importance": 6,
-   "importance_reason": "Dá contexto à aquisição recente da Petrobras no setor de logística de etanol.",
-   "summary": "Em nota na quarta (9), a Petrobras afirmou que a Logum, de transporte de etanol por dutos, comprada em novembro, deixou para trás a fase mais pesada de investimentos e está em \"ponto de inflexão\". A empresa vinha de anos de prejuízo.",
-   "involves": "Petrobras, Logum, etanol, dutos.",
-   "interpretation": "Narrativa para justificar a compra; valor e termos não constam do trecho.",
-   "impact": "Reforça a estratégia de diversificação em biocombustíveis e logística da Petrobras.",
-   "sentiment": "positivo",
-   "entities": [
-    "Petrobras",
-    "Logum"
-   ],
-   "tags": [
-    "Petrobras",
-    "Logum",
-    "etanol",
-    "logística"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Petrobras",
-    "target": "Logum",
-    "value": "não divulgado",
-    "stage": "Concluído",
-    "sector": "Logística de etanol (dutos)",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
    "id": "be4224f8f290",
    "title": "Nscale Axes $1.65 Billion Anyscale Deal in Deepening Cash Crunch",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMmlkR3dFVXR5WllWSDlWZVdiYWRIN2VIcFB0cWZuYWQwcUxzcFZQSVVrWHE4SmFnVllrTDg1NnlYTXVUWmMwQjgzRnY2RWZQeHVmMWpZTmRhV3FMSGxGS1pwY19lRHhJLTdtMjl5ZEpYSXFMY1RKYzdhWnh0b0hucXJKWExwV3lhaERmZUdvZEhhTklvcXVZUWNBVTZqdFBHOHNvek9LenNYdjl4TEs2UmdzZW0?oc=5",
@@ -13822,58 +13698,6 @@
    "update": {
     "date": "2026-12-04",
     "from": "Em negociação"
-   }
-  },
-  {
-   "id": "972efe014415",
-   "title": "Samsung compra Modexus por US$ 14,5 bilhões na maior aquisição da história",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNktQSHc4OFc0dm9fdzIzSDUtdUx4OFU5bmRLOFRrTjhCODNzOThJWncxLTlveXA2aVVrQml4X3lENWtnZGxDZUNKUThITEY2MFR5V3ZRangxS0ZkeUNSeFI5aGJpS3Q4ejFRVWQzZEFVc2U5MWw5RFdYZGxNLVRnaHFXOUNESXU3WS1DM3VaZXNvUGV3cEV5Qlg0aDhaUm15WnlpSdIBqgFBVV95cUxOOTlRTnBvbl93NUxXX1lNYllGbXZzSlh2dnAwNEZ6OHM0Vi02bzdjVG4wSkcyRDY3VzhhTDFTRmladVpMWHczWWQ5Umw2am5nb09JMGhZUHJQS05EV25abHZSanFBTUh4VEhZYnFpWmNKeFVNUXQwaTBIdDhMZDlZYUVmams4bFpCQWtIMTIxY2phc3lpYjdrOURRRUtqOGNPRTBhMTdsN2Ntdw?oc=5",
-   "published": "2026-12-09T16:30:44+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "O Rebate",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNktQSHc4OFc0dm9fdzIzSDUtdUx4OFU5bmRLOFRrTjhCODNzOThJWncxLTlveXA2aVVrQml4X3lENWtnZGxDZUNKUThITEY2MFR5V3ZRangxS0ZkeUNSeFI5aGJpS3Q4ejFRVWQzZEFVc2U5MWw5RFdYZGxNLVRnaHFXOUNESXU3WS1DM3VaZXNvUGV3cEV5Qlg0aDhaUm15WnlpSdIBqgFBVV95cUxOOTlRTnBvbl93NUxXX1lNYllGbXZzSlh2dnAwNEZ6OHM0Vi02bzdjVG4wSkcyRDY3VzhhTDFTRmladVpMWHczWWQ5Umw2am5nb09JMGhZUHJQS05EV25abHZSanFBTUh4VEhZYnFpWmNKeFVNUXQwaTBIdDhMZDlZYUVmams4bFpCQWtIMTIxY2phc3lpYjdrOURRRUtqOGNPRTBhMTdsN2Ntdw?oc=5",
-     "title": "Samsung compra Modexus por US$ 14,5 bilhões na maior aquisição da história"
-    }
-   ],
-   "ids": [
-    "972efe014415"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "Samsung compra Modexus por US$ 14,5 bi, diz veículo de fonte única",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Alegação extraordinária em fonte pouco conhecida, sem confirmação.",
-   "summary": "O O Rebate afirma que a Samsung comprou a Modexus por US$ 14,5 bilhões, a maior aquisição da história. Não há outro veículo no lote; tratar com cautela.",
-   "involves": "Samsung, Modexus",
-   "interpretation": "Sem confirmação; pode ser erro ou conteúdo duvidoso.",
-   "impact": "Sem efeito até confirmação.",
-   "sentiment": "neutro",
-   "entities": [
-    "Samsung",
-    "Modexus"
-   ],
-   "tags": [
-    "Samsung",
-    "aquisição",
-    "não confirmado"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Samsung",
-    "target": "Modexus",
-    "value": "US$ 14,5 bilhões (não confirmado)",
-    "stage": "Não confirmado",
-    "sector": "Tecnologia",
-    "advisors": "não divulgado"
-   },
-   "ai": true,
-   "update": {
-    "date": "2026-12-07",
-    "from": "Anunciado"
    }
   },
   {
@@ -14454,6 +14278,169 @@
  ],
  "upcoming": [
   {
+   "id": "7bfe37abee2b",
+   "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
+   "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
+   "published": "2026-12-10T12:04:32+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
+     "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta"
+    }
+   ],
+   "ids": [
+    "7bfe37abee2b"
+   ],
+   "snippet": "Índices futuros dos EUA recuam com perspectivas de altas dos juros The post Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta appeared first on InfoMoney .",
+   "prescore": 5.2,
+   "headline": "Ibovespa hoje: bolsa, dólar e juros na quinta, com futuros dos EUA em queda",
+   "category": "mercados",
+   "importance": 5,
+   "importance_reason": "Cobertura ao vivo do dia, sem fato isolado.",
+   "summary": "Os índices futuros dos EUA recuam com perspectivas de altas dos juros, segundo o InfoMoney.",
+   "involves": "Ibovespa, dólar, juros, futuros dos EUA",
+   "interpretation": "Tom de aversão a risco externo.",
+   "impact": "Pressão no Ibovespa.",
+   "sentiment": "negativo",
+   "entities": [
+    "Ibovespa",
+    "InfoMoney"
+   ],
+   "tags": [
+    "Ibovespa",
+    "dólar",
+    "juros"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "8414cc5a2b45",
+   "title": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0NIMGt2MUFVWkVqaEJJekFRNjE3b3VKeDRRVWsyaGlPbVVwZVNuWlZxUjZkNnVzNHIyX1lCVWdvYlhHWGItV19KYXJQOWdwUnlZZDJpVFNUSWY1UWdmdGVEcEJjdmRkRThabU9hcGVsZVo3RUFOUF9hU3JucWoyazdhSmZVZU1ZaUNvTUx0UzQtTDF4U3EtVFdqQdIBoAFBVV95cUxNbDkxYi1CeXBDQUpkdzRMWkpUdko1VVhqNXM5UGNZYnozTnEybnpNQWNaeXJfemVNTWVxWXFUTlM3akFQbm9lcnYzMlVNRVd6SUpqRUhoZVpodVRIdXBISE9vUHdOZ1h6SXlZRXlXSDhDYTRIMzRtZUxNUTNERmxxUkpwNkV3aWhIQm5wclpLUVFwaUJQWmN2OW05eFN0SjhD?oc=5",
+   "published": "2026-12-10T11:49:24+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0NIMGt2MUFVWkVqaEJJekFRNjE3b3VKeDRRVWsyaGlPbVVwZVNuWlZxUjZkNnVzNHIyX1lCVWdvYlhHWGItV19KYXJQOWdwUnlZZDJpVFNUSWY1UWdmdGVEcEJjdmRkRThabU9hcGVsZVo3RUFOUF9hU3JucWoyazdhSmZVZU1ZaUNvTUx0UzQtTDF4U3EtVFdqQdIBoAFBVV95cUxNbDkxYi1CeXBDQUpkdzRMWkpUdko1VVhqNXM5UGNZYnozTnEybnpNQWNaeXJfemVNTWVxWXFUTlM3akFQbm9lcnYzMlVNRVd6SUpqRUhoZVpodVRIdXBISE9vUHdOZ1h6SXlZRXlXSDhDYTRIMzRtZUxNUTNERmxxUkpwNkV3aWhIQm5wclpLUVFwaUJQWmN2OW05eFN0SjhD?oc=5",
+     "title": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões"
+    },
+    {
+     "source": "SpaceMoney",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTUFBNjd6dS0yODhBaEQ3TVFLaWNaemtpZ25vNWR1YUNiZUt4MmhWU1dDYU9OSlJ4OW05dlFEZjhWUUtqWTJ2b3NaalpDaDFyZjhCUldQaWJnT1g1OVg5ajhPdTJ3ZTQ2R1RVRE1NbXhLa1VvUFFpTmJrRjVlcy1fZkFwX0tIM1ZweGZGLTBOcTNXMWd0Tk90bXVidE1lUHJjNXc?oc=5",
+     "title": "DeepSeek planeja IPO com avaliação de US$ 250 bilhões"
+    },
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/mercados/deepseek-planeja-ipo-mirando-avaliacao-de-us-250-bilhoes/",
+     "title": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões"
+    }
+   ],
+   "ids": [
+    "8414cc5a2b45",
+    "b6e838a3b9e0",
+    "152c8bdf85ac"
+   ],
+   "snippet": "A empresa sediada em Hangzhou pretende apresentar a documentação necessária para sua estreia na Bolsa de Valores de Xangai no início de fevereiro do próximo ano The post DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões appeared first on InfoMoney .",
+   "prescore": 6.9,
+   "headline": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões",
+   "category": "mna",
+   "importance": 4,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A empresa sediada em Hangzhou pretende apresentar a documentação necessária para sua estreia na Bolsa de Valores de Xangai no início de fevereiro do próximo ano The post DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "973df21bc2ca",
+   "title": "Dólar abre em alta, de olho em inflação dos EUA e pacote fiscal no Congresso",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/dolar-ibovespa.ghtml",
+   "published": "2026-12-10T12:00:20+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/10/dolar-ibovespa.ghtml",
+     "title": "Dólar abre em alta, de olho em inflação dos EUA e pacote fiscal no Congresso"
+    }
+   ],
+   "ids": [
+    "973df21bc2ca"
+   ],
+   "snippet": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país. O dólar abriu a sessão desta quinta-feira (10) em alta, com avanço de 0,55% perto das 9h, cotado a R$ 5,7176. Já as negociações do Ibovespa, principal índice da bolsa brasileira, começam às 10h. Os novos dados de inflação dos Estados Unidos estão entre os principais",
+   "prescore": 6.8,
+   "headline": "Dólar abre em alta, de olho em inflação dos EUA e pacote fiscal no Congresso",
+   "category": "mercados",
+   "importance": 4,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país. O dólar abriu a sessão desta quinta-feira (10) em alta, com avanço",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "0e97e80e1f9a",
+   "title": "Governo Lula prorroga desoneração de etanol e gasolina até 31 de dezembro",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-prorroga-desoneracao-de-etanol-e-gasolina-ate-31-de-dezembro.shtml",
+   "published": "2026-12-10T11:07:19+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-prorroga-desoneracao-de-etanol-e-gasolina-ate-31-de-dezembro.shtml",
+     "title": "Governo Lula prorroga desoneração de etanol e gasolina até 31 de dezembro"
+    },
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/governo-prorroga-ate-31-de-dezembro-desoneracao-da-gasolina-e-do-etanol-com-uma-excecao-mlem/",
+     "title": "Governo prorroga até 31 de dezembro desoneração da gasolina e do etanol com uma exceção"
+    },
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/10/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-o-final-de-2026.ghtml",
+     "title": "Governo prorroga desoneração da gasolina e etanol até o final de 2026"
+    }
+   ],
+   "ids": [
+    "0e97e80e1f9a",
+    "95f5802e6d5f",
+    "6451cdbed3d3"
+   ],
+   "snippet": "O governo Luiz Inácio Lula da Silva (PT) prorrogou a desoneração da gasolina e do etanol até 31 de dezembro, em decreto publicado nesta quinta-feira (10) no Diário Oficial da União. O impacto orçamentário conjunto das ações é de R$ 2,44 bilhões. Leia mais (12/10/2026 - 09h01)",
+   "prescore": 6.0,
+   "headline": "Governo Lula prorroga desoneração de etanol e gasolina até 31 de dezembro",
+   "category": "mercados",
+   "importance": 4,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O governo Luiz Inácio Lula da Silva (PT) prorrogou a desoneração da gasolina e do etanol até 31 de dezembro, em decreto publicado nesta quinta-feira (10) no Diário Oficial da União. O impacto orçamentário conjunto das ações é de R$ 2,44 bilhões. Leia mais (12/10/2026 - 09h01)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "8e8ef3ad01ed",
    "title": "Bancos esperam mais aumentos dos juros nos EUA no próximo ano",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bancos-esperam-mais-aumentos-dos-juros-nos-eua-no-proximo-ano.shtml",
@@ -14487,28 +14474,94 @@
    "ai": false
   },
   {
-   "id": "152c8bdf85ac",
-   "title": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões",
-   "link": "https://www.infomoney.com.br/mercados/deepseek-planeja-ipo-mirando-avaliacao-de-us-250-bilhoes/",
-   "published": "2026-12-10T11:49:24+00:00",
+   "id": "ad1d0a12cb83",
+   "title": "DeepSeek prepara IPO na Bolsa de Xangai com meta de US$ 250 bilhões",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ2tJcmFNd1NGcUVrWW84UkotNWUtSlpGMTkzOE5XY0pHOGwtZDA1VDE2a3B1V3oxeXM2Vm1kSHZYM0p2MTRadEVxLVlRMmJLYUJ5Umx0bjdiaUt4TUl4c0pOX1V5eHJUVEZ3eVRhZnFCTkNISWtoWUNrY3dOOXdlbg?oc=5",
+   "published": "2026-12-10T11:57:24+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Imprensa 24h",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ2tJcmFNd1NGcUVrWW84UkotNWUtSlpGMTkzOE5XY0pHOGwtZDA1VDE2a3B1V3oxeXM2Vm1kSHZYM0p2MTRadEVxLVlRMmJLYUJ5Umx0bjdiaUt4TUl4c0pOX1V5eHJUVEZ3eVRhZnFCTkNISWtoWUNrY3dOOXdlbg?oc=5",
+     "title": "DeepSeek prepara IPO na Bolsa de Xangai com meta de US$ 250 bilhões"
+    }
+   ],
+   "ids": [
+    "ad1d0a12cb83"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "DeepSeek prepara IPO na Bolsa de Xangai com meta de US$ 250 bilhões",
+   "category": "mna",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "b2d987e74d76",
+   "title": "Ibovespa Futuro recua após decisões de juros e antes de inflação nos EUA",
+   "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-apos-decisoes-de-juros-e-antes-de-inflacao-nos-eua/",
+   "published": "2026-12-10T12:14:33+00:00",
    "region": "BR",
    "outlets": [
     {
      "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/mercados/deepseek-planeja-ipo-mirando-avaliacao-de-us-250-bilhoes/",
-     "title": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões"
+     "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-apos-decisoes-de-juros-e-antes-de-inflacao-nos-eua/",
+     "title": "Ibovespa Futuro recua após decisões de juros e antes de inflação nos EUA"
     }
    ],
    "ids": [
-    "152c8bdf85ac"
+    "b2d987e74d76"
    ],
-   "snippet": "A empresa sediada em Hangzhou pretende apresentar a documentação necessária para sua estreia na Bolsa de Valores de Xangai no início de fevereiro do próximo ano The post DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões appeared first on InfoMoney .",
+   "snippet": "BC reiterou avaliação de um aumento significativo das incertezas em torno do seu cenário base The post Ibovespa Futuro recua após decisões de juros e antes de inflação nos EUA appeared first on InfoMoney .",
    "prescore": 5.2,
-   "headline": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões",
+   "headline": "Ibovespa Futuro recua após decisões de juros e antes de inflação nos EUA",
+   "category": "mercados",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "BC reiterou avaliação de um aumento significativo das incertezas em torno do seu cenário base The post Ibovespa Futuro recua após decisões de juros e antes de inflação nos EUA appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "85d490c29edd",
+   "title": "Helius Provides Update Regarding the Acquisition of the Serra Pelada Project",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMVU4Mjdtb2tRODh1cTlaM20xYzJIeDBBQjRtTDFxbWhsLVU5RzRMVVhCbTBvcUJCWFBkT1QwR3BPeUptbTNPWjAtd3JCVzZ4Q0lfLUJuNWk0Qm1MVVZuVzJMTG9TSnh0eVBzdjBnZFQ2cXpBUzB6YXJfdmhDMUJRaTVHZEpqaG5JOGs0UjR2N3BWWXFaNHdMV0xBRzBpMTNFOHRHVVlXeGhFQWltR0p3SjFOVWFwbTdWY3JFUw?oc=5",
+   "published": "2026-12-10T12:00:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "TMX Newsfile",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMVU4Mjdtb2tRODh1cTlaM20xYzJIeDBBQjRtTDFxbWhsLVU5RzRMVVhCbTBvcUJCWFBkT1QwR3BPeUptbTNPWjAtd3JCVzZ4Q0lfLUJuNWk0Qm1MVVZuVzJMTG9TSnh0eVBzdjBnZFQ2cXpBUzB6YXJfdmhDMUJRaTVHZEpqaG5JOGs0UjR2N3BWWXFaNHdMV0xBRzBpMTNFOHRHVVlXeGhFQWltR0p3SjFOVWFwbTdWY3JFUw?oc=5",
+     "title": "Helius Provides Update Regarding the Acquisition of the Serra Pelada Project"
+    }
+   ],
+   "ids": [
+    "85d490c29edd"
+   ],
+   "snippet": "",
+   "prescore": 5.2,
+   "headline": "Helius Provides Update Regarding the Acquisition of the Serra Pelada Project",
    "category": "mna",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "A empresa sediada em Hangzhou pretende apresentar a documentação necessária para sua estreia na Bolsa de Valores de Xangai no início de fevereiro do próximo ano The post DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões appeared first on InfoMoney .",
+   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14652,6 +14705,78 @@
    "ai": false
   },
   {
+   "id": "cd5c442b6fbf",
+   "title": "Bitcoin (BTC) cai mais de 1% após Fed subir juros e ‘medo quântico’ pressionar cotações; veja preços das criptomoedas hoje",
+   "link": "https://www.moneytimes.com.br/bitcoin-btc-cai-mais-de-1-apos-fed-subir-juros-e-medo-quantico-pressionar-cotacoes-veja-precos-das-criptomoedas-hoje-rens/",
+   "published": "2026-12-10T12:06:12+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/bitcoin-btc-cai-mais-de-1-apos-fed-subir-juros-e-medo-quantico-pressionar-cotacoes-veja-precos-das-criptomoedas-hoje-rens/",
+     "title": "Bitcoin (BTC) cai mais de 1% após Fed subir juros e ‘medo quântico’ pressionar cotações; veja preços das criptomoedas hoje"
+    }
+   ],
+   "ids": [
+    "cd5c442b6fbf"
+   ],
+   "snippet": "O bitcoin (BTC) é negociado em queda de 1,26% nas últimas 24 horas, cotado a US$ 47.794,00. Entre as principais criptomoedas, o ethereum (ETH) sobe 1,63%, a US$ 1.462,05, enquanto a solana (SOL) cai 1,08%, a US$ 59,62. Já o XRP avança 0,30%, a US$ 0,799364, e o Tether (USDT) opera estável a US$ 0,999687. […]",
+   "prescore": 3.8,
+   "headline": "Bitcoin (BTC) cai mais de 1% após Fed subir juros e ‘medo quântico’ pressionar cotações; veja preços das criptomoedas hoje",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O bitcoin (BTC) é negociado em queda de 1,26% nas últimas 24 horas, cotado a US$ 47.794,00. Entre as principais criptomoedas, o ethereum (ETH) sobe 1,63%, a US$ 1.462,05, enquanto a solana (SOL) cai 1,08%, a US$ 59,62. Já o XRP avança 0,30%, a US$ 0,799364, e o Tether (USDT) opera estável a US$ 0,999687. […]",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "4857e6a5bea3",
+   "title": "Entre taxação e desconto na bolsa, BTG recalibra carteira de fundos para geração de renda; veja os escolhidos",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQmRMRUJwODBrQVI1V0s0NGVpSWp1aXFnRmVtV1l2a24wZ3dpZ1JzTVQxaHEyU2VvNlJXeDByZVg0aUVXTXJYdzF5anpvY295a2FrWjBsenl1VjRhN2l4a1RWeGczSnF6b3RfYVVEZ0Z3WkVDcHFEb0dKNFRlV0EtNWFRbjNIa1VNY1gxeEFaX3lsalJ4TEotYmUteWlHNWo3UW9IczRTcmVaeUpQdlFUWmkyY2dVeVJvRHo2THZTaXNqWjNIc0Zmb2dnNUxnN3oxNnNBMmwzbGhkRlk0aF8yWFFxUE5TM2dsQUFtTmNrYlZBX1A3UjROaUdsQmtEZw?oc=5",
+   "published": "2026-12-10T12:14:30+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Seu Dinheiro",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQmRMRUJwODBrQVI1V0s0NGVpSWp1aXFnRmVtV1l2a24wZ3dpZ1JzTVQxaHEyU2VvNlJXeDByZVg0aUVXTXJYdzF5anpvY295a2FrWjBsenl1VjRhN2l4a1RWeGczSnF6b3RfYVVEZ0Z3WkVDcHFEb0dKNFRlV0EtNWFRbjNIa1VNY1gxeEFaX3lsalJ4TEotYmUteWlHNWo3UW9IczRTcmVaeUpQdlFUWmkyY2dVeVJvRHo2THZTaXNqWjNIc0Zmb2dnNUxnN3oxNnNBMmwzbGhkRlk0aF8yWFFxUE5TM2dsQUFtTmNrYlZBX1A3UjROaUdsQmtEZw?oc=5",
+     "title": "Entre taxação e desconto na bolsa, BTG recalibra carteira de fundos para geração de renda; veja os escolhidos"
+    },
+    {
+     "source": "Seu Dinheiro",
+     "link": "https://www.seudinheiro.com/2026/bolsa-dolar/entre-ameaca-de-taxacao-e-descontos-na-bolsa-btg-recalibra-carteira-de-fundos-para-geracao-de-renda-veja-os-escolhidos-igdl/",
+     "title": "Entre taxação e desconto na bolsa, BTG recalibra carteira de fundos para geração de renda; veja os escolhidos"
+    }
+   ],
+   "ids": [
+    "4857e6a5bea3",
+    "606e13e93dc9"
+   ],
+   "snippet": "Banco ajusta seleção recomendada de fundos listados para dezembro, com entrada de BTLG11 e mudanças nas posições de outros ativos The post Entre taxação e desconto na bolsa, BTG recalibra carteira de fundos para geração de renda; veja os escolhidos appeared first on Seu Dinheiro .",
+   "prescore": 3.4,
+   "headline": "Entre taxação e desconto na bolsa, BTG recalibra carteira de fundos para geração de renda; veja os escolhidos",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Banco ajusta seleção recomendada de fundos listados para dezembro, com entrada de BTLG11 e mudanças nas posições de outros ativos The post Entre taxação e desconto na bolsa, BTG recalibra carteira de fundos para geração de renda; veja os escolhidos appeared first on Seu Dinheiro .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "0fc9dc8b487d",
    "title": "Puzder: EU Trade Tool Won’t Be Weaponized Against US",
    "link": "https://www.bloomberg.com/news/videos/2026-12-10/puzder-eu-trade-tool-won-t-be-weaponized-against-us-video",
@@ -14685,34 +14810,28 @@
    "ai": false
   },
   {
-   "id": "95f5802e6d5f",
-   "title": "Governo prorroga até 31 de dezembro desoneração da gasolina e do etanol com uma exceção",
-   "link": "https://www.moneytimes.com.br/governo-prorroga-ate-31-de-dezembro-desoneracao-da-gasolina-e-do-etanol-com-uma-excecao-mlem/",
-   "published": "2026-12-10T11:07:19+00:00",
+   "id": "bb04e3865c22",
+   "title": "Mercedes troca CFO, reformula comando e muda estratégia para tentar crescer na China",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmR5cllHcFgzZ2llLS0yZ3AxOTV2V2xzVGRKNS1Dc01GZXpDdk5jZWVPMlpWRjVGM0VMYzlnTTkyRnpieDdlRFhqTGdvYW1HR2dQcDVUUldsQzlhblA5cHVmUmlBTXRfeFluend2aVNsd01YNjNLMW5QdnJvSHZuLXRfZnc0cEU3di1NUHB2eDAxZkVtTXlsaS1oQmsyNmJ5TWhSbHg1bU05cFhrazFQNTZ0ZDlnWDdjV2dJMDl4djk1aHp2MXfSAdoBQVVfeXFMUHVyQ2N1TTZ5RENvdXRlWkYwUk82aDlka0RjS1d5OG9wMThOUzZaTmhHb25JUi1yVFRWOEFMaEl5STVWS3htblVQbjk3QTRwcmNWby1YbEM2N0hvNGNBSTMxMzY1d3BVc0pNMnBHb2F1allDSndTaWZrbjVuSC1DS3hPVEx3SGZNRmdLVTltVlNJQXVVd005N2dkRkNNNldEbjFtMUpHZlpyc2lmcUMxN0hscjlKRUdTbnZpOEpVeWFSM3AyVkFvS1FUVzZ6alRVdU94SWt0WmpSUXc?oc=5",
+   "published": "2026-12-10T11:52:37+00:00",
    "region": "BR",
    "outlets": [
     {
-     "source": "Money Times",
-     "link": "https://www.moneytimes.com.br/governo-prorroga-ate-31-de-dezembro-desoneracao-da-gasolina-e-do-etanol-com-uma-excecao-mlem/",
-     "title": "Governo prorroga até 31 de dezembro desoneração da gasolina e do etanol com uma exceção"
-    },
-    {
-     "source": "g1",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/10/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-o-final-de-2026.ghtml",
-     "title": "Governo prorroga desoneração da gasolina e etanol até o final de 2026"
+     "source": "Bloomberg Línea",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmR5cllHcFgzZ2llLS0yZ3AxOTV2V2xzVGRKNS1Dc01GZXpDdk5jZWVPMlpWRjVGM0VMYzlnTTkyRnpieDdlRFhqTGdvYW1HR2dQcDVUUldsQzlhblA5cHVmUmlBTXRfeFluend2aVNsd01YNjNLMW5QdnJvSHZuLXRfZnc0cEU3di1NUHB2eDAxZkVtTXlsaS1oQmsyNmJ5TWhSbHg1bU05cFhrazFQNTZ0ZDlnWDdjV2dJMDl4djk1aHp2MXfSAdoBQVVfeXFMUHVyQ2N1TTZ5RENvdXRlWkYwUk82aDlka0RjS1d5OG9wMThOUzZaTmhHb25JUi1yVFRWOEFMaEl5STVWS3htblVQbjk3QTRwcmNWby1YbEM2N0hvNGNBSTMxMzY1d3BVc0pNMnBHb2F1allDSndTaWZrbjVuSC1DS3hPVEx3SGZNRmdLVTltVlNJQXVVd005N2dkRkNNNldEbjFtMUpHZlpyc2lmcUMxN0hscjlKRUdTbnZpOEpVeWFSM3AyVkFvS1FUVzZ6alRVdU94SWt0WmpSUXc?oc=5",
+     "title": "Mercedes troca CFO, reformula comando e muda estratégia para tentar crescer na China"
     }
    ],
    "ids": [
-    "95f5802e6d5f",
-    "6451cdbed3d3"
+    "bb04e3865c22"
    ],
-   "snippet": "O governo prorrogou a desoneração da gasolina e do etanol até 31 de dezembro, de acordo com decreto publicado no Diário Oficial desta quinta-feira (10). A medida dá, assim, continuidade à redução que vigorava de 10 de setembro a 9 de dezembro de 2026. De acordo com o decreto, foram prorrogados os prazos de redução […]",
-   "prescore": 3.3,
-   "headline": "Governo prorroga até 31 de dezembro desoneração da gasolina e do etanol com uma exceção",
-   "category": "politica",
+   "snippet": "",
+   "prescore": 3.2,
+   "headline": "Mercedes troca CFO, reformula comando e muda estratégia para tentar crescer na China",
+   "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "O governo prorrogou a desoneração da gasolina e do etanol até 31 de dezembro, de acordo com decreto publicado no Diário Oficial desta quinta-feira (10). A medida dá, assim, continuidade à redução que vigorava de 10 de setembro a 9 de dezembro de 2026. De acordo com o decreto, foram prorrogados os prazos de redução […]",
+   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14746,6 +14865,39 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Solenidade oficializa o resultado das urnas The post TSE diploma Lula e Alckmin em cerimônia que precede a posse do próximo mandato appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "7fcc0880343c",
+   "title": "Camilo Santana volta atrás e avisa que vai tirar mudança sobre folga na escala 5x2 da PEC do ajuste fiscal",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camilo-santana-volta-atras-e-avisa-que-vai-tirar-mudanca-sobre-folga-na-escala-5x2-do-pec-do-ajuste-fiscal.shtml",
+   "published": "2026-12-10T11:51:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camilo-santana-volta-atras-e-avisa-que-vai-tirar-mudanca-sobre-folga-na-escala-5x2-do-pec-do-ajuste-fiscal.shtml",
+     "title": "Camilo Santana volta atrás e avisa que vai tirar mudança sobre folga na escala 5x2 da PEC do ajuste fiscal"
+    }
+   ],
+   "ids": [
+    "7fcc0880343c"
+   ],
+   "snippet": "O senador Camilo Santana (PT-CE), líder do partido do presidente Lula no Senado, retirou da PEC (proposta de emenda à Constituição) do ajuste fiscal o trecho que propunha alterar o fim da escala 6x1 e determinar que o descanso semanal extra não será mais remunerado. Leia mais (12/10/2026 - 08h51)",
+   "prescore": 3.0,
+   "headline": "Camilo Santana volta atrás e avisa que vai tirar mudança sobre folga na escala 5x2 da PEC do ajuste fiscal",
+   "category": "macro",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O senador Camilo Santana (PT-CE), líder do partido do presidente Lula no Senado, retirou da PEC (proposta de emenda à Constituição) do ajuste fiscal o trecho que propunha alterar o fim da escala 6x1 e determinar que o descanso semanal extra não será mais remunerado. Leia mais (12/10/2026 - 08h51)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14892,7 +15044,7 @@
    "id": "bfbc672a8d60",
    "title": "Putin vows to expand Crimea corridor and fortify Kaliningrad",
    "link": "https://www.ft.com/content/2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c?syn-25a6b1a6=1",
-   "published": "2026-12-10T11:31:49+00:00",
+   "published": "2026-12-10T12:02:39+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -14911,6 +15063,39 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Russian president issues veiled nuclear threat to European countries and brings up fake call between Andy Burnham and Emmanuel Macron",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "ce5ac56f8c45",
+   "title": "’Tis the Season to Scoop Up Losing Stocks",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV09lMVREam95Z0s0V0FWV3BEY1JqUFY2MG80WVZib1hhQmRzX2tuaWRHM3M3OVl1WGNUS3FhaDh5ZHdnMnBMNnZoejNzNGo4QzlGeFVGQWJ1RkJYamZzUUVsVUhYX0RYanEteWdOX3hZNl9Sd2toU3QzR0F4dWdDQjI4em9KaEJSTUxCbw?oc=5",
+   "published": "2026-12-10T11:32:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV09lMVREam95Z0s0V0FWV3BEY1JqUFY2MG80WVZib1hhQmRzX2tuaWRHM3M3OVl1WGNUS3FhaDh5ZHdnMnBMNnZoejNzNGo4QzlGeFVGQWJ1RkJYamZzUUVsVUhYX0RYanEteWdOX3hZNl9Sd2toU3QzR0F4dWdDQjI4em9KaEJSTUxCbw?oc=5",
+     "title": "’Tis the Season to Scoop Up Losing Stocks"
+    }
+   ],
+   "ids": [
+    "ce5ac56f8c45"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "’Tis the Season to Scoop Up Losing Stocks",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15021,6 +15206,72 @@
    "ai": false
   },
   {
+   "id": "979a7378d8e1",
+   "title": "Republican Divide Emerges over Jensen Huang",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/republican-divide-emerges-over-jensen-huang",
+   "published": "2026-12-10T12:14:26+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/republican-divide-emerges-over-jensen-huang",
+     "title": "Republican Divide Emerges over Jensen Huang"
+    }
+   ],
+   "ids": [
+    "979a7378d8e1"
+   ],
+   "snippet": "Key party figures are split over national security, economic concerns.",
+   "prescore": 2.4,
+   "headline": "Republican Divide Emerges over Jensen Huang",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Key party figures are split over national security, economic concerns.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "61fd404696c1",
+   "title": "Putin Says Trump Asked Him Not to Seize Former Coca-Cola Bottler",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/putin-says-trump-asked-him-not-to-seize-former-coca-cola-bottler",
+   "published": "2026-12-10T11:53:20+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-10/putin-says-trump-asked-him-not-to-seize-former-coca-cola-bottler",
+     "title": "Putin Says Trump Asked Him Not to Seize Former Coca-Cola Bottler"
+    }
+   ],
+   "ids": [
+    "61fd404696c1"
+   ],
+   "snippet": "Vladimir Putin said Donald Trump intervened to ask him not to seize Russian assets of a former Coca-Cola bottler and put them under temporary management.",
+   "prescore": 2.4,
+   "headline": "Putin Says Trump Asked Him Not to Seize Former Coca-Cola Bottler",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Vladimir Putin said Donald Trump intervened to ask him not to seize Russian assets of a former Coca-Cola bottler and put them under temporary management.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "401718231742",
    "title": "Macron Urges Use of European AI Frontier Models for Defense",
    "link": "https://www.bloomberg.com/news/articles/2026-12-10/macron-urges-use-of-european-ai-frontier-models-for-defense",
@@ -15076,6 +15327,138 @@
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "7f361ac13eea",
+   "title": "Setor de serviços recua 0,3% em outubro e frustra projeções do mercado",
+   "link": "https://www.infomoney.com.br/economia/setor-de-servicos-recua-03-em-outubro-e-frustra-projecoes-do-mercado/",
+   "published": "2026-12-10T12:12:43+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/economia/setor-de-servicos-recua-03-em-outubro-e-frustra-projecoes-do-mercado/",
+     "title": "Setor de serviços recua 0,3% em outubro e frustra projeções do mercado"
+    }
+   ],
+   "ids": [
+    "7f361ac13eea"
+   ],
+   "snippet": "A projeção de economistas consultados pela Reuters era de alta de 0,1% na base mensal e queda de 0,6% na comparação anual The post Setor de serviços recua 0,3% em outubro e frustra projeções do mercado appeared first on InfoMoney .",
+   "prescore": 2.2,
+   "headline": "Setor de serviços recua 0,3% em outubro e frustra projeções do mercado",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A projeção de economistas consultados pela Reuters era de alta de 0,1% na base mensal e queda de 0,6% na comparação anual The post Setor de serviços recua 0,3% em outubro e frustra projeções do mercado appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "beed294de142",
+   "title": "Honda troca CEO e redefine estratégia após prejuízo histórico com aposta em elétricos",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTnRveVowWkwxcXZ6YUwxdXMzcy03a09hR1JuMEdXUkw4bjA1S0JpOXEzVlZ1R0NLRnFLWHhZSHk1bXlGcFQyTDg4ek9hOGVZSE5xa1JJUHBfRXh2QzJsRU9vNWdUVDN3aWpqQmVzeDk0cWx0QWlzclN3Z0FmZGo3VFJFRjZ3and6WmpHQWsyS29reEpuR0I5bWlNRFFFNWlnbjZEQ2pITkFPUGRCZVc4UWFBMGlmMjZNMzc4ay1JX0JMY0dpcnpYVNIB3AFBVV95cUxOME4yTkNnNjluYnpIbEd2ZlpYbm1rTFhZTzdtcURkTzJnaVAyNVU3YzFEeGtKYjNWSU84UG83eVhiOFdfSDNxa1E3S1dNTXRRVndBdnFfZllnamhWMzZyLWhZXzkxS2kyNngxVmg0Vm14aWVuaktOWU81LXFVUXpxMDBPUUgyZHZkSy1DbHhvTWN2eUs4c01VbGo1Q1FGY1VMZTNteG1lTGFsemU1V0dTUVRqQXRCNnlaNDJuTlFHalpKd1Z4Tjg5aU5kQ1pwMFB6QjdFLU0weG5Hc3FK?oc=5",
+   "published": "2026-12-10T12:03:36+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Bloomberg Línea",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTnRveVowWkwxcXZ6YUwxdXMzcy03a09hR1JuMEdXUkw4bjA1S0JpOXEzVlZ1R0NLRnFLWHhZSHk1bXlGcFQyTDg4ek9hOGVZSE5xa1JJUHBfRXh2QzJsRU9vNWdUVDN3aWpqQmVzeDk0cWx0QWlzclN3Z0FmZGo3VFJFRjZ3and6WmpHQWsyS29reEpuR0I5bWlNRFFFNWlnbjZEQ2pITkFPUGRCZVc4UWFBMGlmMjZNMzc4ay1JX0JMY0dpcnpYVNIB3AFBVV95cUxOME4yTkNnNjluYnpIbEd2ZlpYbm1rTFhZTzdtcURkTzJnaVAyNVU3YzFEeGtKYjNWSU84UG83eVhiOFdfSDNxa1E3S1dNTXRRVndBdnFfZllnamhWMzZyLWhZXzkxS2kyNngxVmg0Vm14aWVuaktOWU81LXFVUXpxMDBPUUgyZHZkSy1DbHhvTWN2eUs4c01VbGo1Q1FGY1VMZTNteG1lTGFsemU1V0dTUVRqQXRCNnlaNDJuTlFHalpKd1Z4Tjg5aU5kQ1pwMFB6QjdFLU0weG5Hc3FK?oc=5",
+     "title": "Honda troca CEO e redefine estratégia após prejuízo histórico com aposta em elétricos"
+    }
+   ],
+   "ids": [
+    "beed294de142"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Honda troca CEO e redefine estratégia após prejuízo histórico com aposta em elétricos",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "f9deab67c1eb",
+   "title": "Eve Air Mobility demos eVTOL prototype for BNDES in Brazil",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRTU5d2lWLWNINV9BWEN6eU5WeDdPREVic3BqT0N4NThCeDV2YldsUWtsWFRSTEY3dmRuaFRqbnpFVlJsLVFxbmx2Ylc5Ujk1Nk5Zcmp0ZFNrX3BBbXRHQUZraExYYm05QjNQdC14b1RGYnNOT0RpR0hxWVlMSzJwMDBWVkpYUjVEOVY3NHVXdG4?oc=5",
+   "published": "2026-12-10T12:02:02+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "The Fintech Times",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRTU5d2lWLWNINV9BWEN6eU5WeDdPREVic3BqT0N4NThCeDV2YldsUWtsWFRSTEY3dmRuaFRqbnpFVlJsLVFxbmx2Ylc5Ujk1Nk5Zcmp0ZFNrX3BBbXRHQUZraExYYm05QjNQdC14b1RGYnNOT0RpR0hxWVlMSzJwMDBWVkpYUjVEOVY3NHVXdG4?oc=5",
+     "title": "Eve Air Mobility demos eVTOL prototype for BNDES in Brazil"
+    }
+   ],
+   "ids": [
+    "f9deab67c1eb"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Eve Air Mobility demos eVTOL prototype for BNDES in Brazil",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "f7e025cd1ee4",
+   "title": "Camilo recua e tira jabuti da PEC do ajuste fiscal que mudava pagamento da escala 5×2",
+   "link": "https://www.infomoney.com.br/politica/camilo-recua-e-tira-jabuti-da-pec-do-ajuste-fiscal-que-mudava-pagamento-da-escala-5x2/",
+   "published": "2026-12-10T11:54:04+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/politica/camilo-recua-e-tira-jabuti-da-pec-do-ajuste-fiscal-que-mudava-pagamento-da-escala-5x2/",
+     "title": "Camilo recua e tira jabuti da PEC do ajuste fiscal que mudava pagamento da escala 5×2"
+    }
+   ],
+   "ids": [
+    "f7e025cd1ee4"
+   ],
+   "snippet": "Parlmentar alegou que trecho de relatório buscava dar 'segurança jurídica a setores específicos da economia' The post Camilo recua e tira jabuti da PEC do ajuste fiscal que mudava pagamento da escala 5×2 appeared first on InfoMoney .",
+   "prescore": 2.2,
+   "headline": "Camilo recua e tira jabuti da PEC do ajuste fiscal que mudava pagamento da escala 5×2",
+   "category": "macro",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Parlmentar alegou que trecho de relatório buscava dar 'segurança jurídica a setores específicos da economia' The post Camilo recua e tira jabuti da PEC do ajuste fiscal que mudava pagamento da escala 5×2 appeared first on InfoMoney .",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15219,28 +15602,28 @@
    "ai": false
   },
   {
-   "id": "d044f6e5e4fb",
-   "title": "Fachin arquiva investigação contra Bolsonaro por vazamento de inquérito da PF",
-   "link": "https://www.infomoney.com.br/politica/fachin-arquiva-investigacao-contra-bolsonaro-por-vazamento-de-inquerito-da-pf/",
-   "published": "2026-12-10T11:25:24+00:00",
-   "region": "BR",
+   "id": "3d644b1a36ac",
+   "title": "'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+   "link": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+   "published": "2026-12-10T12:12:44+00:00",
+   "region": "INTL",
    "outlets": [
     {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/politica/fachin-arquiva-investigacao-contra-bolsonaro-por-vazamento-de-inquerito-da-pf/",
-     "title": "Fachin arquiva investigação contra Bolsonaro por vazamento de inquérito da PF"
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+     "title": "'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt"
     }
    ],
    "ids": [
-    "d044f6e5e4fb"
+    "3d644b1a36ac"
    ],
-   "snippet": "O arquivamento atende pedido da Procuradoria-Geral da República (PGR), sob o argumento que o Ministério Público Federal já avaliou os fatos no âmbito da ação penal da trama golpista The post Fachin arquiva investigação contra Bolsonaro por vazamento de inquérito da PF appeared first on InfoMoney .",
-   "prescore": 2.2,
-   "headline": "Fachin arquiva investigação contra Bolsonaro por vazamento de inquérito da PF",
+   "snippet": "\"Assassin's Creed\" maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
+   "prescore": 2.0,
+   "headline": "'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
    "category": "internacional",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "O arquivamento atende pedido da Procuradoria-Geral da República (PGR), sob o argumento que o Ministério Público Federal já avaliou os fatos no âmbito da ação penal da trama golpista The post Fachin arquiva investigação contra Bolsonaro por vazamento de inquérito da PF appeared first on InfoMoney .",
+   "summary": "\"Assassin's Creed\" maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15252,28 +15635,28 @@
    "ai": false
   },
   {
-   "id": "95063d44c1c7",
-   "title": "Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje",
-   "link": "https://www.infomoney.com.br/mercados/klabin-petroreconcavo-tupy-romi-hypera-e-mais-acoes-para-acompanhar-hoje/",
-   "published": "2026-12-10T11:21:16+00:00",
-   "region": "BR",
+   "id": "c116a397e92a",
+   "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+   "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+   "published": "2026-12-10T12:02:22+00:00",
+   "region": "INTL",
    "outlets": [
     {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/mercados/klabin-petroreconcavo-tupy-romi-hypera-e-mais-acoes-para-acompanhar-hoje/",
-     "title": "Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje"
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+     "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain"
     }
    ],
    "ids": [
-    "95063d44c1c7"
+    "c116a397e92a"
    ],
-   "snippet": "Confira os principais destaques do noticiário corporativo desta quinta-feira The post Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje appeared first on InfoMoney .",
-   "prescore": 2.2,
-   "headline": "Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje",
-   "category": "mercados",
+   "snippet": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
+   "prescore": 2.0,
+   "headline": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+   "category": "tech",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Confira os principais destaques do noticiário corporativo desta quinta-feira The post Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje appeared first on InfoMoney .",
+   "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15285,28 +15668,94 @@
    "ai": false
   },
   {
-   "id": "27c298527531",
-   "title": "PetroRecôncavo (RECV3) tem queda de 4,7% na produção de novembro",
-   "link": "https://www.infomoney.com.br/mercados/petroreconcavo-recv3-tem-queda-de-47-na-producao-de-novembro/",
-   "published": "2026-12-10T11:09:13+00:00",
-   "region": "BR",
+   "id": "b3f94ea5d848",
+   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "published": "2026-12-10T12:00:01+00:00",
+   "region": "INTL",
    "outlets": [
     {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/mercados/petroreconcavo-recv3-tem-queda-de-47-na-producao-de-novembro/",
-     "title": "PetroRecôncavo (RECV3) tem queda de 4,7% na produção de novembro"
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+     "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says"
     }
    ],
    "ids": [
-    "27c298527531"
+    "b3f94ea5d848"
    ],
-   "snippet": "Produção foi afetada pela parada para manutenção de parceiros na Bahia The post PetroRecôncavo (RECV3) tem queda de 4,7% na produção de novembro appeared first on InfoMoney .",
-   "prescore": 2.2,
-   "headline": "PetroRecôncavo (RECV3) tem queda de 4,7% na produção de novembro",
-   "category": "empresas",
+   "snippet": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
+   "prescore": 2.0,
+   "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "category": "internacional",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Produção foi afetada pela parada para manutenção de parceiros na Bahia The post PetroRecôncavo (RECV3) tem queda de 4,7% na produção de novembro appeared first on InfoMoney .",
+   "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "f02312616514",
+   "title": "I’m an overscheduled parent. Here's how I vibe coded the family app I never knew I needed",
+   "link": "https://www.cnbc.com/make-it/2026/12/10/vibe-coding-family-scheduling-app.html",
+   "published": "2026-12-10T12:00:01+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/make-it/2026/12/10/vibe-coding-family-scheduling-app.html",
+     "title": "I’m an overscheduled parent. Here's how I vibe coded the family app I never knew I needed"
+    }
+   ],
+   "ids": [
+    "f02312616514"
+   ],
+   "snippet": "I created a family organizer with calendars, reminders, voice notes and security checks. It's been a game changer, unexpectedly.",
+   "prescore": 2.0,
+   "headline": "I’m an overscheduled parent. Here's how I vibe coded the family app I never knew I needed",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "I created a family organizer with calendars, reminders, voice notes and security checks. It's been a game changer, unexpectedly.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "5506463839d1",
+   "title": "PL avalia lançar Pavanato para a Prefeitura de SP em 2028",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pl-avalia-lancar-pavanato-para-a-prefeitura-de-sp-em-2028.shtml",
+   "published": "2026-12-10T12:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pl-avalia-lancar-pavanato-para-a-prefeitura-de-sp-em-2028.shtml",
+     "title": "PL avalia lançar Pavanato para a Prefeitura de SP em 2028"
+    }
+   ],
+   "ids": [
+    "5506463839d1"
+   ],
+   "snippet": "O PL já faz planos para lançar o vereador e deputado federal eleito Lucas Pavanato candidato à Prefeitura de São Paulo em 2028. Leia mais (12/10/2026 - 09h00)",
+   "prescore": 2.0,
+   "headline": "PL avalia lançar Pavanato para a Prefeitura de SP em 2028",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O PL já faz planos para lançar o vereador e deputado federal eleito Lucas Pavanato candidato à Prefeitura de São Paulo em 2028. Leia mais (12/10/2026 - 09h00)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15483,28 +15932,28 @@
    "ai": false
   },
   {
-   "id": "3d644b1a36ac",
-   "title": "Assassin’s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
-   "link": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
-   "published": "2026-12-10T11:09:20+00:00",
-   "region": "INTL",
+   "id": "4cce4a74d2ed",
+   "title": "Tempestade mata quatro palestinos e alaga abrigos de deslocados em Gaza",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/tempestade-mata-quatro-palestinos-e-alaga-abrigos-de-deslocados-em-gaza.shtml",
+   "published": "2026-12-10T12:01:00+00:00",
+   "region": "BR",
    "outlets": [
     {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
-     "title": "Assassin’s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt"
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/tempestade-mata-quatro-palestinos-e-alaga-abrigos-de-deslocados-em-gaza.shtml",
+     "title": "Tempestade mata quatro palestinos e alaga abrigos de deslocados em Gaza"
     }
    ],
    "ids": [
-    "3d644b1a36ac"
+    "4cce4a74d2ed"
    ],
-   "snippet": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
-   "prescore": 2.0,
-   "headline": "Assassin’s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
-   "category": "internacional",
+   "snippet": "Quatro palestinos, entre eles uma criança, morreram na Faixa de Gaza nesta quinta-feira (10) devido às chuvas fortes e aos ventos intensos que atingem o território , segundo equipes médicas e autoridades locais. Ao menos 120 mil barracas usadas como abrigo por pessoas deslocadas pela guerra também foram inundadas. Leia mais (12/10/2026 - 09h01)",
+   "prescore": 1.8,
+   "headline": "Tempestade mata quatro palestinos e alaga abrigos de deslocados em Gaza",
+   "category": "empresas",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
+   "summary": "Quatro palestinos, entre eles uma criança, morreram na Faixa de Gaza nesta quinta-feira (10) devido às chuvas fortes e aos ventos intensos que atingem o território , segundo equipes médicas e autoridades locais. Ao menos 120 mil barracas usadas como abrigo por pessoas deslocadas pela guerra também foram inundadas. Leia mais (12/10/2026 - 09h01)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15517,7 +15966,7 @@
   },
   {
    "id": "1f658f74f8cb",
-   "title": "ChatGPT foi o app gratuito mais baixado no iPhone no Brasil; veja a lista completa",
+   "title": "ChatGPT foi o app gratuito mais baixado no iPhone no Brasil em 2026; veja a lista completa",
    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/chatgpt-foi-o-app-gratuito-mais-baixado-no-iphone-no-brasil-veja-a-lista-completa.ghtml",
    "published": "2026-12-10T11:47:27+00:00",
    "region": "BR",
@@ -15525,19 +15974,19 @@
     {
      "source": "g1",
      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/chatgpt-foi-o-app-gratuito-mais-baixado-no-iphone-no-brasil-veja-a-lista-completa.ghtml",
-     "title": "ChatGPT foi o app gratuito mais baixado no iPhone no Brasil; veja a lista completa"
+     "title": "ChatGPT foi o app gratuito mais baixado no iPhone no Brasil em 2026; veja a lista completa"
     }
    ],
    "ids": [
     "1f658f74f8cb"
    ],
-   "snippet": "Os assuntos que bombaram no Brasil em 2026, segundo o Google O ChatGPT foi o aplicativo gratuito mais baixado no iPhone em 2026 no Brasil, segundo ranking divulgado pela Apple. O app também ficou em primeiro lugar nos Estados Unidos. No Brasil, WhatsApp, TikTok, Instagram e gov.br completam os cinco primeiros lugares, nessa ordem. O Gemini, aplicativo de inteligência artificial (IA) do Google, ficou em sexto. Ao todo, o Google tem cinco aplicativos no ranking da App Store, a loja de apps do iPhone, iPad, Mac e Apple Watch. Além do Gemini, aparecem YouTube, Google, Gmail e Google Maps. Os apps ",
+   "snippet": "Os assuntos que bombaram no Brasil em 2026, segundo o Google O ChatGPT foi o aplicativo gratuito mais baixado no iPhone em 2026 no Brasil, segundo ranking divulgado pela Apple. O app também ficou em primeiro lugar nos Estados Unidos. No Brasil, WhatsApp, TikTok, Instagram e Gov.br completam os cinco primeiros lugares, nessa ordem. O Gemini, aplicativo de inteligência artificial (IA) do Google, ficou em sexto. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 Ao todo, o Google tem cinco aplicativos no ranking da App Store, a loja de apps do iPhone, iPad, Mac e Apple Watch. Além do Gemini, a",
    "prescore": 1.8,
-   "headline": "ChatGPT foi o app gratuito mais baixado no iPhone no Brasil; veja a lista completa",
+   "headline": "ChatGPT foi o app gratuito mais baixado no iPhone no Brasil em 2026; veja a lista completa",
    "category": "tech",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Os assuntos que bombaram no Brasil em 2026, segundo o Google O ChatGPT foi o aplicativo gratuito mais baixado no iPhone em 2026 no Brasil, segundo ranking divulgado pela Apple. O app também ficou em primeiro lugar nos Estados Unidos. No Brasil, WhatsApp, TikTok, Instagram e gov.br completam os cinco primeiros lugares, nessa ordem. O Gemini, aplicativo de inteligência artificial (IA) do Google, fic",
+   "summary": "Os assuntos que bombaram no Brasil em 2026, segundo o Google O ChatGPT foi o aplicativo gratuito mais baixado no iPhone em 2026 no Brasil, segundo ranking divulgado pela Apple. O app também ficou em primeiro lugar nos Estados Unidos. No Brasil, WhatsApp, TikTok, Instagram e Gov.br completam os cinco primeiros lugares, nessa ordem. O Gemini, aplicativo de inteligência artificial (IA) do Google, fic",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15630,13 +16079,13 @@
    "ids": [
     "1f020492124e"
    ],
-   "snippet": "Os homens do chefe do governo estadual: Ulrich Siegmund, ladeado por seus oito ministros JENS SCHLUETER/GETTY IMAGES via BBC Na manhã de terça-feira (8/12), o partido Alternativa para a Alemanha (AfD) fez história nos corredores de um Parlamento estadual alemão. Por alguns momentos, foi um caos. Houve protestos no plenário e aglomerações de jornalistas do lado de fora. Depois que um alarme de incêndio disparou, sem que se soubesse como, nós recebemos ordem de evacuar o prédio. A política alemã moderna não costumava ser tão dramática, mas a AfD mudou isso tudo e muito mais. Pela primeira vez de",
+   "snippet": "Os homens do chefe do governo estadual: Ulrich Siegmund, ladeado por seus oito ministros JENS SCHLUETER/GETTY IMAGES via BBC Na manhã de terça-feira (8), o partido Alternativa para a Alemanha (AfD) fez história nos corredores de um Parlamento estadual alemão. Por alguns momentos, foi um caos. Houve protestos no plenário e aglomerações de jornalistas do lado de fora. Depois que um alarme de incêndio disparou, sem que se soubesse como, nós recebemos ordem de evacuar o prédio. A política alemã moderna não costumava ser tão dramática, mas a AfD mudou isso tudo e muito mais. Pela primeira vez desde",
    "prescore": 1.6,
    "headline": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
    "category": "mercados",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Os homens do chefe do governo estadual: Ulrich Siegmund, ladeado por seus oito ministros JENS SCHLUETER/GETTY IMAGES via BBC Na manhã de terça-feira (8/12), o partido Alternativa para a Alemanha (AfD) fez história nos corredores de um Parlamento estadual alemão. Por alguns momentos, foi um caos. Houve protestos no plenário e aglomerações de jornalistas do lado de fora. Depois que um alarme de incê",
+   "summary": "Os homens do chefe do governo estadual: Ulrich Siegmund, ladeado por seus oito ministros JENS SCHLUETER/GETTY IMAGES via BBC Na manhã de terça-feira (8), o partido Alternativa para a Alemanha (AfD) fez história nos corredores de um Parlamento estadual alemão. Por alguns momentos, foi um caos. Houve protestos no plenário e aglomerações de jornalistas do lado de fora. Depois que um alarme de incêndi",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15693,7 +16142,7 @@
    "id": "pipeline",
    "name": "Pipeline (Valor)",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "error": null
   },
   {
@@ -15756,14 +16205,14 @@
    "id": "folha-poder",
    "name": "Folha",
    "ok": true,
-   "count": 55,
+   "count": 56,
    "error": null
   },
   {
    "id": "folha-mundo",
    "name": "Folha",
    "ok": true,
-   "count": 43,
+   "count": 44,
    "error": null
   },
   {
@@ -15791,7 +16240,7 @@
    "id": "bloomberglinea",
    "name": "Bloomberg Línea",
    "ok": true,
-   "count": 37,
+   "count": 40,
    "error": null
   },
   {
@@ -15826,7 +16275,7 @@
    "id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "error": null
   },
   {
@@ -15861,14 +16310,14 @@
    "id": "q-ecm-br",
    "name": "Radar Mercado de Capitais",
    "ok": true,
-   "count": 45,
+   "count": 48,
    "error": null
   },
   {
    "id": "q-mna-latam",
    "name": "Radar M&A LatAm",
    "ok": true,
-   "count": 58,
+   "count": 56,
    "error": null
   },
   {
@@ -15883,7 +16332,7 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334750 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
+   "error": "do1: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334748 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
   },
   {
    "id": "bcb",
@@ -16047,7 +16496,7 @@
   },
   "cvm_through": "2026-12-09",
   "cvm_realtime": true,
-  "fetched_at": "2026-12-10T11:53",
+  "fetched_at": "2026-12-10T12:16",
   "complete": false,
   "v": 5
  },
@@ -16064,7 +16513,7 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334750 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
+   "error": "do1: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334748 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
   },
   {
    "id": "bcb",
@@ -16075,11 +16524,11 @@
   }
  ],
  "stats": {
-  "raw": 1031,
-  "unique": 631,
-  "unique_all": 971,
+  "raw": 1038,
+  "unique": 626,
+  "unique_all": 979,
   "sources_ok": 27,
   "sources_total": 27,
-  "seconds": 29.4
+  "seconds": 34.8
  }
 }
