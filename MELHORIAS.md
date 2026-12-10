@@ -48,6 +48,12 @@ O portal não pode ficar parado. Todo dia às 21h17 (Brasília), uma rotina do C
 
 ## Feito
 
+- 10/12 — Base de deals com filtros e ordenação, a pedido do Felipe (#134). Ele queria trabalhar a base como no TTR. Entraram:
+  - filtros de tipo (famílias: aquisição, fusão, venda de ativo, IPO e follow-on, dívida, investimento/PE/VC, reestruturação, JV), estágio (rumor ou negociação, anunciado, aprovado, concluído, cancelado), período (últimos 7, 30 ou 90 dias, cada mês, ou datas escolhidas) e faixa de valor (acima de R$ 5 bi, de R$ 500 mi a R$ 5 bi, até R$ 500 mi, com ou sem valor divulgado), somados aos de onde, setor e busca, com "Limpar filtros";
+  - ordenação clicando no cabeçalho de cada coluna (de novo, inverte) e um seletor de ordem (mais recentes, mais antigos, maior e menor valor) para o celular;
+  - o valor de cada deal lido do texto e convertido para reais pelo câmbio do dia ("US$ 2,3 bilhões" ≈ R$ 13,2 bi), mostrado embaixo do valor original; valor em reais dado pela própria matéria tem preferência; avaliação, receita, sinergia e passivo não contam como valor do negócio. Conferido nos 379 deals com valor;
+  - a exportação para Excel sai com os filtros e a ordem da tela, mais as colunas "Família do tipo" e "Valor aproximado (R$ milhões)".
+  Testado no computador e no iPhone, sem nada escapando da tela.
 - 09/12 (noite) — Mesmo deal em dois cartões na aba Deals da edição (#133):
   - em 09/12, a rodada da Mottu aparecia 2 vezes ("Uber" e "Uber (líder), Valor Capital, Baillie Gifford"), os panda bonds 2 ("Tesouro Nacional" e "República Federativa do Brasil") e a compra da Qive pela Thomson Reuters voltava como deal novo numa matéria que não dava o nome do alvo. A Base de deals já juntava esses casos (#125); a edição do dia ainda comparava comprador e alvo letra a letra;
   - agora a edição usa a mesma regra da base, dentro do dia e contra as edições anteriores ("Já noticiado em"); alvo sem nome entra no deal do mesmo comprador e mesmo tipo do dia; emissão do Tesouro e da República contam como o mesmo emissor. O briefing da manhã usa a mesma conta para não repetir deal já noticiado;

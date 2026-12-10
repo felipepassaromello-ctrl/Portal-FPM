@@ -524,16 +524,131 @@
     return br;
   }
 
+  // ---- filtros e ordenação da Base de deals
+  // Tipo e estágio vêm escritos de muitos jeitos pela análise ("Aquisição de participação minoritária", "Aprovado pelo
+  // Cade"); os filtros usam famílias.
+  const TYPE_FAMILIES = [
+    ["Reestruturação", /reestrutur|recupera/],
+    ["Fusão", /fus[aã]o|incorpora/],
+    ["IPO e follow-on", /\bipo\b|follow|emiss[aã]o de a[cç][oõ]es|oferta de a[cç][oõ]es/],
+    ["Dívida", /d[ií]vida|deb[eê]nture|empr[eé]stimo|bond|financiamento|emiss[aã]o/],
+    ["Venda de ativo ou participação", /venda|desinvest|cis[aã]o|spin/],
+    ["Joint venture e parceria", /joint|parceria|franquia|licenciamento/],
+    ["Investimento, PE e VC", /rodada|investimento|capta[cç][aã]o|\bpe\b|venture|s[eé]rie [a-d]\b/],
+    ["Aquisição", /aquisi|compra|\bopa\b|buyout|take-private|participa[cç][aã]o|controle/],
+  ];
+  const typeFamily = (t) => { const f = fold(t); return (TYPE_FAMILIES.find(([, re]) => re.test(f)) || ["Outros"])[0]; };
+  const STAGE_FAMILIES = [
+    ["Cancelado", /cancel|desist|rejeit|fracass/],
+    ["Concluído", /conclu|fechad/],
+    ["Aprovado", /aprovad|homolog/],
+    ["Rumor ou em negociação", /rumor|negocia|estudo|planej|inten[cç][aã]o|capta[cç][aã]o|oferta/],
+    ["Anunciado", /./],
+  ];
+  const stageFamily = (t) => (STAGE_FAMILIES.find(([, re]) => re.test(fold(t))) || ["Outros"])[0];
+
+  // Valor em reais, aproximado, para ordenar e filtrar: "US$ 2,3 bilhões" -> 13 bi; "até R$ 32 milhões" -> 32 mi.
+  // Avaliação, receita, sinergias, passivo e valor da causa não são o valor do negócio.
+  const VALUE_RE = /(r\$|us\$|u\$s|€|eur|£|gbp)\s?(\d+(?:[.,]\d+)*)\s*(tri(?:lh[aã]o|lh[oõ]es)?|bi(?:lh[aã]o|lh[oõ]es)?|mi(?:lh[aã]o|lh[oõ]es)?|mil)?\b/i;
+  const NOT_DEAL_VALUE = /^(n[aã]o divulgad|avalia|valuation|receita|sinergia|passivo|valor de mercado|valor da causa|permuta)/;
+  function fxRate(cur) {
+    const q = (sym) => ((state.digest.market || []).find((m) => m.symbol === sym) || {}).price;
+    const usd = q("BRL=X") || 5.5, eur = q("EURBRL=X") || usd * 1.08;
+    return { "r$": 1, "us$": usd, "u$s": usd, "€": eur, eur, "£": eur * 1.17, gbp: eur * 1.17 }[cur.toLowerCase()] || 0;
+  }
+  const valueCache = new Map();
+  function dealValueBrl(v) {
+    if (valueCache.has(v)) return valueCache.get(v);
+    let out = null;
+    const t = String(v || "").trim();
+    // "1,2 bilhão de rands (US$ 70 milhões)": vale o primeiro valor numa moeda conhecida
+    // "US$ 30 bilhões (R$ 164 bilhões)": o valor em reais dado pela fonte vale mais que a conversão; "US$ 20 a 25
+    // bilhões": vale o menor, com a escala do maior
+    const brlParen = t.match(/\((?:cerca de |aprox\.? |~)?(r\$\s?\d[^);]*)/i);
+    const range = t.replace(/(\d+(?:[.,]\d+)?)\s*(?:a|-|–)\s*\d+(?:[.,]\d+)?\s*(tri\w*|bi\w*|mi\w*)/i, "$1 $2");
+    const m = !NOT_DEAL_VALUE.test(fold(t)) && ((brlParen && brlParen[1].match(VALUE_RE)) || range.match(VALUE_RE));
+    if (m) {
+      let n = m[2];
+      n = /,\d{1,2}$/.test(n) || (n.match(/\./g) || []).length > 1 || /\.\d{3}$/.test(n) ? n.replace(/\./g, "").replace(",", ".") : n.replace(",", ".");
+      const unit = fold(m[3] || "");
+      const mult = unit.startsWith("tri") ? 1e12 : unit.startsWith("bi") ? 1e9 : unit.startsWith("mi") ? 1e6 : unit === "mil" ? 1e3 : 1;
+      const brl = parseFloat(n) * mult * fxRate(m[1]);
+      out = brl >= 1e5 ? brl : null; // número solto sem escala ("US$ 12") não é valor de deal
+    }
+    valueCache.set(v, out);
+    return out;
+  }
+  const fmtBrl = (x) => (x >= 1e12 ? `R$ ${fmtNum(x / 1e12, 1)} tri` : x >= 1e9 ? `R$ ${fmtNum(x / 1e9, x >= 1e11 ? 0 : 1)} bi` : `R$ ${fmtNum(x / 1e6, x >= 1e8 ? 0 : 1)} mi`);
+
+  const MONTHS = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+  state.baseSort = { key: "date", dir: -1 };
+  function basePeriod() {
+    const p = $("#base-period").value;
+    const ref = state.digest.date || new Date().toISOString().slice(0, 10);
+    const back = (n) => new Date(new Date(ref + "T12:00:00").getTime() - (n - 1) * 864e5).toISOString().slice(0, 10);
+    if (p === "7") return [back(7), ref];
+    if (p === "30") return [back(30), ref];
+    if (p === "90") return [back(90), ref];
+    if (/^\d{4}-\d{2}$/.test(p)) return [`${p}-01`, `${p}-31`];
+    if (p === "custom") return [$("#base-from").value || "", $("#base-to").value || "9999"];
+    return ["", "9999"];
+  }
+
   function baseRows() {
     const deals = Object.values((state.base || {}).deals || {});
     const q = fold($("#base-q").value.trim());
-    const sector = $("#base-sector").value;
-    const geo = $("#base-geo").value;
-    return deals
+    const sector = $("#base-sector").value, geo = $("#base-geo").value, type = $("#base-type").value;
+    const stage = $("#base-stage").value, val = $("#base-value").value;
+    const [from, to] = basePeriod();
+    const inValue = (d) => {
+      if (!val) return true;
+      const x = dealValueBrl(d.value);
+      return val === "none" ? x == null : x != null && (val === "known" || (val === "big" ? x > 5e9 : val === "mid" ? x >= 5e8 && x <= 5e9 : x < 5e8));
+    };
+    const rows = deals
       .filter((d) => !sector || d.sector === sector)
+      .filter((d) => !type || typeFamily(d.type) === type)
+      .filter((d) => !stage || stageFamily(d.stage) === stage)
+      .filter((d) => (d.first_seen || "") >= from && (d.first_seen || "") <= to)
+      .filter(inValue)
       .filter((d) => !geo || (geo === "br") === isBrDeal(d))
-      .filter((d) => !q || fold(`${d.buyer} ${d.target} ${d.sector} ${d.type} ${d.advisors} ${d.headline}`).includes(q))
-      .sort((a, z) => (z.last_seen || "").localeCompare(a.last_seen || "") || z.importance - a.importance);
+      .filter((d) => !q || fold(`${d.buyer} ${d.target} ${d.sector} ${d.type} ${d.advisors} ${d.headline}`).includes(q));
+    const { key, dir } = state.baseSort;
+    const txt = { type: (d) => d.type, buyer: (d) => d.buyer, target: (d) => d.target, stage: (d) => d.stage, sector: (d) => d.sector }[key];
+    const byDate = (a, z) => (z.first_seen || "").localeCompare(a.first_seen || "") || (z.last_seen || "").localeCompare(a.last_seen || "") || z.importance - a.importance;
+    return rows.sort((a, z) => {
+      if (key === "value") {
+        const va = dealValueBrl(a.value), vz = dealValueBrl(z.value);
+        if (va == null || vz == null) return (va == null) - (vz == null) || byDate(a, z); // sem valor sempre no fim
+        return (va - vz) * dir || byDate(a, z);
+      }
+      if (txt) {
+        const ta = fold(txt(a)).replace(/^(n[aã]o divulgad\w*|-)?$/, "￿"), tz = fold(txt(z)).replace(/^(n[aã]o divulgad\w*|-)?$/, "￿");
+        return ta.localeCompare(tz, "pt-BR") * dir || byDate(a, z);
+      }
+      return byDate(a, z) * -dir;
+    });
+  }
+
+  function fillBaseFilters(deals) {
+    const opt = (sel, list, first) => {
+      const cur = sel.value;
+      sel.innerHTML = `<option value="">${first}</option>` + list.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join("");
+      sel.value = cur;
+    };
+    const count = (fn) => deals.reduce((m, d) => m.set(fn(d), (m.get(fn(d)) || 0) + 1), new Map());
+    const tc = count((d) => typeFamily(d.type));
+    opt($("#base-type"), [...TYPE_FAMILIES.map(([n]) => n), "Outros"].filter((n) => tc.get(n)).map((n) => [n, `${n} (${tc.get(n)})`]), "Todos os tipos");
+    const sc = count((d) => stageFamily(d.stage));
+    opt($("#base-stage"), STAGE_FAMILIES.map(([n]) => n).filter((n) => sc.get(n)).map((n) => [n, `${n} (${sc.get(n)})`]), "Todos os estágios");
+    const months = [...new Set(deals.map((d) => (d.first_seen || "").slice(0, 7)).filter(Boolean))].sort().reverse();
+    opt($("#base-period"), [["7", "Últimos 7 dias"], ["30", "Últimos 30 dias"], ["90", "Últimos 90 dias"],
+      ...months.map((m) => [m, `${MONTHS[+m.slice(5) - 1].replace(/^./, (c) => c.toUpperCase())} de ${m.slice(0, 4)}`]), ["custom", "Escolher datas…"]], "Todo o período");
+    const sectors = [...new Set(deals.map((d) => d.sector).filter((x) => x && !/n[aã]o divulgad/i.test(x)))].sort((a, z) => a.localeCompare(z, "pt-BR"));
+    opt($("#base-sector"), sectors.map((x) => [x, x]), "Todos os setores");
+    const days = deals.map((d) => d.first_seen).filter(Boolean).sort();
+    for (const el of [$("#base-from"), $("#base-to")]) { el.min = days[0]; el.max = days[days.length - 1]; }
+    fillBaseFilters.done = true;
   }
 
   // bancos e escritórios citados como assessores nos deals da base (quem está fazendo M&A no Brasil)
@@ -577,23 +692,35 @@
         <div class="side-block"><h3 class="section-label">Assessores mais citados</h3>
           <ul class="bullets macro adv-rank">${advisorRank(deals).map(([n, c]) => `<li><button class="link-btn" type="button" data-advq="${esc(n)}">${esc(n)}</button> ${c}</li>`).join("") || "<li>Sem assessores divulgados na base.</li>"}</ul></div>
       </div>`;
-    const sel = $("#base-sector");
-    if (sel.options.length <= 1) {
-      const sectors = [...new Set(deals.map((d) => d.sector).filter(Boolean))].sort();
-      sel.innerHTML = `<option value="">Todos os setores</option>` + sectors.map((x) => `<option>${esc(x)}</option>`).join("");
+    if (!fillBaseFilters.done) fillBaseFilters(deals);
+    $("#base-dates").hidden = $("#base-period").value !== "custom";
+    const { key, dir } = state.baseSort;
+    const sortSel = $("#base-sort");
+    sortSel.value = ["date:-1", "date:1", "value:-1", "value:1"].includes(`${key}:${dir}`) ? `${key}:${dir}` : "col";
+    for (const th of document.querySelectorAll("#view-base thead th")) {
+      const b = th.querySelector("[data-sort]");
+      if (b && b.dataset.sort === key) th.setAttribute("aria-sort", dir > 0 ? "ascending" : "descending"); else th.removeAttribute("aria-sort");
     }
+    const active = ["#base-q", "#base-geo", "#base-type", "#base-stage", "#base-period", "#base-value", "#base-sector"].some((id) => $(id).value);
+    $("#base-clear").hidden = !active;
     const rows = baseRows();
-    $("#base-count").textContent = `${rows.length} deals`;
+    const withValue = rows.filter((d) => dealValueBrl(d.value) != null);
+    $("#base-count").textContent = `${rows.length} ${rows.length === 1 ? "deal" : "deals"} · ${withValue.length} com valor divulgado`;
+    const valueCell = (d) => {
+      const x = dealValueBrl(d.value);
+      const conv = x != null && !/r\$/i.test(d.value || "");
+      return `${esc(d.value)}${conv ? `<span class="v-brl" title="Convertido pelo câmbio do dia, aproximado">≈ ${esc(fmtBrl(x))}</span>` : ""}`;
+    };
     $("#base-body").innerHTML = rows.map((d) => `<tr>
-      <td>${esc(fmtDay(d.first_seen))}</td><td>${esc(d.type)}</td><td>${party(d.buyer)}</td><td>${party(d.target)}</td>
-      <td>${esc(d.value)}</td><td><span class="stage">${esc(d.stage)}</span></td><td>${esc(d.sector)}</td>
+      <td>${esc(fmtDay(d.first_seen))}${(d.first_seen || "").slice(0, 4) !== (state.digest.date || "").slice(0, 4) ? `/${esc((d.first_seen || "").slice(2, 4))}` : ""}</td><td>${esc(d.type)}</td><td>${party(d.buyer)}</td><td>${party(d.target)}</td>
+      <td>${valueCell(d)}</td><td><span class="stage">${esc(d.stage)}</span></td><td>${esc(d.sector)}</td>
       <td class="tl">${(d.timeline || []).map((t) => `<a href="${safeUrl(t.link)}" target="_blank" rel="noopener" title="${esc(t.headline)}">${esc(fmtDay(t.date))} · ${esc(t.stage)}</a>`).join("<br>")}</td></tr>`).join("");
   }
 
   function exportBase() {
-    const cols = ["Primeira aparição", "Última menção", "Tipo", "Comprador / investidor", "Alvo", "Valor", "Estágio", "Setor", "Assessores", "Manchete", "Link"];
+    const cols = ["Primeira aparição", "Última menção", "Tipo", "Família do tipo", "Comprador / investidor", "Alvo", "Valor", "Valor aproximado (R$ milhões)", "Estágio", "Setor", "Assessores", "Manchete", "Link"];
     const cell = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
-    const lines = [cols.map(cell).join(";"), ...baseRows().map((d) => [d.first_seen, d.last_seen, d.type, d.buyer, d.target, d.value, d.stage, d.sector, d.advisors, d.headline, d.link].map(cell).join(";"))];
+    const lines = [cols.map(cell).join(";"), ...baseRows().map((d) => [d.first_seen, d.last_seen, d.type, typeFamily(d.type), d.buyer, d.target, d.value, dealValueBrl(d.value) == null ? "" : fmtNum(dealValueBrl(d.value) / 1e6, 0).replace(/\./g, ""), d.stage, d.sector, d.advisors, d.headline, d.link].map(cell).join(";"))];
     const blob = new Blob(["\ufeff" + lines.join("\r\n")], { type: "text/csv;charset=utf-8" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
@@ -1375,8 +1502,28 @@
   for (const id of ["q", "region", "sort", "unread", "saved", "favs-only"]) $("#" + id).addEventListener("input", () => { state.focus = -1; renderFeed(); });
   $("#base-q").addEventListener("input", renderBase);
   document.addEventListener("click", (e) => { const b = e.target.closest("[data-advq]"); if (b) { $("#base-q").value = b.dataset.advq; renderBase(); } });
-  $("#base-sector").addEventListener("input", renderBase);
-  $("#base-geo").addEventListener("input", renderBase);
+  for (const id of ["#base-sector", "#base-geo", "#base-type", "#base-stage", "#base-value", "#base-from", "#base-to"]) $(id).addEventListener("input", renderBase);
+  $("#base-period").addEventListener("input", () => {
+    if ($("#base-period").value === "custom" && !$("#base-from").value) { $("#base-from").value = $("#base-from").min || ""; $("#base-to").value = $("#base-to").max || ""; }
+    renderBase();
+  });
+  $("#base-sort").addEventListener("input", () => {
+    const [key, dir] = $("#base-sort").value.split(":");
+    if (dir) state.baseSort = { key, dir: +dir };
+    renderBase();
+  });
+  // clique no cabeçalho: ordena pela coluna; de novo, inverte. Datas e valores começam do maior; textos, de A a Z
+  $("#view-base thead").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-sort]");
+    if (!b) return;
+    const key = b.dataset.sort;
+    state.baseSort = state.baseSort.key === key ? { key, dir: -state.baseSort.dir } : { key, dir: key === "date" || key === "value" ? -1 : 1 };
+    renderBase();
+  });
+  $("#base-clear").onclick = () => {
+    for (const id of ["#base-q", "#base-geo", "#base-type", "#base-stage", "#base-period", "#base-value", "#base-sector", "#base-from", "#base-to"]) $(id).value = "";
+    renderBase();
+  };
   $("#base-export").onclick = exportBase;
   for (const id of ["leads-q", "leads-signal", "leads-period", "leads-track", "leads-noadv", "leads-closed"])
     $("#" + id).addEventListener("input", () => { renderLeads(); renderTabs(); });
