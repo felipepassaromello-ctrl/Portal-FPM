@@ -276,15 +276,40 @@
             </label>
             <div class="filter-row">
               <label class="select-wrap pill"><select id="base-geo" aria-label="Onde"><option value="">Brasil e exterior</option><option value="br">Só Brasil</option><option value="ex">Só exterior</option></select></label>
+              <label class="select-wrap pill"><select id="base-type" aria-label="Tipo"><option value="">Todos os tipos</option></select></label>
+              <label class="select-wrap pill"><select id="base-stage" aria-label="Estágio"><option value="">Todos os estágios</option></select></label>
+              <label class="select-wrap pill"><select id="base-period" aria-label="Período"><option value="">Todo o período</option></select></label>
+              <span id="base-dates" class="base-dates" hidden>
+                <input id="base-from" class="ctl" type="date" aria-label="De">
+                <span class="muted small">a</span>
+                <input id="base-to" class="ctl" type="date" aria-label="Até">
+              </span>
+              <label class="select-wrap pill"><select id="base-value" aria-label="Valor">
+                <option value="">Qualquer valor</option><option value="known">Com valor divulgado</option>
+                <option value="big">Acima de R$ 5 bi</option><option value="mid">De R$ 500 mi a R$ 5 bi</option>
+                <option value="small">Até R$ 500 mi</option><option value="none">Sem valor divulgado</option></select></label>
               <label class="select-wrap pill"><select id="base-sector" aria-label="Setor"><option value="">Todos os setores</option></select></label>
+              <label class="select-wrap pill"><select id="base-sort" aria-label="Ordem">
+                <option value="date:-1">Mais recentes</option><option value="date:1">Mais antigos</option>
+                <option value="value:-1">Maior valor</option><option value="value:1">Menor valor</option>
+                <option value="col" hidden>Pela coluna escolhida</option></select></label>
+              <button id="base-clear" class="link-btn small" type="button" hidden>Limpar filtros</button>
               <span class="spacer"></span>
               <span id="base-count" class="muted small"></span>
               <button id="base-export" class="btn btn-primary" type="button">Exportar para Excel</button>
             </div>
           </div>
           <div class="table-wrap">
-            <table class="deals">
-              <thead><tr><th>Desde</th><th>Tipo</th><th>Comprador / Investidor</th><th>Alvo</th><th>Valor</th><th>Estágio atual</th><th>Setor</th><th>Linha do tempo</th></tr></thead>
+            <table class="deals base-table">
+              <thead><tr>
+                <th aria-sort="descending"><button type="button" class="th-sort" data-sort="date">Desde</button></th>
+                <th><button type="button" class="th-sort" data-sort="type">Tipo</button></th>
+                <th><button type="button" class="th-sort" data-sort="buyer">Comprador / Investidor</button></th>
+                <th><button type="button" class="th-sort" data-sort="target">Alvo</button></th>
+                <th><button type="button" class="th-sort" data-sort="value">Valor</button></th>
+                <th><button type="button" class="th-sort" data-sort="stage">Estágio atual</button></th>
+                <th><button type="button" class="th-sort" data-sort="sector">Setor</button></th>
+                <th>Linha do tempo</th></tr></thead>
               <tbody id="base-body"></tbody>
             </table>
           </div>
