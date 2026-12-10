@@ -24,7 +24,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_digest import (  # noqa: E402
     ANALYSIS_INSTRUCTIONS, ANALYSIS_SCHEMA, BRIEF_INSTRUCTIONS, BRIEF_SCHEMA, BRT, CONFIG, DATA,
-    ROUTINE_FILE, deal_key, load_json, norm_stage, previous_deals, system_prompt, write_json,
+    ROUTINE_FILE, deal_key, load_json, norm_stage, previous_deals, same_deal, system_prompt, write_json,
 )
 
 KEEP_DAYS = 3
@@ -144,7 +144,10 @@ def cmd_brief_input(args) -> None:
         if a:
             row = {"id": it["id"], "categoria": a["category"], "nota": a["importance"], "titulo": a["headline"],
                    "resumo": a["summary"], "impacto": a["impact"], "veiculos": [o["source"] for o in it["outlets"]]}
-            old = prev.get(deal_key(a.get("deal"))) if a.get("is_deal") else None
+            old = None
+            if a.get("is_deal") and a.get("deal"):  # o mesmo deal com o nome escrito de outro jeito também conta
+                old = prev.get(deal_key(a["deal"])) or next(
+                    (p for p in prev.values() if p.get("target") and same_deal(p, a["deal"])), None)
             if old and norm_stage(old["stage"]) == norm_stage(a["deal"].get("stage", "")):
                 row["ja_noticiado_em"] = old["date"]
             elif old:
