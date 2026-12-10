@@ -48,7 +48,7 @@ O portal não pode ficar parado. Todo dia às 21h17 (Brasília), uma rotina do C
 
 ## Feito
 
-- 09/12 (noite) — Mesmo deal em dois cartões na aba Deals da edição (#131):
+- 09/12 (noite) — Mesmo deal em dois cartões na aba Deals da edição (#133):
   - em 09/12, a rodada da Mottu aparecia 2 vezes ("Uber" e "Uber (líder), Valor Capital, Baillie Gifford"), os panda bonds 2 ("Tesouro Nacional" e "República Federativa do Brasil") e a compra da Qive pela Thomson Reuters voltava como deal novo numa matéria que não dava o nome do alvo. A Base de deals já juntava esses casos (#125); a edição do dia ainda comparava comprador e alvo letra a letra;
   - agora a edição usa a mesma regra da base, dentro do dia e contra as edições anteriores ("Já noticiado em"); alvo sem nome entra no deal do mesmo comprador e mesmo tipo do dia; emissão do Tesouro e da República contam como o mesmo emissor. O briefing da manhã usa a mesma conta para não repetir deal já noticiado;
   - conferido nas 25 edições anteriores: 30 matérias a mais reconhecidas como repetição, todas o mesmo negócio (New York Times/Letterboxd, Petrobras/Neomille, Mubadala/Kepler Weber, IPO da Anthropic); em 09/12, de 20 para 17 deals.
