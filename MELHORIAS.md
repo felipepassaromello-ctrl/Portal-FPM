@@ -48,6 +48,7 @@ O portal não pode ficar parado. Todo dia às 21h17 (Brasília), uma rotina do C
 
 ## Feito
 
+- 10/12 (vigia) — Vigia errava desde quando a fonte está fora (#137). Ele voltava só 12 dias corridos nas edições anteriores; com fins de semana no meio, a conta parava em 30/11 e dizia "fora há 9 edições (desde 30/11)" para o Diário Oficial, fora desde 27/11. Agora volta até 45 dias.
 - 10/12 — Menus novos no computador (#136). O Felipe achou os menus de filtro feios, "de computação de 10 anos atrás": eram o menu nativo do navegador, cinza e com cara de sistema. Entrou um menu próprio (site/menu.js) em todos os filtros do portal, da Base de deals, dos Leads, das Ofertas, de Companhias e no seletor de edição:
   - abre do botão em 180 ms (opacidade e um leve deslocamento, saindo do ponto do botão), com a contagem alinhada à direita em vez de "(616)" no nome, um traço no item escolhido e o item sob o mouse realçado;
   - filtro ligado fica em negrito, com o sublinhado cheio; a seta gira ao abrir;

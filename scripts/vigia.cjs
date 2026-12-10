@@ -95,7 +95,8 @@ async function checkData() {
       const err = (id) => (digest.sources.find((x) => (x.id || x.name) === id) || {}).error || "sem detalhe";
       const streak = Object.fromEntries([...nowDown].map((id) => [id, { n: 1, since: digest.date }]));
       const day = new Date(`${digest.date}T12:00:00`);
-      for (let k = 0, open = [...nowDown]; k < 12 && open.length; k++) {
+      // até 45 dias corridos para trás: com 12, a conta parava num sábado e dizia "desde 30/11" para uma fonte fora desde 27/11
+      for (let k = 0, open = [...nowDown]; k < 45 && open.length; k++) {
         day.setDate(day.getDate() - 1);
         if (day.getDay() === 0 || day.getDay() === 6) continue;
         const prev = down(await getJson(`${SITE}data/archive/${iso(day)}.json`).catch(() => null));
