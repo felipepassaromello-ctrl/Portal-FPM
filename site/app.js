@@ -714,7 +714,7 @@
     $("#base-body").innerHTML = rows.map((d) => `<tr>
       <td>${esc(fmtDay(d.first_seen))}${(d.first_seen || "").slice(0, 4) !== (state.digest.date || "").slice(0, 4) ? `/${esc((d.first_seen || "").slice(2, 4))}` : ""}</td><td>${esc(d.type)}</td><td>${party(d.buyer)}</td><td>${party(d.target)}</td>
       <td>${valueCell(d)}</td><td><span class="stage">${esc(d.stage)}</span></td><td>${esc(d.sector)}</td>
-      <td class="tl">${(d.timeline || []).map((t) => `<a href="${safeUrl(t.link)}" target="_blank" rel="noopener" title="${esc(t.headline)}">${esc(fmtDay(t.date))} · ${esc(t.stage)}</a>`).join("<br>")}</td></tr>`).join("");
+      <td class="tl-cell">${(d.timeline || []).map((t) => `<a href="${safeUrl(t.link)}" target="_blank" rel="noopener" title="${esc(t.headline)}">${esc(fmtDay(t.date))} · ${esc(t.stage)}</a>`).join("")}</td></tr>`).join("");
   }
 
   function exportBase() {
