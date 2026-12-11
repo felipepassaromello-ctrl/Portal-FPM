@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:29:23.182362-03:00",
+ "generated_at": "2026-12-11T01:07:52.066227-03:00",
  "date": "2026-12-10",
  "window": {
   "start": "2026-12-09T08:00:00-03:00",
@@ -116,7 +116,7 @@
     168867.0,
     167726.0,
     168112.0,
-    165566.4375
+    165566.0
    ]
   },
   {
@@ -137,14 +137,14 @@
    "symbol": "EURBRL=X",
    "name": "Euro",
    "unit": "R$",
-   "price": 6.225,
-   "change_pct": 0.782754892198767,
+   "price": 6.2204,
+   "change_pct": 0.7082808885836567,
    "spark": [
     6.169031143188477,
     6.180469989776611,
     6.199627876281738,
     6.176651954650879,
-    6.224999904632568
+    6.220399856567383
    ]
   },
   {
@@ -193,39 +193,41 @@
    "symbol": "BZ=F",
    "name": "Brent",
    "unit": "US$",
-   "price": 88.76,
-   "change_pct": -1.0479342031467054,
+   "price": 88.31,
+   "change_pct": -2.0736308481343557,
    "spark": [
     89.88999938964844,
     90.75,
     89.69999694824219,
-    88.76000213623047
+    90.18000030517578,
+    88.30999755859375
    ]
   },
   {
    "symbol": "GC=F",
    "name": "Ouro",
    "unit": "US$",
-   "price": 3678.0,
-   "change_pct": -3.2563534967149366,
+   "price": 3669.7,
+   "change_pct": -2.031610012177054,
    "spark": [
     3784.800048828125,
     3797.10009765625,
     3801.800048828125,
-    3678.0
+    3745.800048828125,
+    3669.699951171875
    ]
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "unit": "US$",
-   "price": 47173.45,
-   "change_pct": -6.439251498715526,
+   "price": 46734.48,
+   "change_pct": -7.3098760082565555,
    "spark": [
     47403.43359375,
     47297.51953125,
     50420.12890625,
-    47173.44921875
+    46734.48046875
    ]
   }
  ],
@@ -338,6 +340,46 @@
     "sector": "Logística / ferrovias",
     "advisors": "não divulgado"
    },
+   "ai": true
+  },
+  {
+   "id": "5776d82f36c2",
+   "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+   "published": "2026-12-09T11:04:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+     "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high"
+    }
+   ],
+   "ids": [
+    "5776d82f36c2"
+   ],
+   "snippet": "",
+   "prescore": 4.6,
+   "headline": "Fed eleva juros, vê mais altas e Warsh diz que inflação está alta demais",
+   "category": "internacional",
+   "importance": 9,
+   "importance_reason": "Decisão do Fed muda juros globais, câmbio e o custo de capital para o Brasil.",
+   "summary": "O Fed elevou a taxa de juros e projeta novas altas. O presidente Kevin Warsh disse que a inflação está alta demais. Cobertura de vários veículos aponta alta de 0,25 ponto.",
+   "involves": "Fed, Kevin Warsh, juros dos EUA.",
+   "interpretation": "Ciclo de aperto em curso, com sinalização de mais altas em 2027. Reforça o foco na inflação.",
+   "impact": "Dólar e juros longos sustentados; pressão sobre emergentes, Copom e valuation de ativos brasileiros; torna M&A e emissões mais caros.",
+   "sentiment": "negativo",
+   "entities": [
+    "Federal Reserve",
+    "Kevin Warsh"
+   ],
+   "tags": [
+    "Fed",
+    "juros",
+    "inflação"
+   ],
+   "is_deal": false,
+   "deal": null,
    "ai": true
   },
   {
@@ -1800,7 +1842,6 @@
     }
    ],
    "ids": [
-    "e1a9d6a51f21",
     "e1a9d6a51f21"
    ],
    "snippet": "Motta diz estar ‘disposto’ a discutir corte de emendas A cúpula do Congresso articula um acordo para cortar R$ 11,5 bilhões das emendas de bancada – 70% do valor total desta modalidade – na proposta de emenda à Constituição (PEC) que compõe o pacote de ajuste fiscal. A mudança reduz de 30% para 20% a proposta de corte nas emendas parlamentares. De acordo com o Projeto de Lei Orçamentária Anual (PLOA) de 2027, as emendas de bancada sairiam de R$ 16,3 bilhões para R$ 4,8 bilhões. 🔎As emendas parlamentares são uma reserva dentro do Orçamento usadas conforme indicação de deputados e senadores. É e",
@@ -2387,7 +2428,7 @@
   },
   {
    "id": "1ff1eda39929",
-   "title": "AI Shifts China’s Economic Calculus With Focus on Job Risks",
+   "title": "China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit",
    "link": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit",
    "published": "2026-12-10T10:19:38+00:00",
    "region": "INTL",
@@ -2395,7 +2436,7 @@
     {
      "source": "Bloomberg",
      "link": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit",
-     "title": "AI Shifts China’s Economic Calculus With Focus on Job Risks"
+     "title": "China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit"
     }
    ],
    "ids": [
@@ -2550,46 +2591,6 @@
     "sector": "Tecnologia / infraestrutura de IA",
     "advisors": "não divulgado"
    },
-   "ai": true
-  },
-  {
-   "id": "997f2673b70d",
-   "title": "Relator atende ao governo e inclui MP do 'imposto do pecado' em projeto sobre big techs",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-atende-ao-governo-e-inclui-mp-do-imposto-do-pecado-em-projeto-sobre-big-techs.ghtml",
-   "published": "2026-12-09T18:24:48+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "g1",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-atende-ao-governo-e-inclui-mp-do-imposto-do-pecado-em-projeto-sobre-big-techs.ghtml",
-     "title": "Relator atende ao governo e inclui MP do 'imposto do pecado' em projeto sobre big techs"
-    }
-   ],
-   "ids": [
-    "997f2673b70d"
-   ],
-   "snippet": "O relator do projeto que cria um imposto para as big techs, deputado Claudio Cajado (PP-BA), atendeu a um pedido do governo do presidente Luiz Inácio Lula da Silva (PT) e incluiu em seu parecer as regras para cobrança do Imposto Seletivo, também conhecido como \"imposto do pecado\". Com a mudança, o governo tenta aprovar as regras dos dois impostos em uma única proposta, sem precisar negociar separadamente a aprovação da Medida Provisória (MP) do Imposto Seletivo. 🔎 O Imposto Seletivo, conhecido como \"imposto do pecado\", foi criado pela reforma tributária e está previsto na Constituição Federal.",
-   "prescore": 2.8,
-   "headline": "Relator inclui MP do Imposto Seletivo no projeto de taxação das big techs",
-   "category": "macro",
-   "importance": 6,
-   "importance_reason": "Atalho legislativo do governo no pacote fiscal.",
-   "summary": "O relator Claudio Cajado atendeu ao pedido do governo e incluiu no parecer as regras do Imposto Seletivo, para aprovar os dois impostos em uma só proposta, sem negociar a MP separadamente.",
-   "involves": "Claudio Cajado, governo Lula, Imposto Seletivo, big techs.",
-   "interpretation": "Estratégia para reduzir risco de perda da MP.",
-   "impact": "Afeta setores como tabaco e bebidas; relevante para a arrecadação.",
-   "sentiment": "neutro",
-   "entities": [
-    "Claudio Cajado",
-    "governo Lula"
-   ],
-   "tags": [
-    "Imposto Seletivo",
-    "big techs",
-    "fiscal"
-   ],
-   "is_deal": false,
-   "deal": null,
    "ai": true
   },
   {
@@ -2906,46 +2907,6 @@
     "dólar",
     "Ibovespa",
     "câmbio"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "db4800e2ee72",
-   "title": "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
-   "published": "2026-12-09T22:43:22+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
-     "title": "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours"
-    }
-   ],
-   "ids": [
-    "db4800e2ee72"
-   ],
-   "snippet": "",
-   "prescore": 4.6,
-   "headline": "Bolsas dos EUA fecham estáveis e yields caem após alta do Fed; Nvidia sobe após o fechamento",
-   "category": "mercados",
-   "importance": 5,
-   "importance_reason": "Reação de Wall Street e dos Treasuries à decisão do Fed.",
-   "summary": "As bolsas dos EUA terminaram estáveis e os yields recuaram após o Fed elevar os juros. A Nvidia subiu após o fechamento.",
-   "involves": "Bolsas dos EUA, Treasuries, Fed, Nvidia.",
-   "interpretation": "Queda dos yields indica leitura menos dura que a esperada.",
-   "impact": "Alívio nos juros longos ajuda ativos de risco e emergentes.",
-   "sentiment": "neutro",
-   "entities": [
-    "Federal Reserve",
-    "Nvidia"
-   ],
-   "tags": [
-    "Wall Street",
-    "yields",
-    "Fed"
    ],
    "is_deal": false,
    "deal": null,
@@ -3691,7 +3652,7 @@
    "id": "3f5c229eee04",
    "title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeHFRd0dpazhWbFViNHkyTlBtUFh4ZXp2UTJvMTltNG8wNTdhRU5Gd1BHcDVrSXFfd1FNS2hYMjQ4SWh4c3ctYTNOcmN4UU9PTDhpSnphQ3V4NXBvdjNSVlduLVYwaVdnbkg0NDlKeHE5TElBaVUtVkhjcGF5MjNYTGVFX1d5RTV3ZkxvQ0ZqZ0hSbWQxSm1tRUtQVmVTUlFCRE5lUWJXbm9IVnBkNWc4UENnS19pZw?oc=5",
-   "published": "2026-12-10T03:00:00+00:00",
+   "published": "2026-12-10T03:01:01+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -3844,6 +3805,39 @@
    "is_deal": false,
    "deal": null,
    "ai": true
+  },
+  {
+   "id": "cb228eb6240a",
+   "title": "Fed e Copom têm decisões previsíveis, mas trajetória incerta para os juros",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYkRtbnlzNFBtZ1FIOElwM1BtOTJpcUp5WEo4NkdleWs1MDEyLW9oN2tFSnpwSEN4b3BYTExWSThjQzZxZkkxM1RzR2RCb1lFUGZ3VjZRRXk4eHJlUjVJejJua1Q0b3NnYjdjYmFlMkpBSHdvc1hvd0tWR3duY2E5STdzT2Fvck13MmVWMEZoY2IyUTFjYllVR2lyb2NDUFRGN3ExdUNTSm91ZlNaX2I5X0ZPZjk5UW5YcUh0bmcyUDRZc3haUWxFNkZpZ9IB2gFBVV95cUxNYXRpTG8wYngxZXlkaUNxSXRvVnp0QkFqWWZoWFJLX21KcllnZmh4VHRnT1JUWGE4RXg4bGp3TU12VEtIcGc4cjZUR014dkwxR3FHS2Fkd0NOR3FaS21ZVVU5Y3JlTlZEaUZaejJuT1FNLVdtalRQVUJuV0thTVZPVXpUTndNdzlYTk9OWHhOblY1NHRHZUJSYU0tVjF2bFc2Y1hXWmEtWjhseUI0UmItOTBBT3pTa196bHE4Qy1VWVRWTTlINnFpQ0VMMnNnOEwtQVJZc244dXhMZw?oc=5",
+   "published": "2026-12-09T11:26:36+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYkRtbnlzNFBtZ1FIOElwM1BtOTJpcUp5WEo4NkdleWs1MDEyLW9oN2tFSnpwSEN4b3BYTExWSThjQzZxZkkxM1RzR2RCb1lFUGZ3VjZRRXk4eHJlUjVJejJua1Q0b3NnYjdjYmFlMkpBSHdvc1hvd0tWR3duY2E5STdzT2Fvck13MmVWMEZoY2IyUTFjYllVR2lyb2NDUFRGN3ExdUNTSm91ZlNaX2I5X0ZPZjk5UW5YcUh0bmcyUDRZc3haUWxFNkZpZ9IB2gFBVV95cUxNYXRpTG8wYngxZXlkaUNxSXRvVnp0QkFqWWZoWFJLX21KcllnZmh4VHRnT1JUWGE4RXg4bGp3TU12VEtIcGc4cjZUR014dkwxR3FHS2Fkd0NOR3FaS21ZVVU5Y3JlTlZEaUZaejJuT1FNLVdtalRQVUJuV0thTVZPVXpUTndNdzlYTk9OWHhOblY1NHRHZUJSYU0tVjF2bFc2Y1hXWmEtWjhseUI0UmItOTBBT3pTa196bHE4Qy1VWVRWTTlINnFpQ0VMMnNnOEwtQVJZc244dXhMZw?oc=5",
+     "title": "Fed e Copom têm decisões previsíveis, mas trajetória incerta para os juros"
+    }
+   ],
+   "ids": [
+    "cb228eb6240a"
+   ],
+   "snippet": "",
+   "prescore": 6.8,
+   "headline": "Fed e Copom têm decisões previsíveis, mas trajetória incerta para os juros",
+   "category": "macro",
+   "importance": 4,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   },
   {
    "id": "f194ebd09c44",
@@ -4006,6 +4000,45 @@
    "ai": true
   },
   {
+   "id": "43b8bffc5f95",
+   "title": "Petróleo ronda estabilidade com perspectivas de excesso de oferta e tensões no Oriente Médio",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEkxTkdhN3cwQUlCcmVaLW9BY0R1RnlLeWFwZk53Q0R0WmxNbE1PMzlxNWIyR1B6bkxwbDJJcEh4LXFEUUYxeWxEbmZqb2hQTWZ5OFpNRU1OWlYwNUh0WE1wZFRra2d5cGx6MHRaRG8zYWV3M0hSUFNralk2OEdmWjdvQ0h4QWlVUWtNX0NMa0NKdWhqVDAwcXdIamdkWERRWHlGU0F2S2duTXFjY2FJNzJWaUFHYjRvZjUxV0k3dXdrXzY1X21xZHY0cGRyVkljOTVmbXBvdVluSHhSakFkT9IB7wFBVV95cUxQTTV5d1h2Wm1BeXRFdTUtaFVkTmVaSGVLLWU4RXN6ZEk1MFEyNl8wNV9ITnJNU2xQZDdLQXZhaWhRX3RPMEtmQ0d6aThYSzBlUzMtMDFRSER4MWJVM3o4eGhZa1NkUmJ6X0RHekMxRFVtM3Z2LWJrMm9heUVJNFBpVkEtQU9JbWFjaXlTZnZQWnpzWEZfZGJuc0hMYXlUbWsyWjR6dlNsM2VpdUJfR2VUbjVDV0hTUHdQanZ2M2UxNXRZUFRZTmplckNDZ3FlZVNKcWN2czlhQmhNZF9zb3FmSWZULTZDMWpBUU5rNkUtVQ?oc=5",
+   "published": "2026-12-09T12:09:37+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEkxTkdhN3cwQUlCcmVaLW9BY0R1RnlLeWFwZk53Q0R0WmxNbE1PMzlxNWIyR1B6bkxwbDJJcEh4LXFEUUYxeWxEbmZqb2hQTWZ5OFpNRU1OWlYwNUh0WE1wZFRra2d5cGx6MHRaRG8zYWV3M0hSUFNralk2OEdmWjdvQ0h4QWlVUWtNX0NMa0NKdWhqVDAwcXdIamdkWERRWHlGU0F2S2duTXFjY2FJNzJWaUFHYjRvZjUxV0k3dXdrXzY1X21xZHY0cGRyVkljOTVmbXBvdVluSHhSakFkT9IB7wFBVV95cUxQTTV5d1h2Wm1BeXRFdTUtaFVkTmVaSGVLLWU4RXN6ZEk1MFEyNl8wNV9ITnJNU2xQZDdLQXZhaWhRX3RPMEtmQ0d6aThYSzBlUzMtMDFRSER4MWJVM3o4eGhZa1NkUmJ6X0RHekMxRFVtM3Z2LWJrMm9heUVJNFBpVkEtQU9JbWFjaXlTZnZQWnpzWEZfZGJuc0hMYXlUbWsyWjR6dlNsM2VpdUJfR2VUbjVDV0hTUHdQanZ2M2UxNXRZUFRZTmplckNDZ3FlZVNKcWN2czlhQmhNZF9zb3FmSWZULTZDMWpBUU5rNkUtVQ?oc=5",
+     "title": "Petróleo ronda estabilidade com perspectivas de excesso de oferta e tensões no Oriente Médio"
+    }
+   ],
+   "ids": [
+    "43b8bffc5f95"
+   ],
+   "snippet": "",
+   "prescore": 4.8,
+   "headline": "Petróleo fica estável com perspectiva de excesso de oferta e tensões no Oriente Médio",
+   "category": "mercados",
+   "importance": 4,
+   "importance_reason": "Petróleo afeta Petrobras e a inflação, mas o movimento foi de estabilidade.",
+   "summary": "O petróleo ronda a estabilidade, com o mercado pesando perspectivas de excesso de oferta e tensões no Oriente Médio. Preços e variações não constam no material.",
+   "involves": "Petróleo, Oriente Médio, oferta global.",
+   "interpretation": "Forças opostas (oferta excedente contra risco geopolítico) mantêm o preço de lado.",
+   "impact": "Relevante para Petrobras, petroleiras listadas e para a trajetória de combustíveis e inflação.",
+   "sentiment": "neutro",
+   "entities": [
+    "Oriente Médio"
+   ],
+   "tags": [
+    "petróleo",
+    "oferta",
+    "geopolítica"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
    "id": "3537ee0e0ffa",
    "title": "Brasil tem 535 data centers em operação, distribuídos por 128 municípios",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlNkY2dwMXlpNGJHQkRlcFN2S29WemVJdTFYcHE2YUZkMGxRU3hZRXV4VnVscTlPbmRONjlZTTdGQTVJeV8zU2hkNmVZaG5LeU90dU1maUhoUFFOZkZ3MmF2RTlKcWNLX3ZielNKWGNGUG5aWWFsTTVjVkNJckxiYThoNW1ORFNmOW5xaUJpZ1dBNm1TQV9laHI1S2k1Mjc3NUZIaVlWTHJyWk1Gb0F6dmFRQWFuS2lVc3lJaC1lYU1iQWFYcnppM9IB1wFBVV95cUxQX0VCdElXblYzYWZ6aWVWMFBhX1pPS0dRV1A1UmR0dkFXNEhZLUpvcXR0aVFyMHRIWEcxbWg1eE8wQk9wVWxqNVNoQzVJZmxBdkVYVjFLSXJMNFZZY05Ma1Y4aERaVjhPYmpRVnlHWUd3SjZHbFhxR1hTdGFfUTlWdDVWakE5X2NGdTNCeFEzUS1RVWxETHp4Q3dxb08wX2dJV24zakFnOGxqZkJ4TkRiODNoZlgzZHhUdEN4MndBZ1A4MXFHYVBrUTh4TWNkQ3JhZHJ2VS1fOA?oc=5",
@@ -4124,6 +4157,46 @@
    "tags": [
     "Ucrânia",
     "petróleo"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
+  },
+  {
+   "id": "40b40e9ea3d8",
+   "title": "Empresa na B3 aprova grupamento de ações na proporção de 10 para 1",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPclNBeVRLcGF0NXlWSmVGOVFEcy1odVMzc3dKU1luZzhTWlJBZ1Z3U3duX2ZyQUZVQzdxWHc4c2gyYW9qVTBweE9Oc1JfS3Q3bjRkUkRhMDF2NVQteE5QSGFnUU1yUUxxTG1UVTVCTFEzSTc2V3h3SDNDeU1LektzMFdGT29aMW9DdFNvV2ZaWklJWG5jeWEtR0NOckpQRHp0QlpyY0VhRHgyZjB2Z2JIcEtRMS16UdIBtgFBVV95cUxPclNBeVRLcGF0NXlWSmVGOVFEcy1odVMzc3dKU1luZzhTWlJBZ1Z3U3duX2ZyQUZVQzdxWHc4c2gyYW9qVTBweE9Oc1JfS3Q3bjRkUkRhMDF2NVQteE5QSGFnUU1yUUxxTG1UVTVCTFEzSTc2V3h3SDNDeU1LektzMFdGT29aMW9DdFNvV2ZaWklJWG5jeWEtR0NOckpQRHp0QlpyY0VhRHgyZjB2Z2JIcEtRMS16UQ?oc=5",
+   "published": "2026-12-09T18:38:56+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Investidor10",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPclNBeVRLcGF0NXlWSmVGOVFEcy1odVMzc3dKU1luZzhTWlJBZ1Z3U3duX2ZyQUZVQzdxWHc4c2gyYW9qVTBweE9Oc1JfS3Q3bjRkUkRhMDF2NVQteE5QSGFnUU1yUUxxTG1UVTVCTFEzSTc2V3h3SDNDeU1LektzMFdGT29aMW9DdFNvV2ZaWklJWG5jeWEtR0NOckpQRHp0QlpyY0VhRHgyZjB2Z2JIcEtRMS16UdIBtgFBVV95cUxPclNBeVRLcGF0NXlWSmVGOVFEcy1odVMzc3dKU1luZzhTWlJBZ1Z3U3duX2ZyQUZVQzdxWHc4c2gyYW9qVTBweE9Oc1JfS3Q3bjRkUkRhMDF2NVQteE5QSGFnUU1yUUxxTG1UVTVCTFEzSTc2V3h3SDNDeU1LektzMFdGT29aMW9DdFNvV2ZaWklJWG5jeWEtR0NOckpQRHp0QlpyY0VhRHgyZjB2Z2JIcEtRMS16UQ?oc=5",
+     "title": "Empresa na B3 aprova grupamento de ações na proporção de 10 para 1"
+    }
+   ],
+   "ids": [
+    "40b40e9ea3d8"
+   ],
+   "snippet": "",
+   "prescore": 3.4,
+   "headline": "Paranapanema (PMAM3) aprova grupamento de ações na proporção de 10 para 1",
+   "category": "empresas",
+   "importance": 4,
+   "importance_reason": "Evento societário de empresa listada; relevante para quem acompanha a companhia.",
+   "summary": "A Paranapanema (PMAM3) aprovou grupamento de ações na proporção de 10 para 1, segundo Acionista.com.br e Investidor10. Prazos e demais detalhes não constam no material.",
+   "involves": "Paranapanema (PMAM3), acionistas.",
+   "interpretation": "Grupamento é operação contábil que reduz o número de ações e eleva a cotação unitária, sem alterar o valor da companhia. Costuma ser usado para ajustar papel de baixa cotação.",
+   "impact": "Efeito neutro sobre valor; pode melhorar liquidez e adequação à regra de cotação mínima da B3.",
+   "sentiment": "neutro",
+   "entities": [
+    "Paranapanema",
+    "B3"
+   ],
+   "tags": [
+    "grupamento",
+    "PMAM3",
+    "B3"
    ],
    "is_deal": false,
    "deal": null,
@@ -5300,39 +5373,6 @@
    "ai": true
   },
   {
-   "id": "34861c35a117",
-   "title": "VIEW Fed unanimously raises rates; Treasury yields pull back",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
-   "published": "2026-12-09T22:21:45+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
-     "title": "VIEW Fed unanimously raises rates; Treasury yields pull back"
-    }
-   ],
-   "ids": [
-    "34861c35a117"
-   ],
-   "snippet": "",
-   "prescore": 4.6,
-   "headline": "VIEW Fed unanimously raises rates; Treasury yields pull back",
-   "category": "mercados",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "acb075755a95",
    "title": "Renda fixa após Copom: o desafio agora é dosar o risco",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV3k0Y2tYZkcxcEd6RU9IOC1YeTlTUEQzVHZqeVhXcl9QWDV0ellVU3Y0TTVweXljX0xNUGxaVzUzMjhxTXhiaFNDVkFmVGQ4UmRxdjM4LUFkejN0VndsUTVrekxhcUNvdjdiUWdmV1pQSEIzeVk3VjRQbFZ2S2tBdlFzeEJGQ2pNRC1FdTBibHc3WUdrWjI0ZkRwSjYzODM4a2JoLXh3Z0c?oc=5",
@@ -5398,44 +5438,6 @@
    "tags": [
     "Spotify",
     "demissões"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "703cb0af6d3f",
-   "title": "Inflação anual da Alemanha desacelera para 2,6% em novembro",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjIzTDJCOUlKbTNsVnI4dkFtUG52YlItQlBSUXdwU2hkWmNXV1hmZTRwbEp4WXN2cTk3MjZJOW1fb04zWlJGdjlRSTRJbVhlVjZWUVZ6Y1BlQVU5dmp1OW5tU3J2UXBwM2dPWThwWGRuc1p6dW5rZ0VMRTBmWmtQRnhyMDdySXEyR0VRRzJjeFZtWFd3aU9wSFZpdktuNFVsZlAzcXdyeVZXRXdPdng0QW9ndG1wZWJQX1B30gHKAUFVX3lxTFBMdndHdzFQWWY5QjdlMGZseDFmdXB0dGNtZUdUd2VkZlFVNVgxandiZ2ZVT2ZJY1F3M1VvMWlGSmc4VEd0RnBOaWVycWNhcHhzWUVRZmpDM2I4V0szbVBSSVQ5Q3I4cjF1bFRtZVFVUTZ5ekZBelh1elk4X3FpeHFrcU9MeURUSkczT3dxcnNVUHNOTGlVeVRMcWs3WnlDSk9MdFk0cEFaSktUY1MxMWFLU3Bfc2F3TVJnRV9uMUVFRndZUVBXMVdMNnc?oc=5",
-   "published": "2026-12-10T09:11:50+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjIzTDJCOUlKbTNsVnI4dkFtUG52YlItQlBSUXdwU2hkWmNXV1hmZTRwbEp4WXN2cTk3MjZJOW1fb04zWlJGdjlRSTRJbVhlVjZWUVZ6Y1BlQVU5dmp1OW5tU3J2UXBwM2dPWThwWGRuc1p6dW5rZ0VMRTBmWmtQRnhyMDdySXEyR0VRRzJjeFZtWFd3aU9wSFZpdktuNFVsZlAzcXdyeVZXRXdPdng0QW9ndG1wZWJQX1B30gHKAUFVX3lxTFBMdndHdzFQWWY5QjdlMGZseDFmdXB0dGNtZUdUd2VkZlFVNVgxandiZ2ZVT2ZJY1F3M1VvMWlGSmc4VEd0RnBOaWVycWNhcHhzWUVRZmpDM2I4V0szbVBSSVQ5Q3I4cjF1bFRtZVFVUTZ5ekZBelh1elk4X3FpeHFrcU9MeURUSkczT3dxcnNVUHNOTGlVeVRMcWs3WnlDSk9MdFk0cEFaSktUY1MxMWFLU3Bfc2F3TVJnRV9uMUVFRndZUVBXMVdMNnc?oc=5",
-     "title": "Inflação anual da Alemanha desacelera para 2,6% em novembro"
-    }
-   ],
-   "ids": [
-    "703cb0af6d3f"
-   ],
-   "snippet": "",
-   "prescore": 3.8,
-   "headline": "Inflação anual da Alemanha desacelera para 2,6% em novembro",
-   "category": "internacional",
-   "importance": 3,
-   "importance_reason": "Dado europeu periférico para o leitor.",
-   "summary": "A inflação anual da Alemanha desacelerou para 2,6% em novembro. O título não informa o número anterior.",
-   "involves": "Alemanha",
-   "interpretation": "Desinflação na maior economia da zona do euro.",
-   "impact": "Efeito indireto sobre o BCE e o euro (análise).",
-   "sentiment": "neutro",
-   "entities": [
-    "Alemanha"
-   ],
-   "tags": [
-    "inflação",
-    "Alemanha"
    ],
    "is_deal": false,
    "deal": null,
@@ -5716,45 +5718,6 @@
     "remuneração",
     "ações",
     "executivos"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "c49b45261c17",
-   "title": "BC da Suíça mantém juro básico com pressões inflacionárias sob controle",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdjhlTWVyNkZmTWRFbnN1dFFKajlEWUJEeTdEOUpZeVZja2dWSXE3SDFtcmZfN2tZQlRqR0J4aVFqWHBiWjZVY19ZWHM5YWp1UWI2S3M3cGZUeEVqTVJEbERhZXRlOUxFbjBiRzNyZlRQdU1LX0RRX2dqLU1nY3hjZGZYSHIzbkJlRGgtRzRfc1U5SG9YbTQyRFhfSFlwSGtrY1lPWGRJNkVqNkJYYUVONmp4R0toYXJjWmFXTlpPTjTSAc8BQVVfeXFMTWhLbWRQQ2VXdkJTTFVZV3lBQk9adURjOGJKazFLb3dSdS1LdDBOMjZYQktPZ3llYUp3NlRPUXpxZjh3YnYwVmJvLTlJYzNoWW1ZclVZNEROcjRMTDdmQ2Y2QUVLWERMd00xRXo0Q0RBS1pGel9UblEtcjhpb3RDYjM2bjFiY3Z3Ump3cmFTY3ZzTnhEcWVaWThwZllzWURzYi1XaXZlM3hqX293T19WOE5YeXBUQmNTWjZuSUZHQ0FaNmF1ZmRlUmUzS1k2dEdr?oc=5",
-   "published": "2026-12-10T09:07:56+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdjhlTWVyNkZmTWRFbnN1dFFKajlEWUJEeTdEOUpZeVZja2dWSXE3SDFtcmZfN2tZQlRqR0J4aVFqWHBiWjZVY19ZWHM5YWp1UWI2S3M3cGZUeEVqTVJEbERhZXRlOUxFbjBiRzNyZlRQdU1LX0RRX2dqLU1nY3hjZGZYSHIzbkJlRGgtRzRfc1U5SG9YbTQyRFhfSFlwSGtrY1lPWGRJNkVqNkJYYUVONmp4R0toYXJjWmFXTlpPTjTSAc8BQVVfeXFMTWhLbWRQQ2VXdkJTTFVZV3lBQk9adURjOGJKazFLb3dSdS1LdDBOMjZYQktPZ3llYUp3NlRPUXpxZjh3YnYwVmJvLTlJYzNoWW1ZclVZNEROcjRMTDdmQ2Y2QUVLWERMd00xRXo0Q0RBS1pGel9UblEtcjhpb3RDYjM2bjFiY3Z3Ump3cmFTY3ZzTnhEcWVaWThwZllzWURzYi1XaXZlM3hqX293T19WOE5YeXBUQmNTWjZuSUZHQ0FaNmF1ZmRlUmUzS1k2dEdr?oc=5",
-     "title": "BC da Suíça mantém juro básico com pressões inflacionárias sob controle"
-    }
-   ],
-   "ids": [
-    "c49b45261c17"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "BC da Suíça mantém juro básico com pressões inflacionárias sob controle",
-   "category": "internacional",
-   "importance": 3,
-   "importance_reason": "Decisão de BC de economia desenvolvida, sem surpresa e sem efeito no Brasil.",
-   "summary": "O banco central da Suíça manteve o juro básico, avaliando que as pressões inflacionárias estão sob controle. A taxa e o comunicado não constam do trecho.",
-   "involves": "Banco Nacional da Suíça.",
-   "interpretation": "Decisão de manutenção alinhada a inflação baixa.",
-   "impact": "Efeito marginal no franco e no apetite global por risco.",
-   "sentiment": "neutro",
-   "entities": [
-    "BC da Suíça"
-   ],
-   "tags": [
-    "Suíça",
-    "juros",
-    "banco central"
    ],
    "is_deal": false,
    "deal": null,
@@ -6248,7 +6211,7 @@
    "id": "748803236132",
    "title": "American Bar Association Stripped of Ability to Accredit Law Schools",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ09fWm9BM0o5aDY0ZnBNa3Q3NC1JMGoxTkZKaUZITndPZkt1Q2o0MmVOOVMyQjZ6YzNGbTNBclRDUlg5MnpiNFdURlpEU0dKV0oyczRrdVExemNucXVXanNTR2VUZUFOZm9yWjZReDVuV1BVTUdKT0MzMVFNWFUyc3hFWW1Dbkx1SHktNE80eWZIdW85SHBNNnJxU1dycUtSNjBKUFMtRDlSb1UxNDFCRHJmUVR2Zw?oc=5",
-   "published": "2026-12-10T01:29:00+00:00",
+   "published": "2026-12-10T01:14:24+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -6361,6 +6324,46 @@
    "ai": true
   },
   {
+   "id": "4a87815a2c1a",
+   "title": "Criador do Claude, Dario Amodei é eleito Pessoa do Ano da revista Time",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbTBwWGVHSWRPSUdDRHlzZ19HZ2VoUnNucTZUSFR2d05tUUZwMXZpcjg0TXNHQWVYZGUwZHExSWFnak4wdmhMUEhXRHZ4bjRTU3EyMDA3WkJabXdnVDdiejE1TmI0UzE5T0puZzNGMzJYaHJUejJ4akpsaUlnbHp5Q3UwcFYxaW1rejFUOFZZSU5aeW5ocWstN1VtWHBsZDhiOUFoUV9IRHdrTDUxT0FTRHY4c3pweHkzYzZvY1RnalBqdDNOWUxlanBoQ2ZLRlVOeHBZTg?oc=5",
+   "published": "2026-12-10T10:48:54+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "CNN Brasil",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbTBwWGVHSWRPSUdDRHlzZ19HZ2VoUnNucTZUSFR2d05tUUZwMXZpcjg0TXNHQWVYZGUwZHExSWFnak4wdmhMUEhXRHZ4bjRTU3EyMDA3WkJabXdnVDdiejE1TmI0UzE5T0puZzNGMzJYaHJUejJ4akpsaUlnbHp5Q3UwcFYxaW1rejFUOFZZSU5aeW5ocWstN1VtWHBsZDhiOUFoUV9IRHdrTDUxT0FTRHY4c3pweHkzYzZvY1RnalBqdDNOWUxlanBoQ2ZLRlVOeHBZTg?oc=5",
+     "title": "Criador do Claude, Dario Amodei é eleito Pessoa do Ano da revista Time"
+    },
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/dario-amodei-e-eleito-a-pessoa-do-ano-pela-revista-time.ghtml",
+     "title": "Dario Amodei, criador da IA Claude, é eleito a Pessoa do Ano pela revista 'Time'"
+    }
+   ],
+   "ids": [
+    "4a87815a2c1a",
+    "7939126ead0b",
+    "7939126ead0b"
+   ],
+   "snippet": "Dario Amodei, criador da IA Claude, é eleito a Pessoa do Ano pela revista 'Time' Dario Amodei, CEO da Anthropic, foi eleito a Pessoa do Ano de 2026 pela revista norte-americana \"Time\". O resultado foi divulgado nesta quinta-feira (10). Amodei fundou a empresa que criou a inteligência artificial (IA) Claude em 2021, ao lado da irmã, Daniela Amodei, e de outros ex-executivos da OpenAI, dona do ChatGPT. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 Em um longo texto sobre Amodei, a \"Time\" o descreve como \"um empresário relutante que lidera uma das empresas de crescimento mais rápido do mu",
+   "prescore": 3.9,
+   "headline": "Criador do Claude, Dario Amodei é eleito Pessoa do Ano da revista Time",
+   "category": "tech",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Dario Amodei, criador da IA Claude, é eleito a Pessoa do Ano pela revista 'Time' Dario Amodei, CEO da Anthropic, foi eleito a Pessoa do Ano de 2026 pela revista norte-americana \"Time\". O resultado foi divulgado nesta quinta-feira (10). Amodei fundou a empresa que criou a inteligência artificial (IA) Claude em 2021, ao lado da irmã, Daniela Amodei, e de outros ex-executivos da OpenAI, dona do ChatG",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "a3fb6387e0f1",
    "title": "Engie Brasil (EGIE3) aprova emissão de R$ 1,5 bi em debêntures da Graúna",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaDBxTHJXTTJaZUdZYS1DU3JUNWxZckM1blVoUFBTcFJnVDVWX0pjTUI3MDU2c0NYeFVEZUtMR19KVTkxcldJaDZVcXBhd0hrcEhkVWRXbEtZZnI1azdseElrTFhLUkJUdXZ2Y3VUaFJEX3EwTEdORTlnRUVEVHlydFo1TG1xUHlYWE5ocXpNVngxQWhXS2R6RS1tandFVTlaMVlGNXJ2YkdYQQ?oc=5",
@@ -6398,6 +6401,44 @@
    "is_deal": false,
    "deal": null,
    "ai": false
+  },
+  {
+   "id": "f4644ef95205",
+   "title": "Lula cancela agendas públicas desta quarta-feira para descansar a voz",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNVd3T3A0WVlQVTBoR1I0NnBNa09KaUx4YVBGelFMZENvUXVIVVc3N09DNUh0TVI1cll5Ukd4RnlvWFhSenY5bTg2WEcwa0NIeVlza0NTUzJic2JVTHFZN09lbGNON1V6MVdSVEltd0FHRkVIVkxnN2tVUVJfWjNJeHBZd3BMTmswQ0wzbEJYX1JpR0ppTXNUaFgwd1RXRkFMSjlCY0t4dFNuREZkREhOclh3UVU3TEFmaTZKaHZpaGk2ZTdZMVHSAdQBQVVfeXFMTTFzLWhBRGEtRmlPTHhhcUNrVGJTX0hGNXk0eVo4dEJ5d0xadExueE1sQ3JnODhGeGExMHhpb2dqendhZmtGczRNaGtDOFN0UHE4MjNIeVdtTXA4NHJKQ3ZTelVPN0h3VGNJLTRyYlFxSU12bmRlS0hiRE9JZG5naE1zVTBkWFZIS1JsMTM4RVhyQnVNTUZtam50aXprdzhtM1hmMElkY0hlZlhfckZ5YmdaVElrVEdvdHBnU244cVJpRFl5dm9FN2oyaUhfakg0dnRzeVA?oc=5",
+   "published": "2026-12-09T12:59:52+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNVd3T3A0WVlQVTBoR1I0NnBNa09KaUx4YVBGelFMZENvUXVIVVc3N09DNUh0TVI1cll5Ukd4RnlvWFhSenY5bTg2WEcwa0NIeVlza0NTUzJic2JVTHFZN09lbGNON1V6MVdSVEltd0FHRkVIVkxnN2tVUVJfWjNJeHBZd3BMTmswQ0wzbEJYX1JpR0ppTXNUaFgwd1RXRkFMSjlCY0t4dFNuREZkREhOclh3UVU3TEFmaTZKaHZpaGk2ZTdZMVHSAdQBQVVfeXFMTTFzLWhBRGEtRmlPTHhhcUNrVGJTX0hGNXk0eVo4dEJ5d0xadExueE1sQ3JnODhGeGExMHhpb2dqendhZmtGczRNaGtDOFN0UHE4MjNIeVdtTXA4NHJKQ3ZTelVPN0h3VGNJLTRyYlFxSU12bmRlS0hiRE9JZG5naE1zVTBkWFZIS1JsMTM4RVhyQnVNTUZtam50aXprdzhtM1hmMElkY0hlZlhfckZ5YmdaVElrVEdvdHBnU244cVJpRFl5dm9FN2oyaUhfakg0dnRzeVA?oc=5",
+     "title": "Lula cancela agendas públicas desta quarta-feira para descansar a voz"
+    }
+   ],
+   "ids": [
+    "f4644ef95205"
+   ],
+   "snippet": "",
+   "prescore": 3.8,
+   "headline": "Lula cancela agendas desta quarta para descansar a voz",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Ruído, sem efeito.",
+   "summary": "Lula cancelou agendas públicas para descansar a voz.",
+   "involves": "Lula",
+   "interpretation": "Sem efeito político relevante.",
+   "impact": "Nenhum.",
+   "sentiment": "neutro",
+   "entities": [
+    "Lula"
+   ],
+   "tags": [
+    "Lula",
+    "saúde"
+   ],
+   "is_deal": false,
+   "deal": null,
+   "ai": true
   },
   {
    "id": "6dfd04c33452",
@@ -7126,6 +7167,39 @@
    "ai": false
   },
   {
+   "id": "4c38d515929f",
+   "title": "India’s SAIL Shares Drop as Government Announces Stake Sale",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMURmMzBhUzhzeU01cG91VlNENVVUUGRLSGdzdXVRckxXMC00WkpLbDQtZ1YxekhoMkljUk5vZXFWNjRxMHZwbWk1ZXhuYXU0RmRVTVBJc0JBeDJELUxaakl4VV9naTBXVHJkdWpaVjc2WWdJQ29faG1zbm54eTVSMUU0Tkk1eVRXNWVaem5hMFVnU0RVWElsUU5ndGpmeVpVeEVxaXlmVkJmRXdWUWgw?oc=5",
+   "published": "2026-12-10T05:45:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMURmMzBhUzhzeU01cG91VlNENVVUUGRLSGdzdXVRckxXMC00WkpLbDQtZ1YxekhoMkljUk5vZXFWNjRxMHZwbWk1ZXhuYXU0RmRVTVBJc0JBeDJELUxaakl4VV9naTBXVHJkdWpaVjc2WWdJQ29faG1zbm54eTVSMUU0Tkk1eVRXNWVaem5hMFVnU0RVWElsUU5ndGpmeVpVeEVxaXlmVkJmRXdWUWgw?oc=5",
+     "title": "India’s SAIL Shares Drop as Government Announces Stake Sale"
+    }
+   ],
+   "ids": [
+    "4c38d515929f"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "India’s SAIL Shares Drop as Government Announces Stake Sale",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "15291565a787",
    "title": "Relator da PEC fiscal prevê repasse direto de leilões do pré-sal a fundo privado de investimentos",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa2hUakJSbFFiNzZ2Y2FLRTBoWlY2UWdRNEZwYnVTMm80Q2F3Uk4yaDhDazFIRzhZeG83THZNQ0JkT0JsWXBpaXU5dVdjNVY3bFNuYUg5c18xZ2VRM3dOLVJPM09SeDZrTV82MVZZckhQOTVKYzMtdTlyX0ltMW9xbmh2MHhEWXpZZ2lLNE9QNFNOZmFRRlB3QWVhQkkyTkNyX0dvMnRQVkFQUWJhd1Joa1FXTzVBYWVqVnVjNU5aZUkxa2I1Q0tJeDdCczNKSDVla0JGZEgzREhqRTVKYUhhMkhxSjRZZ3PSAfYBQVVfeXFMUHJZdlpnYW9Ddk53dXR5cEExeGZrZkE3LVN0QWNWMFdlZG9hT1BLSVhqTUJUZ201bmRCY0RkM3ZxVEp1Uk55c0VHYXY2cGxzNXE2Q2g5aDk1QjVQeTEtbzBLMUJoYWlwNndUN2R6dEgyZkNMZHhyQ0ZFRXppbTM1eEY3eFpTWHBNVjZaNVZZaS1seFE1WmVPMnlub3FIUFZLYVFGRzBmMDFyTEtJRU4wVDFCbGtMMzkwN0luaDBDc2FnQzJUTU9hY2hsZWRCZVdNVU5QWVhsLVhCQ3dHRVdjTWJ3STVOSWNDZkVZZGRUbXNZdk9WR2ZB?oc=5",
@@ -7258,6 +7332,39 @@
    "ai": false
   },
   {
+   "id": "82705a211d7d",
+   "title": "India Share Placements Top $10 Billion Amid Corporate Fundraising Rush",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUGpGUlRScFBZSzJXX0huTE40YTgyUmUwWGN3Z1hGbmlUYkJMZWtNdjBFQ3l6ZUVPYUxBbkZrcHhNYXBLWVZuNTV0em1pa2xjTy1PREVqX1BaZVVGczdlX3hoRUxlbUtjUk4wTlhKVV9RX2Z2VFZMQUltYWN3QW1lbDN1elJMS0ZvS3pTOUtiWWRiRThfenpieXRUX1E5M1JvNGNaa2trQW9lM3pjYzZrZjRuU24xX3pHTURjU1lYV0Y?oc=5",
+   "published": "2026-12-09T21:19:08+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUGpGUlRScFBZSzJXX0huTE40YTgyUmUwWGN3Z1hGbmlUYkJMZWtNdjBFQ3l6ZUVPYUxBbkZrcHhNYXBLWVZuNTV0em1pa2xjTy1PREVqX1BaZVVGczdlX3hoRUxlbUtjUk4wTlhKVV9RX2Z2VFZMQUltYWN3QW1lbDN1elJMS0ZvS3pTOUtiWWRiRThfenpieXRUX1E5M1JvNGNaa2trQW9lM3pjYzZrZjRuU24xX3pHTURjU1lYV0Y?oc=5",
+     "title": "India Share Placements Top $10 Billion Amid Corporate Fundraising Rush"
+    }
+   ],
+   "ids": [
+    "82705a211d7d"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "India Share Placements Top $10 Billion Amid Corporate Fundraising Rush",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "35d5421e69d3",
    "title": "What If the Stocks Are Fake?",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOWZxTnBoVDBKeG9sdWlUcjFydFhMT1VWaWNibVJKMEk3cGxoVldoY2lFLXhjN3NBOUQ3UnhScFpFb2RkNzluVk00ZnZUTVU2bWFvYzhCV0p6RldDQUFLaGJpNzNJNHBUSWtnRzAyNWpZVFVCUllybDJpcHhCRnJZYmxta2xpSnZRU1cteg?oc=5",
@@ -7348,6 +7455,39 @@
    "prescore": 2.8,
    "headline": "Criadora de Assassin’s Creed acerta acordo com Tencent para receber investimento de 448 mi de euros",
    "category": "empresas",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "4b2c2f7765c6",
+   "title": "Trump Media mira imprensa, corretoras de varejo e agentes de IA em estratégia de expansão",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSGQ1cUZoR2JxOEg1UEhqcTd6NEJ3ZmMtUERPd1JwbElaUmI1U0FBRWZJSUJ2RU9DS3Z4SFAyOUhhZmR2U2tkSVBKOGR0UGU2dk5Ia3N5OGFVc24wRmhvVWJtalV6bG85ejBXb1ktQ3NZMnJJMWRvd24ycDA2LVdqbU1ZUmFkYTBoRXFvRFBpX09sZXc1UHNBazYxdHp1VzdSVlZfVmJ2Zzc5ODN6d19EZHJ6SHRnd0trZ0lHMF9BRDExSy1JcWZZckVfcUs0TmJtbFloTV84Zl9oRmtUSEpN0gHuAUFVX3lxTFBZUVloWkpIZHhMbGc5X2dwN0lRR3JPVUsxYWhQNnRyY1Y1UVhuMFJPaXFBQllpYV9SZ2VEMXZrV1ZZbDBRYWR3VXVOU0EwcHJPTmkxaVhoRXZYRC1zR2Q5YktJRmJWTHpEU3g2bDN1ZnI3NUpscGRWdDh3b0tYWFBTb052bE9BbUxRdF9UeEtjYklHZXdMVzZJRjRGS0o5QVBXa1JrQVRheWpFYk9COW9VeEZHVVZ1WlZUS1hXYllVeEhjMG1uZzNUMWF0VEowOGVjckNEMkV2LVMxUnZJd29kTENkTzBHa0N6dm13TkE?oc=5",
+   "published": "2026-12-09T16:14:45+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSGQ1cUZoR2JxOEg1UEhqcTd6NEJ3ZmMtUERPd1JwbElaUmI1U0FBRWZJSUJ2RU9DS3Z4SFAyOUhhZmR2U2tkSVBKOGR0UGU2dk5Ia3N5OGFVc24wRmhvVWJtalV6bG85ejBXb1ktQ3NZMnJJMWRvd24ycDA2LVdqbU1ZUmFkYTBoRXFvRFBpX09sZXc1UHNBazYxdHp1VzdSVlZfVmJ2Zzc5ODN6d19EZHJ6SHRnd0trZ0lHMF9BRDExSy1JcWZZckVfcUs0TmJtbFloTV84Zl9oRmtUSEpN0gHuAUFVX3lxTFBZUVloWkpIZHhMbGc5X2dwN0lRR3JPVUsxYWhQNnRyY1Y1UVhuMFJPaXFBQllpYV9SZ2VEMXZrV1ZZbDBRYWR3VXVOU0EwcHJPTmkxaVhoRXZYRC1zR2Q5YktJRmJWTHpEU3g2bDN1ZnI3NUpscGRWdDh3b0tYWFBTb052bE9BbUxRdF9UeEtjYklHZXdMVzZJRjRGS0o5QVBXa1JrQVRheWpFYk9COW9VeEZHVVZ1WlZUS1hXYllVeEhjMG1uZzNUMWF0VEowOGVjckNEMkV2LVMxUnZJd29kTENkTzBHa0N6dm13TkE?oc=5",
+     "title": "Trump Media mira imprensa, corretoras de varejo e agentes de IA em estratégia de expansão"
+    }
+   ],
+   "ids": [
+    "4b2c2f7765c6"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Trump Media mira imprensa, corretoras de varejo e agentes de IA em estratégia de expansão",
+   "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -7615,6 +7755,72 @@
    "is_deal": false,
    "deal": null,
    "ai": true
+  },
+  {
+   "id": "dba4e53a075a",
+   "title": "Contrabandistas desviam rota de chips de IA pela Europa",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0ZKYXd4OUxibVBzY2xCOUdFMlVCb1JkR3cxdlhvVE5rR1pLQ2NVSUVNMHo2YnJPM1RYVGFXS2hYcVgtNmxVWmlnUDlmMUFMRnNxNTJPd25sMFBoZEpmdUY5MG11b3hxSldaaXBDODhyektPQl9YRjdKbDc0OG9KWU52TGtlTWdqNVZ0clZYcGFieUVIZ2g5dFpWa0pfOUhVWmI0aV9jNDYzMDZ0WFBHdmxBb9IBwgFBVV95cUxOeExUY0xXNzF3V2RYMFRkeHZ0VU5pVHNoeXd0U3RfWXE4UmVMZ0dWUVpzd2w0bXd3RjZPVnpVSllEZDNiaExZeWRPUHJxNUVxbEdxN3phRUlYejdtYW1SUEplTDllRnJNemZWLVpndUs2SGJkUDJCLUhTamZMUW94VkNwNUZkclBWRG1GVEF2Q0NKdUZaMGtvNW9qZlRjWkR0Mm1hcjMyT2lyWVluUHQwc0xjVU9XVkVMTUw0WlZmbTh1QQ?oc=5",
+   "published": "2026-12-09T11:19:45+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0ZKYXd4OUxibVBzY2xCOUdFMlVCb1JkR3cxdlhvVE5rR1pLQ2NVSUVNMHo2YnJPM1RYVGFXS2hYcVgtNmxVWmlnUDlmMUFMRnNxNTJPd25sMFBoZEpmdUY5MG11b3hxSldaaXBDODhyektPQl9YRjdKbDc0OG9KWU52TGtlTWdqNVZ0clZYcGFieUVIZ2g5dFpWa0pfOUhVWmI0aV9jNDYzMDZ0WFBHdmxBb9IBwgFBVV95cUxOeExUY0xXNzF3V2RYMFRkeHZ0VU5pVHNoeXd0U3RfWXE4UmVMZ0dWUVpzd2w0bXd3RjZPVnpVSllEZDNiaExZeWRPUHJxNUVxbEdxN3phRUlYejdtYW1SUEplTDllRnJNemZWLVpndUs2SGJkUDJCLUhTamZMUW94VkNwNUZkclBWRG1GVEF2Q0NKdUZaMGtvNW9qZlRjWkR0Mm1hcjMyT2lyWVluUHQwc0xjVU9XVkVMTUw0WlZmbTh1QQ?oc=5",
+     "title": "Contrabandistas desviam rota de chips de IA pela Europa"
+    }
+   ],
+   "ids": [
+    "dba4e53a075a"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Contrabandistas desviam rota de chips de IA pela Europa",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "01bf09cf8e4c",
+   "title": "Da economia dos tokens à robótica: 6 tendências de tecnologia para 2027, segundo a Dell",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVVQ2MlZIYXZNMVFhMzVNeGlSUnduV3VxVjVwVkpzUHZueXg2aFhnV25kOENqQVFJWGtJRXFzd21iNy1aSU9LdlR4VmVJcTVrNTNXbVZCblhUMEtUNDZTQ2RackdzUm0ybHRLTmVycFZ5T050RnVkV0tIZ2NuY3N5N3pJY25kREVVTEtfT3V6Z2RNcnBxQkN5bm1OX3lfbE5rMTRUV0VfWU5xQ2NzLXVsM3E1aVBBZlpBc01VMzZTdlJpTURaNDNIR0g3S1BVY2p4TjVhbTVESXdyaDTSAeoBQVVfeXFMTTlLcDZMdE9SV2VsUDZSSVRPOXRnNE9fc29OMkx4bWQ3MWJYa2QxbHJxMWsxVmV5TGI4VkdOekVXTzhyQ2F6cE80NUlfcUhXT1cwSWE1RXpfRS1Nb0ZEVmpDdXBwcUdYaGdEc1FaQy0xNXdEaENOZk5BZFJDYmF2MlZHNFZpNUFJNjNHMHVPVG1NbHQ4UXZzZTBZcFAzTU5OU053QjdwUmRuU0ZBbW80VG9DYzc1dzJONFFqQzhveFpfZ005YlVPd2ZPbVU2S1dDWkRsd0lOVzZrU2JENWVXcmZaelVkQ2dpZURn?oc=5",
+   "published": "2026-12-09T11:19:43+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVVQ2MlZIYXZNMVFhMzVNeGlSUnduV3VxVjVwVkpzUHZueXg2aFhnV25kOENqQVFJWGtJRXFzd21iNy1aSU9LdlR4VmVJcTVrNTNXbVZCblhUMEtUNDZTQ2RackdzUm0ybHRLTmVycFZ5T050RnVkV0tIZ2NuY3N5N3pJY25kREVVTEtfT3V6Z2RNcnBxQkN5bm1OX3lfbE5rMTRUV0VfWU5xQ2NzLXVsM3E1aVBBZlpBc01VMzZTdlJpTURaNDNIR0g3S1BVY2p4TjVhbTVESXdyaDTSAeoBQVVfeXFMTTlLcDZMdE9SV2VsUDZSSVRPOXRnNE9fc29OMkx4bWQ3MWJYa2QxbHJxMWsxVmV5TGI4VkdOekVXTzhyQ2F6cE80NUlfcUhXT1cwSWE1RXpfRS1Nb0ZEVmpDdXBwcUdYaGdEc1FaQy0xNXdEaENOZk5BZFJDYmF2MlZHNFZpNUFJNjNHMHVPVG1NbHQ4UXZzZTBZcFAzTU5OU053QjdwUmRuU0ZBbW80VG9DYzc1dzJONFFqQzhveFpfZ005YlVPd2ZPbVU2S1dDWkRsd0lOVzZrU2JENWVXcmZaelVkQ2dpZURn?oc=5",
+     "title": "Da economia dos tokens à robótica: 6 tendências de tecnologia para 2027, segundo a Dell"
+    }
+   ],
+   "ids": [
+    "01bf09cf8e4c"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Da economia dos tokens à robótica: 6 tendências de tecnologia para 2027, segundo a Dell",
+   "category": "tech",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   },
   {
    "id": "f40afe304367",
@@ -7889,7 +8095,7 @@
    "id": "2d7817720744",
    "title": "Vietnam opens its biggest defence fair to seek bigger role in arms supply chains",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLWtLZ0hNMnFCbnVTSzhiSEpnS3lHMEJWQ0dkSV9uVkx4b1oxNXNSc3p0NU5HSll2cXpkZGNsci1UNnc0UHIyalJPSTd6RFJtTkFBNURGY2ZjR2N4OFVsdno0bWhQS2NIa3FncnhSaE1LYVQ1MlhyTld6cTVaVDFXX0JqSVpJZDF1S0owZEJlQ2hKQVhPVHNRcGFqcXozdW5ycEdrSEtSWTRrdkJXeDllYXVfbWNTajNlbS1HWEJVaU9DUlVZX1E?oc=5",
-   "published": "2026-12-10T04:10:51+00:00",
+   "published": "2026-12-10T01:02:00+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -7975,39 +8181,6 @@
    "snippet": "",
    "prescore": 2.6,
    "headline": "Opinion | Free Ex Q&A: Cayetana Álvarez de Toledo",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "9c5d87e7f38e",
-   "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmpCM0p2MGNLazdCbVZsMUJvdkxMTnlwQUVwNzBFa09CdUJSZTVDTWhQZ29GbnFlZEhKSWl5aGFQeVhORktwa1Q5aGI5Uzd2MmRjWHowSi1Zb090b0pwMVR4c3kzaDBNZExVZHR3S0prcWVJVzkySTNseEN5MnBqZmhUemh2ZC1CM3NVYVM3ZHRXX0UzSmE5bjlETk5FMmxDZ1MwTjEzMHdMdnB1ME00aGp3?oc=5",
-   "published": "2026-12-10T00:18:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmpCM0p2MGNLazdCbVZsMUJvdkxMTnlwQUVwNzBFa09CdUJSZTVDTWhQZ29GbnFlZEhKSWl5aGFQeVhORktwa1Q5aGI5Uzd2MmRjWHowSi1Zb090b0pwMVR4c3kzaDBNZExVZHR3S0prcWVJVzkySTNseEN5MnBqZmhUemh2ZC1CM3NVYVM3ZHRXX0UzSmE5bjlETk5FMmxDZ1MwTjEzMHdMdnB1ME00aGp3?oc=5",
-     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker"
-    }
-   ],
-   "ids": [
-    "9c5d87e7f38e"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -8122,39 +8295,6 @@
    "ai": false
   },
   {
-   "id": "b925baa275ab",
-   "title": "Opinion | The Working Man’s Interest Rate Hike",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbWFTUWNROXVTYUExbjdtZjlFa2lKczdqOFBUUWlsSHg4bVpXSDBsMTJ0YTRHcTZkeUpZeGhPb2poOVFPaDVNNUtTZFJuS2NFT3g1U3NSWjdVVTd2Xy1XSjIxTFhQWnczTDlQTjhwenM4TUxROUJaamg4RGdJVHpzLU96MkhJQQ?oc=5",
-   "published": "2026-12-09T22:49:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbWFTUWNROXVTYUExbjdtZjlFa2lKczdqOFBUUWlsSHg4bVpXSDBsMTJ0YTRHcTZkeUpZeGhPb2poOVFPaDVNNUtTZFJuS2NFT3g1U3NSWjdVVTd2Xy1XSjIxTFhQWnczTDlQTjhwenM4TUxROUJaamg4RGdJVHpzLU96MkhJQQ?oc=5",
-     "title": "Opinion | The Working Man’s Interest Rate Hike"
-    }
-   ],
-   "ids": [
-    "b925baa275ab"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Opinion | The Working Man’s Interest Rate Hike",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "15447ee516f4",
    "title": "Opinion | If Voters Want Gridlock, They’ll Get It",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tYVJjUnhMOTNqQlNHZTd6VkhhZnNCTkRQZER6c2tKaEJvTmVmVVh1bVl1YmhlMHdtX3BPcWZwYlhwUHprUTNFSUVaX2U3b1BaU2hscHlsZnV6Qi1xbnhPd3VkcTEtcnNlR2tWRE5DMHlmT00wakR6dW1La2QxcnM?oc=5",
@@ -8221,6 +8361,39 @@
    "ai": false
   },
   {
+   "id": "16f6bbd59f5c",
+   "title": "Opinion | Iran’s Regime Isn’t Dead, but Neither Is It ‘Resilient’",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcE9CaDhXLTgwNExhOUhtSTg0Z3pOYXVfeHh5ZVU5dHJRN3VOdVozSE1LZjNaZDdWdEdrRFEtTEJfLUFRS19UQTlkQ2VQWm4taWpYd0lIbWJlLTZoU25wSFNHRmlyN0gwQzcwZDFPeVVDUG1MS3FISkxIUENLUnMtaW5DYWdzZ3NPZWstYlJVMUk?oc=5",
+   "published": "2026-12-09T22:06:41+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcE9CaDhXLTgwNExhOUhtSTg0Z3pOYXVfeHh5ZVU5dHJRN3VOdVozSE1LZjNaZDdWdEdrRFEtTEJfLUFRS19UQTlkQ2VQWm4taWpYd0lIbWJlLTZoU25wSFNHRmlyN0gwQzcwZDFPeVVDUG1MS3FISkxIUENLUnMtaW5DYWdzZ3NPZWstYlJVMUk?oc=5",
+     "title": "Opinion | Iran’s Regime Isn’t Dead, but Neither Is It ‘Resilient’"
+    }
+   ],
+   "ids": [
+    "16f6bbd59f5c"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Opinion | Iran’s Regime Isn’t Dead, but Neither Is It ‘Resilient’",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "18773cdc449a",
    "title": "BOJ to raise rates in December and twice more to reach 2% next year - Reuters poll",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ?oc=5",
@@ -8239,39 +8412,6 @@
    "snippet": "",
    "prescore": 2.6,
    "headline": "BOJ to raise rates in December and twice more to reach 2% next year - Reuters poll",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "16f6bbd59f5c",
-   "title": "Opinion | Iran’s Regime Isn’t Dead, but Neither Is It ‘Resilient’",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcE9CaDhXLTgwNExhOUhtSTg0Z3pOYXVfeHh5ZVU5dHJRN3VOdVozSE1LZjNaZDdWdEdrRFEtTEJfLUFRS19UQTlkQ2VQWm4taWpYd0lIbWJlLTZoU25wSFNHRmlyN0gwQzcwZDFPeVVDUG1MS3FISkxIUENLUnMtaW5DYWdzZ3NPZWstYlJVMUk?oc=5",
-   "published": "2026-12-09T22:05:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcE9CaDhXLTgwNExhOUhtSTg0Z3pOYXVfeHh5ZVU5dHJRN3VOdVozSE1LZjNaZDdWdEdrRFEtTEJfLUFRS19UQTlkQ2VQWm4taWpYd0lIbWJlLTZoU25wSFNHRmlyN0gwQzcwZDFPeVVDUG1MS3FISkxIUENLUnMtaW5DYWdzZ3NPZWstYlJVMUk?oc=5",
-     "title": "Opinion | Iran’s Regime Isn’t Dead, but Neither Is It ‘Resilient’"
-    }
-   ],
-   "ids": [
-    "16f6bbd59f5c"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Opinion | Iran’s Regime Isn’t Dead, but Neither Is It ‘Resilient’",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -8323,7 +8463,7 @@
    "id": "605ebd9c7570",
    "title": "Vail Resorts Loss Widens as Management Hopes for Demand Resurgence",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSG9MLWNKSm1ZTXF2cXc2RlI4X0t0UU1ubDJNdmhFNTBpNmJDdjJRc2lYWTNXMFZBV3V2amNGdndZY1ppcXJ3c3ZYVHNHNkN2TlpGR1pKMzFReHFDTXkyNG15czdCaXBNbG5hb1NETFpRSHBpV0hNUldJQVYzbHlsSmhjdVV0aGJGeHZ4Q1REbEFNMXA3NFRucW53bGVCNFFkcElJOW8zb255Qm1BeEh6UQ?oc=5",
-   "published": "2026-12-09T21:40:00+00:00",
+   "published": "2026-12-09T21:43:21+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -8386,25 +8526,25 @@
    "ai": false
   },
   {
-   "id": "96b0eecc279c",
-   "title": "Spotify cuts 5% of jobs as it reshapes operations for AI era",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUhTU0FCNlIyd082c0Fsam5feU9BTEhPb0dSRW1VRHl0WXJibkZUWDNuMzFHRlpBTU9mbThYbndfcFg0NXpsdXVoczBLNkRhNC1OSVd5ZFdyb1pBOGd4eDVvM0tpaGRuTUhsdDY1V0thOUU2bENjelhrTTJjeWpHRndrNDgwZmpXM0E?oc=5",
-   "published": "2026-12-09T20:29:26+00:00",
+   "id": "9de7c379a4e7",
+   "title": "Ukraine, US and European negotiators discuss further peace talks, security guarantees",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ00xYmdONnl3U21TZzd0YXN0R3dfRXdFQ251RjFxVGhGMUFIZGFuOFN2SXJMcEY3cVFOdXY3S0MxMTZPNnNuWUwxZVd1bzhyNmhSdk9ma1dYVm00cTIzOU5YUEVPejRKYjRuTGdtVUdrTDd3bEtJLWQyODUwMl9OQ2xja0VEZzNVSm1WdHRtbnNNYzJ0b3Z2c0FRazhJay1kcmc5Y3c1WDdxVnl4VE1Fb3kxWkNkcDdGdGtvNkMtTHZ4NElxVzZr?oc=5",
+   "published": "2026-12-09T20:13:43+00:00",
    "region": "INTL",
    "outlets": [
     {
      "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUhTU0FCNlIyd082c0Fsam5feU9BTEhPb0dSRW1VRHl0WXJibkZUWDNuMzFHRlpBTU9mbThYbndfcFg0NXpsdXVoczBLNkRhNC1OSVd5ZFdyb1pBOGd4eDVvM0tpaGRuTUhsdDY1V0thOUU2bENjelhrTTJjeWpHRndrNDgwZmpXM0E?oc=5",
-     "title": "Spotify cuts 5% of jobs as it reshapes operations for AI era"
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ00xYmdONnl3U21TZzd0YXN0R3dfRXdFQ251RjFxVGhGMUFIZGFuOFN2SXJMcEY3cVFOdXY3S0MxMTZPNnNuWUwxZVd1bzhyNmhSdk9ma1dYVm00cTIzOU5YUEVPejRKYjRuTGdtVUdrTDd3bEtJLWQyODUwMl9OQ2xja0VEZzNVSm1WdHRtbnNNYzJ0b3Z2c0FRazhJay1kcmc5Y3c1WDdxVnl4VE1Fb3kxWkNkcDdGdGtvNkMtTHZ4NElxVzZr?oc=5",
+     "title": "Ukraine, US and European negotiators discuss further peace talks, security guarantees"
     }
    ],
    "ids": [
-    "96b0eecc279c"
+    "9de7c379a4e7"
    ],
    "snippet": "",
    "prescore": 2.6,
-   "headline": "Spotify cuts 5% of jobs as it reshapes operations for AI era",
-   "category": "tech",
+   "headline": "Ukraine, US and European negotiators discuss further peace talks, security guarantees",
+   "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -8521,7 +8661,7 @@
    "id": "1f8c3128de04",
    "title": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnVoc21hdnhKZDBCdWNQMGNqOUlOSzRSNkNPZjFqemFoUmxqbjhEYVlFNzFNdlRlRU40RnBackpkOFg4b056THRyWUd6U2dYYWgya19WNFc0YmxzNTZoYUd2ZERJVEVoZ1p3MW83MmJYY2JZZUVmeXNtS3hNcXZyT05Ha1lJbGlrUVlRQjk1cXhvVFBjdkZQWGNpMA?oc=5",
-   "published": "2026-12-09T15:53:28+00:00",
+   "published": "2026-12-09T17:21:00+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -8617,39 +8757,6 @@
    "ai": false
   },
   {
-   "id": "1f8c39b03165",
-   "title": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdnluSmlkQ0QxZk03SE5lT0dNaEtSeEZKWnZaWHRsS1VnY1BuUWI0RVRNWTB5c0M5NzdkTnhlSDBNZFdCQUhETXZiZ2lWakl5aDFjZHh1TFpUYkZCa2trTmlhQU53aHRWX0JRb2Zodml5WWdPbkVQUy0wcjdrYy05cjJ0NVVxeTdBNUZralRFOWY4U0xfMHFHUUhkNTdmdk1qUW5mcHg5eEY5MUk0OWs0M2gyYnk?oc=5",
-   "published": "2026-12-09T14:49:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdnluSmlkQ0QxZk03SE5lT0dNaEtSeEZKWnZaWHRsS1VnY1BuUWI0RVRNWTB5c0M5NzdkTnhlSDBNZFdCQUhETXZiZ2lWakl5aDFjZHh1TFpUYkZCa2trTmlhQU53aHRWX0JRb2Zodml5WWdPbkVQUy0wcjdrYy05cjJ0NVVxeTdBNUZralRFOWY4U0xfMHFHUUhkNTdmdk1qUW5mcHg5eEY5MUk0OWs0M2gyYnk?oc=5",
-     "title": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal"
-    }
-   ],
-   "ids": [
-    "1f8c39b03165"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
-   "category": "mna",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "daff1c4422b4",
    "title": "Storm kills at least 12 in Paraguay, knocks out power across country",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdXNjYmpXdFdCZERfZmZsd1NoQW4yeGtqQnBFVTVzMWlZdnU2LWxHR3ptdmJLd29HX0xsU3V4LXo0b04zLVhqVDAxck1Fa1pBSmtUV1RkaF9DZlp1eDFYbUt3NmVuX1RpNURaRVd3UWZSXzJmbHQ5djZuUzZjcGNkektIVjlNUEZQY2F0VHZnU0hnOTRFSG9oZllmVnFkN0MwQ05sazExWlk3UU5zb0JB?oc=5",
@@ -8701,39 +8808,6 @@
    "snippet": "",
    "prescore": 2.6,
    "headline": "Iran’s sanctions-busting oil trader is off death row and back in business in London",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "65bf7f78f796",
-   "title": "Opinion | This Is Your Culture on Antisemitism",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQTBITTF0RXhJVDdoUFdmTzNqTW12Tk9BbklGMkk3TGYwdy1wcjk5WnZZY2lUaEN1QTlmbG1wd2szRmJ6cnp4UGw4eVhxMWdiR1V6bWl4OWN5WDIyTEJfT0JRbEU2alQ4cThzTlA1S2hDR0w4Nk1qcTAyeUdKelhTSm1RR0xFa0llZlBaTGZ4Nkx6N1U?oc=5",
-   "published": "2026-12-09T11:36:40+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQTBITTF0RXhJVDdoUFdmTzNqTW12Tk9BbklGMkk3TGYwdy1wcjk5WnZZY2lUaEN1QTlmbG1wd2szRmJ6cnp4UGw4eVhxMWdiR1V6bWl4OWN5WDIyTEJfT0JRbEU2alQ4cThzTlA1S2hDR0w4Nk1qcTAyeUdKelhTSm1RR0xFa0llZlBaTGZ4Nkx6N1U?oc=5",
-     "title": "Opinion | This Is Your Culture on Antisemitism"
-    }
-   ],
-   "ids": [
-    "65bf7f78f796"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Opinion | This Is Your Culture on Antisemitism",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -8944,6 +9018,39 @@
    "prescore": 2.4,
    "headline": "Startup usa diamantes quânticos para monitorar neurônios",
    "category": "tech",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "a1dc779cd1e8",
+   "title": "Dynacor adota plano de direitos dos acionistas para conter aquisições graduais de controle",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR2hOa0MyLURqcDJFWE1Pcy0taFJlU3pvbEhnVmt2M0Nfbk1nZHJnVTBtWG9KTllJMnlUWmxPRmdqa1FHZExSNEIyRWNFRENyN2dKWnFFSDRROU9GRVQ3X2hHTHJ2RG5zdlVkVHlVNG5CNzg2cERxOGoxcmlpNjI1V3Z1YzNsZF9vNFF4SnFGekIyQnhSdTZVQThScXZJcVZaNWEzQzBXcw?oc=5",
+   "published": "2026-12-10T10:45:19+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "IndexBox",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR2hOa0MyLURqcDJFWE1Pcy0taFJlU3pvbEhnVmt2M0Nfbk1nZHJnVTBtWG9KTllJMnlUWmxPRmdqa1FHZExSNEIyRWNFRENyN2dKWnFFSDRROU9GRVQ3X2hHTHJ2RG5zdlVkVHlVNG5CNzg2cERxOGoxcmlpNjI1V3Z1YzNsZF9vNFF4SnFGekIyQnhSdTZVQThScXZJcVZaNWEzQzBXcw?oc=5",
+     "title": "Dynacor adota plano de direitos dos acionistas para conter aquisições graduais de controle"
+    }
+   ],
+   "ids": [
+    "a1dc779cd1e8"
+   ],
+   "snippet": "",
+   "prescore": 2.4,
+   "headline": "Dynacor adota plano de direitos dos acionistas para conter aquisições graduais de controle",
+   "category": "empresas",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -9174,6 +9281,39 @@
    "snippet": "",
    "prescore": 2.4,
    "headline": "Debêntures incentivadas: maior prêmio em 3 anos",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "062754151693",
+   "title": "Triunfo Part registra prejuízo de -R$ 1,31 bi no segundo trimestre de 2026",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZS3lXMDUtU3NPR3NFeENhRVJFZWNXM3E4UWpjcFBKOGRjZ0JzRjY0U0V3aHJZUGp3YmhhakgtX0lKY0VvZktmRTdfRm5wZ0Fmc0tlMTNnUUw?oc=5",
+   "published": "2026-12-09T22:55:55+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "TradeMap",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZS3lXMDUtU3NPR3NFeENhRVJFZWNXM3E4UWpjcFBKOGRjZ0JzRjY0U0V3aHJZUGp3YmhhakgtX0lKY0VvZktmRTdfRm5wZ0Fmc0tlMTNnUUw?oc=5",
+     "title": "Triunfo Part registra prejuízo de -R$ 1,31 bi no segundo trimestre de 2026"
+    }
+   ],
+   "ids": [
+    "062754151693"
+   ],
+   "snippet": "",
+   "prescore": 2.4,
+   "headline": "Triunfo Part registra prejuízo de -R$ 1,31 bi no segundo trimestre de 2026",
    "category": "empresas",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -9549,39 +9689,6 @@
    "snippet": "",
    "prescore": 2.4,
    "headline": "MDS Brasil compra totalidade da corretora de seguros Makelaar",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "3e0bec758d73",
-   "title": "MDS compra corretora brasileira Makelaar e reforça liderança em seguro de crédito",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMHhCcUVtT19yZlhOY1dZWEJ2Zi10WmZuaG1pMzFreVA4RGFTYW9YUk1FSm5LbFNfT1dhMTV1eDZOM3VCaWtkLU1NUDYwTzhMQTJreVZXLUg4XzdyMDdLX1J4WEVZT09TQUo5U1A0eGFlNlJiTXh2c0s4US12dTNmUjM2M1lIc2VBR0RDOVI3LUh2WFoxNGhlc2hoUkNtcDQwVlMyaUZFWUNZampHR1hwSFpsSGFjcUdIT0o1Wm1uOEk?oc=5",
-   "published": "2026-12-09T12:09:16+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Jornal Económico",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMHhCcUVtT19yZlhOY1dZWEJ2Zi10WmZuaG1pMzFreVA4RGFTYW9YUk1FSm5LbFNfT1dhMTV1eDZOM3VCaWtkLU1NUDYwTzhMQTJreVZXLUg4XzdyMDdLX1J4WEVZT09TQUo5U1A0eGFlNlJiTXh2c0s4US12dTNmUjM2M1lIc2VBR0RDOVI3LUh2WFoxNGhlc2hoUkNtcDQwVlMyaUZFWUNZampHR1hwSFpsSGFjcUdIT0o1Wm1uOEk?oc=5",
-     "title": "MDS compra corretora brasileira Makelaar e reforça liderança em seguro de crédito"
-    }
-   ],
-   "ids": [
-    "3e0bec758d73"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "MDS compra corretora brasileira Makelaar e reforça liderança em seguro de crédito",
    "category": "empresas",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -11449,105 +11556,6 @@
    "is_deal": false,
    "deal": null,
    "ai": false
-  },
-  {
-   "id": "ae4acd9f520b",
-   "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
-   "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
-   "published": "2026-12-10T07:55:47+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
-     "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?"
-    }
-   ],
-   "ids": [
-    "ae4acd9f520b"
-   ],
-   "snippet": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
-   "prescore": 2.0,
-   "headline": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
-   "category": "internacional",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "541025ef942b",
-   "title": "LCI e LCA ainda compensam com IR de 5%? Veja em quais casos o CDB passa a render mais",
-   "link": "https://exame.com/invest/minhas-financas/lci-e-lca-ainda-compensam-com-ir-de-5-veja-em-quais-casos-o-cdb-passa-a-render-mais/",
-   "published": "2026-12-10T07:19:42+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Exame",
-     "link": "https://exame.com/invest/minhas-financas/lci-e-lca-ainda-compensam-com-ir-de-5-veja-em-quais-casos-o-cdb-passa-a-render-mais/",
-     "title": "LCI e LCA ainda compensam com IR de 5%? Veja em quais casos o CDB passa a render mais"
-    }
-   ],
-   "ids": [
-    "541025ef942b"
-   ],
-   "snippet": "Vantagem sobre o CDB encolhe em 2027, mas quem aplicar até 31/12 segue isento",
-   "prescore": 2.0,
-   "headline": "LCI e LCA ainda compensam com IR de 5%? Veja em quais casos o CDB passa a render mais",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Vantagem sobre o CDB encolhe em 2027, mas quem aplicar até 31/12 segue isento",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "4f0593a08dfc",
-   "title": "Redução da maioridade penal é fetiche populista persistente",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/reducao-da-maioridade-penal-e-fetiche-populista-persistente.shtml",
-   "published": "2026-12-10T07:00:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/reducao-da-maioridade-penal-e-fetiche-populista-persistente.shtml",
-     "title": "Redução da maioridade penal é fetiche populista persistente"
-    }
-   ],
-   "ids": [
-    "4f0593a08dfc"
-   ],
-   "snippet": "Pouco depois de o Fórum Brasileiro de Segurança Pública ter revelado um retrato preocupante do crime organizado na Amazônia , uma comissão especial da Câmara aprovou a proposta de redução da maioridade penal de 18 para 16 anos. Leia mais (12/10/2026 - 04h00)",
-   "prescore": 2.0,
-   "headline": "Redução da maioridade penal é fetiche populista persistente",
-   "category": "politica",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Pouco depois de o Fórum Brasileiro de Segurança Pública ter revelado um retrato preocupante do crime organizado na Amazônia , uma comissão especial da Câmara aprovou a proposta de redução da maioridade penal de 18 para 16 anos. Leia mais (12/10/2026 - 04h00)",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
   }
  ],
  "deals": [
@@ -12283,63 +12291,23 @@
  ],
  "upcoming": [
   {
-   "id": "5776d82f36c2",
-   "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-   "published": "2026-12-10T16:40:42+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-     "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high"
-    }
-   ],
-   "ids": [
-    "5776d82f36c2"
-   ],
-   "snippet": "",
-   "prescore": 4.6,
-   "headline": "Fed eleva juros, vê mais altas e Warsh diz que inflação está alta demais",
-   "category": "internacional",
-   "importance": 9,
-   "importance_reason": "Decisão do Fed muda juros globais, câmbio e o custo de capital para o Brasil.",
-   "summary": "O Fed elevou a taxa de juros e projeta novas altas. O presidente Kevin Warsh disse que a inflação está alta demais. Cobertura de vários veículos aponta alta de 0,25 ponto.",
-   "involves": "Fed, Kevin Warsh, juros dos EUA.",
-   "interpretation": "Ciclo de aperto em curso, com sinalização de mais altas em 2027. Reforça o foco na inflação.",
-   "impact": "Dólar e juros longos sustentados; pressão sobre emergentes, Copom e valuation de ativos brasileiros; torna M&A e emissões mais caros.",
-   "sentiment": "negativo",
-   "entities": [
-    "Federal Reserve",
-    "Kevin Warsh"
-   ],
-   "tags": [
-    "Fed",
-    "juros",
-    "inflação"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "f0907debc18b",
-   "title": "Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado",
+   "title": "Ajuste fiscal: Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto de lei que taxa big techs",
    "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "published": "2026-12-10T23:44:43+00:00",
+   "published": "2026-12-11T03:17:57+00:00",
    "region": "BR",
    "outlets": [
     {
      "source": "g1",
      "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-     "title": "Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado"
+     "title": "Ajuste fiscal: Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto de lei que taxa big techs"
     }
    ],
    "ids": [
     "f0907debc18b",
     "f0907debc18b"
    ],
-   "snippet": "Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado Senadores aprovaram proposta após relator anunciar série de mudanças no texto. Entre elas, a alteração de regras de financiamento de fundo de investimentos. A Câmara dos Deputados discute a proposta de emenda à Constituição (PEC) do ajuste fiscal aprovada pelo Senado. . A PEC foi aprovada pelos senadores após o relator, Camilo Santana (PT-CE), anunciar uma série de mudanças negociadas com parlamentares. . Entre as principais alterações, Camilo modificou as regras de financiamento do Fundo de Investimentos Estruturantes, cuja cr",
+   "snippet": "Ajuste fiscal: Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto de lei que taxa big techs Foram 356 votos a favor, 116 contra e três abstenções. Deputados votarão os destaques da PEC nesta sexta-feira (11). A Câmara dos Deputados aprova em 1° turno proposta de emenda à Constituição (PEC) do ajuste fiscal aprovada pelo Senado. . A PEC foi aprovada pelos senadores após o relator, Camilo Santana (PT-CE), anunciar uma série de mudanças negociadas com parlamentares. . Entre as principais alterações, Camilo modificou as regras de financiamento do Fundo de Investimentos Estrut",
    "prescore": 1.8,
    "headline": "Câmara aprova projeto que taxa big techs e eleva imposto sobre bancos",
    "category": "macro",
@@ -12386,6 +12354,11 @@
      "title": "DeepSeek planeja IPO em Xangai e mira avaliação de US$ 250 bilhões"
     },
     {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQk5zaDdUOVVVdXM0eEZRY1FPejYyUE85SmZvdy1yS0gtS1lLOXhCaklLaUJyM3c4N0UzOUtXN2Q4MkdIQ0F4VkpwN1hwaDhsR2RlMUNiM1FxMU05R2plY19fdXlrUGJXaDVYT3JmV2xIdkhhNjhqeVRZSF8tenhwRkxPUGlnYVJYUXduZElUYWVyQld2dEFhTTlUaFg4Qi1iYjdUdndiTWZOVllDa241a0xTNlA4b1ZRZVZLY0kyaDU4c1RxZ1cyb3g0MznSAdIBQVVfeXFMTU9FejVOdUw5c1RuQkdudThCdXdUUzNpd0gycWVKS3QyMHR2Sm9wa3BRcDBpbEl3RjhhZjU3TjZMdGVZSmpjTUpyT3FmRFJ4Z1ctMm5GVE80cWpYVjVmSzhMMGZiaUtneGo0VF9JLWZCeWVDRFo3OFRJSkF4N0Q2NHRKVl9SRW9sYmhfMDJBWExEVDdveVlIQTVYNXE1MEg0T2hTZS04NkVpZEUxX3lZTnk1TEoxdGZWRjBOZVcyZkZaWTZWRHhCSFIzUnFEdFdtUFFB?oc=5",
+     "title": "DeepSeek planeja abertura de capital e mira avaliação de US$ 250 bilhões"
+    },
+    {
      "source": "SpaceMoney",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTUFBNjd6dS0yODhBaEQ3TVFLaWNaemtpZ25vNWR1YUNiZUt4MmhWU1dDYU9OSlJ4OW05dlFEZjhWUUtqWTJ2b3NaalpDaDFyZjhCUldQaWJnT1g1OVg5ajhPdTJ3ZTQ2R1RVRE1NbXhLa1VvUFFpTmJrRjVlcy1fZkFwX0tIM1ZweGZGLTBOcTNXMWd0Tk90bXVidE1lUHJjNXc?oc=5",
      "title": "DeepSeek planeja IPO com avaliação de US$ 250 bilhões"
@@ -12405,6 +12378,7 @@
     "8414cc5a2b45",
     "8bf01d6de7c8",
     "708d643dd733",
+    "f145d9166d3c",
     "b6e838a3b9e0",
     "cceb8fdfd2f6",
     "cefa2c26fe03"
@@ -12500,11 +12474,10 @@
    ],
    "ids": [
     "0f709d89ed61",
-    "0f709d89ed61",
     "24249df5c326"
    ],
    "snippet": "",
-   "prescore": 10.3,
+   "prescore": 9.9,
    "headline": "Ticketmaster conclui aquisição da Bilheteria Digital após aval do Cade",
    "category": "mna",
    "importance": 6,
@@ -12524,7 +12497,7 @@
    "id": "f08593c26e37",
    "title": "Gestora de US$ 500 bi veio ao Brasil entender o Lula 4 – e foi embora mais cautelosa do que chegou",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdTBnYko0U21WcjlHLV82ei04NFM0WHpiWTVIa0tMcUNqX2dXck1wZGYxWDU4T3IxWUkxb3V3bURuSWJ1ZGFrNGY1S2VRX1NjSnNwYnNQUHN0WUU5YUx0b0NpWU1FR2FVRXJBWF9Ib1c1ak11QTF6T3JRdXR3QU10RnpmSERQQzFXZ2tlYkFDZVdnalVqR1BTdnNwV3lWSGNRZzBYcFN0SmVqLWI5dUlRbml4RUNNenNuR3pGMGhWUndRdVJvcjI0TTdsT0hha3hwT2dRM0wzV2ZvaVZNQ21xNDVRa9IB6AFBVV95cUxNQ3Y0dlU5T0g1a1ZwME83M1Fzb1NvUUI0ell6Y3J4THBuYlJXR3pwSUJ5bXVVM19YQmgybmxqY25fdFpxVVhlQW53WGxtenB0d0JiWVJWLXJmdENpX2NrdjBmeXJKX2hKVksxa1VNWllBMFJJZ1JscVc3dkxCSmdfUE9zR2ZZdV9VTEZqelVuamphakx4NkpNLWRFNWE0UVY3ZU8yRXF3cFBlTmxrTkpHaWhZZlNBQTJzRFBoZGlreWVCQlRXc3pvb3V1ODVOcFlOUnpfaGNOLVVFa05zQTcwNUlWdmU5a1pu?oc=5",
-   "published": "2026-12-10T14:24:57+00:00",
+   "published": "2026-12-10T14:33:00+00:00",
    "region": "BR",
    "outlets": [
     {
@@ -13179,39 +13152,6 @@
    "ai": false
   },
   {
-   "id": "8e8ef3ad01ed",
-   "title": "Bancos esperam mais aumentos dos juros nos EUA no próximo ano",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bancos-esperam-mais-aumentos-dos-juros-nos-eua-no-proximo-ano.shtml",
-   "published": "2026-12-10T11:05:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bancos-esperam-mais-aumentos-dos-juros-nos-eua-no-proximo-ano.shtml",
-     "title": "Bancos esperam mais aumentos dos juros nos EUA no próximo ano"
-    }
-   ],
-   "ids": [
-    "8e8ef3ad01ed"
-   ],
-   "snippet": "Os bancos Morgan Stanley e Barclays mudaram suas previsões para o aumento dos juros pelo Fed (Federal Reserve, o BC dos EUA) no próximo ano e esperam que ocorram pelo menos duas elevações em 2027, depois que o banco central subiu a taxa em 0,25 ponto percentual nesta quarta-feira (9) e sinalizou um aperto adicional. Leia mais (12/10/2026 - 08h05)",
-   "prescore": 6.0,
-   "headline": "Bancos esperam mais aumentos dos juros nos EUA no próximo ano",
-   "category": "mercados",
-   "importance": 4,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Os bancos Morgan Stanley e Barclays mudaram suas previsões para o aumento dos juros pelo Fed (Federal Reserve, o BC dos EUA) no próximo ano e esperam que ocorram pelo menos duas elevações em 2027, depois que o banco central subiu a taxa em 0,25 ponto percentual nesta quarta-feira (9) e sinalizou um aperto adicional. Leia mais (12/10/2026 - 08h05)",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "8255ae947f0a",
    "title": "Ingenia Shares Plunge After Second Suitor Withdraws Takeover Bid",
    "link": "https://www.bloomberg.com/news/articles/2026-12-11/ingenia-shares-plunge-after-second-suitor-withdraws-takeover-bid",
@@ -13711,6 +13651,39 @@
    "ai": false
   },
   {
+   "id": "823c42f9b240",
+   "title": "Exclusive | Democratic Lawmakers Seek to Ban Private Equity Ownership of Veterinary Practices",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUxkV24yZ3owNm1YajVUMXhhTHAzSnpCZHhqcFRBd0p4Zk1FZHBiQ0w0RzFndVoyRmxvUDNwTW5EU3NJWXZ1RUYxN2ptcGdxUnBScFR0OHFfVzdTWnkxazVxaXN3ZE14QU5yRmZJSTJuUjNkN1g5ZTBEYnR1cENQcm9CTTgxcnJKc19FTUdpOWo5WmUxaXdjZ0FOYy00c3g1MV9Gb3FhY1M5N0tDTG9wVDFFYklRRndyS3RMMXRLUUtiRzAyUG9kTQ?oc=5",
+   "published": "2026-12-10T18:15:04+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUxkV24yZ3owNm1YajVUMXhhTHAzSnpCZHhqcFRBd0p4Zk1FZHBiQ0w0RzFndVoyRmxvUDNwTW5EU3NJWXZ1RUYxN2ptcGdxUnBScFR0OHFfVzdTWnkxazVxaXN3ZE14QU5yRmZJSTJuUjNkN1g5ZTBEYnR1cENQcm9CTTgxcnJKc19FTUdpOWo5WmUxaXdjZ0FOYy00c3g1MV9Gb3FhY1M5N0tDTG9wVDFFYklRRndyS3RMMXRLUUtiRzAyUG9kTQ?oc=5",
+     "title": "Exclusive | Democratic Lawmakers Seek to Ban Private Equity Ownership of Veterinary Practices"
+    }
+   ],
+   "ids": [
+    "823c42f9b240"
+   ],
+   "snippet": "",
+   "prescore": 5.6,
+   "headline": "Exclusive | Democratic Lawmakers Seek to Ban Private Equity Ownership of Veterinary Practices",
+   "category": "mna",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "a6fa50b741d7",
    "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
@@ -13744,43 +13717,10 @@
    "ai": false
   },
   {
-   "id": "823c42f9b240",
-   "title": "Exclusive | Democratic Lawmakers Seek to Ban Private Equity Ownership of Veterinary Practices",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUxkV24yZ3owNm1YajVUMXhhTHAzSnpCZHhqcFRBd0p4Zk1FZHBiQ0w0RzFndVoyRmxvUDNwTW5EU3NJWXZ1RUYxN2ptcGdxUnBScFR0OHFfVzdTWnkxazVxaXN3ZE14QU5yRmZJSTJuUjNkN1g5ZTBEYnR1cENQcm9CTTgxcnJKc19FTUdpOWo5WmUxaXdjZ0FOYy00c3g1MV9Gb3FhY1M5N0tDTG9wVDFFYklRRndyS3RMMXRLUUtiRzAyUG9kTQ?oc=5",
-   "published": "2026-12-10T15:11:38+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUxkV24yZ3owNm1YajVUMXhhTHAzSnpCZHhqcFRBd0p4Zk1FZHBiQ0w0RzFndVoyRmxvUDNwTW5EU3NJWXZ1RUYxN2ptcGdxUnBScFR0OHFfVzdTWnkxazVxaXN3ZE14QU5yRmZJSTJuUjNkN1g5ZTBEYnR1cENQcm9CTTgxcnJKc19FTUdpOWo5WmUxaXdjZ0FOYy00c3g1MV9Gb3FhY1M5N0tDTG9wVDFFYklRRndyS3RMMXRLUUtiRzAyUG9kTQ?oc=5",
-     "title": "Exclusive | Democratic Lawmakers Seek to Ban Private Equity Ownership of Veterinary Practices"
-    }
-   ],
-   "ids": [
-    "823c42f9b240"
-   ],
-   "snippet": "",
-   "prescore": 5.6,
-   "headline": "Exclusive | Democratic Lawmakers Seek to Ban Private Equity Ownership of Veterinary Practices",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "be6c704ae7c2",
    "title": "SpaceNow ao vivo (10/12): Ibovespa, dólar, bolsas e cripto hoje",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nQWZWMGszbi0wcVFsVFF4UXBfcE51LWV5ekx0cWZmaEhYZlpxZHB0VGp5d3B6WTNPNHdrRGpkMmVPZWZWQ2ViZWZSTTJJTVQzaHh1cWplbGh5anB2aWZZTUc5aVpQXzNHQTZFSEZTR0w3Rmdodnc?oc=5",
-   "published": "2026-12-11T01:49:10+00:00",
+   "published": "2026-12-11T02:48:00+00:00",
    "region": "BR",
    "outlets": [
     {
@@ -13829,39 +13769,6 @@
    "prescore": 5.4,
    "headline": "Após a fusão com a @foresea.offshore (que já foi parte da Odebrecht), que criou a terceira maior empresa de perfuração offshore flutuante do mundo, a Constellation Oil Services (antiga Queiroz Galvão Óleo & Gás) está mirando uma listagem nos Estados U",
    "category": "mna",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "24650ff7bc10",
-   "title": "Ibovespa cai 1,40%, a 165.765 pontos, com dólar acima de R$ 5,77",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSG1uMzA5OXlIeVlwQW5PWE1hVVJhWTFyRGF3eExtRWhncTgzc3NQWXpkVW5rZ21oWmZ3S3luLXpJc1FfckQ4SEhGSGk4LVdONG41dWt6ZzJLb1lVd1Q4dFlNQ0ZKRlJ1aHJtaGtpYWROYjhFVTNMRjVPWlBGSzJfSG51bS10S3o5N0htNEdLMA?oc=5",
-   "published": "2026-12-10T21:15:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "SpaceMoney",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSG1uMzA5OXlIeVlwQW5PWE1hVVJhWTFyRGF3eExtRWhncTgzc3NQWXpkVW5rZ21oWmZ3S3luLXpJc1FfckQ4SEhGSGk4LVdONG41dWt6ZzJLb1lVd1Q4dFlNQ0ZKRlJ1aHJtaGtpYWROYjhFVTNMRjVPWlBGSzJfSG51bS10S3o5N0htNEdLMA?oc=5",
-     "title": "Ibovespa cai 1,40%, a 165.765 pontos, com dólar acima de R$ 5,77"
-    }
-   ],
-   "ids": [
-    "24650ff7bc10"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "Ibovespa cai 1,40%, a 165.765 pontos, com dólar acima de R$ 5,77",
-   "category": "mercados",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -14241,45 +14148,6 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "b198d78dc69f",
-   "title": "Trump diz que estenderá trégua comercial com a China",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVlBQR2FvWS10eUg0UUJIUHhacU9RRzZZYXFJbTJFbWZzdGFnb2g1c2hOR1Nadnh4V0drNDVGeXVCekNLbmNzbTVzQmw5dkxVZFFBNXYtTW93YzFZY25oVTFHMXdUcXFvT1hqa0tvM21TSTRJTERUbmxCX0NSRXYxRUtwZ2pHTTVtRDBzZWYtVUtrWGlyUHY4U3pPc2hrVV9ValhabzcwNknSAbcBQVVfeXFMT3M2dC1sOTU5TmFCcjBYdU94WmktNHAtU0JqR0s5cW9QMS1pU2tYbXVXTHdadzYxWXpPTkMtdzROLWpyYU8wNWt4ZG5fZ01vWi1DSVF3akFsLWdKNHZtSU5wLXFfdFdGbWFMSGk2MHdCY2MxMkl4c05GQ1Ewd3NQb3prYnBRalV0OFY3bTFCZmdaYzVrTFRtdjdGV3ZLNmpSRF83TUlic0pQZTR0V0VIMzk1aTJvRDRn?oc=5",
-   "published": "2026-12-10T14:51:31+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVlBQR2FvWS10eUg0UUJIUHhacU9RRzZZYXFJbTJFbWZzdGFnb2g1c2hOR1Nadnh4V0drNDVGeXVCekNLbmNzbTVzQmw5dkxVZFFBNXYtTW93YzFZY25oVTFHMXdUcXFvT1hqa0tvM21TSTRJTERUbmxCX0NSRXYxRUtwZ2pHTTVtRDBzZWYtVUtrWGlyUHY4U3pPc2hrVV9ValhabzcwNknSAbcBQVVfeXFMT3M2dC1sOTU5TmFCcjBYdU94WmktNHAtU0JqR0s5cW9QMS1pU2tYbXVXTHdadzYxWXpPTkMtdzROLWpyYU8wNWt4ZG5fZ01vWi1DSVF3akFsLWdKNHZtSU5wLXFfdFdGbWFMSGk2MHdCY2MxMkl4c05GQ1Ewd3NQb3prYnBRalV0OFY3bTFCZmdaYzVrTFRtdjdGV3ZLNmpSRF83TUlic0pQZTR0V0VIMzk1aTJvRDRn?oc=5",
-     "title": "Trump diz que estenderá trégua comercial com a China"
-    },
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trump-diz-que-eua-vao-prorrogar-tregua-comercial-com-a-china.shtml",
-     "title": "Trump diz que EUA vão prorrogar trégua comercial com a China"
-    }
-   ],
-   "ids": [
-    "b198d78dc69f",
-    "7d567f9bdc09"
-   ],
-   "snippet": "O presidente dos EUA, Donald Trump , afirmou nesta quinta-feira (10) que os EUA prorrogarão a trégua comercial com a China . A proposta deve ser feita antes da reunião com o líder chinês, Xi Jinping, marcada para a próxima semana. Leia mais (12/10/2026 - 14h25)",
-   "prescore": 5.3,
-   "headline": "Trump diz que estenderá trégua comercial com a China",
-   "category": "internacional",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "O presidente dos EUA, Donald Trump , afirmou nesta quinta-feira (10) que os EUA prorrogarão a trégua comercial com a China . A proposta deve ser feita antes da reunião com o líder chinês, Xi Jinping, marcada para a próxima semana. Leia mais (12/10/2026 - 14h25)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14819,6 +14687,39 @@
    "ai": false
   },
   {
+   "id": "7b24782f6a0f",
+   "title": "China’s Bond Rally Set to Extend After Key Meeting, Analysts Say",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/china-s-bond-rally-set-to-extend-after-key-meeting-analysts-say",
+   "published": "2026-12-11T02:31:20+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-11/china-s-bond-rally-set-to-extend-after-key-meeting-analysts-say",
+     "title": "China’s Bond Rally Set to Extend After Key Meeting, Analysts Say"
+    }
+   ],
+   "ids": [
+    "7b24782f6a0f"
+   ],
+   "snippet": "China’s government bonds are finding solid support to sustain a rally, as the Communist Party’s high-level meeting suggests scope for monetary easing next year, according to analysts.",
+   "prescore": 4.8,
+   "headline": "China’s Bond Rally Set to Extend After Key Meeting, Analysts Say",
+   "category": "internacional",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "China’s government bonds are finding solid support to sustain a rally, as the Communist Party’s high-level meeting suggests scope for monetary easing next year, according to analysts.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "e11f24e1ee7b",
    "title": "Bolsas da Europa caem com peso de 'techs' e após Fed mais restritivo",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeXRzLUZSTXk1RmhJVk9DYkd2SXYzX05ZbVFjUTBIaUxkcHJiYkU1Vkg0QUZpXy1KWGxxaDRURmo0ekdna3VGWm94RHd4U05MT1V5d0E0M3VhWGVadEFldVVuN1RtaWl4Z2lIQ3Y0MXUxVlhKUVBidDlyWkUtZ29leFpRZk5MQXZjVG92OG4tYzU0dzYxdG1xdWNVeXhBVWtOWHBGRC1PVXNsT1RLc2JrcFdOQUdPZFNzcnFBTVpNa1V1QdIB0AFBVV95cUxOaFlaMHVTaE1QbjU3cFEycWhCZnhMR2NRQ3dpTF96elkwMDlCODdtNW9naFAxU3Z2ajBKTkhiR1VIVm50a1NWRzlFc0xNYmNFWHdMX2lIMmpYa1FLel9SNUxOektoRjZkQjRtUTY3X2s1SnNTa1BxRXZxZDQyQ3kwZFhmLWhGLXhWNUhBUlh0dmp1aHh6SFk1UmNqTVZjWGQwN1JJYk9wb2t2NHVYemVRcXp3OXNNdkRtT0xKblRidzJBRndIU2VXV3FjZlFpdVJi?oc=5",
@@ -14875,6 +14776,39 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Presidente da Argentina, Javier Milei. Antonio Becerra Pegoraro/Reuters O presidente da Argentina, Javier Milei, promulgou, na quarta-feira (9), uma reforma do Banco Central do país (BCRA). A nova lei altera a chamada Carta Orgânica da instituição, que estabelece suas atribuições, objetivos e regras de funcionamento. A reforma segue um caminho diferente do previsto em uma das principais promessas ",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "457887b035cb",
+   "title": "Asian Markets Slide as Tech Selloff, Fed Concerns Weigh",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX3k2QkctYU4zM1ZFdUVFblVueHpIbzFNbUE1ZENqdUFRV1lnM2VJMjdwbkZkcTNhVXlra2t6Rm1zYjlFT0dld1RnMUlGOEJUd2VLLUViekNaR2tiTFNhYVZ2Qm5jSW9KN05jdV81VDRyUmxqMHp6N0NCSFdCY2xmZUxoaUxNSUhCQ00zQkpzOXc1UWdTQkxSVlFlZV9ISVU?oc=5",
+   "published": "2026-12-11T02:33:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX3k2QkctYU4zM1ZFdUVFblVueHpIbzFNbUE1ZENqdUFRV1lnM2VJMjdwbkZkcTNhVXlra2t6Rm1zYjlFT0dld1RnMUlGOEJUd2VLLUViekNaR2tiTFNhYVZ2Qm5jSW9KN05jdV81VDRyUmxqMHp6N0NCSFdCY2xmZUxoaUxNSUhCQ00zQkpzOXc1UWdTQkxSVlFlZV9ISVU?oc=5",
+     "title": "Asian Markets Slide as Tech Selloff, Fed Concerns Weigh"
+    }
+   ],
+   "ids": [
+    "457887b035cb"
+   ],
+   "snippet": "",
+   "prescore": 4.6,
+   "headline": "Asian Markets Slide as Tech Selloff, Fed Concerns Weigh",
+   "category": "mercados",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15151,39 +15085,6 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "A Casas Bahia propôs a seus credores converter em ações parte das dívidas, como sequência do plano de recuperação judicial, apurou o NeoFeed. A proposta atinge os credores sem garantia, de fornecedores a bancos, e vem sendo discutida com eles pela varejista, que pediu recuperação judicial em agosto com R$ 17,3 bilhões em dívidas. Segundo […] O post EXCLUSIVO: Casas Bahia quer transformar fornecedo",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "8e5a01e3a78e",
-   "title": "Selic a 13,75%: CNI vê erro e cobra corte em 2027",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXdTQmtqMS1sMVlWUkIybko5cXB6UjR4aXJuMmgzaE43RXVvdWlZcG5mOWlqR1NUQVVfSG1iOUUxajJ3akRlSlRPVFJpcm95eUhjQkR4aVVnZS1KYmdvSzZ6amhTbUtrVFZ6RWhCQ0FhM3JaUUtjQkpfSzZpekYydGlNS2FzaF9Pb2ZFakpUMEstZ2xIcjFHM1UwYmE?oc=5",
-   "published": "2026-12-10T14:34:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "SpaceMoney",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXdTQmtqMS1sMVlWUkIybko5cXB6UjR4aXJuMmgzaE43RXVvdWlZcG5mOWlqR1NUQVVfSG1iOUUxajJ3akRlSlRPVFJpcm95eUhjQkR4aVVnZS1KYmdvSzZ6amhTbUtrVFZ6RWhCQ0FhM3JaUUtjQkpfSzZpekYydGlNS2FzaF9Pb2ZFakpUMEstZ2xIcjFHM1UwYmE?oc=5",
-     "title": "Selic a 13,75%: CNI vê erro e cobra corte em 2027"
-    }
-   ],
-   "ids": [
-    "8e5a01e3a78e"
-   ],
-   "snippet": "",
-   "prescore": 4.4,
-   "headline": "Selic a 13,75%: CNI vê erro e cobra corte em 2027",
-   "category": "macro",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15758,6 +15659,39 @@
    "ai": false
   },
   {
+   "id": "59733bef7b6a",
+   "title": "Iron Ore Slumps to Three-Week Low on Weak China Steel Demand",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/iron-ore-slumps-to-three-week-low-on-weak-china-steel-demand",
+   "published": "2026-12-11T03:38:32+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-11/iron-ore-slumps-to-three-week-low-on-weak-china-steel-demand",
+     "title": "Iron Ore Slumps to Three-Week Low on Weak China Steel Demand"
+    }
+   ],
+   "ids": [
+    "59733bef7b6a"
+   ],
+   "snippet": "Iron ore fell for a second day to touch a three-week low as weak steel output in China and slow winter restocking weighed on demand.",
+   "prescore": 3.8,
+   "headline": "Iron Ore Slumps to Three-Week Low on Weak China Steel Demand",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Iron ore fell for a second day to touch a three-week low as weak steel output in China and slow winter restocking weighed on demand.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "5d82eb19af7e",
    "title": "Australia Lowers Bond Issuance Plan as Yields Remain Elevated",
    "link": "https://www.bloomberg.com/news/articles/2026-12-11/australia-lowers-bond-issuance-plan-as-yields-remain-elevated",
@@ -15791,39 +15725,6 @@
    "ai": false
   },
   {
-   "id": "6fff78679af0",
-   "title": "Korea’s LS to Supply Rare Earths to US as Defense Demand Surges",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-11/korea-s-ls-to-supply-rare-earths-to-us-as-defense-demand-surges",
-   "published": "2026-12-11T00:17:31+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-11/korea-s-ls-to-supply-rare-earths-to-us-as-defense-demand-surges",
-     "title": "Korea’s LS to Supply Rare Earths to US as Defense Demand Surges"
-    }
-   ],
-   "ids": [
-    "6fff78679af0"
-   ],
-   "snippet": "South Korea’s LS Group plans to begin producing a rare-earth metal used in fighter jets and missiles at a factory in Vietnam next month, and will prioritize shipments to the US as Washington seeks to secure supplies of critical materials outside China.",
-   "prescore": 3.8,
-   "headline": "Korea’s LS to Supply Rare Earths to US as Defense Demand Surges",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "South Korea’s LS Group plans to begin producing a rare-earth metal used in fighter jets and missiles at a factory in Vietnam next month, and will prioritize shipments to the US as Washington seeks to secure supplies of critical materials outside China.",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "511d8cd1dfec",
    "title": "Nunes Marques elogia Lula em diplomação: 'Exímio negociador, reconhecido pela abertura ao diálogo'",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQS1oYUhnSE9Jbk15NHZONWxsaXZNMWlOZzdJOGRQTmlSZGFhMHNXTzN3NkxKVGdydm9xM2VMTS0za0lTeUZLcGg1cXcyUkdKdnBWV2NwdW91cjFIcFpuV3FZZXZTNkE5VU1aem1Ed1REaXRKMVNiOHluNjlsSjFZd1N3SmdUazlEMEI4WkUtR0JZMHNMdU5CRExtX0VIaUFKUmxfM1ZRUVR0MG1ZaUhwY1lUZFJxT3gtenQ3NkI2RVAzdHYxU292aU9fM2F0UTJSUlFkUVQ2bDZJNWRSbS1ienZienM2M0nSAfYBQVVfeXFMT3Z6ejlMdktPd0lZRWJIOUktZ0UwREhwcjNsRVgzRDRSREhVRjlGT1E0ZTJ1VEo3QWRqSGpJSEZia29rSVIwVXB5MUFjS21kMWo5dkhHMjNvSXBHdkduZENvUXg2amE4eWNvakxBWmV1SnRZbGdfcXo0UkZmRUQ1Qk50YzZkRlRhbmZ5Q3NLeklNTmtVOHRENE1zbUVZZDRGdGhaLVVEdUl0dWh6LUs3MzdyNkNudnBLTmZGYmxGV29KMHEzSFJmbS16d3hlZDV2WS1HcmlVWkRTbnZGbU5Gb2Rad2l5ZWNsRG9uV1Eyd08zREE5OGZB?oc=5",
@@ -15843,6 +15744,39 @@
    "prescore": 3.8,
    "headline": "Nunes Marques elogia Lula em diplomação: 'Exímio negociador, reconhecido pela abertura ao diálogo'",
    "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "01db3824feef",
+   "title": "Petróleo Brent e WTI fecham em direções opostas",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXlDeVRPcENiMkEwVVpKZzc4alpaMXE1SW9udVp2NEYtSjdFVzV6X2VKcUUyYldReVhUN1g3UmxhSms4QkJJR2RHSGxlOXVPR2hvVFhQcVZVdzlRY05RQnlyODZIQmlDYUR1YXRHMUt0SE4wOHRmRG4xalBaWXktTXhwSDZzeWg5UkdQS3NrZ1k3NWxaSktpYmNUWDc5ZlRNSWp6aFRhbVo?oc=5",
+   "published": "2026-12-10T21:25:58+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXlDeVRPcENiMkEwVVpKZzc4alpaMXE1SW9udVp2NEYtSjdFVzV6X2VKcUUyYldReVhUN1g3UmxhSms4QkJJR2RHSGxlOXVPR2hvVFhQcVZVdzlRY05RQnlyODZIQmlDYUR1YXRHMUt0SE4wOHRmRG4xalBaWXktTXhwSDZzeWg5UkdQS3NrZ1k3NWxaSktpYmNUWDc5ZlRNSWp6aFRhbVo?oc=5",
+     "title": "Petróleo Brent e WTI fecham em direções opostas"
+    }
+   ],
+   "ids": [
+    "01db3824feef"
+   ],
+   "snippet": "",
+   "prescore": 3.8,
+   "headline": "Petróleo Brent e WTI fecham em direções opostas",
+   "category": "mercados",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -16355,6 +16289,72 @@
    "ai": false
   },
   {
+   "id": "b4d4153f43a8",
+   "title": "Boletim Cambial (10/12): Euro e Dólar PTAX",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMY1Y3WU5oQmVnbjZqVHh1UXUzaW04YjhvSTgzNUdaRGFjUWNlejQ3cDJQbkhpSTZSZXB4OS1BNHlqaVFRaXpxaWV4WTNyYURTNzFkaG9tbmo?oc=5",
+   "published": "2026-12-10T16:25:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "TradeMap",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMY1Y3WU5oQmVnbjZqVHh1UXUzaW04YjhvSTgzNUdaRGFjUWNlejQ3cDJQbkhpSTZSZXB4OS1BNHlqaVFRaXpxaWV4WTNyYURTNzFkaG9tbmo?oc=5",
+     "title": "Boletim Cambial (10/12): Euro e Dólar PTAX"
+    }
+   ],
+   "ids": [
+    "b4d4153f43a8"
+   ],
+   "snippet": "",
+   "prescore": 3.4,
+   "headline": "Boletim Cambial (10/12): Euro e Dólar PTAX",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "a87da4d1e41a",
+   "title": "Lula’s Fiscal Plan Nears Passage as Congress Backs Tax Hikes",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/lula-fiscal-plan-advances-as-senate-backs-limits-on-spending",
+   "published": "2026-12-10T16:11:24+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-10/lula-fiscal-plan-advances-as-senate-backs-limits-on-spending",
+     "title": "Lula’s Fiscal Plan Nears Passage as Congress Backs Tax Hikes"
+    }
+   ],
+   "ids": [
+    "a87da4d1e41a"
+   ],
+   "snippet": "President Luiz Inácio Lula da Silva’s plan to shore up Brazil’s public accounts moved to the brink of approval late Thursday, as lawmakers backed proposals to limit spending growth and raise taxes on bank profits and digital services from large technology firms.",
+   "prescore": 3.4,
+   "headline": "Lula’s Fiscal Plan Nears Passage as Congress Backs Tax Hikes",
+   "category": "macro",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "President Luiz Inácio Lula da Silva’s plan to shore up Brazil’s public accounts moved to the brink of approval late Thursday, as lawmakers backed proposals to limit spending growth and raise taxes on bank profits and digital services from large technology firms.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "0aa653b443c3",
    "title": "As projeções do BofA: no Brasil, um “ano perdido”; no mundo, aperto monetário",
    "link": "https://neofeed.com.br/economia/as-projecoes-do-bofa-no-brasil-um-ano-perdido-no-mundo-aperto-monetario/",
@@ -16449,6 +16449,39 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Ao receber o Nobel da Paz nesta quinta-feira (10), a jurista Navanethem \"Navi\" Pillay, 85, defendeu o seu trabalho à frente da comissão da ONU que investigou a guerra na Faixa de Gaza e afirmou ter sido \"demonizada\" pelas conclusões do grupo. Leia mais (12/10/2026 - 10h42)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "674179296a05",
+   "title": "Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula",
+   "link": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
+   "published": "2026-12-11T02:33:28+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
+     "title": "Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula"
+    }
+   ],
+   "ids": [
+    "674179296a05"
+   ],
+   "snippet": "Segundo turno da votação ocorrerá na sexta-feira (11) The post Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula appeared first on InfoMoney .",
+   "prescore": 3.2,
+   "headline": "Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula",
+   "category": "macro",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Segundo turno da votação ocorrerá na sexta-feira (11) The post Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula appeared first on InfoMoney .",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16581,39 +16614,6 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Mudança pode abrir disputa com Camilo Santana pela indicação do PT à Presidência em 2030 The post Rafael Fonteles é convidado para o MEC e ganha espaço na sucessão de Lula appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "8ae615fd72cb",
-   "title": "Lula é diplomado pelo TSE e diz que quarto mandato marca o “fim de um ciclo”",
-   "link": "https://www.infomoney.com.br/politica/lula-e-diplomado-pelo-tse-e-diz-que-quarto-mandato-marca-o-fim-de-um-ciclo/",
-   "published": "2026-12-10T22:03:35+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/politica/lula-e-diplomado-pelo-tse-e-diz-que-quarto-mandato-marca-o-fim-de-um-ciclo/",
-     "title": "Lula é diplomado pelo TSE e diz que quarto mandato marca o “fim de um ciclo”"
-    }
-   ],
-   "ids": [
-    "8ae615fd72cb"
-   ],
-   "snippet": "Em discurso, presidente relembrou sua trajetória política e defendeu mudanças no sistema político brasileiro The post Lula é diplomado pelo TSE e diz que quarto mandato marca o “fim de um ciclo” appeared first on InfoMoney .",
-   "prescore": 3.2,
-   "headline": "Lula é diplomado pelo TSE e diz que quarto mandato marca o “fim de um ciclo”",
-   "category": "politica",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Em discurso, presidente relembrou sua trajetória política e defendeu mudanças no sistema político brasileiro The post Lula é diplomado pelo TSE e diz que quarto mandato marca o “fim de um ciclo” appeared first on InfoMoney .",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16823,6 +16823,39 @@
    "ai": false
   },
   {
+   "id": "8a40a14af40c",
+   "title": "Câmara aprova projeto de aumento de receitas com taxação de big techs e aumento de tributo de bancos",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-discutir-projeto-de-aumento-de-receitas.shtml",
+   "published": "2026-12-11T02:35:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-discutir-projeto-de-aumento-de-receitas.shtml",
+     "title": "Câmara aprova projeto de aumento de receitas com taxação de big techs e aumento de tributo de bancos"
+    }
+   ],
+   "ids": [
+    "8a40a14af40c"
+   ],
+   "snippet": "A Câmara dos Deputados aprovou na noite desta quinta-feira (10) o projeto de lei do governo de Luiz Inácio Lula da Silva (PT) para aumentar a arrecadação de receitas em 2027. A proposta já tinha sido aprovada na Câmara na véspera , mas o texto retornou para nova votação pelos deputados por ter sido alterado no Senado. Agora, vai para a sanção presidencial. Leia mais (12/10/2026 - 23h35)",
+   "prescore": 3.0,
+   "headline": "Câmara aprova projeto de aumento de receitas com taxação de big techs e aumento de tributo de bancos",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A Câmara dos Deputados aprovou na noite desta quinta-feira (10) o projeto de lei do governo de Luiz Inácio Lula da Silva (PT) para aumentar a arrecadação de receitas em 2027. A proposta já tinha sido aprovada na Câmara na véspera , mas o texto retornou para nova votação pelos deputados por ter sido alterado no Senado. Agora, vai para a sanção presidencial. Leia mais (12/10/2026 - 23h35)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "82007aba18c1",
    "title": "Desigualdade não é destino",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/desigualdade-nao-e-destino.shtml",
@@ -16989,7 +17022,7 @@
   },
   {
    "id": "9f31c3c0c95a",
-   "title": "Câmara inicia votação de PEC do ajuste, e economia de despesas cai de R$ 78 bi para R$ 70 bi ao ano",
+   "title": "Câmara aprova texto-base de PEC do ajuste em 1º turno, e economia de despesas cai de R$ 78 bi para R$ 70 bi ao ano",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-analisar-pec-do-ajuste-fiscal-apos-desidratacao-em-corte-de-emendas.shtml",
    "published": "2026-12-10T23:40:00+00:00",
    "region": "BR",
@@ -16997,19 +17030,19 @@
     {
      "source": "Folha",
      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-analisar-pec-do-ajuste-fiscal-apos-desidratacao-em-corte-de-emendas.shtml",
-     "title": "Câmara inicia votação de PEC do ajuste, e economia de despesas cai de R$ 78 bi para R$ 70 bi ao ano"
+     "title": "Câmara aprova texto-base de PEC do ajuste em 1º turno, e economia de despesas cai de R$ 78 bi para R$ 70 bi ao ano"
     }
    ],
    "ids": [
     "9f31c3c0c95a"
    ],
-   "snippet": "A Câmara dos Deputados começou a analisar a PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT) na noite desta quinta-feira (10), pouco mais de sete horas após o Senado aprovar o texto em dois turnos, com mudanças que desidrataram o corte proposto nas emendas parlamentares e a economia com ações na área de educação. Leia mais (12/10/2026 - 20h40)",
+   "snippet": "A Câmara dos Deputados aprovou, em primeiro turno, o texto-base da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT) na noite desta quinta-feira (10). Horas antes, o Senado havia aprovado o texto em dois turnos, com mudanças que desidrataram o corte proposto nas emendas parlamentares e a economia com ações na área de educação. Leia mais (12/10/2026 - 20h40)",
    "prescore": 3.0,
-   "headline": "Câmara inicia votação de PEC do ajuste, e economia de despesas cai de R$ 78 bi para R$ 70 bi ao ano",
+   "headline": "Câmara aprova texto-base de PEC do ajuste em 1º turno, e economia de despesas cai de R$ 78 bi para R$ 70 bi ao ano",
    "category": "mercados",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "A Câmara dos Deputados começou a analisar a PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT) na noite desta quinta-feira (10), pouco mais de sete horas após o Senado aprovar o texto em dois turnos, com mudanças que desidrataram o corte proposto nas emendas parlamentares e a economia com ações na área de educação. Leia mais (12/10/2026 - 20h40)",
+   "summary": "A Câmara dos Deputados aprovou, em primeiro turno, o texto-base da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT) na noite desta quinta-feira (10). Horas antes, o Senado havia aprovado o texto em dois turnos, com mudanças que desidrataram o corte proposto nas emendas parlamentares e a economia com ações na área de educação. Leia mais (12/10/2026 - 20h40)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -17514,39 +17547,6 @@
    "is_deal": false,
    "deal": null,
    "ai": false
-  },
-  {
-   "id": "b3758c8b5cf2",
-   "title": "Prato feito fica 6% mais caro em um ano na cidade de SP, diz Procon",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/prato-feito-fica-6-mais-caro-em-um-ano-na-cidade-de-sp-diz-procon.shtml",
-   "published": "2026-12-10T18:18:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/prato-feito-fica-6-mais-caro-em-um-ano-na-cidade-de-sp-diz-procon.shtml",
-     "title": "Prato feito fica 6% mais caro em um ano na cidade de SP, diz Procon"
-    }
-   ],
-   "ids": [
-    "b3758c8b5cf2"
-   ],
-   "snippet": "O preço médio do prato feito na cidade de São Paulo subiu 6% em 12 meses e chegou a R$ 40,55 em outubro de 2026, ante R$ 38,26 no mesmo mês do ano anterior. A alta superou a inflação acumulada no período, de 4,52%, medida pelo INPC (Índice Nacional de Preços ao Consumidor), do IBGE (Instituto Brasileiro de Geografia e Estatística). Leia mais (12/10/2026 - 15h18)",
-   "prescore": 3.0,
-   "headline": "Prato feito fica 6% mais caro em um ano na cidade de SP, diz Procon",
-   "category": "macro",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "O preço médio do prato feito na cidade de São Paulo subiu 6% em 12 meses e chegou a R$ 40,55 em outubro de 2026, ante R$ 38,26 no mesmo mês do ano anterior. A alta superou a inflação acumulada no período, de 4,52%, medida pelo INPC (Índice Nacional de Preços ao Consumidor), do IBGE (Instituto Brasileiro de Geografia e Estatística). Leia mais (12/10/2026 - 15h18)",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
   }
  ],
  "sources": [
@@ -17624,7 +17624,7 @@
    "id": "folha-poder",
    "name": "Folha",
    "ok": true,
-   "count": 58,
+   "count": 59,
    "error": null
   },
   {
@@ -17673,7 +17673,7 @@
    "id": "bloomberg-deals",
    "name": "Bloomberg",
    "ok": true,
-   "count": 60,
+   "count": 59,
    "error": null
   },
   {
@@ -17694,7 +17694,7 @@
    "id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "error": null
   },
   {
@@ -17751,7 +17751,7 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334750 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
+   "error": "do1: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334747 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
   },
   {
    "id": "bcb",
@@ -17915,7 +17915,7 @@
   },
   "cvm_through": "2026-12-09",
   "cvm_realtime": true,
-  "fetched_at": "2026-12-11T02:29",
+  "fetched_at": "2026-12-11T04:08",
   "complete": false,
   "v": 5
  },
@@ -17932,7 +17932,7 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334750 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
+   "error": "do1: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334747 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
   },
   {
    "id": "bcb",
@@ -17943,11 +17943,11 @@
   }
  ],
  "stats": {
-  "raw": 1059,
+  "raw": 1060,
   "unique": 402,
-  "unique_all": 967,
+  "unique_all": 963,
   "sources_ok": 27,
   "sources_total": 27,
-  "seconds": 24.9
+  "seconds": 29.2
  }
 }
