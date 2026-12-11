@@ -545,6 +545,35 @@
     ["Rumor ou em negociação", /rumor|negocia|estudo|planej|inten[cç][aã]o|capta[cç][aã]o|oferta/],
     ["Anunciado", /./],
   ];
+  // Setor: a análise escreve cada um de um jeito (663 setores distintos em 10/12). O filtro usa famílias, pela
+  // primeira parte do nome ("Saúde / seguros" é saúde; "Fintech / IA" é financeiro) e, sem acerto, pelo nome todo.
+  const SECTOR_FAMILIES = [
+    ["Saúde", /saude|farmac|biotec|hospital(?!idade)|diagnos|medic|clinic|odonto|healthtech|life sciences|ciencias da vida|genom|\bcuidado\b|senior living|cdmo|oncolog/],
+    ["Petróleo e gás", /petrol|oleo e gas|\boleo\b|refin|petroquim|offshore|sondas|combustiv|propano/],
+    ["Energia e saneamento", /energia|eletricidade|solar|eolic|nuclear|transmissao|utilities|\bgas\b|gnl|bioenerg|biocombust|etanol|sucroener|baterias|saneamento|\bagua\b|tratamento de agua/],
+    ["Mineração e siderurgia", /minera|siderur|\baco\b|metais|(?<!esquadrias de )alumin|\bouro\b|cobre|niquel|litio|uranio|diamante|carvao|terras raras/],
+    ["Agronegócio", /agro|agric|fertiliz|sement|irriga|florestal|madeir|acucar|nutricao vegetal|frigor|proteina/],
+    ["Financeiro", /banc|fintech|pagament|seguro|resseguro|segurador|insurtech|previd|credito|gestao de (ativos|recursos|patrimonio)|wealth|private equity|venture|private credit|cripto|stablecoin|tokeniza|financ|corretag|mercado de capitais|fundos|bureau|cooperativas|securitiza|investimento|soberan|divida|consorcio|mercados de previsao|atms/],
+    ["Telecom e mídia", /telecom|banda larga|fibra|satelit|midia|entreten|publicid|streaming|podcast|radio|marketing|comunicac|eventos|ticketing|cabo/],
+    ["Tecnologia e IA", /tecnolog|software|\bia\b|\bai\b|intelig|semicond|data center|ciberseg|\bti\b|nuvem|digital|robot|tech|chips|\bdados\b|games|apps|fotonic|servidores|displays|saas|erp/],
+    ["Aviação, espaço e defesa", /aeroesp|defesa|espac|aviac|armas|militar|optronic|radar/],
+    ["Imobiliário e construção", /imobil|real estate|shopping|constru|incorporac|cimento|moradia|esquadrias|portas|armarios|vidros arquitet|ferragens/],
+    ["Infraestrutura e logística", /infraestrut|logist|\bportos?\b|portuar|ferrov|rodov|aeroport|transporte|concess|residuos|dutos|armazenag|maritim|cadeia fria|fulfillment|drones/],
+    ["Educação", /educa/],
+    ["Automotivo e mobilidade", /automot|veicul|autopec|pneu|concessionarias|motocic|mobilidade|caminh|para-brisa/],
+    ["Consumo e varejo", /varejo|aliment|bebida|consumo|moda|vestuario|cosmet|beleza|luxo|restaura|delivery|brinquedo|\bpet\b|fitness|esport|hotel|hospitalidade|turismo|lazer|cassino|apostas|tabaco|perfum|skincare|venda direta|atacado|e-commerce|cafe|bem-estar|playground|outdoor|nutricao|cuidados pessoais|licenciamento de marcas|cruzeiros/],
+    ["Indústria e química", /industr|equipament|automac|manufat|quimic|embalag|papel|celulose|vidro|rolament|hvac|engenharia|bens de capital|tubula|eletronic|hidraul|filtracao|refrigerac|text[ei]|mecanic|plastic|gases|conglomerado/],
+    ["Serviços", /servic|consultor|jurid|\brh\b|recrut|seguranca|uniformes|reboque|remocao|estacionamento|locacao|aluguel|contab|controle de pragas|testes|inspecao|linguagem|pesquisa|incendio|acesso/],
+  ];
+  const sectorCache = new Map();
+  function sectorFamily(t) {
+    if (sectorCache.has(t)) return sectorCache.get(t);
+    const f = fold(t), first = f.split(/\s*[/(,]\s*/)[0];
+    const hit = (x) => (SECTOR_FAMILIES.find(([, re]) => re.test(x)) || [])[0];
+    const fam = !f || /^n[aã]o (divulgad|informad)/.test(f) ? "Não informado" : hit(first) || hit(f) || "Outros";
+    sectorCache.set(t, fam);
+    return fam;
+  }
   const stageFamily = (t) => (STAGE_FAMILIES.find(([, re]) => re.test(fold(t))) || ["Outros"])[0];
 
   // Valor em reais, aproximado, para ordenar e filtrar: "US$ 2,3 bilhões" -> 13 bi; "até R$ 32 milhões" -> 32 mi.
@@ -606,7 +635,7 @@
       return val === "none" ? x == null : x != null && (val === "known" || (val === "big" ? x > 5e9 : val === "mid" ? x >= 5e8 && x <= 5e9 : x < 5e8));
     };
     const rows = deals
-      .filter((d) => !sector || d.sector === sector)
+      .filter((d) => !sector || sectorFamily(d.sector) === sector)
       .filter((d) => !type || typeFamily(d.type) === type)
       .filter((d) => !stage || stageFamily(d.stage) === stage)
       .filter((d) => (d.first_seen || "") >= from && (d.first_seen || "") <= to)
@@ -644,8 +673,9 @@
     const months = [...new Set(deals.map((d) => (d.first_seen || "").slice(0, 7)).filter(Boolean))].sort().reverse();
     opt($("#base-period"), [["7", "Últimos 7 dias"], ["30", "Últimos 30 dias"], ["90", "Últimos 90 dias"],
       ...months.map((m) => [m, `${MONTHS[+m.slice(5) - 1].replace(/^./, (c) => c.toUpperCase())} de ${m.slice(0, 4)}`]), ["custom", "Escolher datas…"]], "Todo o período");
-    const sectors = [...new Set(deals.map((d) => d.sector).filter((x) => x && !/n[aã]o divulgad/i.test(x)))].sort((a, z) => a.localeCompare(z, "pt-BR"));
-    opt($("#base-sector"), sectors.map((x) => [x, x]), "Todos os setores");
+    const fc = count((d) => sectorFamily(d.sector));
+    opt($("#base-sector"), [...SECTOR_FAMILIES.map(([n]) => n).sort((a, z) => (fc.get(z) || 0) - (fc.get(a) || 0)), "Outros", "Não informado"]
+      .filter((n) => fc.get(n)).map((n) => [n, `${n} (${fc.get(n)})`]), "Todos os setores");
     const days = deals.map((d) => d.first_seen).filter(Boolean).sort();
     for (const el of [$("#base-from"), $("#base-to")]) { el.min = days[0]; el.max = days[days.length - 1]; }
     fillBaseFilters.done = true;
@@ -718,9 +748,9 @@
   }
 
   function exportBase() {
-    const cols = ["Primeira aparição", "Última menção", "Tipo", "Família do tipo", "Comprador / investidor", "Alvo", "Valor", "Valor aproximado (R$ milhões)", "Estágio", "Setor", "Assessores", "Manchete", "Link"];
+    const cols = ["Primeira aparição", "Última menção", "Tipo", "Família do tipo", "Comprador / investidor", "Alvo", "Valor", "Valor aproximado (R$ milhões)", "Estágio", "Setor", "Família do setor", "Assessores", "Manchete", "Link"];
     const cell = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
-    const lines = [cols.map(cell).join(";"), ...baseRows().map((d) => [d.first_seen, d.last_seen, d.type, typeFamily(d.type), d.buyer, d.target, d.value, dealValueBrl(d.value) == null ? "" : fmtNum(dealValueBrl(d.value) / 1e6, 0).replace(/\./g, ""), d.stage, d.sector, d.advisors, d.headline, d.link].map(cell).join(";"))];
+    const lines = [cols.map(cell).join(";"), ...baseRows().map((d) => [d.first_seen, d.last_seen, d.type, typeFamily(d.type), d.buyer, d.target, d.value, dealValueBrl(d.value) == null ? "" : fmtNum(dealValueBrl(d.value) / 1e6, 0).replace(/\./g, ""), d.stage, d.sector, sectorFamily(d.sector), d.advisors, d.headline, d.link].map(cell).join(";"))];
     const blob = new Blob(["\ufeff" + lines.join("\r\n")], { type: "text/csv;charset=utf-8" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);

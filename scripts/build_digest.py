@@ -707,6 +707,12 @@ def same_deal(a: dict, b: dict) -> bool:
     ("Air Liquide -> Grupo Lumiar" e "Air Liquide -> Lumiar Healthcare"; "Claro -> Desktop" e "Claro NXT
     Telecomunicações -> Desktop"). Comprador sem nome (credores, investidores) só junta com o mesmo tipo de deal."""
     ta, tb = deal_words(a.get("target", "")), deal_words(b.get("target", ""))
+    # fusão não tem lado: "Tesla -> SpaceX", "SpaceX -> Tesla" e "Tesla / SpaceX -> SpaceX / Tesla" são o mesmo negócio
+    fus = lambda d: fold(d.get("type", "")).startswith("fus")
+    if fus(a) and fus(b):
+        ua, ub = deal_words(a.get("buyer", "")) | ta, deal_words(b.get("buyer", "")) | tb
+        if len(ua) >= 2 and ua == ub:
+            return True
     small = min(ta, tb, key=len)
     if not small or not (ta <= tb or tb <= ta) or not any(len(w) >= 4 for w in small):
         return False
