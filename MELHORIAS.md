@@ -48,6 +48,9 @@ O portal não pode ficar parado. Todo dia às 21h17 (Brasília), uma rotina do C
 
 ## Feito
 
+- 10/12 (noite) — Base de deals: fusão repetida com lados invertidos e setores em famílias (#138).
+  - Tesla/SpaceX e Afya/Yduqs apareciam 3 vezes cada na base, com comprador e alvo trocados ("Tesla -> SpaceX", "SpaceX -> Tesla", "Tesla / SpaceX -> SpaceX / Tesla"), e repetiam no topo ao ordenar por valor. Numa fusão os dois lados são iguais: agora a base junta fusões com as mesmas empresas, em qualquer ordem. Na base real foram exatamente esses 4 registros; a próxima coleta aplica sozinha.
+  - O filtro de setor tinha 663 opções, uma para cada jeito que a análise escreve o setor ("Saúde", "Saúde / diagnóstico", "Pesquisa clínica / saúde"...). Agora são 16 famílias com a contagem (Tecnologia e IA, Financeiro, Consumo e varejo, Energia e saneamento, Saúde, Telecom e mídia...), pela primeira parte do nome. A busca continua achando o setor exato, e o Excel sai com a coluna "Família do setor".
 - 10/12 (vigia) — Vigia errava desde quando a fonte está fora (#137). Ele voltava só 12 dias corridos nas edições anteriores; com fins de semana no meio, a conta parava em 30/11 e dizia "fora há 9 edições (desde 30/11)" para o Diário Oficial, fora desde 27/11. Agora volta até 45 dias.
 - 10/12 — Menus novos no computador (#136). O Felipe achou os menus de filtro feios, "de computação de 10 anos atrás": eram o menu nativo do navegador, cinza e com cara de sistema. Entrou um menu próprio (site/menu.js) em todos os filtros do portal, da Base de deals, dos Leads, das Ofertas, de Companhias e no seletor de edição:
   - abre do botão em 180 ms (opacidade e um leve deslocamento, saindo do ponto do botão), com a contagem alinhada à direita em vez de "(616)" no nome, um traço no item escolhido e o item sob o mouse realçado;
