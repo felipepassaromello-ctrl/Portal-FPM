@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T10:10:01.642410-03:00",
+ "generated_at": "2026-12-11T10:18:52.976211-03:00",
  "date": "2026-12-11",
  "window": {
   "start": "2026-12-10T08:00:00-03:00",
@@ -10,7 +10,7 @@
  "analysis": {
   "by": "rotina",
   "updated_at": "2026-12-11T08:18:28.844012-03:00",
-  "analyzed": 250
+  "analyzed": 248
  },
  "categories": {
   "mna": "M&A e Deals",
@@ -106,41 +106,42 @@
    "symbol": "^BVSP",
    "name": "Ibovespa",
    "unit": "pts",
-   "price": 165566.44,
-   "change_pct": -1.5142048158370613,
+   "price": 166590.81,
+   "change_pct": 0.6189737023301944,
    "spark": [
     168867.0,
     167726.0,
     168112.0,
-    165566.0
+    165566.0,
+    166590.8125
    ]
   },
   {
    "symbol": "BRL=X",
    "name": "Dólar",
    "unit": "R$",
-   "price": 5.7329,
-   "change_pct": 0.9917912272076279,
+   "price": 5.736,
+   "change_pct": 1.046401381371198,
    "spark": [
     5.7006001472473145,
     5.688399791717529,
     5.710700035095215,
     5.676599979400635,
-    5.732900142669678
+    5.736000061035156
    ]
   },
   {
    "symbol": "EURBRL=X",
    "name": "Euro",
    "unit": "R$",
-   "price": 6.2043,
-   "change_pct": 0.4476218759307482,
+   "price": 6.2038,
+   "change_pct": 0.4395268755377879,
    "spark": [
     6.169031143188477,
     6.180469989776611,
     6.199627876281738,
     6.176651954650879,
-    6.2042999267578125
+    6.203800201416016
    ]
   },
   {
@@ -189,42 +190,42 @@
    "symbol": "BZ=F",
    "name": "Brent",
    "unit": "US$",
-   "price": 83.79,
-   "change_pct": -7.085828657741788,
+   "price": 84.07,
+   "change_pct": -6.775338527943109,
    "spark": [
     89.88999938964844,
     90.75,
     89.69999694824219,
     90.18000030517578,
-    83.79000091552734
+    84.06999969482422
    ]
   },
   {
    "symbol": "GC=F",
    "name": "Ouro",
    "unit": "US$",
-   "price": 3733.8,
-   "change_pct": -0.32036010122534764,
+   "price": 3738.9,
+   "change_pct": -0.1842076122104741,
    "spark": [
     3784.800048828125,
     3797.10009765625,
     3801.800048828125,
     3745.800048828125,
-    3733.800048828125
+    3738.89990234375
    ]
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "unit": "US$",
-   "price": 46692.03,
-   "change_pct": -0.39379731554328723,
+   "price": 46789.58,
+   "change_pct": -0.18569788033199197,
    "spark": [
     47403.43359375,
     47297.51953125,
     50420.12890625,
     46876.62890625,
-    46692.03125
+    46789.578125
    ]
   }
  ],
@@ -321,46 +322,6 @@
     "IA",
     "juros",
     "Fed"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "f0907debc18b",
-   "title": "Ajuste fiscal: Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto de lei que taxa big techs",
-   "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "published": "2026-12-11T03:17:57+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "g1",
-     "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-     "title": "Ajuste fiscal: Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto de lei que taxa big techs"
-    }
-   ],
-   "ids": [
-    "f0907debc18b"
-   ],
-   "snippet": "Ajuste fiscal: Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto de lei que taxa big techs Foram 356 votos a favor, 116 contra e três abstenções. Deputados votarão os destaques da PEC nesta sexta-feira (11). A Câmara dos Deputados aprova em 1° turno proposta de emenda à Constituição (PEC) do ajuste fiscal aprovada pelo Senado. . A PEC foi aprovada pelos senadores após o relator, Camilo Santana (PT-CE), anunciar uma série de mudanças negociadas com parlamentares. . Entre as principais alterações, Camilo modificou as regras de financiamento do Fundo de Investimentos Estrut",
-   "prescore": 1.8,
-   "headline": "Câmara aprova projeto que taxa big techs e eleva imposto sobre bancos",
-   "category": "macro",
-   "importance": 9,
-   "importance_reason": "Aprovação de parte central do ajuste, com efeito sobre bancos e big techs.",
-   "summary": "A Câmara aprovou o projeto do pacote fiscal, que eleva a arrecadação prevista de 2027 para R$ 31,2 bilhões, ante R$ 18 bilhões do original. Inclui taxação de big techs e bancos e mudanças em cigarros eletrônicos.",
-   "involves": "Câmara dos Deputados, governo Lula, big techs, bancos",
-   "interpretation": "Texto ficou mais arrecadatório que o original; segue ao Senado.",
-   "impact": "Negativo para bancos e big techs; positivo para o fiscal (análise).",
-   "sentiment": "misto",
-   "entities": [
-    "Câmara dos Deputados",
-    "Governo Lula"
-   ],
-   "tags": [
-    "ajuste fiscal",
-    "bancos",
-    "big techs"
    ],
    "is_deal": false,
    "deal": null,
@@ -2676,47 +2637,6 @@
    "ai": true
   },
   {
-   "id": "efbbeb60ae0f",
-   "title": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
-   "published": "2026-12-11T06:54:53+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
-     "title": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government"
-    }
-   ],
-   "ids": [
-    "efbbeb60ae0f"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Eisenkot derruba Netanyahu e assume com governo frágil em Israel",
-   "category": "internacional",
-   "importance": 7,
-   "importance_reason": "Mudança de poder em país-chave do Oriente Médio.",
-   "summary": "A Reuters relata que Gadi Eisenkot assumiu o poder em Israel, tirando Netanyahu, à frente de um governo frágil.",
-   "involves": "Gadi Eisenkot, Benjamin Netanyahu, Israel",
-   "interpretation": "Fim da era Netanyahu, mas coalizão instável.",
-   "impact": "Afeta petróleo e risco geopolítico; o efeito sobre o conflito com o Irã é incerto. Leitura é análise nossa.",
-   "sentiment": "misto",
-   "entities": [
-    "Eisenkot",
-    "Netanyahu",
-    "Israel"
-   ],
-   "tags": [
-    "Israel",
-    "geopolítica",
-    "política"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "052c9fd4ba9a",
    "title": "Israeli Lawmakers Vote to Oust Netanyahu From Power",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVXlBYTFGZHkwcGRFUFdINTd6YUVSbVZoeHBMRHRZQmhNajAtSlB5aExOOXBPNkdPZHAwc1ZZcjlxSVAtOVlndHFKSnh6R1VETlpVdXJndy1TUVNVQXpBVDhpU1doel83NU1LUWRmdHBRSzFBTHhjV3l6MDVMd3M1dTMwNlR2Z0l2VlZTdkptNTRmMDV3TU5BLXA2T3BRSE0?oc=5",
@@ -2811,6 +2731,11 @@
      "title": "DeepSeek prepara IPO em Xangai mirando avaliação de US$ 250 bilhões"
     },
     {
+     "source": "Pasquale Pillitteri",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0k5Z3UwVVRkdjZFZ2kzZjZpOFNvNnVpTUlab0dzVHZBVmgyZFlWNkJldWlWYmFNODhFLWpERzc3WjIxSlJrTDlSMEJOUWJPN1NXbFRRTDN6bEZjclhoQVVtWmJoY2ZELWR0QUVIbDBJbUdBSVM5dHB2VWNtYWRpZjZxS0RnaFJPaWc?oc=5",
+     "title": "DeepSeek avalia IPO em Xangai com valor de US$ 250 bilhões"
+    },
+    {
      "source": "ativovirtual.com.br",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0xRTHc2TFdnc2pPUUJYMXpobUhmb3E0VFBrQXNWSWNyblVjM0wtaXcyNnF1b3ZadVNVMVFGR3hsemF2MTdGQU8yYnJNcG5NY3Ayak95cmo2VVVDVlJPOXZEeXdyWElrSzdSRWhZQ2U4dFAwcVZlNUMxT3l5QWxJc3YzNG1xOHhzTm1FM3dfVkdORjJEQjNDREotRQ?oc=5",
      "title": "DeepSeek mira IPO de US$ 250 bi: o teste de Xangai"
@@ -2824,11 +2749,12 @@
    "ids": [
     "b091644a9558",
     "8bf01d6de7c8",
+    "181be34db665",
     "2a2181698993",
     "ad1d0a12cb83"
    ],
    "snippet": "",
-   "prescore": 9.9,
+   "prescore": 11.4,
    "headline": "DeepSeek prepara IPO em Xangai e mira valuation de US$ 250 bilhões",
    "category": "mna",
    "importance": 6,
@@ -4388,7 +4314,7 @@
   },
   {
    "id": "45626c321afa",
-   "title": "Bausch Health Is Said to Make Hostile Vanda Bid at 64% Premium",
+   "title": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHdMSjVBT0JFTlYtWUhncmNmd0RYUlo5UHBEWE15RzNSNHAxSzdZWTZXLVhwR1dKbElMQUxhbjhlZHRWeGE1QWViVU9YQVkyUWliNmNKNVlWMlJYY2tFS2FWNXl4ZWE1NHJsQ2NnV0hNQmVSRHM3SGFrMktjVmNJZ1VUQkVKY01XcHNkZW1UR0syVTVXdjF3eWZIMExOVUdNLTVoOF9jNXZJRExjRmRLU0FB?oc=5",
    "published": "2026-12-10T17:36:48+00:00",
    "region": "INTL",
@@ -4396,7 +4322,7 @@
     {
      "source": "Bloomberg",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHdMSjVBT0JFTlYtWUhncmNmd0RYUlo5UHBEWE15RzNSNHAxSzdZWTZXLVhwR1dKbElMQUxhbjhlZHRWeGE1QWViVU9YQVkyUWliNmNKNVlWMlJYY2tFS2FWNXl4ZWE1NHJsQ2NnV0hNQmVSRHM3SGFrMktjVmNJZ1VUQkVKY01XcHNkZW1UR0syVTVXdjF3eWZIMExOVUdNLTVoOF9jNXZJRExjRmRLU0FB?oc=5",
-     "title": "Bausch Health Is Said to Make Hostile Vanda Bid at 64% Premium"
+     "title": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill"
     }
    ],
    "ids": [
@@ -4860,67 +4786,6 @@
    "ai": true
   },
   {
-   "id": "ef7f01972aa9",
-   "title": "Helius Provides Update Regarding the Acquisition of the Serra Pelada Project",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ2tKOFdKUVk2X1htZnVabmVMOUhNcHJ0SkxUV0VUOVFjQnVLWDBDZGJJakY1TXFSaDVrV0pfQlRTU01IRUhFV1pxdDZYMXRHT3ByajVPemZweWZqQkxlM0xQeDRMbUZyMGNGVGFSWDlTMVNIZXdJTVZMU1FZaG5YRTBIbUgyNklEaU0waVJjem9FUjB3UlNHZWVMM3dMMGVjV19UQ2pMcXdRQVliNWxIcGJsS1RhbHpMYVRfWDVZb29ENGJJbjVCZVBBSlhLRW9xRnI1NFdn?oc=5",
-   "published": "2026-12-10T12:00:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ2tKOFdKUVk2X1htZnVabmVMOUhNcHJ0SkxUV0VUOVFjQnVLWDBDZGJJakY1TXFSaDVrV0pfQlRTU01IRUhFV1pxdDZYMXRHT3ByajVPemZweWZqQkxlM0xQeDRMbUZyMGNGVGFSWDlTMVNIZXdJTVZMU1FZaG5YRTBIbUgyNklEaU0waVJjem9FUjB3UlNHZWVMM3dMMGVjV19UQ2pMcXdRQVliNWxIcGJsS1RhbHpMYVRfWDVZb29ENGJJbjVCZVBBSlhLRW9xRnI1NFdn?oc=5",
-     "title": "Helius Provides Update Regarding the Acquisition of the Serra Pelada Project"
-    },
-    {
-     "source": "TMX Newsfile",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMVU4Mjdtb2tRODh1cTlaM20xYzJIeDBBQjRtTDFxbWhsLVU5RzRMVVhCbTBvcUJCWFBkT1QwR3BPeUptbTNPWjAtd3JCVzZ4Q0lfLUJuNWk0Qm1MVVZuVzJMTG9TSnh0eVBzdjBnZFQ2cXpBUzB6YXJfdmhDMUJRaTVHZEpqaG5JOGs0UjR2N3BWWXFaNHdMV0xBRzBpMTNFOHRHVVlXeGhFQWltR0p3SjFOVWFwbTdWY3JFUw?oc=5",
-     "title": "Helius Provides Update Regarding the Acquisition of the Serra Pelada Project"
-    }
-   ],
-   "ids": [
-    "ef7f01972aa9",
-    "85d490c29edd"
-   ],
-   "snippet": "",
-   "prescore": 6.7,
-   "headline": "Helius atualiza o andamento da aquisição do projeto Serra Pelada",
-   "category": "mna",
-   "importance": 5,
-   "importance_reason": "Comunicado da própria empresa sobre ativo no Brasil.",
-   "summary": "A TradingView divulga atualização da Helius sobre a aquisição do projeto Serra Pelada. O título não detalha o conteúdo do comunicado.",
-   "involves": "Helius Minerals, projeto Serra Pelada",
-   "interpretation": "Comunicado de acompanhamento, que provavelmente trata do atraso citado em outro veículo.",
-   "impact": "Pouco impacto de mercado; relevante para o setor de mineração de ouro no Brasil.",
-   "sentiment": "neutro",
-   "entities": [
-    "Helius Minerals",
-    "Serra Pelada"
-   ],
-   "tags": [
-    "mineração",
-    "ouro",
-    "aquisição"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Helius Minerals",
-    "target": "Projeto Serra Pelada",
-    "value": "não divulgado",
-    "stage": "Em negociação",
-    "sector": "Mineração (ouro)",
-    "advisors": "não divulgado"
-   },
-   "lead": {
-    "signal": "Aquisição",
-    "company": "Projeto Serra Pelada",
-    "counterparty": "Helius Minerals",
-    "advisors": "não divulgado",
-    "why": "Aquisição segue aberta e sem prazo divulgado, o que cria oportunidade para assessoria jurídica a qualquer das partes."
-   },
-   "ai": true
-  },
-  {
    "id": "0c7a0e1bac3e",
    "title": "Risco de fim da bolha de IA é mais ameaça para a bola murcha da economia brasileira",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/risco-de-fim-da-bolha-de-ia-e-mais-ameaca-para-a-bola-murcha-da-economia-brasileira.shtml",
@@ -5263,8 +5128,63 @@
     "advisors": "não divulgado",
     "why": "Aquisição de ativo mineral no Pará ainda em andamento e atrasada. Há espaço para assessoria jurídica em due diligence, direitos minerários e autorizações."
    },
+   "ai": true
+  },
+  {
+   "id": "ef7f01972aa9",
+   "title": "Helius Provides Update Regarding the Acquisition of the Serra Pelada Project",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ2tKOFdKUVk2X1htZnVabmVMOUhNcHJ0SkxUV0VUOVFjQnVLWDBDZGJJakY1TXFSaDVrV0pfQlRTU01IRUhFV1pxdDZYMXRHT3ByajVPemZweWZqQkxlM0xQeDRMbUZyMGNGVGFSWDlTMVNIZXdJTVZMU1FZaG5YRTBIbUgyNklEaU0waVJjem9FUjB3UlNHZWVMM3dMMGVjV19UQ2pMcXdRQVliNWxIcGJsS1RhbHpMYVRfWDVZb29ENGJJbjVCZVBBSlhLRW9xRnI1NFdn?oc=5",
+   "published": "2026-12-10T12:00:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ2tKOFdKUVk2X1htZnVabmVMOUhNcHJ0SkxUV0VUOVFjQnVLWDBDZGJJakY1TXFSaDVrV0pfQlRTU01IRUhFV1pxdDZYMXRHT3ByajVPemZweWZqQkxlM0xQeDRMbUZyMGNGVGFSWDlTMVNIZXdJTVZMU1FZaG5YRTBIbUgyNklEaU0waVJjem9FUjB3UlNHZWVMM3dMMGVjV19UQ2pMcXdRQVliNWxIcGJsS1RhbHpMYVRfWDVZb29ENGJJbjVCZVBBSlhLRW9xRnI1NFdn?oc=5",
+     "title": "Helius Provides Update Regarding the Acquisition of the Serra Pelada Project"
+    }
+   ],
+   "ids": [
+    "ef7f01972aa9"
+   ],
+   "snippet": "",
+   "prescore": 5.2,
+   "headline": "Helius atualiza o andamento da aquisição do projeto Serra Pelada",
+   "category": "mna",
+   "importance": 5,
+   "importance_reason": "Comunicado da própria empresa sobre ativo no Brasil.",
+   "summary": "A TradingView divulga atualização da Helius sobre a aquisição do projeto Serra Pelada. O título não detalha o conteúdo do comunicado.",
+   "involves": "Helius Minerals, projeto Serra Pelada",
+   "interpretation": "Comunicado de acompanhamento, que provavelmente trata do atraso citado em outro veículo.",
+   "impact": "Pouco impacto de mercado; relevante para o setor de mineração de ouro no Brasil.",
+   "sentiment": "neutro",
+   "entities": [
+    "Helius Minerals",
+    "Serra Pelada"
+   ],
+   "tags": [
+    "mineração",
+    "ouro",
+    "aquisição"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Aquisição",
+    "buyer": "Helius Minerals",
+    "target": "Projeto Serra Pelada",
+    "value": "não divulgado",
+    "stage": "Em negociação",
+    "sector": "Mineração (ouro)",
+    "advisors": "não divulgado"
+   },
+   "lead": {
+    "signal": "Aquisição",
+    "company": "Projeto Serra Pelada",
+    "counterparty": "Helius Minerals",
+    "advisors": "não divulgado",
+    "why": "Aquisição segue aberta e sem prazo divulgado, o que cria oportunidade para assessoria jurídica a qualquer das partes."
+   },
    "ai": true,
-   "dup_of": "ef7f01972aa9"
+   "dup_of": "f08f49755913"
   },
   {
    "id": "e11f24e1ee7b",
@@ -5600,26 +5520,26 @@
    "ai": true
   },
   {
-   "id": "9e60eb71cf7e",
-   "title": "Mesh Acquires Aurex To Connect Stablecoin Payments With Brazil’s Pix Network",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDFkanlsYndWWlpJN3ZtMHgtVF9QTWVPandmX3pvbmd4OFRBbEJia0R0a1VsTWdYTmZRY2kybnFwXzFkbDZKTHY3NW5fNjJpQWkwZjcyMlQ4WVk5dWw4WGR0dGdSTVI4NmdGVHRtQjlzNzV5RHFQTTZ0Ti01cmhNN0RLVUFHVHVwZENDVVE3N0ExaDdVUzZsWHVKUQ?oc=5",
+   "id": "a0b68153ff5c",
+   "title": "Mesh Acquires Aurex Capital to Connect Stablecoins With Brazil’s Pix Payment Network",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM3FuTGNPV0pTWUs0V3hTWU55SVRkSWxaYW5fQ1cwNDd4RHo0SGE5NDMtQmNDTDAwWFVnTDlHMUJTS3hSbThtYkhSRldreUtJc3FKRTlHSWRFaEh4RW9xcENoUTdibkhyRkFZdjVEVkhPZkxhcGFzaG9lUVFQWmM3a1p3LVRWamxhVzllZ3FyWmpEZGFsUXpvZXlKb3RBLWVYd0l1cmxUU3NRTVB0NDBYcmNHNVhwTTUwd2hCR3NXMA?oc=5",
    "published": "2026-12-10T13:38:11+00:00",
    "region": "INTL",
    "outlets": [
     {
-     "source": "Pulse 2.0",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDFkanlsYndWWlpJN3ZtMHgtVF9QTWVPandmX3pvbmd4OFRBbEJia0R0a1VsTWdYTmZRY2kybnFwXzFkbDZKTHY3NW5fNjJpQWkwZjcyMlQ4WVk5dWw4WGR0dGdSTVI4NmdGVHRtQjlzNzV5RHFQTTZ0Ti01cmhNN0RLVUFHVHVwZENDVVE3N0ExaDdVUzZsWHVKUQ?oc=5",
-     "title": "Mesh Acquires Aurex To Connect Stablecoin Payments With Brazil’s Pix Network"
-    },
-    {
      "source": "citybiz",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM3FuTGNPV0pTWUs0V3hTWU55SVRkSWxaYW5fQ1cwNDd4RHo0SGE5NDMtQmNDTDAwWFVnTDlHMUJTS3hSbThtYkhSRldreUtJc3FKRTlHSWRFaEh4RW9xcENoUTdibkhyRkFZdjVEVkhPZkxhcGFzaG9lUVFQWmM3a1p3LVRWamxhVzllZ3FyWmpEZGFsUXpvZXlKb3RBLWVYd0l1cmxUU3NRTVB0NDBYcmNHNVhwTTUwd2hCR3NXMA?oc=5",
      "title": "Mesh Acquires Aurex Capital to Connect Stablecoins With Brazil’s Pix Payment Network"
+    },
+    {
+     "source": "Pulse 2.0",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDFkanlsYndWWlpJN3ZtMHgtVF9QTWVPandmX3pvbmd4OFRBbEJia0R0a1VsTWdYTmZRY2kybnFwXzFkbDZKTHY3NW5fNjJpQWkwZjcyMlQ4WVk5dWw4WGR0dGdSTVI4NmdGVHRtQjlzNzV5RHFQTTZ0Ti01cmhNN0RLVUFHVHVwZENDVVE3N0ExaDdVUzZsWHVKUQ?oc=5",
+     "title": "Mesh Acquires Aurex To Connect Stablecoin Payments With Brazil’s Pix Network"
     }
    ],
    "ids": [
-    "9e60eb71cf7e",
-    "a0b68153ff5c"
+    "a0b68153ff5c",
+    "9e60eb71cf7e"
    ],
    "snippet": "",
    "prescore": 3.7,
@@ -6809,45 +6729,6 @@
    },
    "ai": true,
    "dup_of": "0f709d89ed61"
-  },
-  {
-   "id": "5d30d347ce9e",
-   "title": "DeepSeek avalia IPO em Xangai com valuation de US$ 250 bilhões e pode ir à bolsa antes da OpenAI",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTVzRXlsVFozZjU4ak9iR2Q3cGwtQ2RTZ1U2czBtLXZseUtLRERCbGZLY1AtRDVCelFOa1prd0o4aDNCcEpnT3FXOW83QXBZclBHTFNibkFlNHV1OVk5Z1dhalVVbi00VFBsYjZiVEZvcTMwXzhkMnhZX0lwM0ZnbER3UGREU1drcmVCcXdDaFNBS2RfamtpamJySzMyRnVCMEFEVzZIZHk3cGh3dnJFUw?oc=5",
-   "published": "2026-12-11T08:25:30+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "iMasters",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTVzRXlsVFozZjU4ak9iR2Q3cGwtQ2RTZ1U2czBtLXZseUtLRERCbGZLY1AtRDVCelFOa1prd0o4aDNCcEpnT3FXOW83QXBZclBHTFNibkFlNHV1OVk5Z1dhalVVbi00VFBsYjZiVEZvcTMwXzhkMnhZX0lwM0ZnbER3UGREU1drcmVCcXdDaFNBS2RfamtpamJySzMyRnVCMEFEVzZIZHk3cGh3dnJFUw?oc=5",
-     "title": "DeepSeek avalia IPO em Xangai com valuation de US$ 250 bilhões e pode ir à bolsa antes da OpenAI"
-    },
-    {
-     "source": "Pasquale Pillitteri",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0k5Z3UwVVRkdjZFZ2kzZjZpOFNvNnVpTUlab0dzVHZBVmgyZFlWNkJldWlWYmFNODhFLWpERzc3WjIxSlJrTDlSMEJOUWJPN1NXbFRRTDN6bEZjclhoQVVtWmJoY2ZELWR0QUVIbDBJbUdBSVM5dHB2VWNtYWRpZjZxS0RnaFJPaWc?oc=5",
-     "title": "DeepSeek avalia IPO em Xangai com valor de US$ 250 bilhões"
-    }
-   ],
-   "ids": [
-    "5d30d347ce9e",
-    "181be34db665"
-   ],
-   "snippet": "",
-   "prescore": 6.9,
-   "headline": "DeepSeek avalia IPO em Xangai com valuation de US$ 250 bilhões e pode ir à bolsa antes da OpenAI",
-   "category": "mna",
-   "importance": 4,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
   },
   {
    "id": "9895b29e4d6b",
@@ -8601,6 +8482,39 @@
    "ai": true
   },
   {
+   "id": "5d30d347ce9e",
+   "title": "DeepSeek avalia IPO em Xangai com valuation de US$ 250 bilhões e pode ir à bolsa antes da OpenAI",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTVzRXlsVFozZjU4ak9iR2Q3cGwtQ2RTZ1U2czBtLXZseUtLRERCbGZLY1AtRDVCelFOa1prd0o4aDNCcEpnT3FXOW83QXBZclBHTFNibkFlNHV1OVk5Z1dhalVVbi00VFBsYjZiVEZvcTMwXzhkMnhZX0lwM0ZnbER3UGREU1drcmVCcXdDaFNBS2RfamtpamJySzMyRnVCMEFEVzZIZHk3cGh3dnJFUw?oc=5",
+   "published": "2026-12-11T09:04:57+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "iMasters",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTVzRXlsVFozZjU4ak9iR2Q3cGwtQ2RTZ1U2czBtLXZseUtLRERCbGZLY1AtRDVCelFOa1prd0o4aDNCcEpnT3FXOW83QXBZclBHTFNibkFlNHV1OVk5Z1dhalVVbi00VFBsYjZiVEZvcTMwXzhkMnhZX0lwM0ZnbER3UGREU1drcmVCcXdDaFNBS2RfamtpamJySzMyRnVCMEFEVzZIZHk3cGh3dnJFUw?oc=5",
+     "title": "DeepSeek avalia IPO em Xangai com valuation de US$ 250 bilhões e pode ir à bolsa antes da OpenAI"
+    }
+   ],
+   "ids": [
+    "5d30d347ce9e"
+   ],
+   "snippet": "",
+   "prescore": 5.4,
+   "headline": "DeepSeek avalia IPO em Xangai com valuation de US$ 250 bilhões e pode ir à bolsa antes da OpenAI",
+   "category": "mna",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "be6c704ae7c2",
    "title": "SpaceNow ao vivo (10/12): Ibovespa, dólar, bolsas e cripto hoje",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nQWZWMGszbi0wcVFsVFF4UXBfcE51LWV5ekx0cWZmaEhYZlpxZHB0VGp5d3B6WTNPNHdrRGpkMmVPZWZWQ2ViZWZSTTJJTVQzaHh1cWplbGh5anB2aWZZTUc5aVpQXzNHQTZFSEZTR0w3Rmdodnc?oc=5",
@@ -8659,39 +8573,6 @@
    "snippet": "",
    "prescore": 5.2,
    "headline": "Brazil warns of retaliatory measures if EU blocks MMG's acquisition of Anglo American's nickel business",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "73e388c5e513",
-   "title": "Helius Updates Serra Pelada Acquisition Process",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZUpiV0F1WVAtTE1PNGtmUnEtYm9PLUdJX09tUVJ4SmtEM0FqQ3M5UDhwNU1Lb29yMEFGRkxhTG90Y1laUU5XcV9YMzJJNi1zZVl4S1BMcHN3ckRmOHNEUU0wcTZTSDBiOXJ2RkwxSVY4bzl5TW0zMThUTndUeFZ6V2tiMGhWUWl6YjdtVjc0aVdEc01NSEt4ZmZ0VDBrYTlY?oc=5",
-   "published": "2026-12-11T04:47:01+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "TipRanks",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZUpiV0F1WVAtTE1PNGtmUnEtYm9PLUdJX09tUVJ4SmtEM0FqQ3M5UDhwNU1Lb29yMEFGRkxhTG90Y1laUU5XcV9YMzJJNi1zZVl4S1BMcHN3ckRmOHNEUU0wcTZTSDBiOXJ2RkwxSVY4bzl5TW0zMThUTndUeFZ6V2tiMGhWUWl6YjdtVjc0aVdEc01NSEt4ZmZ0VDBrYTlY?oc=5",
-     "title": "Helius Updates Serra Pelada Acquisition Process"
-    }
-   ],
-   "ids": [
-    "73e388c5e513"
-   ],
-   "snippet": "",
-   "prescore": 5.2,
-   "headline": "Helius Updates Serra Pelada Acquisition Process",
    "category": "mna",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -8844,45 +8725,6 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "f529f669cb49",
-   "title": "Fachin envia à PGR relatórios da PF sobre Moraes, Mendonça, Nunes Marques e Dias Toffoli",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaXNHcXNOVE0tZEdESElfUTRzdW53SGRjVE90bFJ6b09BNmphVmZUZWowSVdxQXlRY1Z2ZlhxM0ZpYTAzVEk3LUZmSTFZRW1nVjctQ1lUYUh0UnlmQ2NxRVg2RGt5OWxRcEo0cWhObFFKUUFFTEVVSGwwa250SjZ5bHNuV0Q4X3gybElmRGtkVFFOajdfSHZ4UGlDVFlZdThEZTVacHhoSThzMWNpQWR2VUNMUG9KNVlrSk5GU2t1Sjdha3RtWGo4ejRzaGh6YVVmRC1oVW1wUdIB5gFBVV95cUxNQ3VibGNZYm96RkVBanEyTHZFWGhFOVlXRUI1eC10Mi0xcmxZWDc1OU5reGpPN18tSjlVR2tDclZ1N05qbXlDU0pxNDFEMUxmZXJ1NGlGSXdhRlo3cTV2RUc3ZE1EOXV3OG02QzJHOHpqZVBkZE9YbFBIWmhvejE0QlZxdVJ2UElWTFFZdVNQbFBrS2c0ZVpXZS05TXlhZHk0eFNEZWpYVXNocE40YkRMeXB6U1NlaDU5bWYwVXI0Y0trWFRwQWp6cWJWSk1OUmVraWJLNlpWZWJ6a1ZUYlRyVEhLTHpmdw?oc=5",
-   "published": "2026-12-11T00:45:06+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaXNHcXNOVE0tZEdESElfUTRzdW53SGRjVE90bFJ6b09BNmphVmZUZWowSVdxQXlRY1Z2ZlhxM0ZpYTAzVEk3LUZmSTFZRW1nVjctQ1lUYUh0UnlmQ2NxRVg2RGt5OWxRcEo0cWhObFFKUUFFTEVVSGwwa250SjZ5bHNuV0Q4X3gybElmRGtkVFFOajdfSHZ4UGlDVFlZdThEZTVacHhoSThzMWNpQWR2VUNMUG9KNVlrSk5GU2t1Sjdha3RtWGo4ejRzaGh6YVVmRC1oVW1wUdIB5gFBVV95cUxNQ3VibGNZYm96RkVBanEyTHZFWGhFOVlXRUI1eC10Mi0xcmxZWDc1OU5reGpPN18tSjlVR2tDclZ1N05qbXlDU0pxNDFEMUxmZXJ1NGlGSXdhRlo3cTV2RUc3ZE1EOXV3OG02QzJHOHpqZVBkZE9YbFBIWmhvejE0QlZxdVJ2UElWTFFZdVNQbFBrS2c0ZVpXZS05TXlhZHk0eFNEZWpYVXNocE40YkRMeXB6U1NlaDU5bWYwVXI0Y0trWFRwQWp6cWJWSk1OUmVraWJLNlpWZWJ6a1ZUYlRyVEhLTHpmdw?oc=5",
-     "title": "Fachin envia à PGR relatórios da PF sobre Moraes, Mendonça, Nunes Marques e Dias Toffoli"
-    },
-    {
-     "source": "g1",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-envia-relatorio-da-pf-sobre-o-ministro-andre-mendonca-para-procuradora-geral-da-republica.ghtml",
-     "title": "Fachin envia relatório da PF sobre ministros Mendonça,Moraes, Nunes Marques e Toffoli para PGR"
-    }
-   ],
-   "ids": [
-    "f529f669cb49",
-    "fde2f86ebe19"
-   ],
-   "snippet": "PF entrega ao STF novo relatório sobre Mendonça; delegados dizem não ver indícios O ministro Edson Fachin, presidente do Supremo Tribunal Federal (STF), enviou os relatórios da Polícia Federal (PF) sobre as relações dos ministros André Mendonça, Alexandre de Moraes, Kassio Nunes Marques e Dias Toffoli com Daniel Vorcaro para a Procuradoria-Geral da República (PGR) nesta quinta-feira (10). O relatório sobre Mendonça foi entregue pela PF a Fachin na quarta-feira (9). No documento, a PF aponta \"insuficiência de elementos que demonstrem fato de aparente relevância penal\" sobre as menções ao minist",
-   "prescore": 4.3,
-   "headline": "Fachin envia à PGR relatórios da PF sobre Moraes, Mendonça, Nunes Marques e Dias Toffoli",
-   "category": "mercados",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "PF entrega ao STF novo relatório sobre Mendonça; delegados dizem não ver indícios O ministro Edson Fachin, presidente do Supremo Tribunal Federal (STF), enviou os relatórios da Polícia Federal (PF) sobre as relações dos ministros André Mendonça, Alexandre de Moraes, Kassio Nunes Marques e Dias Toffoli com Daniel Vorcaro para a Procuradoria-Geral da República (PGR) nesta quinta-feira (10). O relató",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -10651,25 +10493,25 @@
    "ai": false
   },
   {
-   "id": "b141432589c4",
-   "title": "Quase 70% das ofertas públicas iniciais (IPOs) no Japão são negociadas abaixo do preço de oferta.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaGZxWk5xYTJiaG1FQkdiOTRubFVsMTMzVmktbTRXN2luZEEtSm9wTlRNcmVOX3NDVldKQVVGUlo1blhLZ3lYcXhHNm5LZnRGdXgtem1RdUF6c1hFcW9TMW5OdEViTEJnbVJBeHdIbXZNTEJPcE9DZl9lYlQ0dXgzOE9SSThxbWhud3A2bXBCcw?oc=5",
-   "published": "2026-12-11T04:01:41+00:00",
+   "id": "e846a703031d",
+   "title": "Petrobras celebra acordo para assumir 100% da Logum",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkdUODlkcFJhZVFXNUhzR3VTMkI5bF9DVDNlT0tZbkZ2SzJaQWJsMmlnU1UtcXYycUVvaUNfNkw1N19ONjRwMzhIV0NqWTFmVml4c0Y4RE96bXJEMjNHeTFFelhnelZsMEczYnJaN0FXdWpsVFpLYzJDOEU2V1NMME1iaGdzd0JnLXpXNmUyUjJ1MWRhUzdqVw?oc=5",
+   "published": "2026-12-11T08:04:54+00:00",
    "region": "BR",
    "outlets": [
     {
-     "source": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaGZxWk5xYTJiaG1FQkdiOTRubFVsMTMzVmktbTRXN2luZEEtSm9wTlRNcmVOX3NDVldKQVVGUlo1blhLZ3lYcXhHNm5LZnRGdXgtem1RdUF6c1hFcW9TMW5OdEViTEJnbVJBeHdIbXZNTEJPcE9DZl9lYlQ0dXgzOE9SSThxbWhud3A2bXBCcw?oc=5",
-     "title": "Quase 70% das ofertas públicas iniciais (IPOs) no Japão são negociadas abaixo do preço de oferta."
+     "source": "Agência Petrobras de Notícias",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkdUODlkcFJhZVFXNUhzR3VTMkI5bF9DVDNlT0tZbkZ2SzJaQWJsMmlnU1UtcXYycUVvaUNfNkw1N19ONjRwMzhIV0NqWTFmVml4c0Y4RE96bXJEMjNHeTFFelhnelZsMEczYnJaN0FXdWpsVFpLYzJDOEU2V1NMME1iaGdzd0JnLXpXNmUyUjJ1MWRhUzdqVw?oc=5",
+     "title": "Petrobras celebra acordo para assumir 100% da Logum"
     }
    ],
    "ids": [
-    "b141432589c4"
+    "e846a703031d"
    ],
    "snippet": "",
    "prescore": 3.4,
-   "headline": "Quase 70% das ofertas públicas iniciais (IPOs) no Japão são negociadas abaixo do preço de oferta.",
-   "category": "mna",
+   "headline": "Petrobras celebra acordo para assumir 100% da Logum",
+   "category": "empresas",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -11265,39 +11107,6 @@
    "ai": true
   },
   {
-   "id": "3b3852133bbb",
-   "title": "Investing",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xeUFyMENmenBaTGRCczBPZG5SWXRfNzVQcVJ3TmFCLUhCQVVjQVoyWkQ0ZGdFV19HLTFQZ1dFM1NaUG1JV2RXdEM1ZFgyX0NPdHFwRVBR?oc=5",
-   "published": "2026-12-11T10:55:07+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xeUFyMENmenBaTGRCczBPZG5SWXRfNzVQcVJ3TmFCLUhCQVVjQVoyWkQ0ZGdFV19HLTFQZ1dFM1NaUG1JV2RXdEM1ZFgyX0NPdHFwRVBR?oc=5",
-     "title": "Investing"
-    }
-   ],
-   "ids": [
-    "3b3852133bbb"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Investing",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "0d3052702e3e",
    "title": "Xi Is Bracing for a Bigger Fight With Trump Beyond Trade Truce",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUluN2xTb185SjRaaExZc25id0lWYVNpQm5TUmg3RWhLbXdVS2lSaFhzcHlmMThadmZObzI0dElzRFhxMEdPaHBvOGdtRWpIaXlXMlkzY0kteFpBYkpjQWJVTlVXSUlXbEYtSnpmZXZfZWlqcE5vSVlqdS1KUTNsQmxUbXphYjFHRXkyOU1NYWozQm16N05abDI3bi1EVDBhOE03OVZKY040VGstckpaVThoTQ?oc=5",
@@ -11317,39 +11126,6 @@
    "prescore": 2.8,
    "headline": "Xi Is Bracing for a Bigger Fight With Trump Beyond Trade Truce",
    "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "1e461e3e9df2",
-   "title": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
-   "published": "2026-12-11T10:08:50+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
-     "title": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap"
-    }
-   ],
-   "ids": [
-    "1e461e3e9df2"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap",
-   "category": "mercados",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -11832,6 +11608,39 @@
    "ai": false
   },
   {
+   "id": "9639276c93ea",
+   "title": "IEA Sees Smaller Oil Glut in 2027 as Supply Risks Mount",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVhOdWVybFJPa0V1OW1uSkZmUGVNM0dJZlNqSXNRdWdZeFJ6cW9xWEdDaWxLTHhkdU1FYzZ5UUlSQnhKRU1QWTJNRFdHSnE5ZU5sWFFfejltNWRKeXh3aEljaURKQzVkR1BITHlIa0E4TEJPam9OaUk1YkNFRFBQTWlxR1FzQS1CWHp3M0p2dGtCc1pBSDM0d05LVTlpUGg5c1J6VGI1cw?oc=5",
+   "published": "2026-12-11T09:11:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVhOdWVybFJPa0V1OW1uSkZmUGVNM0dJZlNqSXNRdWdZeFJ6cW9xWEdDaWxLTHhkdU1FYzZ5UUlSQnhKRU1QWTJNRFdHSnE5ZU5sWFFfejltNWRKeXh3aEljaURKQzVkR1BITHlIa0E4TEJPam9OaUk1YkNFRFBQTWlxR1FzQS1CWHp3M0p2dGtCc1pBSDM0d05LVTlpUGg5c1J6VGI1cw?oc=5",
+     "title": "IEA Sees Smaller Oil Glut in 2027 as Supply Risks Mount"
+    }
+   ],
+   "ids": [
+    "9639276c93ea"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "IEA Sees Smaller Oil Glut in 2027 as Supply Risks Mount",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "c8dc53168cdb",
    "title": "U.K. Economy Stalled in October",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HdkFLV2NSUFpNeV9USjNPYmRwSENyaTVzN1UzczF3akw3TlZzZ1dEWlhCam0ydXRRbk5tX3ZzUzQwMExOc3ZReHdyRXk2Zmk5cUpoaktlRjVaQmYzZ0RqenZSaWRqRHU2SWF6ZE5DNEpzbXo5dkE?oc=5",
@@ -11983,39 +11792,6 @@
    "prescore": 2.6,
    "headline": "‘Timberlake’ Revisits Pop Star Drama as Music Documentaries Boom",
    "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "c3fd64835847",
-   "title": "US racks up $587 billion deficit for first two months of fiscal 2027",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5",
-   "published": "2026-12-11T01:10:53+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5",
-     "title": "US racks up $587 billion deficit for first two months of fiscal 2027"
-    }
-   ],
-   "ids": [
-    "c3fd64835847"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "US racks up $587 billion deficit for first two months of fiscal 2027",
-   "category": "macro",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -12687,6 +12463,204 @@
    "prescore": 2.6,
    "headline": "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
    "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "0937e11e5c24",
+   "title": "Nestlé Data Breached in Latest Cyberattack to Hit Corporate Giants",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3BJOUs0QjZVeHRKemU1QnRPbk5iaWVRQ0ZBVlJ5Q0p1N09yZzJMcFNHbzBLS0VfR1FJZ3R3OHVvdjNMNkc2eUZPRzdWS190UUxNTWQxck1GV1g5MTFyRWVkM1BxbDlaMTVKWmMzaWRBdS1CcnNmNHFvVVRkRlphNTlWVkkwbGEwalZB?oc=5",
+   "published": "2026-12-10T14:28:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3BJOUs0QjZVeHRKemU1QnRPbk5iaWVRQ0ZBVlJ5Q0p1N09yZzJMcFNHbzBLS0VfR1FJZ3R3OHVvdjNMNkc2eUZPRzdWS190UUxNTWQxck1GV1g5MTFyRWVkM1BxbDlaMTVKWmMzaWRBdS1CcnNmNHFvVVRkRlphNTlWVkkwbGEwalZB?oc=5",
+     "title": "Nestlé Data Breached in Latest Cyberattack to Hit Corporate Giants"
+    }
+   ],
+   "ids": [
+    "0937e11e5c24"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Nestlé Data Breached in Latest Cyberattack to Hit Corporate Giants",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "1f1d554f929a",
+   "title": "UnitedHealth Bets on AI to Reshape Litigation",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV00wTkhJazVRWEhwWE10cGhUdzNjX0xXT1RtSmZrcmRack8teTJ0d0tBWVRuX3VGczBnX0NjajNsbGJUUGplMFlfX3JDNDRBN0FMSEJjcmdEYUJCZmZWaUZ2amo5RjEzbXBmU0EwOXprb3RLaTZqbzZWNThhM0ljbFhWTE4wekxYSlB4cDJJUQ?oc=5",
+   "published": "2026-12-10T14:25:26+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV00wTkhJazVRWEhwWE10cGhUdzNjX0xXT1RtSmZrcmRack8teTJ0d0tBWVRuX3VGczBnX0NjajNsbGJUUGplMFlfX3JDNDRBN0FMSEJjcmdEYUJCZmZWaUZ2amo5RjEzbXBmU0EwOXprb3RLaTZqbzZWNThhM0ljbFhWTE4wekxYSlB4cDJJUQ?oc=5",
+     "title": "UnitedHealth Bets on AI to Reshape Litigation"
+    }
+   ],
+   "ids": [
+    "1f1d554f929a"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "UnitedHealth Bets on AI to Reshape Litigation",
+   "category": "tech",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "c427083b504d",
+   "title": "A White Christmas Is the Last Thing Europe Needs",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFUxOUlKS0hVZS1XMzJqYWRPZEk4NEJBSUFUZGg1X2hXLThyM3pBVG5ZWmJmNXlkQUFnQ1lZdGIyaWZCeTFrLTFSUGNCTmxseEU1b0NsSW9FZUtfM09pWGhwSGxnZE00ell3QjdpNFI0RDVqUkd3UkdjVkhKYVh2c01ieU8xZGxQYnNCZHd1T01iemN6RjY2WkZwSWtiY1Z4N3FwaDZFY1E?oc=5",
+   "published": "2026-12-10T14:09:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFUxOUlKS0hVZS1XMzJqYWRPZEk4NEJBSUFUZGg1X2hXLThyM3pBVG5ZWmJmNXlkQUFnQ1lZdGIyaWZCeTFrLTFSUGNCTmxseEU1b0NsSW9FZUtfM09pWGhwSGxnZE00ell3QjdpNFI0RDVqUkd3UkdjVkhKYVh2c01ieU8xZGxQYnNCZHd1T01iemN6RjY2WkZwSWtiY1Z4N3FwaDZFY1E?oc=5",
+     "title": "A White Christmas Is the Last Thing Europe Needs"
+    }
+   ],
+   "ids": [
+    "c427083b504d"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "A White Christmas Is the Last Thing Europe Needs",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "5b82ff7797ee",
+   "title": "What a Longshot Trump Impeachment Vote Revealed About Democrats’ Splits",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjR6ZGhnMTNKN19sdks5R2d2NzhfOTlMWjAycmdDcDJxLTdvNnE3cExLN3AzMFN0RTIxM29QYlY3bXlucHl2QTdBTnRXelJqUWRpRnYySWFuc0tNQVdTNWxVWkd3RjVXdHNKdTNTU3JVSHBISHpubnBoYlNXVGdxaDZMbHFQbTU4TXpPSXVrTGZ6RlBnb1RsY0x6Ujd5U05FQ0RsMEk3Y2ZlckxhZV82N1NTTHFKQQ?oc=5",
+   "published": "2026-12-10T14:00:32+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjR6ZGhnMTNKN19sdks5R2d2NzhfOTlMWjAycmdDcDJxLTdvNnE3cExLN3AzMFN0RTIxM29QYlY3bXlucHl2QTdBTnRXelJqUWRpRnYySWFuc0tNQVdTNWxVWkd3RjVXdHNKdTNTU3JVSHBISHpubnBoYlNXVGdxaDZMbHFQbTU4TXpPSXVrTGZ6RlBnb1RsY0x6Ujd5U05FQ0RsMEk3Y2ZlckxhZV82N1NTTHFKQQ?oc=5",
+     "title": "What a Longshot Trump Impeachment Vote Revealed About Democrats’ Splits"
+    }
+   ],
+   "ids": [
+    "5b82ff7797ee"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "What a Longshot Trump Impeachment Vote Revealed About Democrats’ Splits",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "abf5d2076d4b",
+   "title": "Ice Hockey-Switzerland joins nations refusing to play Russia at men's worlds",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHRkb3k1bG4xWkJ4ZHBVWVhxbVBoY1gzSGU1MnpZZDRWUEU3NDViM0dveEtoUGY4d1k0VWtiVWZCbTROblhCeGJqNlJfU1k3RjVuNFFZSl91QnBpM3k2NWVuZUkyakQ1cTFJOFZ3dzJyUi1KdklJei1wN0hpSExZVVNVVWpnekFjZUc5Tk13dktBSTRoeHZ2bDNjV1J6RlJzcjJodHhyQ0tSQ3Q2aEVldkJB?oc=5",
+   "published": "2026-12-10T13:44:40+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHRkb3k1bG4xWkJ4ZHBVWVhxbVBoY1gzSGU1MnpZZDRWUEU3NDViM0dveEtoUGY4d1k0VWtiVWZCbTROblhCeGJqNlJfU1k3RjVuNFFZSl91QnBpM3k2NWVuZUkyakQ1cTFJOFZ3dzJyUi1KdklJei1wN0hpSExZVVNVVWpnekFjZUc5Tk13dktBSTRoeHZ2bDNjV1J6RlJzcjJodHhyQ0tSQ3Q2aEVldkJB?oc=5",
+     "title": "Ice Hockey-Switzerland joins nations refusing to play Russia at men's worlds"
+    }
+   ],
+   "ids": [
+    "abf5d2076d4b"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Ice Hockey-Switzerland joins nations refusing to play Russia at men's worlds",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "c136f28f5663",
+   "title": "Carlsberg to distribute Diageo's Guinness in nine European markets",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTRaamhQdjR6NlVOeVAtaGlQWXZsMThMY3JZMkVXLU82QVlKXzBxNTNoOHpFQ3VnRkt5UE0yQjJ6T2FyMzI5azBaT2N2ZDhFVlV2TlBDTVdnNUMwb1lRNm0tb0pNWUxxaGItTHdON0JqLXBlcXE4eE5GTnBFZnhCM3NwSV9YMmJ5WTNlNmRja3ViSFZXX09xTF9jaG5EVXAxMlpfVkdBV0REQmVLelJzNEZIN2xUYkZuTFE4ZQ?oc=5",
+   "published": "2026-12-10T12:55:43+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTRaamhQdjR6NlVOeVAtaGlQWXZsMThMY3JZMkVXLU82QVlKXzBxNTNoOHpFQ3VnRkt5UE0yQjJ6T2FyMzI5azBaT2N2ZDhFVlV2TlBDTVdnNUMwb1lRNm0tb0pNWUxxaGItTHdON0JqLXBlcXE4eE5GTnBFZnhCM3NwSV9YMmJ5WTNlNmRja3ViSFZXX09xTF9jaG5EVXAxMlpfVkdBV0REQmVLelJzNEZIN2xUYkZuTFE4ZQ?oc=5",
+     "title": "Carlsberg to distribute Diageo's Guinness in nine European markets"
+    }
+   ],
+   "ids": [
+    "c136f28f5663"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Carlsberg to distribute Diageo's Guinness in nine European markets",
+   "category": "mercados",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -13507,7 +13481,7 @@
   },
   {
    "id": "45626c321afa",
-   "title": "Bausch Health Is Said to Make Hostile Vanda Bid at 64% Premium",
+   "title": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHdMSjVBT0JFTlYtWUhncmNmd0RYUlo5UHBEWE15RzNSNHAxSzdZWTZXLVhwR1dKbElMQUxhbjhlZHRWeGE1QWViVU9YQVkyUWliNmNKNVlWMlJYY2tFS2FWNXl4ZWE1NHJsQ2NnV0hNQmVSRHM3SGFrMktjVmNJZ1VUQkVKY01XcHNkZW1UR0syVTVXdjF3eWZIMExOVUdNLTVoOF9jNXZJRExjRmRLU0FB?oc=5",
    "published": "2026-12-10T17:36:48+00:00",
    "region": "INTL",
@@ -13515,7 +13489,7 @@
     {
      "source": "Bloomberg",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHdMSjVBT0JFTlYtWUhncmNmd0RYUlo5UHBEWE15RzNSNHAxSzdZWTZXLVhwR1dKbElMQUxhbjhlZHRWeGE1QWViVU9YQVkyUWliNmNKNVlWMlJYY2tFS2FWNXl4ZWE1NHJsQ2NnV0hNQmVSRHM3SGFrMktjVmNJZ1VUQkVKY01XcHNkZW1UR0syVTVXdjF3eWZIMExOVUdNLTVoOF9jNXZJRExjRmRLU0FB?oc=5",
-     "title": "Bausch Health Is Said to Make Hostile Vanda Bid at 64% Premium"
+     "title": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill"
     }
    ],
    "ids": [
@@ -13706,67 +13680,6 @@
    "ai": true
   },
   {
-   "id": "ef7f01972aa9",
-   "title": "Helius Provides Update Regarding the Acquisition of the Serra Pelada Project",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ2tKOFdKUVk2X1htZnVabmVMOUhNcHJ0SkxUV0VUOVFjQnVLWDBDZGJJakY1TXFSaDVrV0pfQlRTU01IRUhFV1pxdDZYMXRHT3ByajVPemZweWZqQkxlM0xQeDRMbUZyMGNGVGFSWDlTMVNIZXdJTVZMU1FZaG5YRTBIbUgyNklEaU0waVJjem9FUjB3UlNHZWVMM3dMMGVjV19UQ2pMcXdRQVliNWxIcGJsS1RhbHpMYVRfWDVZb29ENGJJbjVCZVBBSlhLRW9xRnI1NFdn?oc=5",
-   "published": "2026-12-10T12:00:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ2tKOFdKUVk2X1htZnVabmVMOUhNcHJ0SkxUV0VUOVFjQnVLWDBDZGJJakY1TXFSaDVrV0pfQlRTU01IRUhFV1pxdDZYMXRHT3ByajVPemZweWZqQkxlM0xQeDRMbUZyMGNGVGFSWDlTMVNIZXdJTVZMU1FZaG5YRTBIbUgyNklEaU0waVJjem9FUjB3UlNHZWVMM3dMMGVjV19UQ2pMcXdRQVliNWxIcGJsS1RhbHpMYVRfWDVZb29ENGJJbjVCZVBBSlhLRW9xRnI1NFdn?oc=5",
-     "title": "Helius Provides Update Regarding the Acquisition of the Serra Pelada Project"
-    },
-    {
-     "source": "TMX Newsfile",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMVU4Mjdtb2tRODh1cTlaM20xYzJIeDBBQjRtTDFxbWhsLVU5RzRMVVhCbTBvcUJCWFBkT1QwR3BPeUptbTNPWjAtd3JCVzZ4Q0lfLUJuNWk0Qm1MVVZuVzJMTG9TSnh0eVBzdjBnZFQ2cXpBUzB6YXJfdmhDMUJRaTVHZEpqaG5JOGs0UjR2N3BWWXFaNHdMV0xBRzBpMTNFOHRHVVlXeGhFQWltR0p3SjFOVWFwbTdWY3JFUw?oc=5",
-     "title": "Helius Provides Update Regarding the Acquisition of the Serra Pelada Project"
-    }
-   ],
-   "ids": [
-    "ef7f01972aa9",
-    "85d490c29edd"
-   ],
-   "snippet": "",
-   "prescore": 6.7,
-   "headline": "Helius atualiza o andamento da aquisição do projeto Serra Pelada",
-   "category": "mna",
-   "importance": 5,
-   "importance_reason": "Comunicado da própria empresa sobre ativo no Brasil.",
-   "summary": "A TradingView divulga atualização da Helius sobre a aquisição do projeto Serra Pelada. O título não detalha o conteúdo do comunicado.",
-   "involves": "Helius Minerals, projeto Serra Pelada",
-   "interpretation": "Comunicado de acompanhamento, que provavelmente trata do atraso citado em outro veículo.",
-   "impact": "Pouco impacto de mercado; relevante para o setor de mineração de ouro no Brasil.",
-   "sentiment": "neutro",
-   "entities": [
-    "Helius Minerals",
-    "Serra Pelada"
-   ],
-   "tags": [
-    "mineração",
-    "ouro",
-    "aquisição"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Helius Minerals",
-    "target": "Projeto Serra Pelada",
-    "value": "não divulgado",
-    "stage": "Em negociação",
-    "sector": "Mineração (ouro)",
-    "advisors": "não divulgado"
-   },
-   "lead": {
-    "signal": "Aquisição",
-    "company": "Projeto Serra Pelada",
-    "counterparty": "Helius Minerals",
-    "advisors": "não divulgado",
-    "why": "Aquisição segue aberta e sem prazo divulgado, o que cria oportunidade para assessoria jurídica a qualquer das partes."
-   },
-   "ai": true
-  },
-  {
    "id": "a9ebeb4d00c7",
    "title": "Exclusive | Fintech Company Plaid Plans Long-Awaited IPO Next Year",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUWJEanR0TlFDVUJWNFBIZkJ3N1NpdjB0OTdQNTdtTmVaNGxzT1pDMUdUaS1ZQURTZ2daSHkxY0JjS21YQXZpYzZFa1lPX3BSZm1wUW1sVWw1NWQ3aW9iZlFPdHJfSGpWaDliVk1HNFQzOHd1REhkYU5CUVNmel9lZkVJSUZqTExpQW5Ddy1HZDN5c1RXM1E?oc=5",
@@ -13863,6 +13776,60 @@
    "ai": true
   },
   {
+   "id": "f08f49755913",
+   "title": "Helius Minerals says Brazil acquisition process delayed but ongoing",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVRVNHAxSFJKV1hBNW44RjZGbWpmcHg1MjMyWmRFTmlLM0ZsREk1VkZZLURQTnlTeFVRbnNQZ2VlMUs2RWF2X3RFRE42TTFBdE9ZREJac0xaNGhzWWUzVW1felh5bTR2bjktRkZNb1dXUGxRZkdqbHFUOUV1VGNadnVDbTFHQ2dOcEQwWkJnWjhwZ2ZPeS1id3FabkhQMGpEWkFpVTRMdXVPOEVEbWU2VmcybVBuM3NNZHpnT0FHckg1dw?oc=5",
+   "published": "2026-12-10T12:46:37+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVRVNHAxSFJKV1hBNW44RjZGbWpmcHg1MjMyWmRFTmlLM0ZsREk1VkZZLURQTnlTeFVRbnNQZ2VlMUs2RWF2X3RFRE42TTFBdE9ZREJac0xaNGhzWWUzVW1felh5bTR2bjktRkZNb1dXUGxRZkdqbHFUOUV1VGNadnVDbTFHQ2dOcEQwWkJnWjhwZ2ZPeS1id3FabkhQMGpEWkFpVTRMdXVPOEVEbWU2VmcybVBuM3NNZHpnT0FHckg1dw?oc=5",
+     "title": "Helius Minerals says Brazil acquisition process delayed but ongoing"
+    }
+   ],
+   "ids": [
+    "f08f49755913"
+   ],
+   "snippet": "",
+   "prescore": 5.2,
+   "headline": "Helius Minerals diz que aquisição no Brasil está atrasada, mas segue em andamento",
+   "category": "mna",
+   "importance": 5,
+   "importance_reason": "Deal de ativo de ouro no Brasil de empresa de pequeno porte, com atraso.",
+   "summary": "A Helius Minerals informou que o processo de aquisição de seu ativo no Brasil está atrasado, mas continua em andamento. O título não traz valores.",
+   "involves": "Helius Minerals, projeto no Brasil (Serra Pelada)",
+   "interpretation": "O atraso é um sinal de cautela: pode envolver licenças, aprovação regulatória ou financiamento. Não há data nova divulgada no título.",
+   "impact": "Impacto limitado ao mercado; relevante para quem acompanha mineração de ouro e o histórico do garimpo de Serra Pelada.",
+   "sentiment": "neutro",
+   "entities": [
+    "Helius Minerals"
+   ],
+   "tags": [
+    "mineração",
+    "ouro",
+    "atraso"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Aquisição",
+    "buyer": "Helius Minerals",
+    "target": "Projeto Serra Pelada",
+    "value": "não divulgado",
+    "stage": "Em negociação",
+    "sector": "Mineração (ouro)",
+    "advisors": "não divulgado"
+   },
+   "lead": {
+    "signal": "Aquisição",
+    "company": "Projeto Serra Pelada",
+    "counterparty": "Helius Minerals",
+    "advisors": "não divulgado",
+    "why": "Aquisição de ativo mineral no Pará ainda em andamento e atrasada. Há espaço para assessoria jurídica em due diligence, direitos minerários e autorizações."
+   },
+   "ai": true
+  },
+  {
    "id": "2a675459e016",
    "title": "Italac compra ativos da Laticínios Rezende e chega ao Nordeste",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUhFaEQ2bUlSUkhnWE1acVF0NlJkUWlRd3E4d0xhZ2F1M2VFSzBQYlhydjVnYnVDTjFWVjc5YkdaLVplaGFmWS1jWU9wTmMtR1pNTkl5VTR0WDNYcTJ4bkJkMndaeThFTHNtWU9IWi1NVl9BV0p3UnJOeHhnNlFCOWl5MGx4NnNSbThCQlVVbWFaaTNHNS1mc0UwenhlbTdXZE1ZTlp3U0NrbFFNYXozWnNFdzg?oc=5",
@@ -13917,26 +13884,26 @@
    "ai": true
   },
   {
-   "id": "9e60eb71cf7e",
-   "title": "Mesh Acquires Aurex To Connect Stablecoin Payments With Brazil’s Pix Network",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDFkanlsYndWWlpJN3ZtMHgtVF9QTWVPandmX3pvbmd4OFRBbEJia0R0a1VsTWdYTmZRY2kybnFwXzFkbDZKTHY3NW5fNjJpQWkwZjcyMlQ4WVk5dWw4WGR0dGdSTVI4NmdGVHRtQjlzNzV5RHFQTTZ0Ti01cmhNN0RLVUFHVHVwZENDVVE3N0ExaDdVUzZsWHVKUQ?oc=5",
+   "id": "a0b68153ff5c",
+   "title": "Mesh Acquires Aurex Capital to Connect Stablecoins With Brazil’s Pix Payment Network",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM3FuTGNPV0pTWUs0V3hTWU55SVRkSWxaYW5fQ1cwNDd4RHo0SGE5NDMtQmNDTDAwWFVnTDlHMUJTS3hSbThtYkhSRldreUtJc3FKRTlHSWRFaEh4RW9xcENoUTdibkhyRkFZdjVEVkhPZkxhcGFzaG9lUVFQWmM3a1p3LVRWamxhVzllZ3FyWmpEZGFsUXpvZXlKb3RBLWVYd0l1cmxUU3NRTVB0NDBYcmNHNVhwTTUwd2hCR3NXMA?oc=5",
    "published": "2026-12-10T13:38:11+00:00",
    "region": "INTL",
    "outlets": [
     {
-     "source": "Pulse 2.0",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDFkanlsYndWWlpJN3ZtMHgtVF9QTWVPandmX3pvbmd4OFRBbEJia0R0a1VsTWdYTmZRY2kybnFwXzFkbDZKTHY3NW5fNjJpQWkwZjcyMlQ4WVk5dWw4WGR0dGdSTVI4NmdGVHRtQjlzNzV5RHFQTTZ0Ti01cmhNN0RLVUFHVHVwZENDVVE3N0ExaDdVUzZsWHVKUQ?oc=5",
-     "title": "Mesh Acquires Aurex To Connect Stablecoin Payments With Brazil’s Pix Network"
-    },
-    {
      "source": "citybiz",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM3FuTGNPV0pTWUs0V3hTWU55SVRkSWxaYW5fQ1cwNDd4RHo0SGE5NDMtQmNDTDAwWFVnTDlHMUJTS3hSbThtYkhSRldreUtJc3FKRTlHSWRFaEh4RW9xcENoUTdibkhyRkFZdjVEVkhPZkxhcGFzaG9lUVFQWmM3a1p3LVRWamxhVzllZ3FyWmpEZGFsUXpvZXlKb3RBLWVYd0l1cmxUU3NRTVB0NDBYcmNHNVhwTTUwd2hCR3NXMA?oc=5",
      "title": "Mesh Acquires Aurex Capital to Connect Stablecoins With Brazil’s Pix Payment Network"
+    },
+    {
+     "source": "Pulse 2.0",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDFkanlsYndWWlpJN3ZtMHgtVF9QTWVPandmX3pvbmd4OFRBbEJia0R0a1VsTWdYTmZRY2kybnFwXzFkbDZKTHY3NW5fNjJpQWkwZjcyMlQ4WVk5dWw4WGR0dGdSTVI4NmdGVHRtQjlzNzV5RHFQTTZ0Ti01cmhNN0RLVUFHVHVwZENDVVE3N0ExaDdVUzZsWHVKUQ?oc=5",
+     "title": "Mesh Acquires Aurex To Connect Stablecoin Payments With Brazil’s Pix Network"
     }
    ],
    "ids": [
-    "9e60eb71cf7e",
-    "a0b68153ff5c"
+    "a0b68153ff5c",
+    "9e60eb71cf7e"
    ],
    "snippet": "",
    "prescore": 3.7,
@@ -14678,6 +14645,7 @@
     }
    ],
    "ids": [
+    "f0907debc18b",
     "f0907debc18b"
    ],
    "snippet": "Ajuste fiscal: Câmara vota destaques da PEC do corte de gastos nesta sexta-feira Deputados aprovaram a proposta em 1º turno na noite de quinta-feira. Foram 356 votos a favor, 116 contra e três abstenções. Casa também aprovou um projeto de lei que taxa big techs. A Câmara dos Deputados vota, nesta sexta-feira (11), os destaques da proposta de emenda à Constituição (PEC) do ajuste fiscal, aprovada pelo Senado.. O texto-base da PEC foi aprovado em 1° turno na noite de quinta. Foram 356 votos a favor, 116 contra e três abstenções.. O relator do texto no Senado, Camilo Santana, havia feito uma séri",
@@ -14899,6 +14867,39 @@
    "is_deal": false,
    "deal": null,
    "ai": true
+  },
+  {
+   "id": "dda1406b46d6",
+   "title": "Ibovespa avança com IPCA ‘sem surpresas’ e melhora do humor global; 5 coisas para saber antes de investir hoje (11)",
+   "link": "https://www.moneytimes.com.br/ibovespa-5-coisas-11-12-26-lils/",
+   "published": "2026-12-11T13:15:16+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Money Times",
+     "link": "https://www.moneytimes.com.br/ibovespa-5-coisas-11-12-26-lils/",
+     "title": "Ibovespa avança com IPCA ‘sem surpresas’ e melhora do humor global; 5 coisas para saber antes de investir hoje (11)"
+    }
+   ],
+   "ids": [
+    "dda1406b46d6"
+   ],
+   "snippet": "O Ibovespa (IBOV) tenta recuperar as perdas da semana com a melhora do humor externo e uma bateria de indicadores econômicos em foco. As medidas fiscais aprovadas no Congresso ao longo da semana ficam no radar e devem limitar os ganhos ao longo da sessão desta sexta-feira (11). Por volta de 10h10 (horário de Brasília), […]",
+   "prescore": 5.8,
+   "headline": "Ibovespa avança com IPCA ‘sem surpresas’ e melhora do humor global; 5 coisas para saber antes de investir hoje (11)",
+   "category": "mercados",
+   "importance": 4,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O Ibovespa (IBOV) tenta recuperar as perdas da semana com a melhora do humor externo e uma bateria de indicadores econômicos em foco. As medidas fiscais aprovadas no Congresso ao longo da semana ficam no radar e devem limitar os ganhos ao longo da sessão desta sexta-feira (11). Por volta de 10h10 (horário de Brasília), […]",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   },
   {
    "id": "ae5e37079429",
@@ -15142,7 +15143,7 @@
    "id": "f579635f7c51",
    "title": "US based private equity firm PPI joins gold project in Brazil",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUd6dDZSdkNUTGhVLTdVM0tPRHdvU2ZGOVgzVVVxNFRDd3I3U1Q2eWUzWWRYTTdSMWZYNzlueXBkYkR0dUc3Xy1DQjBEYV9wWDFodjBGTDFnekhRQjdsb2FYV1lBdWJiZS1FM21NRnJ3eW9IaTlKWERSTUZ5RXAtaDhzTFRfSUpYYkxud3cxM3QxVndmUnVqeWlqakI?oc=5",
-   "published": "2026-12-11T11:37:30+00:00",
+   "published": "2026-12-11T11:37:10+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -15343,39 +15344,6 @@
    "ai": false
   },
   {
-   "id": "bd562213cf94",
-   "title": "Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar",
-   "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
-   "published": "2026-12-11T12:18:45+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
-     "title": "Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar"
-    }
-   ],
-   "ids": [
-    "bd562213cf94"
-   ],
-   "snippet": "Dólar subiu quase 2% e se aproximou dos R$ 5,80 na sessão passada The post Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar appeared first on InfoMoney .",
-   "prescore": 4.2,
-   "headline": "Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar",
-   "category": "mercados",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Dólar subiu quase 2% e se aproximou dos R$ 5,80 na sessão passada The post Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "a820fb661ce1",
    "title": "Índice de atividade econômica do BC sobe 0,1% em outubro",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/indice-de-atividade-economica-do-bc-sobe-01-em-outubro.shtml",
@@ -15410,7 +15378,7 @@
   },
   {
    "id": "ad0d4bf69336",
-   "title": "Inflação acelera a 0,36% em novembro, e alimentos têm maior alta desde 2022",
+   "title": "Inflação acelera a 0,36% em novembro, e alimentos têm maior alta desde 2022 sob efeito do El Niño",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inflacao-acelera-a-036-com-alta-de-alimentos-em-novembro.shtml",
    "published": "2026-12-11T12:01:00+00:00",
    "region": "BR",
@@ -15418,7 +15386,7 @@
     {
      "source": "Folha",
      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inflacao-acelera-a-036-com-alta-de-alimentos-em-novembro.shtml",
-     "title": "Inflação acelera a 0,36% em novembro, e alimentos têm maior alta desde 2022"
+     "title": "Inflação acelera a 0,36% em novembro, e alimentos têm maior alta desde 2022 sob efeito do El Niño"
     }
    ],
    "ids": [
@@ -15426,7 +15394,7 @@
    ],
    "snippet": "A inflação medida pelo IPCA (Índice Nacional de Preços ao Consumidor Amplo) acelerou a 0,36% em novembro, após marcar 0,14% em outubro , disse nesta sexta-feira (11) o IBGE (Instituto Brasileiro de Geografia e Estatística). Leia mais (12/11/2026 - 09h01)",
    "prescore": 4.0,
-   "headline": "Inflação acelera a 0,36% em novembro, e alimentos têm maior alta desde 2022",
+   "headline": "Inflação acelera a 0,36% em novembro, e alimentos têm maior alta desde 2022 sob efeito do El Niño",
    "category": "macro",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -15457,7 +15425,7 @@
    "ids": [
     "0af14f09dc5b"
    ],
-   "snippet": "Carne, cebola e tomate subiram de preço em novembro Arte/g1 O Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, subiu 0,36% em novembro, segundo dados divulgados nesta sexta-feira (11) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O principal impacto veio do grupo Alimentação e bebidas, que avançou 1,70%, a maior alta desde abril de 2022, quando havia subido 2,06%. O resultado foi puxado principalmente pelo tomate, que disparou 43,36%, além da cebola (18,40%) e das carnes (3,54%). Enquanto os alimentos consumidos em casa ficaram 2,01% ",
+   "snippet": "Carne, cebola e tomate subiram de preço em novembro Arte/g1 O Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, subiu 0,36% em novembro, segundo dados divulgados nesta sexta-feira (11) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O principal impacto veio do grupo Alimentação e bebidas, que avançou 1,70%, a maior alta desde abril de 2022, quando havia subido 2,06%. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 O resultado foi puxado principalmente pelo tomate, que disparou 43,36%, além da cebola (18,40%) e do grupo das carnes (",
    "prescore": 3.8,
    "headline": "Tomate, cebola e carnes puxam maior alta no preço dos alimentos desde 2022; veja o que subiu e caiu",
    "category": "macro",
@@ -15662,39 +15630,6 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos O Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, subiu 0,36% em novembro, segundo dados divulgados nesta sexta-feira (11) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O resultado representa uma aceleração em relação a outubro, quando os preços avançaram 0,1",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "ec6465265615",
-   "title": "Petróleo sob pressão? Ataques no Oriente Médio e na Rússia mudam perspectivas para 2027; veja novas projeções da AIE",
-   "link": "https://www.moneytimes.com.br/petroleo-sob-pressao-ataques-no-oriente-medio-e-na-russia-mudam-perspectivas-para-2027-veja-novas-projecoes-da-aie-bdap/",
-   "published": "2026-12-11T11:32:15+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Money Times",
-     "link": "https://www.moneytimes.com.br/petroleo-sob-pressao-ataques-no-oriente-medio-e-na-russia-mudam-perspectivas-para-2027-veja-novas-projecoes-da-aie-bdap/",
-     "title": "Petróleo sob pressão? Ataques no Oriente Médio e na Rússia mudam perspectivas para 2027; veja novas projeções da AIE"
-    }
-   ],
-   "ids": [
-    "ec6465265615"
-   ],
-   "snippet": "A Agência Internacional de Energia (AIE) revisou para baixo sua projeção de superávit global de petróleo em 2027, de 3,8 milhões para 2,5 milhões de barris por dia (bpd). A mudança reflete uma perspectiva mais restrita para a oferta, em meio aos ataques a infraestruturas energéticas no Oriente Médio e na Rússia. Em relatório mensal […]",
-   "prescore": 3.8,
-   "headline": "Petróleo sob pressão? Ataques no Oriente Médio e na Rússia mudam perspectivas para 2027; veja novas projeções da AIE",
-   "category": "mercados",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "A Agência Internacional de Energia (AIE) revisou para baixo sua projeção de superávit global de petróleo em 2027, de 3,8 milhões para 2,5 milhões de barris por dia (bpd). A mudança reflete uma perspectiva mais restrita para a oferta, em meio aos ataques a infraestruturas energéticas no Oriente Médio e na Rússia. Em relatório mensal […]",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16312,6 +16247,39 @@
    "ai": false
   },
   {
+   "id": "3b3852133bbb",
+   "title": "Finance - Investing",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xeUFyMENmenBaTGRCczBPZG5SWXRfNzVQcVJ3TmFCLUhCQVVjQVoyWkQ0ZGdFV19HLTFQZ1dFM1NaUG1JV2RXdEM1ZFgyX0NPdHFwRVBR?oc=5",
+   "published": "2026-12-11T11:55:09+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xeUFyMENmenBaTGRCczBPZG5SWXRfNzVQcVJ3TmFCLUhCQVVjQVoyWkQ0ZGdFV19HLTFQZ1dFM1NaUG1JV2RXdEM1ZFgyX0NPdHFwRVBR?oc=5",
+     "title": "Finance - Investing"
+    }
+   ],
+   "ids": [
+    "3b3852133bbb"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Finance - Investing",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "d7831bf6307f",
    "title": "What Israel’s Eisenkot Means for Middle East & US",
    "link": "https://www.bloomberg.com/news/videos/2026-12-11/the-pulse-12-11-2026-video",
@@ -16477,6 +16445,39 @@
    "ai": false
   },
   {
+   "id": "1e461e3e9df2",
+   "title": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
+   "published": "2026-12-11T11:02:41+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
+     "title": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap"
+    }
+   ],
+   "ids": [
+    "1e461e3e9df2"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "495ab2bbca54",
    "title": "Why America's Biggest Law Firms Keep Collapsing",
    "link": "https://www.bloomberg.com/news/videos/2026-12-11/why-america-s-biggest-law-firms-keep-collapsing",
@@ -16499,6 +16500,39 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "Yale Law School professor John Morley explains the structural flaws in the partnership model that make every major law firm vulnerable, and why the more money partners make, the harder it gets to hold them together. (Source: Bloomberg)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "e8e402b023ca",
+   "title": "Governo Trump acaba com reunificação de famílias imigrantes de 7 países latinos",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/11/governo-trump-acaba-com-reunificacao-de-familias-imigrantes-de-7-paises-latinos.ghtml",
+   "published": "2026-12-11T13:08:35+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/11/governo-trump-acaba-com-reunificacao-de-familias-imigrantes-de-7-paises-latinos.ghtml",
+     "title": "Governo Trump acaba com reunificação de famílias imigrantes de 7 países latinos"
+    }
+   ],
+   "ids": [
+    "e8e402b023ca"
+   ],
+   "snippet": "O presidente dos EUA, Donald Trump, fala com membros da imprensa ao partir para sua viagem às Filipinas e à China, na Casa Branca, em Washington, DC, EUA, em 16 de novembro de 2026 REUTERS/Kevin Lamarque O governo de Donald Trump extinguiu nesta sexta-feira (11) um programa de reunificação familiar que dava autorizações temporárias de permanência nos Estados Unidos para cidadãos de sete países da América Latina. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A medida é a mais recente na ampla investida anti-imigração aplicada por Trump desde que ele retornou à Casa Branca, em jane",
+   "prescore": 2.6,
+   "headline": "Governo Trump acaba com reunificação de famílias imigrantes de 7 países latinos",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O presidente dos EUA, Donald Trump, fala com membros da imprensa ao partir para sua viagem às Filipinas e à China, na Casa Branca, em Washington, DC, EUA, em 16 de novembro de 2026 REUTERS/Kevin Lamarque O governo de Donald Trump extinguiu nesta sexta-feira (11) um programa de reunificação familiar que dava autorizações temporárias de permanência nos Estados Unidos para cidadãos de sete países da ",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16814,6 +16848,39 @@
    "ai": false
   },
   {
+   "id": "2617122a50a8",
+   "title": "Netanyahu Is Already Planning His Return to Power in Israel",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/netanyahu-is-already-planning-his-return-to-power-in-israel",
+   "published": "2026-12-11T13:04:51+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-11/netanyahu-is-already-planning-his-return-to-power-in-israel",
+     "title": "Netanyahu Is Already Planning His Return to Power in Israel"
+    }
+   ],
+   "ids": [
+    "2617122a50a8"
+   ],
+   "snippet": "Benjamin Netanyahu’s foreign policy goals — regime change in Iran, defeat of its regional proxies, deeper integration with the US military — remain unfulfilled. He’s scorned abroad as a war criminal. He’s 77 with health issues. Yet Israel’s longest-serving premier is already planning his return.",
+   "prescore": 2.4,
+   "headline": "Netanyahu Is Already Planning His Return to Power in Israel",
+   "category": "internacional",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Benjamin Netanyahu’s foreign policy goals — regime change in Iran, defeat of its regional proxies, deeper integration with the US military — remain unfulfilled. He’s scorned abroad as a war criminal. He’s 77 with health issues. Yet Israel’s longest-serving premier is already planning his return.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "08246357efe9",
    "title": "TVS compra 50% de equipe campeã da Moto2 e estreia no Mundial em 2027",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSE9aWHhiUzZiMXJIRXhud2c2U2JNZlpVMGY4T2ZjU1ZDWmxIbmVWNDRKVUxKcUYybDdQb3MzOV9WTlA1ZlFZdzh0TWJfWFFpSFk2bnZHOENlUDRITWtKV1JqOThrX0xXMU84TGk1REY1SmNndE5BZFlSWUVXN0V1XzN3bEstdzBqaGFmZlZubmU4bkEydFdWUlFn?oc=5",
@@ -16854,7 +16921,7 @@
    "region": "BR",
    "outlets": [
     {
-     "source": "trademap.com.br",
+     "source": "TradeMap",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SdVN6dFlfc2pxay1mTjA0RnFkU3dyRXlQc2FYVG9nS2ZnOFNsV2VvVFFsU1FxTVg5b2NNbTFSZHEyaEhTdzJrR2tLUENqTmc0V2ZDWXdBcXQ?oc=5",
      "title": "IBC-Br cresce 0,12% em outubro, abaixo do esperado, e recua 0,43% no trimestre"
     }
@@ -17111,6 +17178,72 @@
    "ai": false
   },
   {
+   "id": "a49da7372be2",
+   "title": "Harry e Meghan estão entre milhões cujos dados de passaporte podem ter sido expostos",
+   "link": "https://www.infomoney.com.br/mundo/harry-e-meghan-estao-entre-milhoes-cujos-dados-de-passaporte-podem-ter-sido-expostos/",
+   "published": "2026-12-11T13:15:47+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/mundo/harry-e-meghan-estao-entre-milhoes-cujos-dados-de-passaporte-podem-ter-sido-expostos/",
+     "title": "Harry e Meghan estão entre milhões cujos dados de passaporte podem ter sido expostos"
+    }
+   ],
+   "ids": [
+    "a49da7372be2"
+   ],
+   "snippet": "As vulnerabilidades podem ter permitido que usuários não autorizados acessassem registros de passaportes, vistos e viagens The post Harry e Meghan estão entre milhões cujos dados de passaporte podem ter sido expostos appeared first on InfoMoney .",
+   "prescore": 2.2,
+   "headline": "Harry e Meghan estão entre milhões cujos dados de passaporte podem ter sido expostos",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "As vulnerabilidades podem ter permitido que usuários não autorizados acessassem registros de passaportes, vistos e viagens The post Harry e Meghan estão entre milhões cujos dados de passaporte podem ter sido expostos appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "b5fbfbbbf100",
+   "title": "Fim da escala 6×1: Fachin marca para segunda-feira julgamento de regras de transição",
+   "link": "https://www.infomoney.com.br/brasil/fim-da-escala-6x1-fachin-marca-para-segunda-feira-julgamento-de-regras-de-transicao/",
+   "published": "2026-12-11T13:10:51+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "InfoMoney",
+     "link": "https://www.infomoney.com.br/brasil/fim-da-escala-6x1-fachin-marca-para-segunda-feira-julgamento-de-regras-de-transicao/",
+     "title": "Fim da escala 6×1: Fachin marca para segunda-feira julgamento de regras de transição"
+    }
+   ],
+   "ids": [
+    "b5fbfbbbf100"
+   ],
+   "snippet": "O tema será tratado em plenário virtual após recuo do ministro Luiz Fux, que havia solicitado destaque para levar o assunto ao plenário físico The post Fim da escala 6×1: Fachin marca para segunda-feira julgamento de regras de transição appeared first on InfoMoney .",
+   "prescore": 2.2,
+   "headline": "Fim da escala 6×1: Fachin marca para segunda-feira julgamento de regras de transição",
+   "category": "politica",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O tema será tratado em plenário virtual após recuo do ministro Luiz Fux, que havia solicitado destaque para levar o assunto ao plenário físico The post Fim da escala 6×1: Fachin marca para segunda-feira julgamento de regras de transição appeared first on InfoMoney .",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "bc42daf8908a",
    "title": "Riqueza de bilionários brasileiros cresce 55% em meio a alta global de fortunas, diz UBS",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX3JKR2RhMXlvazJ3VWZfT3VCSFZWU3d4aUIyYUw3blVBVUNTOGxwblRDOGtDeF9DYmlrM21CNzFTVXU0VC1xRXltQTFlSFRXM3FJR1R0bUl4cnJjaEJsNjN5ZDRhQ2ZFVUtRaWRHNEhrMXEtNmxsb0I5T3M3RE5RNHgtMWdZd2xhcEE5SEdFMzhwWjA3YzhQaGdGWUdSUkZ6VGg2ZHpONWVITF91aW93d01kaHlTOWdWZk1JTUFVQ24wVEFLYUpnMmx3T3jSAeABQVVfeXFMTjBXMjBiOVVWLXRSSkgxMm1ma0xaSnlmeXJpamQ4b1J3blZNZFQ4Q0VCSDBfVUdaQTh3NHhkX2pMaG45Z2g3d1U4NkxRLTlMSmN6MWtPWWhJZDE4RVE4SlBMN3NvR0dqdk9zWVBkMzI5VU9MaVlQYzc2LUZGbzlieDdZeVdrV0dva1pycHh2M2pCUDkzcDlvRmdJV3NENEFLaUk1RWZnT1p0SUZKcWFBUE5YejBrbVg5eHdtb1NMc2JUSmRScjNHMDdHY3VjSUJQWHhfdU9CSmlRR1ZLMzJfbDA?oc=5",
@@ -17210,39 +17343,6 @@
    "ai": false
   },
   {
-   "id": "9031cfdfe34d",
-   "title": "Escolhido para Educação, Fonteles teve política educacional do Piauí premiada pela Unesco",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3FDVEJFZWxRLWFLS2dzc1A2N3lyZTBYd3hCNFM0eXk0MWpBUXpCdkFjS3hQY0Q3RTB4cVBpNk1vdnplcnVmVHppd1ZjMU11b1NrcDZqTFc0OFgzemFCWjMwM1J0N1hwbzVITVlER1FFXzlUVXZnRzdoaDJwelNBQ01rQ0haWVdWNEVWVGtQOEtQMkxrRFNNenE5eFE1WTNzN0FRd1p0N09vZFBlckk5eFVLTGtfRzNMc3NsVjJnaEd4SW9RYUhJRDg1bmhsVFFVdUppanNpaHZVa3p5R2tzRE9rSzA4UQ?oc=5",
-   "published": "2026-12-11T12:36:13+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3FDVEJFZWxRLWFLS2dzc1A2N3lyZTBYd3hCNFM0eXk0MWpBUXpCdkFjS3hQY0Q3RTB4cVBpNk1vdnplcnVmVHppd1ZjMU11b1NrcDZqTFc0OFgzemFCWjMwM1J0N1hwbzVITVlER1FFXzlUVXZnRzdoaDJwelNBQ01rQ0haWVdWNEVWVGtQOEtQMkxrRFNNenE5eFE1WTNzN0FRd1p0N09vZFBlckk5eFVLTGtfRzNMc3NsVjJnaEd4SW9RYUhJRDg1bmhsVFFVdUppanNpaHZVa3p5R2tzRE9rSzA4UQ?oc=5",
-     "title": "Escolhido para Educação, Fonteles teve política educacional do Piauí premiada pela Unesco"
-    }
-   ],
-   "ids": [
-    "9031cfdfe34d"
-   ],
-   "snippet": "",
-   "prescore": 2.2,
-   "headline": "Escolhido para Educação, Fonteles teve política educacional do Piauí premiada pela Unesco",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "8472a9698873",
    "title": "Alta renda faz “ginástica” para driblar IR, mas manobra não compensa, alerta advogada",
    "link": "https://www.infomoney.com.br/onde-investir/alta-renda-faz-ginastica-para-driblar-ir-mas-manobra-nao-compensa-alerta-advogada/",
@@ -17276,61 +17376,28 @@
    "ai": false
   },
   {
-   "id": "1de9fd326858",
-   "title": "Senado dos EUA deve aprovar projeto de lei para evitar paralisação do governo",
-   "link": "https://www.infomoney.com.br/mundo/senado-dos-eua-deve-aprovar-projeto-de-lei-para-evitar-paralisacao-do-governo/",
-   "published": "2026-12-11T12:30:28+00:00",
+   "id": "63e76b0e356c",
+   "title": "Escolhido para Educação, Fonteles teve política educacional do Piauí premiada pela Unesco",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaU9DZkNWdFh6anpFZGhZYlFiWUZHMkl2aG52RmE1aXhLa2poWTJRdktZWmJDUXljMTFQRHZLa1RNMC1MZVpGekNBVm9vc25zV2hVM1BPQ1Y1NDg5LUJtWkMxRlhILUdlSS1Fbklxei00SlUxTlBySU8tZ3MtZ0NJNE9iVUdIZU1EX3ZpRFRJdkstdzg0RGJoU1dqSHBraVMtc3VwaXFYeW5laklhbzREVXVyTmptQTlmMlNBTjZnZEdULVBKdUhEYm94V3VYd29SbS1nQWN3M2tJcTDSAeABQVVfeXFMT1poOVNDSXlKU1Vwc3lPVzRSdWlxNnJSMGdnb19ZNnpwUGZwZ3hBM3NCUnRlVVVERHN3T0otazBtZlllOHlFV1NZWVJaRDExWkJsY1J5dmxxYUhPRG11dVRXenJqUzcwakQ1TDVqZVFqT05ucjlic3h3QXhzQnN2c3k0amdxWGdpVDFxZXFJeUdCRHJBeGgzS3U4ak5wNzhPaFJ3TFM3S1RxaGJBMzZaY0IyN1ZsQm1MaFJGdzkzR2l4UlVoOWRpS0Njb3Fub2VpVllGR0Vyd21KaTlfa00tV18?oc=5",
+   "published": "2026-12-11T12:30:00+00:00",
    "region": "BR",
    "outlets": [
     {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/mundo/senado-dos-eua-deve-aprovar-projeto-de-lei-para-evitar-paralisacao-do-governo/",
-     "title": "Senado dos EUA deve aprovar projeto de lei para evitar paralisação do governo"
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaU9DZkNWdFh6anpFZGhZYlFiWUZHMkl2aG52RmE1aXhLa2poWTJRdktZWmJDUXljMTFQRHZLa1RNMC1MZVpGekNBVm9vc25zV2hVM1BPQ1Y1NDg5LUJtWkMxRlhILUdlSS1Fbklxei00SlUxTlBySU8tZ3MtZ0NJNE9iVUdIZU1EX3ZpRFRJdkstdzg0RGJoU1dqSHBraVMtc3VwaXFYeW5laklhbzREVXVyTmptQTlmMlNBTjZnZEdULVBKdUhEYm94V3VYd29SbS1nQWN3M2tJcTDSAeABQVVfeXFMT1poOVNDSXlKU1Vwc3lPVzRSdWlxNnJSMGdnb19ZNnpwUGZwZ3hBM3NCUnRlVVVERHN3T0otazBtZlllOHlFV1NZWVJaRDExWkJsY1J5dmxxYUhPRG11dVRXenJqUzcwakQ1TDVqZVFqT05ucjlic3h3QXhzQnN2c3k0amdxWGdpVDFxZXFJeUdCRHJBeGgzS3U4ak5wNzhPaFJ3TFM3S1RxaGJBMzZaY0IyN1ZsQm1MaFJGdzkzR2l4UlVoOWRpS0Njb3Fub2VpVllGR0Vyd21KaTlfa00tV18?oc=5",
+     "title": "Escolhido para Educação, Fonteles teve política educacional do Piauí premiada pela Unesco"
     }
    ],
    "ids": [
-    "1de9fd326858"
+    "63e76b0e356c"
    ],
-   "snippet": "Senado dos EUA deve aprovar projeto de lei de gastos para evitar paralisação do governo The post Senado dos EUA deve aprovar projeto de lei para evitar paralisação do governo appeared first on InfoMoney .",
+   "snippet": "",
    "prescore": 2.2,
-   "headline": "Senado dos EUA deve aprovar projeto de lei para evitar paralisação do governo",
-   "category": "politica",
+   "headline": "Escolhido para Educação, Fonteles teve política educacional do Piauí premiada pela Unesco",
+   "category": "empresas",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Senado dos EUA deve aprovar projeto de lei de gastos para evitar paralisação do governo The post Senado dos EUA deve aprovar projeto de lei para evitar paralisação do governo appeared first on InfoMoney .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "efd2430e5c3f",
-   "title": "Líderes mundiais parabenizam Eisenkot pela vitória, mas adversários seguem céticos",
-   "link": "https://www.infomoney.com.br/mundo/lideres-mundiais-parabenizam-eisenkot-pela-vitoria-mas-adversarios-seguem-ceticos/",
-   "published": "2026-12-11T12:28:04+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "InfoMoney",
-     "link": "https://www.infomoney.com.br/mundo/lideres-mundiais-parabenizam-eisenkot-pela-vitoria-mas-adversarios-seguem-ceticos/",
-     "title": "Líderes mundiais parabenizam Eisenkot pela vitória, mas adversários seguem céticos"
-    }
-   ],
-   "ids": [
-    "efd2430e5c3f"
-   ],
-   "snippet": "Novo premiê apoia conflitos em curso em Gaza, no Líbano e com o Irã, mas se opõe à retomada de negociações diplomáticas com os palestinos The post Líderes mundiais parabenizam Eisenkot pela vitória, mas adversários seguem céticos appeared first on InfoMoney .",
-   "prescore": 2.2,
-   "headline": "Líderes mundiais parabenizam Eisenkot pela vitória, mas adversários seguem céticos",
-   "category": "mercados",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Novo premiê apoia conflitos em curso em Gaza, no Líbano e com o Irã, mas se opõe à retomada de negociações diplomáticas com os palestinos The post Líderes mundiais parabenizam Eisenkot pela vitória, mas adversários seguem céticos appeared first on InfoMoney .",
+   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -18050,13 +18117,13 @@
    "ids": [
     "4b9995f49369"
    ],
-   "snippet": "Os ministros Alexandre de Moraes e André Mendonça, do Supremo Tribunal Federal REUTERS/Adriano Machado A decisão do presidente do Supremo Tribunal Federal (STF), Edson Fachin, de manter André Mendonça na relatoria do caso Master provocou reação nos bastidores da Corte. Ministros ligados a Alexandre de Moraes articulam um movimento para retirar Mendonça da condução do processo. O grupo argumenta que Mendonça teria tido acesso a informações sobre o caso ainda no primeiro semestre, mas deixado desdobramentos para o segundo semestre, o que teria provocado interferência no processo eleitoral. Agora",
+   "snippet": "Grupo de Moraes reage e quer Mendonça fora da relatoria do Master A decisão do presidente do Supremo Tribunal Federal (STF), Edson Fachin, de manter André Mendonça na relatoria do caso Master provocou reação nos bastidores da Corte. Ministros ligados a Alexandre de Moraes articulam um movimento para retirar Mendonça da condução do processo. O grupo argumenta que Mendonça teria tido acesso a informações sobre o caso ainda no primeiro semestre, mas deixado desdobramentos para o segundo semestre, o que teria provocado interferência no processo eleitoral. Os ministros Alexandre de Moraes e André M",
    "prescore": 1.8,
    "headline": "Grupo de Moraes reage e quer Mendonça fora da relatoria do Master",
    "category": "mercados",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Os ministros Alexandre de Moraes e André Mendonça, do Supremo Tribunal Federal REUTERS/Adriano Machado A decisão do presidente do Supremo Tribunal Federal (STF), Edson Fachin, de manter André Mendonça na relatoria do caso Master provocou reação nos bastidores da Corte. Ministros ligados a Alexandre de Moraes articulam um movimento para retirar Mendonça da condução do processo. O grupo argumenta qu",
+   "summary": "Grupo de Moraes reage e quer Mendonça fora da relatoria do Master A decisão do presidente do Supremo Tribunal Federal (STF), Edson Fachin, de manter André Mendonça na relatoria do caso Master provocou reação nos bastidores da Corte. Ministros ligados a Alexandre de Moraes articulam um movimento para retirar Mendonça da condução do processo. O grupo argumenta que Mendonça teria tido acesso a inform",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -18249,13 +18316,13 @@
    "ids": [
     "5e73c10c29fc"
    ],
-   "snippet": "Nove pessoas morreram na Ucrânia nesta sexta-feira (11) em um ataque russo contra uma van no sul do país e na explosão de um veículo em Kiev, informaram as autoridades. Na capital, quatro pessoas morreram quando um carro explodiu em uma rua central, um incidente que o Ministério Público classificou como \"ataque terrorista\". Peritos da polícia atuam no local de uma explosão em Kiev TETIANA DZHAFAROVA / AFP A explosão danificou outros carros e estilhaçou os vidros de um prédio vizinho. \"Quatro pessoas morreram em consequência da explosão de um carro no centro de Kiev\", informou o prefeito da cap",
+   "snippet": "Explosão de carro deixa quatro mortos e destruição na capital da Ucrânia Nove pessoas morreram na Ucrânia nesta sexta-feira (11) em um ataque russo contra uma van no sul do país e na explosão de um veículo em Kiev, informaram as autoridades. Na capital, quatro pessoas morreram quando um carro explodiu em uma rua central, um incidente que o Ministério Público classificou como \"ataque terrorista\". Peritos da polícia atuam no local de uma explosão em Kiev TETIANA DZHAFAROVA / AFP A explosão danificou outros carros e estilhaçou os vidros de um prédio vizinho. \"Quatro pessoas morreram em consequênc",
    "prescore": 1.6,
    "headline": "Ataque russo contra van e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
    "category": "internacional",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Nove pessoas morreram na Ucrânia nesta sexta-feira (11) em um ataque russo contra uma van no sul do país e na explosão de um veículo em Kiev, informaram as autoridades. Na capital, quatro pessoas morreram quando um carro explodiu em uma rua central, um incidente que o Ministério Público classificou como \"ataque terrorista\". Peritos da polícia atuam no local de uma explosão em Kiev TETIANA DZHAFARO",
+   "summary": "Explosão de carro deixa quatro mortos e destruição na capital da Ucrânia Nove pessoas morreram na Ucrânia nesta sexta-feira (11) em um ataque russo contra uma van no sul do país e na explosão de um veículo em Kiev, informaram as autoridades. Na capital, quatro pessoas morreram quando um carro explodiu em uma rua central, um incidente que o Ministério Público classificou como \"ataque terrorista\". P",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -18375,14 +18442,14 @@
    "id": "folha-poder",
    "name": "Folha",
    "ok": true,
-   "count": 57,
+   "count": 56,
    "error": null
   },
   {
    "id": "folha-mundo",
    "name": "Folha",
    "ok": true,
-   "count": 40,
+   "count": 39,
    "error": null
   },
   {
@@ -18487,7 +18554,7 @@
    "id": "q-mna-latam",
    "name": "Radar M&A LatAm",
    "ok": true,
-   "count": 58,
+   "count": 56,
    "error": null
   },
   {
@@ -18502,14 +18569,14 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (139875 bytes; título: ''; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
+   "error": "do1: formato inesperado (334748 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334759 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
   },
   {
    "id": "bcb",
    "name": "Banco Central (Selic, IPCA, Focus)",
-   "ok": true,
+   "ok": false,
    "count": 3,
-   "error": null
+   "error": "SGS 432: JSONDecodeError; SGS 13522: JSONDecodeError; Focus IPCA: JSONDecodeError; Focus Selic: JSONDecodeError; Focus PIB Total: JSONDecodeError; Focus Câmbio: JSONDecodeError"
   }
  ],
  "official": {
@@ -18722,7 +18789,7 @@
   },
   "cvm_through": "2026-12-10",
   "cvm_realtime": true,
-  "fetched_at": "2026-12-11T13:10",
+  "fetched_at": "2026-12-11T13:19",
   "complete": false,
   "v": 5
  },
@@ -18739,22 +18806,22 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (139875 bytes; título: ''; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
+   "error": "do1: formato inesperado (334748 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334759 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
   },
   {
    "id": "bcb",
    "name": "Banco Central (Selic, IPCA, Focus)",
-   "ok": true,
+   "ok": false,
    "count": 3,
-   "error": null
+   "error": "SGS 432: JSONDecodeError; SGS 13522: JSONDecodeError; Focus IPCA: JSONDecodeError; Focus Selic: JSONDecodeError; Focus PIB Total: JSONDecodeError; Focus Câmbio: JSONDecodeError"
   }
  ],
  "stats": {
-  "raw": 1048,
-  "unique": 555,
-  "unique_all": 964,
+  "raw": 1044,
+  "unique": 550,
+  "unique_all": 960,
   "sources_ok": 27,
   "sources_total": 27,
-  "seconds": 35.1
+  "seconds": 27.4
  }
 }
