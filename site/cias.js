@@ -144,8 +144,7 @@
     const copy = a && pdfCopyOf(a.getAttribute("href"));
     if (copy) a.setAttribute("href", copy);
   }, true);
-  // assunto que é só um número ("4", "144", comum nos comunicados de BDR) não serve de título: vale a espécie
-  const docTitle = (d) => (d.s && !/^[\d\s.\-/]+$/.test(d.s) ? d.s : "") || d.e || d.t || catShort(d.c);
+  const docTitle = (d) => d.s || d.e || d.t || catShort(d.c);
   const docText = (d) => fold([d.s, d.e, d.t, d.c, d.n, d.tr, d.sm?.resumo, (d.sm?.pontos || []).join(" ")].join(" "));
   const ciaLink = (k, label) => (state.byK.has(k) ? `<a class="cia-link" href="#cia/${esc(k)}">${esc(label || ciaName(state.byK.get(k)))}</a>` : esc(label || ""));
 
@@ -1144,7 +1143,7 @@
     state.view = view === "cia" && k ? "cia" : view === "pessoa" && k ? "pessoa" : ["docs", "pessoas"].includes(view) ? view : "cias";
     for (const v of ["docs", "cias", "cia", "pessoas", "pessoa"]) $(`#view-${v}`).hidden = state.view !== v;
     for (const a of document.querySelectorAll(".side-nav [data-view]")) {
-      if (a.dataset.view === state.view || (a.dataset.view === "pessoas" && state.view === "pessoa") || (a.dataset.view === "cias" && state.view === "cia")) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+      if (a.dataset.view === state.view || (a.dataset.view === "pessoas" && state.view === "pessoa")) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     }
     $(".finder").hidden = ["cia", "pessoa", "pessoas"].includes(state.view);
     if (state.dateline) $("#dateline").textContent = state.dateline;

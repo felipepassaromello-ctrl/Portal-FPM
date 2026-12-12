@@ -143,12 +143,6 @@
     }
     $("#dateline").textContent = dl.charAt(0).toUpperCase() + dl.slice(1) + windowTxt;
     document.body.classList.remove("loading");
-    // abertura: a manchete sobe e as linhas dos mercados se desenham, uma vez só (não a cada atualização da tela)
-    if (!document.documentElement.dataset.opened) {
-      document.documentElement.dataset.opened = "1";
-      document.documentElement.classList.add("fx-intro");
-      setTimeout(() => document.documentElement.classList.remove("fx-intro"), 1800);
-    }
     updateStatus();
     $("#footer-gen").textContent = `${d.stats.unique} notícias únicas de ${d.stats.raw} matérias · ${d.stats.sources_ok}/${d.stats.sources_total} fontes · ${d.mode === "ai" ? "análise por IA" : "modo sem IA"}`;
 
@@ -156,7 +150,7 @@
     const msgs = [];
     if (d.demo) msgs.push("<b>Dados de exemplo.</b> As notícias abaixo são fictícias e servem só para mostrar o layout. A primeira execução do GitHub Actions substitui tudo por notícias reais.");
     if (d.mode !== "ai" && !d.demo) msgs.push("<b>Análise do dia ainda não rodou:</b> por enquanto as notas vêm de palavras-chave. A rotina do Claude publica resumos, interpretação e o briefing nos dias úteis por volta das 08:30.");
-    if (state.edition) msgs.push(`Você está vendo a edição de <b>${esc(new Date(state.edition + "T12:00:00").toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" }))}</b>. <a href="#" id="back-today">Voltar para hoje</a>`);
+    if (state.edition) msgs.push(`Você está vendo a edição de <b>${esc(state.edition)}</b>. <a href="#" id="back-today">Voltar para hoje</a>`);
     banner.innerHTML = msgs.join("<br>");
     banner.hidden = !msgs.length;
     const back = $("#back-today");
@@ -322,7 +316,7 @@
         <div class="cards grouped">${list.map((e) => `<div class="ag-row ${fset.has(e.k) ? "fav" : ""}">
           <span class="badge ${e.tipo === "assembleia" ? "deal" : "neg"}">${e.tipo === "assembleia" ? esc(e.t || "Assembleia") : "Vencimento"}</span>
           <div class="ag-main"><a class="cia-link" href="${ciaHref(e.k)}">${esc(cias.resumo[e.k]?.nm || e.n)}</a>${cias.resumo[e.k]?.tk ? ` <span class="tk">${esc(cias.resumo[e.k].tk)}</span>` : ""}
-            <div class="small muted">${e.tipo === "assembleia" ? esc([e.e, e.s].filter(Boolean).join(" · ").replace(/\s*\|\|\s*/g, "; ") || "Assembleia de acionistas") : `${esc(e.t)} · ${esc(e.s)} · saldo ${brl(e.v)}`}</div></div>
+            <div class="small muted">${e.tipo === "assembleia" ? esc([e.e, e.s].filter(Boolean).join(" · ") || "Assembleia de acionistas") : `${esc(e.t)} · ${esc(e.s)} · saldo ${brl(e.v)}`}</div></div>
           ${e.tipo === "assembleia" && e.id ? `<a class="btn btn-sm" href="${safeUrl(docUrlCvm(e.id, e.q))}" target="_blank" rel="noopener">Edital</a>` : ""}
         </div>`).join("")}</div></div>`;
     }).join("");
@@ -739,63 +733,18 @@
     }
     const active = ["#base-q", "#base-geo", "#base-type", "#base-stage", "#base-period", "#base-value", "#base-sector"].some((id) => $(id).value);
     $("#base-clear").hidden = !active;
-    const all = baseRows();
-    // a tabela mostra 100 deals por vez: 1.200 linhas de uma vez deixavam a página com dezenas de milhares de pixels
-    const sig = JSON.stringify([key, dir, ...["#base-q", "#base-geo", "#base-type", "#base-stage", "#base-period", "#base-value", "#base-sector", "#base-from", "#base-to"].map((id) => $(id).value)]);
-    if (sig !== state.baseSig) { state.baseSig = sig; state.baseLimit = 100; }
-    const rows = all.slice(0, state.baseLimit || 100);
-    $("#base-more").hidden = all.length <= rows.length;
-    $("#base-more-btn").textContent = `Mostrar mais ${Math.min(100, all.length - rows.length)} de ${all.length - rows.length} deals`;
-    const withValue = all.filter((d) => dealValueBrl(d.value) != null);
-    $("#base-count").textContent = `${all.length} ${all.length === 1 ? "deal" : "deals"} · ${withValue.length} com valor divulgado`;
+    const rows = baseRows();
+    const withValue = rows.filter((d) => dealValueBrl(d.value) != null);
+    $("#base-count").textContent = `${rows.length} ${rows.length === 1 ? "deal" : "deals"} · ${withValue.length} com valor divulgado`;
     const valueCell = (d) => {
       const x = dealValueBrl(d.value);
       const conv = x != null && !/r\$/i.test(d.value || "");
       return `${esc(d.value)}${conv ? `<span class="v-brl" title="Convertido pelo câmbio do dia, aproximado">≈ ${esc(fmtBrl(x))}</span>` : ""}`;
     };
-    $("#base-body").innerHTML = rows.map((d) => `<tr data-deal="${esc(d.key)}" tabindex="0">
+    $("#base-body").innerHTML = rows.map((d) => `<tr>
       <td>${esc(fmtDay(d.first_seen))}${(d.first_seen || "").slice(0, 4) !== (state.digest.date || "").slice(0, 4) ? `/${esc((d.first_seen || "").slice(2, 4))}` : ""}</td><td>${esc(d.type)}</td><td>${party(d.buyer)}</td><td>${party(d.target)}</td>
       <td>${valueCell(d)}</td><td><span class="stage">${esc(d.stage)}</span></td><td>${esc(d.sector)}</td>
-      <td class="tl-cell">${(d.timeline || []).map((t) => `<a href="${safeUrl(t.link)}" target="_blank" rel="noopener" title="${esc(t.headline)}">${esc(fmtDay(t.date))} · ${esc(t.stage)}</a>`).join("")}</td></tr>`).join("") || `<tr class="none"><td colspan="8">Nenhum deal com esses filtros. <button class="link-btn" type="button" data-base-clear>Limpar filtros</button></td></tr>`;
-  }
-
-  // Painel do deal: a linha da tabela aberta de lado, com tudo o que a base sabe (valor, assessores, a linha do tempo
-  // com cada manchete). Abre com clique na linha ou Enter; as setas passam para o deal de cima e o de baixo.
-  const dealPanel = { key: null };
-  function openDeal(key) {
-    const d = ((state.base || {}).deals || {})[key];
-    if (!d) return;
-    dealPanel.key = key;
-    const dlg = $("#deal-panel");
-    const x = dealValueBrl(d.value);
-    const fmtFull = (iso) => (iso ? `${iso.slice(8, 10)}/${iso.slice(5, 7)}/${iso.slice(0, 4)}` : "–");
-    const unknown = (t) => !String(t || "").trim() || /n[aã]o (divulgad|informad)/i.test(t);
-    const tl = [...(d.timeline || [])].reverse();
-    const rows = baseRows().map((r) => r.key), pos = rows.indexOf(key);
-    $("#deal-pos").textContent = pos >= 0 ? `${pos + 1} de ${rows.length}` : "";
-    $("#deal-body").innerHTML = `
-      <div class="news-top"><span class="cat-dot" style="--cat: var(--c-mna)">${esc(d.type || "Deal")}</span><span class="dot-sep">${isBrDeal(d) ? "Brasil" : "exterior"}</span><span class="dot-sep">${esc(d.sector || "")}</span></div>
-      <h2 class="reader-title deal-title">${party(d.buyer)}<span class="deal-arrow" aria-hidden="true">→</span>${party(d.target)}</h2>
-      <div class="deal-stage-row"><span class="stage">${esc(d.stage || "")}</span><span class="muted small">desde ${fmtFull(d.first_seen)} · última menção ${fmtFull(d.last_seen)}</span></div>
-      <dl class="deal-grid">
-        <dt>Valor</dt><dd>${unknown(d.value) ? `<span class="muted">não divulgado</span>` : esc(d.value)}${x != null && !/r\$/i.test(d.value || "") ? `<span class="v-brl">≈ ${esc(fmtBrl(x))} pelo câmbio do dia</span>` : ""}</dd>
-        <dt>Assessores</dt><dd>${unknown(d.advisors) ? `<span class="muted">nenhum citado</span>` : esc(d.advisors)}</dd>
-        <dt>Setor</dt><dd>${esc(d.sector || "–")}<span class="v-brl">${esc(sectorFamily(d.sector))}</span></dd>
-        <dt>Cobertura</dt><dd>${d.mentions || tl.length} ${(d.mentions || tl.length) === 1 ? "matéria" : "matérias"} em ${tl.length} ${tl.length === 1 ? "marco" : "marcos"}</dd>
-      </dl>
-      <section class="reader-sec"><h4>Linha do tempo</h4>
-        <ol class="deal-tl">${tl.map((t) => `<li><span class="deal-tl-date">${esc(fmtDay(t.date))}</span><span class="stage">${esc(t.stage || "")}</span>
-          <a href="${safeUrl(t.link)}" target="_blank" rel="noopener">${esc(t.headline || "Abrir a matéria")}</a>${t.source ? `<small>${esc(t.source)}</small>` : ""}</li>`).join("")}</ol></section>`;
-    for (const tr of document.querySelectorAll("#base-body tr.on")) tr.classList.remove("on");
-    const tr = document.querySelector(`#base-body tr[data-deal="${CSS.escape(key)}"]`);
-    if (tr) tr.classList.add("on");
-    if (!dlg.open) dlg.showModal();
-    $("#deal-body").scrollTop = 0;
-  }
-  function stepDeal(dir) {
-    const rows = baseRows().map((r) => r.key), i = rows.indexOf(dealPanel.key);
-    const next = rows[i + dir];
-    if (next) { openDeal(next); document.querySelector(`#base-body tr[data-deal="${CSS.escape(next)}"]`)?.scrollIntoView({ block: "nearest" }); }
+      <td class="tl-cell">${(d.timeline || []).map((t) => `<a href="${safeUrl(t.link)}" target="_blank" rel="noopener" title="${esc(t.headline)}">${esc(fmtDay(t.date))} · ${esc(t.stage)}</a>`).join("")}</td></tr>`).join("");
   }
 
   function exportBase() {
@@ -911,9 +860,7 @@
       + `<button class="nav-item" data-prefs-open>${icon("sliders")}<span>Personalizar</span></button>`;
     for (const t of TABS) $(`#view-${t.id}`).hidden = state.tab !== t.id;
     const title = (byId[state.tab] || TABS[0]).label;
-    // no Briefing, o título é a saudação da hora (o portal é de uma pessoa só)
-    const h = new Date().getHours();
-    $("#page-title").textContent = state.tab === "brief" ? `${h >= 5 && h < 12 ? "Bom dia" : h >= 12 && h < 18 ? "Boa tarde" : "Boa noite"}, Felipe` : title;
+    $("#page-title").textContent = title;
     $("#bar-title").textContent = title;
     document.title = state.tab === "brief" ? "Portal FPM" : `${title} · Portal FPM`;
   }
@@ -942,7 +889,7 @@
       const pts = sp.map((v, i) => `${((i / (sp.length - 1)) * 88).toFixed(1)},${(24 - ((v - lo) / (hi - lo || 1)) * 22).toFixed(1)}`).join(" ");
       return `<div class="mkt ${up ? "up" : "down"}" title="${esc(q.name)}: ${fmtNum(q.price, dec)}">
         <span class="mkt-name">${esc(q.name)}<small class="mkt-price">${q.unit === "R$" ? "R$ " : ""}${fmtNum(q.price, dec)}</small></span>
-        ${sp.length > 1 ? `<svg class="mkt-spark" viewBox="0 0 88 26" aria-hidden="true"><polyline pathLength="1" points="${pts}"/></svg>` : "<span></span>"}
+        ${sp.length > 1 ? `<svg class="mkt-spark" viewBox="0 0 88 26" aria-hidden="true"><polyline points="${pts}"/></svg>` : "<span></span>"}
         <span class="mkt-chg">${up ? "+" : "−"}${fmtNum(Math.abs(q.change_pct))}%</span></div>`;
     }).join("");
   }
@@ -1487,29 +1434,9 @@
     const deals = [...state.digest.deals].sort((a, z) => z.importance - a.importance || br(z) - br(a));
     const nBr = deals.filter(br).length;
     $("#deals-count").textContent = `${deals.length} transações identificadas · ${nBr} no Brasil`;
-    // Os anúncios do dia, no formato em que o mercado os publica (o "tombstone"): quem, o verbo, o alvo e o valor.
-    // Só transações com as duas partes conhecidas; as do Brasil primeiro.
-    const VERB = { "Aquisição": ["adquire", "negocia a compra de"], "Fusão": ["funde-se com", "negocia fusão com"], "Venda de ativo ou participação": ["compra", "negocia a compra de"],
-      "Investimento, PE e VC": ["investe em", "negocia investimento em"], "Joint venture e parceria": ["associa-se a", "negocia parceria com"] };
-    const known = (t) => String(t || "").trim() && !/n[aã]o (divulgad|aplic|informad|identificad)/i.test(t) && !/^(investidor|credor|acionista)/i.test(String(t).trim());
-    const tombs = deals.filter((i) => i.deal && known(i.deal.buyer) && known(i.deal.target) && VERB[typeFamily(i.deal.type)] && stageFamily(i.deal.stage) !== "Cancelado")
-      .sort((a, z) => br(z) - br(a) || z.importance - a.importance).slice(0, 3);
-    $("#deals-tombs").hidden = !tombs.length;
-    $("#deals-tombs").innerHTML = tombs.map((i) => {
-      const x = i.deal, early = stageFamily(x.stage) === "Rumor ou em negociação";
-      const hasValue = dealValueBrl(x.value) != null || (/\d/.test(x.value || "") && !/n[aã]o divulgad/i.test(x.value || ""));
-      return `<a class="tomb" href="#" data-jump="${i.id}" title="Abrir a análise">
-        <span class="tomb-stage">${esc(x.stage || "")}</span>
-        <span class="tomb-name">${esc(String(x.buyer).replace(/\s*\(.*?\)\s*/g, " ").trim())}</span>
-        <span class="tomb-verb">${VERB[typeFamily(x.type)][early ? 1 : 0]}</span>
-        <span class="tomb-name">${esc(String(x.target).replace(/\s*\(.*?\)\s*/g, " ").trim())}</span>
-        <span class="tomb-rule" aria-hidden="true"></span>
-        <span class="tomb-value${hasValue ? "" : " none"}">${hasValue ? esc(x.value) : "valor não divulgado"}</span>
-        <span class="tomb-foot">${esc(x.sector || "")}${br(i) ? "" : " · exterior"}</span></a>`;
-    }).join("");
     $("#deals-body").innerHTML = deals.map((i) => {
       const x = i.deal || {};
-      return `<tr data-dealrow="${i.id}" tabindex="0">
+      return `<tr>
         <td>${ring(i.importance, "sm")}</td>
         <td>${esc(x.type)}${br(i) ? "" : `<div class="muted small">exterior</div>`}</td><td>${ciaLinked(x.buyer)}</td><td>${ciaLinked(x.target)}</td>
         <td>${esc(x.value)}</td><td><span class="stage">${esc(x.stage)}</span>${i.update ? `<div class="muted small">antes: ${esc(i.update.from)} (${esc(fmtDay(i.update.date))})</div>` : ""}</td><td>${esc(x.sector)}</td>
@@ -1623,31 +1550,6 @@
     state.baseSort = state.baseSort.key === key ? { key, dir: -state.baseSort.dir } : { key, dir: key === "date" || key === "value" ? -1 : 1 };
     renderBase();
   });
-  const openDealRow = (e) => {
-    const tr = e.target.closest("tr[data-dealrow]");
-    if (!tr || e.target.closest("a, button") || String(getSelection()).trim()) return;
-    openReader(tr.dataset.dealrow, [...document.querySelectorAll("#deals-body tr[data-dealrow]")].map((r) => r.dataset.dealrow));
-  };
-  $("#deals-body").addEventListener("click", openDealRow);
-  $("#deals-body").addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.matches("tr[data-dealrow]")) openDealRow(e); });
-  $("#base-more-btn").onclick = () => { state.baseLimit = (state.baseLimit || 100) + 100; renderBase(); };
-  $("#base-body").addEventListener("click", (e) => {
-    if (e.target.closest("[data-base-clear]")) return $("#base-clear").click();
-    if (e.target.closest("a, button")) return; // links da linha (companhia, matéria) continuam links
-    const tr = e.target.closest("tr[data-deal]");
-    if (tr && !String(getSelection()).trim()) openDeal(tr.dataset.deal);
-  });
-  $("#base-body").addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.matches("tr[data-deal]")) openDeal(e.target.dataset.deal); });
-  $("#deal-panel").addEventListener("click", (e) => {
-    if (e.target === e.currentTarget || e.target.closest("[data-deal-close]")) return e.currentTarget.close();
-    const st = e.target.closest("[data-deal-step]");
-    if (st) stepDeal(+st.dataset.dealStep);
-  });
-  $("#deal-panel").addEventListener("keydown", (e) => {
-    if (e.key === "ArrowDown" || e.key === "j") { e.preventDefault(); e.stopPropagation(); stepDeal(1); }
-    if (e.key === "ArrowUp" || e.key === "k") { e.preventDefault(); e.stopPropagation(); stepDeal(-1); }
-  });
-  $("#deal-panel").addEventListener("close", () => { for (const tr of document.querySelectorAll("#base-body tr.on")) tr.classList.remove("on"); });
   $("#base-clear").onclick = () => {
     for (const id of ["#base-q", "#base-geo", "#base-type", "#base-stage", "#base-period", "#base-value", "#base-sector", "#base-from", "#base-to"]) $(id).value = "";
     renderBase();
