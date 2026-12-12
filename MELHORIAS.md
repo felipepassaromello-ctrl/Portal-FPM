@@ -48,6 +48,14 @@ O portal não pode ficar parado. Todo dia às 21h17 (Brasília), uma rotina do C
 
 ## Feito
 
+- 12/12 (madrugada) — Segunda revisão do redesenho, no site publicado (#141). O revisor confirmou 12 das 13 correções da primeira passada e apontou o que faltava nas telas de dados da CVM. Corrigido:
+  - **Ofertas públicas**: os painéis de coordenadores e de tipo de título ficam em cima, lado a lado, e a tabela usa a largura toda (antes ficava espremida, com o emissor quebrando em 5 linhas); no celular cada oferta vira um cartão.
+  - **Deals do dia no celular**: cartões no lugar da tabela com rolagem lateral, e os tombstones numa faixa que desliza de lado.
+  - **Companhias**: menu na mesma ordem do index (com "Desde as 8h"), título na mesma altura, indicadores do perfil em quatro por linha; tabelas largas do perfil no celular com a borda direita esmaecida para avisar que rolam.
+  - **Dado cru da CVM**: documento cujo assunto é só um número ("4", "144") passa a usar a espécie como título; "||" nas ordens do dia da Agenda vira "; "; o aviso de edição antiga mostra a data por extenso.
+  - **Contraste**: rótulo "Fato relevante" da linha do tempo do perfil, categorias em cinza e contador das abas do perfil acima de 4,5:1.
+  - **Carregamento**: linhas de espera também nas listas fora do Briefing.
+  - Ficou para depois, por ser mudança de comportamento e não de acabamento: "Mostrar mais" em Notícias e nos Documentos do perfil (hoje carregam tudo de uma vez), perfil de pessoa, capitalização dos nomes vindos da CVM ("Itau Bba"), dois campos de busca em Companhias e o painel do assistente.
 - 12/12 (madrugada) — Portal redesenhado: linguagem "grafite e latão" (#140). Em 11/12 à noite o Felipe disse que o portal estava "barato, mal feito, design antigo e pouco refinado" e pediu, sem aprovação prévia, um redesenho inteiro "lindo, com interações pensadas e atenção a cada detalhe", com um revisor conferindo tudo. O que mudou:
   - **Linguagem** (site/portal.css, reescrito): a página é pedra clara e o conteúdo fica em folhas brancas com filete e sombra curta; a tinta quase preta é a cor dos controles e o latão é o único acento (o que está escolhido, a nota alta, o foco do teclado). Três fontes, hospedadas no próprio site: Newsreader (serifa de jornal) na manchete e nos títulos de leitura, Geist na interface, Geist Mono em rótulos pequenos, horas e códigos. Tema claro e escuro refeitos. A estrutura dos componentes continua em styles.css, cujos tokens antigos seguem valendo só para o Mundo.
   - **Cabeçalho**: marca com monograma, menu em pastilhas preso no topo com vidro fosco e um indicador que desliza até a aba escolhida (site/ui.js).

@@ -144,7 +144,8 @@
     const copy = a && pdfCopyOf(a.getAttribute("href"));
     if (copy) a.setAttribute("href", copy);
   }, true);
-  const docTitle = (d) => d.s || d.e || d.t || catShort(d.c);
+  // assunto que é só um número ("4", "144", comum nos comunicados de BDR) não serve de título: vale a espécie
+  const docTitle = (d) => (d.s && !/^[\d\s.\-/]+$/.test(d.s) ? d.s : "") || d.e || d.t || catShort(d.c);
   const docText = (d) => fold([d.s, d.e, d.t, d.c, d.n, d.tr, d.sm?.resumo, (d.sm?.pontos || []).join(" ")].join(" "));
   const ciaLink = (k, label) => (state.byK.has(k) ? `<a class="cia-link" href="#cia/${esc(k)}">${esc(label || ciaName(state.byK.get(k)))}</a>` : esc(label || ""));
 
