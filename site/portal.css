@@ -859,3 +859,71 @@ input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; a
 /* o título fica na mesma altura no index e em companhias */
 body .main { padding-top: 0; }
 .cia-hero { margin-top: 28px; }
+
+/* ================================================================ acertos da segunda revisão (12/12) */
+.tl-doc { --tl: var(--brand); }
+.tab .n, #cia-tabs .n { color: var(--ink-2); }
+.tab[aria-selected="true"] .n { color: inherit; opacity: .7; }
+:root { --c-outros: #5d6470; --c-empresas: #474f5c; }
+:root[data-theme="dark"] { --c-outros: #8b929e; --c-empresas: #a4adba; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --c-outros: #8b929e; --c-empresas: #a4adba; } }
+
+/* ofertas públicas: os dois painéis ficam em cima, lado a lado, e a tabela usa a largura toda */
+.of-split { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.of-split > div:last-child { order: -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.of-split > div:last-child .widget { margin-top: 0 !important; }
+.of-split .league { max-height: 250px; overflow-y: auto; margin-right: -8px; padding-right: 8px; }
+.of-table td { vertical-align: top; }
+.btn.more { display: flex; margin: 16px auto 0; }
+
+/* esperando os dados fora do Briefing: linhas de espera no lugar da lista */
+.loading .cards.grouped:empty { display: block; height: 520px; box-shadow: var(--shadow-1);
+  background:
+    linear-gradient(90deg, transparent 0, color-mix(in srgb, var(--bg-elev) 55%, transparent) 50%, transparent 100%) 0 0 / 200% 100%,
+    repeating-linear-gradient(var(--bg-elev) 0 26px, var(--fill) 26px 40px, var(--bg-elev) 40px 52px, var(--fill-2) 52px 62px, var(--bg-elev) 62px 104px);
+  animation: shimmer 1.3s infinite linear; }
+
+@media (max-width: 900px) {
+  .of-split > div:last-child { grid-template-columns: minmax(0, 1fr); }
+  /* tabelas largas (dívida, financeiro, acionistas) rolam de lado; a borda direita esmaece para avisar que há mais */
+  .table-wrap { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 22px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 22px), transparent); }
+  #view-base .table-wrap, #view-ofertas .table-wrap, #view-deals .table-wrap { -webkit-mask-image: none; mask-image: none; }
+
+  /* ofertas e deals do dia no celular: cada linha vira um cartão, como na Base */
+  #view-ofertas .table-wrap, #view-deals .table-wrap { overflow: visible; background: none; box-shadow: none; border-radius: 0; }
+  #view-ofertas table.deals, #view-ofertas .deals tbody, #view-deals table.deals, #view-deals .deals tbody { display: block; min-width: 0; }
+  #view-ofertas .deals thead, #view-deals .deals thead { display: none; }
+  #view-ofertas .deals tbody tr, #view-deals .deals tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 12px; margin-bottom: 10px; padding: 14px 16px; border-radius: 16px; background: var(--bg-elev); box-shadow: var(--shadow-1); }
+  #view-ofertas .deals td, #view-deals .deals td { display: block; padding: 0 !important; border: 0; background: none !important; min-width: 0 !important; max-width: none !important; overflow-wrap: anywhere; }
+  /* ofertas: registro, emissor, título, volume, coordenador, situação */
+  #view-ofertas .deals td:nth-child(1) { grid-column: 2; grid-row: 1; text-align: right; font: 400 12px/1.6 var(--font-mono); color: var(--muted); white-space: nowrap; }
+  #view-ofertas .deals td:nth-child(3) { grid-column: 1; grid-row: 1; font: 500 11px/1.6 var(--font-mono); letter-spacing: .05em; text-transform: uppercase; color: var(--brand); }
+  #view-ofertas .deals td:nth-child(2) { grid-column: 1 / -1; margin-top: 3px; font-size: 15.5px; font-weight: 600; letter-spacing: -.015em; color: var(--ink); }
+  #view-ofertas .deals td:nth-child(4) { grid-column: 1; margin-top: 8px; text-align: left; font-weight: 600; color: var(--ink); }
+  #view-ofertas .deals td:nth-child(6) { grid-column: 2; margin-top: 8px; text-align: right; align-self: center; }
+  #view-ofertas .deals td:nth-child(5) { grid-column: 1 / -1; font-size: 13px; color: var(--muted); }
+  /* deals do dia: nota, tipo, comprador, alvo, valor, estágio, setor, fonte */
+  #view-deals .deals td:nth-child(1) { grid-column: 2; grid-row: 1 / span 2; justify-self: end; }
+  #view-deals .deals td:nth-child(2) { grid-column: 1; grid-row: 1; font: 500 11px/1.6 var(--font-mono); letter-spacing: .05em; text-transform: uppercase; color: var(--brand); }
+  #view-deals .deals td:nth-child(2) .muted { display: inline; margin-left: 6px; text-transform: none; letter-spacing: 0; }
+  #view-deals .deals td:nth-child(3) { grid-column: 1; margin-top: 3px; font-size: 15.5px; font-weight: 600; letter-spacing: -.015em; color: var(--ink); }
+  #view-deals .deals td:nth-child(3):empty::before { content: "não divulgado"; font-weight: 400; color: var(--muted); }
+  #view-deals .deals td:nth-child(4) { grid-column: 1 / -1; font-size: 14px; color: var(--ink-2); }
+  #view-deals .deals td:nth-child(4)::before { content: "→ "; color: var(--brand-fill); }
+  #view-deals .deals td:nth-child(5) { grid-column: 1; margin-top: 8px; font-size: 13.5px; align-self: center; }
+  #view-deals .deals td:nth-child(6) { grid-column: 2; margin-top: 8px; text-align: right; align-self: center; }
+  #view-deals .deals td:nth-child(6) .muted { display: none; }
+  #view-deals .deals td:nth-child(7), #view-deals .deals td:nth-child(8) { display: none; }
+}
+@media (max-width: 900px) {
+  /* tombstones no celular: uma faixa que desliza de lado, com encaixe, para a lista de deals não ficar três telas abaixo */
+  .tombs { display: flex; gap: 12px; margin: 0 calc(-1 * var(--pad)) 8px; padding: 2px var(--pad) 8px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .tombs::-webkit-scrollbar { display: none; }
+  .tomb { flex: 0 0 84%; scroll-snap-align: center; }
+}
+@media (max-width: 900px) {
+  #view-ofertas .deals td:nth-child(2) { grid-row: 2; }
+  #view-ofertas .deals td:nth-child(4), #view-ofertas .deals td:nth-child(6) { grid-row: 3; }
+  #view-ofertas .deals td:nth-child(5) { grid-row: 4; }
+  #view-ofertas .deals td:nth-child(3) :is(small, .muted, div) { font: 400 12.5px/1.4 var(--font); letter-spacing: 0; text-transform: none; color: var(--muted); }
+}

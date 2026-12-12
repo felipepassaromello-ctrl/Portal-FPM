@@ -156,7 +156,7 @@
     const msgs = [];
     if (d.demo) msgs.push("<b>Dados de exemplo.</b> As notícias abaixo são fictícias e servem só para mostrar o layout. A primeira execução do GitHub Actions substitui tudo por notícias reais.");
     if (d.mode !== "ai" && !d.demo) msgs.push("<b>Análise do dia ainda não rodou:</b> por enquanto as notas vêm de palavras-chave. A rotina do Claude publica resumos, interpretação e o briefing nos dias úteis por volta das 08:30.");
-    if (state.edition) msgs.push(`Você está vendo a edição de <b>${esc(state.edition)}</b>. <a href="#" id="back-today">Voltar para hoje</a>`);
+    if (state.edition) msgs.push(`Você está vendo a edição de <b>${esc(new Date(state.edition + "T12:00:00").toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" }))}</b>. <a href="#" id="back-today">Voltar para hoje</a>`);
     banner.innerHTML = msgs.join("<br>");
     banner.hidden = !msgs.length;
     const back = $("#back-today");
@@ -322,7 +322,7 @@
         <div class="cards grouped">${list.map((e) => `<div class="ag-row ${fset.has(e.k) ? "fav" : ""}">
           <span class="badge ${e.tipo === "assembleia" ? "deal" : "neg"}">${e.tipo === "assembleia" ? esc(e.t || "Assembleia") : "Vencimento"}</span>
           <div class="ag-main"><a class="cia-link" href="${ciaHref(e.k)}">${esc(cias.resumo[e.k]?.nm || e.n)}</a>${cias.resumo[e.k]?.tk ? ` <span class="tk">${esc(cias.resumo[e.k].tk)}</span>` : ""}
-            <div class="small muted">${e.tipo === "assembleia" ? esc([e.e, e.s].filter(Boolean).join(" · ") || "Assembleia de acionistas") : `${esc(e.t)} · ${esc(e.s)} · saldo ${brl(e.v)}`}</div></div>
+            <div class="small muted">${e.tipo === "assembleia" ? esc([e.e, e.s].filter(Boolean).join(" · ").replace(/\s*\|\|\s*/g, "; ") || "Assembleia de acionistas") : `${esc(e.t)} · ${esc(e.s)} · saldo ${brl(e.v)}`}</div></div>
           ${e.tipo === "assembleia" && e.id ? `<a class="btn btn-sm" href="${safeUrl(docUrlCvm(e.id, e.q))}" target="_blank" rel="noopener">Edital</a>` : ""}
         </div>`).join("")}</div></div>`;
     }).join("");
