@@ -1,5 +1,5 @@
 /* Portal FPM — service worker: rede primeiro (o portal muda a cada hora) e, sem conexão, a última versão vista. */
-const CACHE = "fpm-v10";
+const CACHE = "fpm-v13";
 const SHELL = ["./", "index.html", "cias.html", "styles.css", "portal.css", "app.js", "cias.js", "assistente.js", "assistente.css", "menu.js", "manifest.webmanifest", "icons/icon-192.png?v=2"];
 
 self.addEventListener("install", (e) => {
