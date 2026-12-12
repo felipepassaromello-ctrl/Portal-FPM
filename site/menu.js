@@ -104,7 +104,7 @@
     pop.style.minWidth = `${Math.max(btn.offsetWidth, 200)}px`;
     const r = btn.getBoundingClientRect();
     const h = Math.min(pop.scrollHeight, 380);
-    const below = innerHeight - r.bottom - 12, up = below < Math.min(h, 260) && r.top > below; // só abre para cima se embaixo não couber quase nada
+    const below = innerHeight - r.bottom - 12, up = below < h && r.top > below;
     // perto da borda direita, o menu se alinha pela direita do botão
     const w = pop.offsetWidth;
     pop.style.left = `${Math.max(12, r.left + w > innerWidth - 12 ? r.right - w : r.left)}px`;

@@ -16,7 +16,7 @@ O portal não pode ficar parado. Todo dia às 21h17 (Brasília), uma rotina do C
 - O envio do e-mail (horário, destinatários e regras) não muda sem pedido do Felipe.
 - Nenhum dado licenciado vai para o site público.
 - Nenhum CPF, e-mail ou segredo vai para o repositório.
-- Mudança grande (redesenho de uma página inteira, tirar uma funcionalidade) é proposta antes, não aplicada direto. Exceção registrada: em 11/12 o Felipe pediu o redesenho do portal inteiro sem aprovação prévia (#140).
+- Mudança grande (redesenho de uma página inteira, tirar uma funcionalidade) é proposta antes, não aplicada direto.
 
 ## Saúde
 
@@ -48,16 +48,6 @@ O portal não pode ficar parado. Todo dia às 21h17 (Brasília), uma rotina do C
 
 ## Feito
 
-- 12/12 (madrugada) — Portal redesenhado: linguagem "grafite e latão" (#140). Em 11/12 à noite o Felipe disse que o portal estava "barato, mal feito, design antigo e pouco refinado" e pediu, sem aprovação prévia, um redesenho inteiro "lindo, com interações pensadas e atenção a cada detalhe", com um revisor conferindo tudo. O que mudou:
-  - **Linguagem** (site/portal.css, reescrito): a página é pedra clara e o conteúdo fica em folhas brancas com filete e sombra curta; a tinta quase preta é a cor dos controles e o latão é o único acento (o que está escolhido, a nota alta, o foco do teclado). Três fontes, hospedadas no próprio site: Newsreader (serifa de jornal) na manchete e nos títulos de leitura, Geist na interface, Geist Mono em rótulos pequenos, horas e códigos. Tema claro e escuro refeitos. A estrutura dos componentes continua em styles.css, cujos tokens antigos seguem valendo só para o Mundo.
-  - **Cabeçalho**: marca com monograma, menu em pastilhas preso no topo com vidro fosco e um indicador que desliza até a aba escolhida (site/ui.js).
-  - **Briefing**: saudação da hora no título ("Bom dia, Felipe"), manchete em serifa numa folha com um fio de latão, "O essencial" numerado, mercados com a variação em pastilha e a linha dos pregões que se desenha na abertura, editorias na coluna principal.
-  - **Deals do dia**: os três principais anúncios aparecem como tombstones (quem, o verbo, o alvo, o valor), o formato em que o mercado publica deals; a linha da tabela abre a análise.
-  - **Base de deals**: clicar numa linha abre um painel lateral com valor, assessores e a linha do tempo com cada manchete (setas ↑↓ passam de deal); cabeçalho clicável na célula inteira; 100 deals por vez com "Mostrar mais"; mensagem quando o filtro não acha nada; no celular cada deal vira um cartão.
-  - **Notícias**: a nota voltou a ser um mostrador (arco que enche; em latão de 8 para cima), categorias com um ponto de cor discreta, etiquetas de sentimento.
-  - **Controles**: campos de busca, menus, pastilhas, caixas de marcar, botões e o leitor refeitos; esqueleto com brilho enquanto os dados carregam; página 404 no mesmo visual.
-  - **Revisão**: um agente revisor percorreu 14 rotas em 4 tamanhos de tela e 2 temas e apontou 7 defeitos e 12 problemas visuais; corrigidos os que quebravam ou enfeavam (tabela da Base vazando da folha, menu cortado em 1280 px, contraste do latão em texto pequeno, alvos de toque no iPhone, indicadores órfãos no perfil, espaço vazio no Briefing). A matriz final (112 combinações) não tem erro de JavaScript nem estouro lateral.
-  - **Ficou de fora, por decisão**: o e-mail da manhã (não mexo em e-mail sem pedido) e o Mundo das companhias (tem visual próprio). Pendências anotadas pelo revisor que não entraram: cartões de indicadores das Ofertas públicas com estilo próprio, dois campos de busca empilhados em Companhias, menu de cias.html em ordem diferente do index, painel do assistente com acabamento antigo.
 - 11/12 (noite) — Base de deals com o cabeçalho da tabela preso no topo (#139). Ao rolar pelos mais de 1.200 deals, o cabeçalho (Desde, Tipo, Comprador, Alvo, Valor...) fica logo abaixo do menu, e continua clicável para ordenar. Só no computador, onde a tabela cabe sem rolagem lateral. É o primeiro dos próximos passos de interação propostos ao Felipe em 10/12; os demais (busca e datas com o mesmo acabamento do menu, painel com o deal completo ao clicar, traço deslizante nas abas, esqueleto no carregamento) esperam o ok dele.
 - 10/12 (noite) — Base de deals: fusão repetida com lados invertidos e setores em famílias (#138).
   - Tesla/SpaceX e Afya/Yduqs apareciam 3 vezes cada na base, com comprador e alvo trocados ("Tesla -> SpaceX", "SpaceX -> Tesla", "Tesla / SpaceX -> SpaceX / Tesla"), e repetiam no topo ao ordenar por valor. Numa fusão os dois lados são iguais: agora a base junta fusões com as mesmas empresas, em qualquer ordem. Na base real foram exatamente esses 4 registros; a próxima coleta aplica sozinha.

@@ -1143,7 +1143,7 @@
     state.view = view === "cia" && k ? "cia" : view === "pessoa" && k ? "pessoa" : ["docs", "pessoas"].includes(view) ? view : "cias";
     for (const v of ["docs", "cias", "cia", "pessoas", "pessoa"]) $(`#view-${v}`).hidden = state.view !== v;
     for (const a of document.querySelectorAll(".side-nav [data-view]")) {
-      if (a.dataset.view === state.view || (a.dataset.view === "pessoas" && state.view === "pessoa") || (a.dataset.view === "cias" && state.view === "cia")) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+      if (a.dataset.view === state.view || (a.dataset.view === "pessoas" && state.view === "pessoa")) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     }
     $(".finder").hidden = ["cia", "pessoa", "pessoas"].includes(state.view);
     if (state.dateline) $("#dateline").textContent = state.dateline;
