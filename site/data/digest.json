@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:54:35.350757-03:00",
+ "generated_at": "2026-12-11T23:20:38.601251-03:00",
  "date": "2026-12-11",
  "window": {
   "start": "2026-12-10T08:00:00-03:00",
@@ -10,7 +10,7 @@
  "analysis": {
   "by": "rotina",
   "updated_at": "2026-12-11T08:18:28.844012-03:00",
-  "analyzed": 182
+  "analyzed": 180
  },
  "categories": {
   "mna": "M&A e Deals",
@@ -218,13 +218,13 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "unit": "US$",
-   "price": 47413.47,
-   "change_pct": 1.1452212035631737,
+   "price": 47366.26,
+   "change_pct": 1.0445100366095694,
    "spark": [
     47297.51953125,
     50420.12890625,
     46876.62890625,
-    47413.46875
+    47366.26171875
    ]
   }
  ],
@@ -589,6 +589,62 @@
     "buyer": "Constellation",
     "target": "Foresea",
     "value": "não divulgado",
+    "stage": "Anunciado",
+    "sector": "Óleo e gás (perfuração offshore)",
+    "advisors": "não divulgado"
+   },
+   "lead": {
+    "signal": "IPO",
+    "company": "Constellation / Foresea (empresa combinada)",
+    "counterparty": "não divulgado",
+    "advisors": "não divulgado",
+    "why": "A Reuters aponta que a empresa combinada mira uma listagem nos EUA. Isso abre trabalho de estruturação societária, registro e fechamento da fusão para escritórios com prática em mercado de capitais e M&A."
+   },
+   "ai": true,
+   "dup_of": "89b71f36ecae"
+  },
+  {
+   "id": "594de9b9b8de",
+   "title": "Constellation and Foresea All-Share Merger to Create Third-Largest Offshore Floater Drilling Contractor - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQmdRSU5UMXlnVVdwSU5sTWNNNUJpckVaZGRYeVVwTUc1VjlIbkhnVURjVlZuVFZjdkduc1lwV2EwYno0ZUlES1Z0Y2ZqNW5TWFRTT3hrSktpRmVEc2U5cF9wOU5yanlWVXprSzNmNG5FS3VzUDk1RHF1aDNGSTM2U3ktUzVZNXkxdkNWVHdlYWttOVoyZS1jQXNfT3VkTC1DY1M3M2xLZXE3Yk9sNWV3YkNFLUY5eEg5ZXprR1FzeUNYU2lDaXlHWEdFQ2picWZadGtGdC1TR2d2MXdDN0tySnB0a0F3Y2JVWVR3?oc=5",
+   "published": "2026-12-10T17:02:05+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "IndexBox",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQmdRSU5UMXlnVVdwSU5sTWNNNUJpckVaZGRYeVVwTUc1VjlIbkhnVURjVlZuVFZjdkduc1lwV2EwYno0ZUlES1Z0Y2ZqNW5TWFRTT3hrSktpRmVEc2U5cF9wOU5yanlWVXprSzNmNG5FS3VzUDk1RHF1aDNGSTM2U3ktUzVZNXkxdkNWVHdlYWttOVoyZS1jQXNfT3VkTC1DY1M3M2xLZXE3Yk9sNWV3YkNFLUY5eEg5ZXprR1FzeUNYU2lDaXlHWEdFQ2picWZadGtGdC1TR2d2MXdDN0tySnB0a0F3Y2JVWVR3?oc=5",
+     "title": "Constellation and Foresea All-Share Merger to Create Third-Largest Offshore Floater Drilling Contractor - News and Statistics"
+    }
+   ],
+   "ids": [
+    "594de9b9b8de"
+   ],
+   "snippet": "",
+   "prescore": 5.2,
+   "headline": "Constellation e Foresea fecham fusão por troca de ações e criam a terceira maior perfuradora flutuante",
+   "category": "mna",
+   "importance": 8,
+   "importance_reason": "Detalha que a operação é toda em ações.",
+   "summary": "A IndexBox descreve a operação como fusão totalmente em ações entre Constellation e Foresea, criando a terceira maior contratada de perfuração offshore flutuante.",
+   "involves": "Constellation, Foresea, setor de perfuração offshore",
+   "interpretation": "A estrutura all-share indica ausência de pagamento em caixa e preserva a liquidez das duas empresas. A relação de troca não aparece no título.",
+   "impact": "Acionistas das duas empresas passam a dividir a empresa combinada. Sem desembolso de caixa, a alavancagem depende do endividamento já existente.",
+   "sentiment": "positivo",
+   "entities": [
+    "Constellation",
+    "Foresea"
+   ],
+   "tags": [
+    "fusão",
+    "all-share",
+    "offshore"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Fusão",
+    "buyer": "Constellation",
+    "target": "Foresea",
+    "value": "não divulgado (troca de ações)",
     "stage": "Anunciado",
     "sector": "Óleo e gás (perfuração offshore)",
     "advisors": "não divulgado"
@@ -1037,7 +1093,7 @@
    "id": "934ae7398337",
    "title": "Inflation Was 3.7% in November, Helped by Falling Gas Prices",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ycFRUVk1PY3p2MmVldUxFWXo4dllDOUhCVW9meXFYSm0waFpuNlVUb3M4RzFjanJVZ0pieUdkYjc4RnUyWHdpSmVQVklUc3NtaktRem43aWIxQlh6UVBXVEZHN1p3VFFsdVh4TEo0Vy1pejN1djZOZFExTQ?oc=5",
-   "published": "2026-12-11T02:25:04+00:00",
+   "published": "2026-12-11T02:56:07+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -3530,47 +3586,6 @@
     "sector": "Entretenimento / ingressos",
     "advisors": "não divulgado"
    },
-   "ai": true
-  },
-  {
-   "id": "0c7a0e1bac3e",
-   "title": "Risco de fim da bolha de IA é mais ameaça para a bola murcha da economia brasileira",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/risco-de-fim-da-bolha-de-ia-e-mais-ameaca-para-a-bola-murcha-da-economia-brasileira.shtml",
-   "published": "2026-12-11T01:00:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/risco-de-fim-da-bolha-de-ia-e-mais-ameaca-para-a-bola-murcha-da-economia-brasileira.shtml",
-     "title": "Risco de fim da bolha de IA é mais ameaça para a bola murcha da economia brasileira"
-    }
-   ],
-   "ids": [
-    "0c7a0e1bac3e"
-   ],
-   "snippet": "\"Wall Street teme que a alta do mercado seja um dano colateral na luta do Fed contra a inflação\", lia-se na manchete do \"Wall Street Journal\" no fim desta quinta (10), ruim para as ações de empresas americanas, pequenas ou grandes, \"tech\" ou não. Foi mais um dia de alta mundial do dólar. Leia mais (12/10/2026 - 22h00)",
-   "prescore": 6.0,
-   "headline": "Fim da bolha de IA ameaça uma economia brasileira já fraca, diz coluna da Folha",
-   "category": "internacional",
-   "importance": 5,
-   "importance_reason": "Opinião sobre risco externo; não traz fato novo.",
-   "summary": "A coluna cita manchete do Wall Street Journal de quinta (10) segundo a qual Wall Street teme que a alta do mercado seja dano colateral da luta do Fed contra a inflação. Foi mais um dia de alta global do dólar.",
-   "involves": "Wall Street, Fed, bolha de IA, economia brasileira.",
-   "interpretation": "Texto opinativo que liga correção em ativos de IA e juros altos nos EUA ao crescimento brasileiro. Trecho cortado.",
-   "impact": "Correção em tech pode secar capital global e travar IPOs, afetando também emergentes.",
-   "sentiment": "negativo",
-   "entities": [
-    "Wall Street Journal",
-    "Fed",
-    "Folha"
-   ],
-   "tags": [
-    "bolha de IA",
-    "Fed",
-    "dólar"
-   ],
-   "is_deal": false,
-   "deal": null,
    "ai": true
   },
   {
@@ -7735,44 +7750,6 @@
    "ai": true
   },
   {
-   "id": "9ea267472bf8",
-   "title": "Who Is Gadi Eisenkot? Meet the Man Who Unseated Israel’s Longest-Serving Leader",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR1NNbVFVdGs2Z1otWDlfYXd2czk4UXJqaERiX1d5RmlRM252UEtTVW1hVl8xMUNYbVFTZFNXblZTV1RPV0VxVUZ3RzRycjZ3RkRaTDdLM241X20yMHVCQVA1OVFWX3hqMHFBVUhwYjRjSV9pb1gyZmhCMndkVHFUaTFRQ3RhZnN0WjA0X0pBV3VEUGpMOURKQlFrWGxfWkU?oc=5",
-   "published": "2026-12-10T21:18:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR1NNbVFVdGs2Z1otWDlfYXd2czk4UXJqaERiX1d5RmlRM252UEtTVW1hVl8xMUNYbVFTZFNXblZTV1RPV0VxVUZ3RzRycjZ3RkRaTDdLM241X20yMHVCQVA1OVFWX3hqMHFBVUhwYjRjSV9pb1gyZmhCMndkVHFUaTFRQ3RhZnN0WjA0X0pBV3VEUGpMOURKQlFrWGxfWkU?oc=5",
-     "title": "Who Is Gadi Eisenkot? Meet the Man Who Unseated Israel’s Longest-Serving Leader"
-    }
-   ],
-   "ids": [
-    "9ea267472bf8"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Quem é Gadi Eisenkot, o homem que derrubou o líder mais longevo de Israel",
-   "category": "internacional",
-   "importance": 3,
-   "importance_reason": "Perfil.",
-   "summary": "O WSJ traça perfil de Eisenkot, que tirou Netanyahu do poder.",
-   "involves": "Gadi Eisenkot",
-   "interpretation": "Contexto.",
-   "impact": "Sem efeito direto.",
-   "sentiment": "neutro",
-   "entities": [
-    "Eisenkot"
-   ],
-   "tags": [
-    "Israel",
-    "perfil"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "2db240edc9b4",
    "title": "Poll on next UN leader delayed as Britain holds firm against UAE, sources say",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaVB6TmR3bkFPWU1QMDFFdWU3MVU4QnJOd2hBbHRwV1JYUEUyb1NIWnZ5QmF0UWloTkdfR0tCSXh3NTlhRHhpR1dMNzJsTW1ZUTYxUFdmb1hVVnhSaXVua2J2RzVYX1RTRW40Q1ZoSEwxbjBuRjZTYVBDemlNNklDT1dDLXJ5VHVSWUpLS2NoWl9zakdyWVQtcGRJQWp4NlhUSXBrUkdoNEdDdHFMX2JfOXVWSWw0Z2ZwYnJSa0ZZOUVRNy1R?oc=5",
@@ -8953,39 +8930,6 @@
    "ai": false
   },
   {
-   "id": "10c950a87edc",
-   "title": "Costco Profit Tops Wall Street Estimates on Tariff Refunds",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbkZjN1RwNHhJWE1CbmREM29WWXh2RkxwYW15WXUyc2VJN196OXFmbjhha3RPMlNKbDB3ZlJQTFBCY19DUHZweXBrRkhMeWx0SzhaWm1weHZsbVhpa1I1RlYwMGY3dGROcWdTVG1wMFRTR2tjQW1TZFlzRXBkR1NaMFVkSlR2MUZFSWxQNld4czlDYUpxT2hSVTNCTlI0RVN0WGtiVEE1alczbkJXaGc?oc=5",
-   "published": "2026-12-10T23:35:51+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbkZjN1RwNHhJWE1CbmREM29WWXh2RkxwYW15WXUyc2VJN196OXFmbjhha3RPMlNKbDB3ZlJQTFBCY19DUHZweXBrRkhMeWx0SzhaWm1weHZsbVhpa1I1RlYwMGY3dGROcWdTVG1wMFRTR2tjQW1TZFlzRXBkR1NaMFVkSlR2MUZFSWxQNld4czlDYUpxT2hSVTNCTlI0RVN0WGtiVEE1alczbkJXaGc?oc=5",
-     "title": "Costco Profit Tops Wall Street Estimates on Tariff Refunds"
-    }
-   ],
-   "ids": [
-    "10c950a87edc"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Costco Profit Tops Wall Street Estimates on Tariff Refunds",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "4fd9f2ed8575",
    "title": "Relator na Câmara sinaliza discordar de mudanças feitas pelo Senado no PL da Cide sobre big techs",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV2EzT0xfYlgzN2o0NzM0VmtPcmxzUHRPUXhpTzhJb19GdVNFSmE0RTRfSEQ1REJrNGRyVmpzekFhazh0S3B2MFY1MXRvaUpXa1VscGlBSWZrMGdsbzQ2SjlPaHU3QTdrN2lGRkZFUmxMNXZEX3Q2OWFaTmQ5cnVGdmVfR2lreTRrSzRDajNEY0xtOVZFeFpsRFZUaVNWTkdnbGdxVzdEM1UxZlh3aG14VjV0N0cyR2hmOTZlZjZtWXV0RWFORDZiTmQzUkhhZ3lxU21TbktjSUdBNWFpOHNpbWxUY080TEdXck9z0gH6AUFVX3lxTE4zc1NSOUJvTG54NjVnMm9ZQ1hDaUFqNkU4cVhkdVhFOFJGMEFwLTMtLWRCQ3pjNVpnUXdaZFRCZzNyeTctRVNGZlpLXzJITFBlOExiN1BlOWJtTTg2d0NfbnV0REVqaWtPQ1BmN2d5a2M2YlNZOHMzQjVsNmdhRFJoVUNVM3BJSjFmSDlNZjJZSkt0dkp6UjJ1VHdxVFFmTU9pdjh4a1NWdjBqUGxOVDdQQWU0bWFUeWxBQzBFc29QdTZ5SHdOOUh1SDdIV05tVkx3N0FEU1FIUGc2TEktSkZ3R0hsVnFPUWh6WndNOWVudDg0bExGbllsWFE?oc=5",
@@ -9408,6 +9352,39 @@
    "ai": false
   },
   {
+   "id": "bc3c04da3eb0",
+   "title": "Serviços recuam 0,3% em outubro, diz IBGE",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX3NRQUYySHBMQmwxNHFJOFhLbDA0Z0tPZzV2U3phREt1aEt6N1ZCTXFMb0pHWHpROUh0Sm56RGhEUGFGQUJwRkM5bG9lTm9Wck0yTGFZa3VQc0RLUV9mRnJXalJPUFA2NzJ6RnF4amJmUkl0S2lIdnBiSXJXMV9wTUh2NEJyNU9OQzVRbElxU2x0UWRaWEJsU181N2I4RkxrUDFZ0gGyAUFVX3lxTE1RQ1Fnd3BMSzFqM2lZaGRUWXpJYWhMMTNJb2NlZml4NDJidXE1c2EtaDc3dndpUmd5SXpxMFRLSG5pMTl6aFFNNjVCR1k1b0tWM05uckEzOVJiQU5qV2ktcTM3Z2lScFBjNlZnT3M2VTBnWUdQempjZ2FWQ3hXMXU5emU5R256RTlaMDc2Rk1TYnJZMnJHVkdYR0JvazlNUklvQWpOQ3ZmazVIS0wxcTFzckE?oc=5",
+   "published": "2026-12-10T12:22:33+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX3NRQUYySHBMQmwxNHFJOFhLbDA0Z0tPZzV2U3phREt1aEt6N1ZCTXFMb0pHWHpROUh0Sm56RGhEUGFGQUJwRkM5bG9lTm9Wck0yTGFZa3VQc0RLUV9mRnJXalJPUFA2NzJ6RnF4amJmUkl0S2lIdnBiSXJXMV9wTUh2NEJyNU9OQzVRbElxU2x0UWRaWEJsU181N2I4RkxrUDFZ0gGyAUFVX3lxTE1RQ1Fnd3BMSzFqM2lZaGRUWXpJYWhMMTNJb2NlZml4NDJidXE1c2EtaDc3dndpUmd5SXpxMFRLSG5pMTl6aFFNNjVCR1k1b0tWM05uckEzOVJiQU5qV2ktcTM3Z2lScFBjNlZnT3M2VTBnWUdQempjZ2FWQ3hXMXU5emU5R256RTlaMDc2Rk1TYnJZMnJHVkdYR0JvazlNUklvQWpOQ3ZmazVIS0wxcTFzckE?oc=5",
+     "title": "Serviços recuam 0,3% em outubro, diz IBGE"
+    }
+   ],
+   "ids": [
+    "bc3c04da3eb0"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "Serviços recuam 0,3% em outubro, diz IBGE",
+   "category": "empresas",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "449215abe0a8",
    "title": "Arizona aprova campus de ‘supercomputação’ de US$ 50 bi da SpaceX",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRnBFc0VfMV9vc3Z0NDJnbFFiNjFKSmMybGRGY1FFQXRDVUV2RWU1TjBvcVZmdldPY2ZmX2std2F1WlptTDhzSUtRTHFWa0hrTFhVdXVnZ3ZQcEhWUG9sRENEb2hFeGhUa1RhUko4QWJoZGdDZ1JpajBWV0pVVWRRYVJRUHliQ0VJLXk5b051NUVIN25pTkszNkJ6el9lcmwxdFZPWWhkWUJkTVN6RGdGNjFKQUxOVkI0akHSAcgBQVVfeXFMTm1fUmhCU0FNUjdRblo0NW9rZkZERDJLTHJHOFNnQlRsTS1VZ1NVSHNNVEFtQ25ya2NROE9ZdWp1S0ZMelhLcVdjUGJIN1QwZEFEb1prYVpTWndUUE02cGQ0WVQwdktoZXpxQkZhNEFvUVlzN2ZPWjh2Y3lROXRWZ2xFekFtcmxYaUdtNnNoYmZpVGNfSDFHYUN3bTFpQmlzVEc4UEZGN1NlYVdkRGdFUTZfYUlYZWdpMF9Ta08wdExwSVJydTNaZXo?oc=5",
@@ -9639,39 +9616,6 @@
    "ai": false
   },
   {
-   "id": "5abbd36fa504",
-   "title": "Putin sticks to Ukraine war demands as Russians ask when it will end",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-   "published": "2026-12-11T07:10:09+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-     "title": "Putin sticks to Ukraine war demands as Russians ask when it will end"
-    }
-   ],
-   "ids": [
-    "5abbd36fa504"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Putin sticks to Ukraine war demands as Russians ask when it will end",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "7469c179eca1",
    "title": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTng3SDF1LWp5WjNkbUZrYzFVT0xob0FnNGZNTzAybzF5eTRzSUJpSDVlVUd0Ymx0ZE9uZUVYZjh0M2RXc2hwU2JaQzVHRHloY0NsTHZZT2IwYm0wbm1UUXRFSDl0cjFrQ3UwVlNXUFMzVG9QcVJZM0s1dk9DVHIzN2lQNk5OcV8yN3VVMHlkckJmNzZqeEVTallhRlNqdGNEZXBUWmVrdTBubTVzTGdOOFhpNTFjNjVXRS1ZMWtKYw?oc=5",
@@ -9771,39 +9715,6 @@
    "ai": false
   },
   {
-   "id": "c3fd64835847",
-   "title": "US racks up $587 billion deficit for first two months of fiscal 2027",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5",
-   "published": "2026-12-11T01:10:53+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5",
-     "title": "US racks up $587 billion deficit for first two months of fiscal 2027"
-    }
-   ],
-   "ids": [
-    "c3fd64835847"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "US racks up $587 billion deficit for first two months of fiscal 2027",
-   "category": "macro",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "2de419667b1d",
    "title": "Exclusive | The Bitter Feud Among Top Trump Appointees That Gripped Mike Waltz’s U.N. Outpost",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHhrVERDUlRDUXA0ekF6REpDOHZBVURyUlVmTEsteWpSREFUU01NaW1uaFlBeWlNcjBBVFlLQ1hlVEFsLW8zOUhmbXFTZVk5TFZSLUR5dTF4cmc4UDE0QkpZbmgtMWFmNjVGWjcySmJOUnVrZ1RBbzhnMnVOZHp3QmxjS1R6bWkyaHJVQ3B5RXNyajNVUjlmMHlxMjJ4bnVpQ3N5aWN5dV9oR2xUaDk3YldqcU93ZHo1V05jYjkweEYzZw?oc=5",
@@ -9876,10 +9787,43 @@
    "ai": false
   },
   {
+   "id": "6e4037bea888",
+   "title": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
+   "published": "2026-12-10T22:46:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
+     "title": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy"
+    }
+   ],
+   "ids": [
+    "6e4037bea888"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "89741a9e7329",
    "title": "Opinion | Post-Quantum Cryptography—Now",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yRW9fNHVrUl9MNDU0MVkzM051WUpBcTBzQ2p4X2diQ25uZDR2QXZqaGt1RGJ5RXU0dXY5TmVyWDk4UmFOY0F2ZXpvT1dpZDBfTW9mTkhqSnh2MW1LMDRxQjl4V3pWb2lsZHhkWUl5VGU3bDQ?oc=5",
-   "published": "2026-12-10T22:37:40+00:00",
+   "published": "2026-12-10T22:37:00+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -9966,6 +9910,39 @@
    "prescore": 2.6,
    "headline": "UN water conference draws billions in financing plans, but focus turns to delivery",
    "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "c3fd64835847",
+   "title": "US racks up $587 billion deficit for first two months of fiscal 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5",
+   "published": "2026-12-10T19:02:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5",
+     "title": "US racks up $587 billion deficit for first two months of fiscal 2027"
+    }
+   ],
+   "ids": [
+    "c3fd64835847"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "US racks up $587 billion deficit for first two months of fiscal 2027",
+   "category": "macro",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -10130,39 +10107,6 @@
    "snippet": "",
    "prescore": 2.6,
    "headline": "Bank of Canada's new forecasting model contributes to more aggressive rate hikes",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "a7ca5a35dc08",
-   "title": "Trump Calls for Tougher Sentences for Juveniles After Fatal NYC Subway Attack",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZFc0LXNSc2VUNUdZUFREWlRoRnF5TjNyUU11bzNPbGFDZ1V0bUNydkRjR2pXM3hkWjBwVDUwXzd3ekU1RDdvVTJ3N19nWEV2aUxxZFptNHJVRkdQYUJ6VHJLSDI0bjhSZ2dYdE1sZVpyLVN4d2FPVFNyUXdsVHpnUE44RF84WDBrS2RVTVUwZkNlbG5QWWplVnl0U3RGWmhyUXJyOEJqMWcxZExhcUZpRnNNTVo?oc=5",
-   "published": "2026-12-10T17:29:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZFc0LXNSc2VUNUdZUFREWlRoRnF5TjNyUU11bzNPbGFDZ1V0bUNydkRjR2pXM3hkWjBwVDUwXzd3ekU1RDdvVTJ3N19nWEV2aUxxZFptNHJVRkdQYUJ6VHJLSDI0bjhSZ2dYdE1sZVpyLVN4d2FPVFNyUXdsVHpnUE44RF84WDBrS2RVTVUwZkNlbG5QWWplVnl0U3RGWmhyUXJyOEJqMWcxZExhcUZpRnNNTVo?oc=5",
-     "title": "Trump Calls for Tougher Sentences for Juveniles After Fatal NYC Subway Attack"
-    }
-   ],
-   "ids": [
-    "a7ca5a35dc08"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Trump Calls for Tougher Sentences for Juveniles After Fatal NYC Subway Attack",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -10409,6 +10353,39 @@
    "ai": false
   },
   {
+   "id": "5abbd36fa504",
+   "title": "Putin sticks to Ukraine war demands as Russians ask when it will end",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
+   "published": "2026-12-10T12:36:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
+     "title": "Putin sticks to Ukraine war demands as Russians ask when it will end"
+    }
+   ],
+   "ids": [
+    "5abbd36fa504"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Putin sticks to Ukraine war demands as Russians ask when it will end",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "c90deb031662",
    "title": "Singapore's Changi Airport investigates breach of 1.7 million passengers' data",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmVWV2wtU3hxd0lQUFc5cjBxS1JLZVdTMUR2M3Mtc0Roa3kwQ0d5Zy1Cb2FNZEpTUnFJcGlXOTB4OF9Ba3NJYXNEeXFPWklsVXhIZ3NMd1RYRl91ekZqVU5EUU5wd25qTlQzZEQ1MXpBRlM3Rm1EdzVCbWJjM2k1a2pxNlhUdU8zOVh0cGwwSnJoV2Y3U3oxQ2pNZTlIRndXQnRHN0xoczFxX2xqM3RUMm9rN3FKMkgzQ0E?oc=5",
@@ -10474,45 +10451,6 @@
    "tags": [
     "leilão",
     "celebridade"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
-   "id": "82007aba18c1",
-   "title": "Desigualdade não é destino",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/desigualdade-nao-e-destino.shtml",
-   "published": "2026-12-11T02:00:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Folha",
-     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/desigualdade-nao-e-destino.shtml",
-     "title": "Desigualdade não é destino"
-    }
-   ],
-   "ids": [
-    "82007aba18c1"
-   ],
-   "snippet": "O Brasil conhece há séculos os efeitos da desigualdade. Conhece também a capacidade das políticas públicas de enfrentá-la. Nos governos do presidente Luiz Inácio Lula da Silva (PT), políticas públicas como o Bolsa Família , a valorização do salário mínimo e a ampliação do acesso à educação mudaram a vida de milhões de brasileiros. Durante seu terceiro mandato, a luta contra a fome e a pobreza voltou ao centro da agenda nacional. Será entregue ao presidente Lula uma Estratégia Nacional de Combate às Desigualdades, uma inovação institucional que propõe articular ministérios e entes da federação ",
-   "prescore": 3.0,
-   "headline": "Desigualdade não é destino",
-   "category": "politica",
-   "importance": 1,
-   "importance_reason": "Texto de opinião sem fato novo para o leitor.",
-   "summary": "O texto destaca políticas públicas do governo Lula, como Bolsa Família, valorização do salário mínimo e acesso à educação, e menciona uma Estratégia Nacional de Combate que será entregue ao presidente.",
-   "involves": "Governo Lula; políticas sociais.",
-   "interpretation": "Peça de opinião ou institucional.",
-   "impact": "Sem efeito em mercado.",
-   "sentiment": "neutro",
-   "entities": [
-    "Lula",
-    "Bolsa Família"
-   ],
-   "tags": [
-    "desigualdade",
-    "políticas públicas"
    ],
    "is_deal": false,
    "deal": null,
@@ -11281,39 +11219,6 @@
    "snippet": "",
    "prescore": 2.4,
    "headline": "NTN Rolamentos do Brasil apoia projeto social Abraça Brasil da Mobensani",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "daf45a601096",
-   "title": "Alphaville (AVLL3): Adia pagamentos de debêntures até dezembro de 2027",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3ZvbjJWb041dklvQnZ6MXFaOFFTUlBMV3NSQ2lrZHdoQWR0SjJ6UVA3R1RXdjA0SVY2T0VqRkhPUkt1UkVuNUZuMlkwVHBET24tRlZjQkN4Yk1KYUxzVS12ZDFlSk94RDhieFktdGVpcGdzT3o5Rm9ueldqOU1KcnpqRFFIelRpQk1QZG0xcHlzQ0JjMXNqLQ?oc=5",
-   "published": "2026-12-10T13:37:47+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Acionista.com.br",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3ZvbjJWb041dklvQnZ6MXFaOFFTUlBMV3NSQ2lrZHdoQWR0SjJ6UVA3R1RXdjA0SVY2T0VqRkhPUkt1UkVuNUZuMlkwVHBET24tRlZjQkN4Yk1KYUxzVS12ZDFlSk94RDhieFktdGVpcGdzT3o5Rm9ueldqOU1KcnpqRFFIelRpQk1QZG0xcHlzQ0JjMXNqLQ?oc=5",
-     "title": "Alphaville (AVLL3): Adia pagamentos de debêntures até dezembro de 2027"
-    }
-   ],
-   "ids": [
-    "daf45a601096"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "Alphaville (AVLL3): Adia pagamentos de debêntures até dezembro de 2027",
    "category": "empresas",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -12139,6 +12044,105 @@
    "snippet": "",
    "prescore": 2.2,
    "headline": "Turismo em SP deve fechar 2026 com alta de 3,35% e movimentar R$ 370 bi",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "09fe0ebff587",
+   "title": "Catarina ganha prioridade em plano do governo para desafogar Guarulhos e Congonhas",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM2Z5QVRDcWRTZF8wdkNtbTRhTzcydVBPbDBfOF9LUmRWUDB2OVdwQkVWY1B6ZHJwb3lsWUlsLVo3TTRTVHJWUnpWU2E3VmxGak9reEFkT05fRDk0LTFSRDN0c2VqQ3NXYUQzcVE5dEkxeUFBZUpWUFFmQ042eDRMMnl5RGg3c0JXd1A4djEtYlY3QzJWSF9SNnNsMjhRMHpxSzlnUjJtMjZHd2FNVjdBWEtza1h6T3RNTXJ5Nnpjb2pVeTQ30gHYAUFVX3lxTE51WEtKcTN1MUVaSEpLRzk0akVBRTdNU2JCcXN5d2NKTlpTZDhNZTNRbFdjWmxrcWZ5U1dVUlJ0RWlmN3FXckI5bzJxWjRfU2dLNTYtcFlUcHVQVnV4Q002Mnd3MHNobVVxbDNjeHRBTk5ieTFRc1RyMmJreWxIRGw4b2dhV3V5R0YycXhTRU9LbFBVQVpjWi1CVGQxdk9JV2Q3WG9Nd003eEpYbUw5Ul9XOVFsZ3hncFJydW81ZHRMN1hhVy0yODhxckJvWndaQUdHRFkzWkdsTA?oc=5",
+   "published": "2026-12-11T00:48:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Bloomberg Línea",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM2Z5QVRDcWRTZF8wdkNtbTRhTzcydVBPbDBfOF9LUmRWUDB2OVdwQkVWY1B6ZHJwb3lsWUlsLVo3TTRTVHJWUnpWU2E3VmxGak9reEFkT05fRDk0LTFSRDN0c2VqQ3NXYUQzcVE5dEkxeUFBZUpWUFFmQ042eDRMMnl5RGg3c0JXd1A4djEtYlY3QzJWSF9SNnNsMjhRMHpxSzlnUjJtMjZHd2FNVjdBWEtza1h6T3RNTXJ5Nnpjb2pVeTQ30gHYAUFVX3lxTE51WEtKcTN1MUVaSEpLRzk0akVBRTdNU2JCcXN5d2NKTlpTZDhNZTNRbFdjWmxrcWZ5U1dVUlJ0RWlmN3FXckI5bzJxWjRfU2dLNTYtcFlUcHVQVnV4Q002Mnd3MHNobVVxbDNjeHRBTk5ieTFRc1RyMmJreWxIRGw4b2dhV3V5R0YycXhTRU9LbFBVQVpjWi1CVGQxdk9JV2Q3WG9Nd003eEpYbUw5Ul9XOVFsZ3hncFJydW81ZHRMN1hhVy0yODhxckJvWndaQUdHRFkzWkdsTA?oc=5",
+     "title": "Catarina ganha prioridade em plano do governo para desafogar Guarulhos e Congonhas"
+    }
+   ],
+   "ids": [
+    "09fe0ebff587"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Catarina ganha prioridade em plano do governo para desafogar Guarulhos e Congonhas",
+   "category": "politica",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "ebadb0e2eef2",
+   "title": "Sem chips nem modelos, Brasil e LatAm podem ter papel relevante na IA, avalia BlackRock",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcFozSzlaY2lYQjFfMW03QUpTZnJiTmtLYXdZVWJYRlVfM3pNLUU0NGUzLS1GeVVnUVA3dmRSSDFic0QxTG5kQjNuWVBZYngySjVlZ2Q5TUR6c09RVzBaOFRBU3NkTDVwcmx2ZFZ2TzF1ZkV2Tkh0QWhCcUQ1aURtVE9fbmhpZHg5d3gzdWM5RGp2bVkwaWQtUUNGbEhiVWYtSzNnQUhTNjJZQ25FaUtJSGVfT1B2NmdOY0JNWDJ3Vm1RT19KR0k0SNIB3AFBVV95cUxQb0E5T3dtMFhNbGJ6ejkycXdELTRuN0lWakNSNmZLbkFSdUYzUk1PakhXMFBnbW02UVdzb1M0eXU5cUE2dzlmRzRzdW55Vlk2WUY4QWEzOV9OeHc4RDBqNGpWdkZPOVFabUQ5RHdXNVk2dHA0a0lNSVBCRTI3Z0ZEejN6S21JWDZmOWRlTXJGbEllNDVWQmh2UzY3TjdLZGdEdHpwY3lBeW5Ubi1IMFp5bVJTNTQweEk3dHRTMTZvSE4xemVFTV80LTVnYWpjTHpackF0YUxpTjNINDdv?oc=5",
+   "published": "2026-12-11T00:32:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Bloomberg Línea",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcFozSzlaY2lYQjFfMW03QUpTZnJiTmtLYXdZVWJYRlVfM3pNLUU0NGUzLS1GeVVnUVA3dmRSSDFic0QxTG5kQjNuWVBZYngySjVlZ2Q5TUR6c09RVzBaOFRBU3NkTDVwcmx2ZFZ2TzF1ZkV2Tkh0QWhCcUQ1aURtVE9fbmhpZHg5d3gzdWM5RGp2bVkwaWQtUUNGbEhiVWYtSzNnQUhTNjJZQ25FaUtJSGVfT1B2NmdOY0JNWDJ3Vm1RT19KR0k0SNIB3AFBVV95cUxQb0E5T3dtMFhNbGJ6ejkycXdELTRuN0lWakNSNmZLbkFSdUYzUk1PakhXMFBnbW02UVdzb1M0eXU5cUE2dzlmRzRzdW55Vlk2WUY4QWEzOV9OeHc4RDBqNGpWdkZPOVFabUQ5RHdXNVk2dHA0a0lNSVBCRTI3Z0ZEejN6S21JWDZmOWRlTXJGbEllNDVWQmh2UzY3TjdLZGdEdHpwY3lBeW5Ubi1IMFp5bVJTNTQweEk3dHRTMTZvSE4xemVFTV80LTVnYWpjTHpackF0YUxpTjNINDdv?oc=5",
+     "title": "Sem chips nem modelos, Brasil e LatAm podem ter papel relevante na IA, avalia BlackRock"
+    }
+   ],
+   "ids": [
+    "ebadb0e2eef2"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Sem chips nem modelos, Brasil e LatAm podem ter papel relevante na IA, avalia BlackRock",
+   "category": "tech",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "f7578ec776bd",
+   "title": "Como a violência política ameaça a transição pós-Maduro na Venezuela",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcXlPS0I1bDhzV2Q1WXlFWHB1M040UnBEbTg3dlJLYnZNSlFwdU1kTU1VU2RvajI3dUdHQXFOQzNfalA0YThmWllMZGFhVW1sdUVWS0Z2Q3ZMMkE3YnB5Q2hOcWo5NDQtRm1aYmNMMDJuck1OM0lMLS0xOTdwVEZzeHFUQzBHaDRSMEViMzlfSVF4VXVnbFFNNVZsTXh0MjJkZEdfUVROYnZLM2p1dExOLWpoWVBKRFA0d0E?oc=5",
+   "published": "2026-12-11T00:16:30+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcXlPS0I1bDhzV2Q1WXlFWHB1M040UnBEbTg3dlJLYnZNSlFwdU1kTU1VU2RvajI3dUdHQXFOQzNfalA0YThmWllMZGFhVW1sdUVWS0Z2Q3ZMMkE3YnB5Q2hOcWo5NDQtRm1aYmNMMDJuck1OM0lMLS0xOTdwVEZzeHFUQzBHaDRSMEViMzlfSVF4VXVnbFFNNVZsTXh0MjJkZEdfUVROYnZLM2p1dExOLWpoWVBKRFA0d0E?oc=5",
+     "title": "Como a violência política ameaça a transição pós-Maduro na Venezuela"
+    }
+   ],
+   "ids": [
+    "f7578ec776bd"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "Como a violência política ameaça a transição pós-Maduro na Venezuela",
    "category": "empresas",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -14819,34 +14823,34 @@
    "ai": false
   },
   {
-   "id": "e10507f762c8",
+   "id": "04b1c9e4b0ac",
    "title": "OceanaGold Closes Acquisition of Ausgold",
-   "link": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-302964306.html",
+   "link": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-885310828.html",
    "published": "2026-12-11T12:00:00+00:00",
    "region": "INTL",
    "outlets": [
     {
      "source": "PR Newswire (M&A)",
-     "link": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-302964306.html",
+     "link": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-885310828.html",
      "title": "OceanaGold Closes Acquisition of Ausgold"
     },
     {
      "source": "PR Newswire (M&A)",
-     "link": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-885310828.html",
+     "link": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-302964306.html",
      "title": "OceanaGold Closes Acquisition of Ausgold"
     }
    ],
    "ids": [
-    "e10507f762c8",
-    "04b1c9e4b0ac"
+    "04b1c9e4b0ac",
+    "e10507f762c8"
    ],
-   "snippet": "VANCOUVER, BC, Dec. 11, 2026 /PRNewswire/ -- OceanaGold Corporation (TSX: OGC) (NYSE: OGC) (\"OceanaGold\" or the \"Company\") is pleased to announce the closing of the scheme of arrangement under which OceanaGold acquired 100% of Ausgold Limited (\"Ausgold\"), owner of the Katanning Gold...",
+   "snippet": "VANCOUVER, BC, Dec. 11, 2026 /CNW/ -- OceanaGold Corporation (TSX: OGC) (NYSE: OGC) (\"OceanaGold\" or the \"Company\") is pleased to announce the closing of the scheme of arrangement under which OceanaGold acquired 100% of Ausgold Limited (\"Ausgold\"), owner of the Katanning Gold Project...",
    "prescore": 5.0,
    "headline": "OceanaGold Closes Acquisition of Ausgold",
    "category": "mna",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "VANCOUVER, BC, Dec. 11, 2026 /PRNewswire/ -- OceanaGold Corporation (TSX: OGC) (NYSE: OGC) (\"OceanaGold\" or the \"Company\") is pleased to announce the closing of the scheme of arrangement under which OceanaGold acquired 100% of Ausgold Limited (\"Ausgold\"), owner of the Katanning Gold...",
+   "summary": "VANCOUVER, BC, Dec. 11, 2026 /CNW/ -- OceanaGold Corporation (TSX: OGC) (NYSE: OGC) (\"OceanaGold\" or the \"Company\") is pleased to announce the closing of the scheme of arrangement under which OceanaGold acquired 100% of Ausgold Limited (\"Ausgold\"), owner of the Katanning Gold Project...",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -14880,6 +14884,39 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "ROLLING MEADOWS, Ill., Dec. 11, 2026 /PRNewswire/ -- Arthur J. Gallagher & Co. today announced the acquisition of UK-based Robins Row Insurance Holdings (Robins Row). Terms of the transaction were not disclosed. Robins Row, which tracks its roots to 1867, operates in commercial and...",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "e1cefac47852",
+   "title": "Aliado de Trump, Milei vai ao G20 em Miami atrás do dinheiro de Xi Jinping",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/aliado-de-trump-milei-vai-ao-g20-em-miami-atras-do-dinheiro-de-xi-jinping.shtml",
+   "published": "2026-12-12T02:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/aliado-de-trump-milei-vai-ao-g20-em-miami-atras-do-dinheiro-de-xi-jinping.shtml",
+     "title": "Aliado de Trump, Milei vai ao G20 em Miami atrás do dinheiro de Xi Jinping"
+    }
+   ],
+   "ids": [
+    "e1cefac47852"
+   ],
+   "snippet": "Quando desembarcar em Miami para o G20 que Donald Trump organizou no próprio clube de golfe, Javier Milei vai ter uma preocupação além da foto com o anfitrião. Ele precisa encontrar Xi Jinping e, de preferência, sair da conversa com a liberação de US$ 5 bilhões da operação de troca de moedas que o Banco Central argentino tem com o Banco Popular da China . Leia mais (12/11/2026 - 23h00)",
+   "prescore": 4.8,
+   "headline": "Aliado de Trump, Milei vai ao G20 em Miami atrás do dinheiro de Xi Jinping",
+   "category": "macro",
+   "importance": 3,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Quando desembarcar em Miami para o G20 que Donald Trump organizou no próprio clube de golfe, Javier Milei vai ter uma preocupação além da foto com o anfitrião. Ele precisa encontrar Xi Jinping e, de preferência, sair da conversa com a liberação de US$ 5 bilhões da operação de troca de moedas que o Banco Central argentino tem com o Banco Popular da China . Leia mais (12/11/2026 - 23h00)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -15460,6 +15497,39 @@
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "US president says Russian leader to pause fighting after ‘productive’ phone call",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "7fa1503ba145",
+   "title": "Corrupção e rebote sobre gasto são riscos de doação empresarial a campanhas, dizem especialistas",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/corrupcao-e-rebote-sobre-gasto-sao-riscos-de-doacao-empresarial-a-campanhas-dizem-especialistas.shtml",
+   "published": "2026-12-12T02:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/corrupcao-e-rebote-sobre-gasto-sao-riscos-de-doacao-empresarial-a-campanhas-dizem-especialistas.shtml",
+     "title": "Corrupção e rebote sobre gasto são riscos de doação empresarial a campanhas, dizem especialistas"
+    }
+   ],
+   "ids": [
+    "7fa1503ba145"
+   ],
+   "snippet": "A retomada do financiamento de empresas a campanhas eleitorais, aprovada no Congresso Nacional na PEC (proposta de emenda à Constituição) de ajuste fiscal apresentada pelo governo Lula ( PT ), pode incentivar a corrupção e criar incentivos para a concessão de benefícios privados que podem gerar prejuízos aos cofres públicos, avaliam especialistas ouvidos pela Folha . Leia mais (12/11/2026 - 23h00)",
+   "prescore": 4.0,
+   "headline": "Corrupção e rebote sobre gasto são riscos de doação empresarial a campanhas, dizem especialistas",
+   "category": "macro",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A retomada do financiamento de empresas a campanhas eleitorais, aprovada no Congresso Nacional na PEC (proposta de emenda à Constituição) de ajuste fiscal apresentada pelo governo Lula ( PT ), pode incentivar a corrupção e criar incentivos para a concessão de benefícios privados que podem gerar prejuízos aos cofres públicos, avaliam especialistas ouvidos pela Folha . Leia mais (12/11/2026 - 23h00)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -16552,6 +16622,39 @@
    "ai": false
   },
   {
+   "id": "7cc5b1e48de2",
+   "title": "Lula monta ‘cozinha’ do Planalto, MDB volta ao núcleo do governo e Kassab fica com Cidades",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkZ0UkRXUEpGSzFQX3NKTHVFZmFvODl1dHByankwdHhxYmhvN3ZhU0JEcnNTUW9LUWdXU2JOTFhjSG9SOVdzSTI1SlVCcGNaZlY3cG9uMDRRQWpCbC1ycXdIMDAxUUt3SkV2bHdkZkFWOWx0dGo2XzlINUMtUXpGazFTdERKcENMNjNrVzRCT3ZWRFA3T3dtRERqVWs1alJyS0pDdEhWTTh1a3hBZUZTZ2pNSjExZkJQVVZjVEgzMmhhd9IBxwFBVV95cUxQYVpPYjl4T29jTkdNSldYVjRZcmRzY3JWU290NDJ4QVAwUTh3REc3aW9FMTNZNldxQzFqanNfYnlQRVFmMDBNVURtdUVPNWI3MTFRMUFXMTROMDRteXZuSEdrWmplX0E0U0NybzAxVkY2SGk0SjFGU3FkMzFBTjJPeFVqeVFQVnhialktMmZHR3MyVE54VkNfVFdzdGZ5dUJvcGZJWk9kTHNEMk40cTZzMzFZOEtVekF0WFNhVzFOOFBNLXJ4eDdz?oc=5",
+   "published": "2026-12-12T00:33:45+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkZ0UkRXUEpGSzFQX3NKTHVFZmFvODl1dHByankwdHhxYmhvN3ZhU0JEcnNTUW9LUWdXU2JOTFhjSG9SOVdzSTI1SlVCcGNaZlY3cG9uMDRRQWpCbC1ycXdIMDAxUUt3SkV2bHdkZkFWOWx0dGo2XzlINUMtUXpGazFTdERKcENMNjNrVzRCT3ZWRFA3T3dtRERqVWs1alJyS0pDdEhWTTh1a3hBZUZTZ2pNSjExZkJQVVZjVEgzMmhhd9IBxwFBVV95cUxQYVpPYjl4T29jTkdNSldYVjRZcmRzY3JWU290NDJ4QVAwUTh3REc3aW9FMTNZNldxQzFqanNfYnlQRVFmMDBNVURtdUVPNWI3MTFRMUFXMTROMDRteXZuSEdrWmplX0E0U0NybzAxVkY2SGk0SjFGU3FkMzFBTjJPeFVqeVFQVnhialktMmZHR3MyVE54VkNfVFdzdGZ5dUJvcGZJWk9kTHNEMk40cTZzMzFZOEtVekF0WFNhVzFOOFBNLXJ4eDdz?oc=5",
+     "title": "Lula monta ‘cozinha’ do Planalto, MDB volta ao núcleo do governo e Kassab fica com Cidades"
+    }
+   ],
+   "ids": [
+    "7cc5b1e48de2"
+   ],
+   "snippet": "",
+   "prescore": 3.2,
+   "headline": "Lula monta ‘cozinha’ do Planalto, MDB volta ao núcleo do governo e Kassab fica com Cidades",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "e87833a2bf7f",
    "title": "Recessão à vista, e FIIs taxados: veja destaques do dia 5 no Onde Investir InfoMoney",
    "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-imoveis-stock-pickers/",
@@ -16717,39 +16820,6 @@
    "ai": false
   },
   {
-   "id": "67a2b1ca0c6a",
-   "title": "Itaú adota IA para renegociar dívidas e ampliar recuperação de crédito",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcElUN2dwLXl6R1YzWHh1eGg0Tjd4M0RjT2h4VVhJVE55cTQ5d2NncmJJZGN3QXVpYTA2UUVsc2tPdGZWRndsVTVXMGdRTHlwMjdVVFlXemEtbVZwOGwweXdaVk9YRndXU1ptUV9LQjN5Z1ByaEg5aHZQVjduS05GVVZpS1NRMnV4ZFRLMjVUQ0dYM29QdUN0bWpiVGxkU0VweTUzR3h4eU1zYkRyRE1GZHh6MGE5cDjSAbwBQVVfeXFMTkJxdnF2ZG94YklqVmJ2WG80enRzX3NaN1Fxd1B3dkt4Q09mN0Nrd1BYQ1dhYmJhUWVpdkI4ZkpCSWJocVJldEg3cFlGR2FBbG8yVzY3TFQxWS1YYmE4YTNNdzJHS1QyZUVEVDY1dlhJYjV0S3FuUU9yTzFxbEl0VVFNOG5ZeDFxbDdDTkhTU2phN3ZuY0gybzNSX0I4QkdURWRGbGhlc1g2NVNFNmF2Nkg2MGsyRm9Qa2xib2Q?oc=5",
-   "published": "2026-12-11T18:10:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcElUN2dwLXl6R1YzWHh1eGg0Tjd4M0RjT2h4VVhJVE55cTQ5d2NncmJJZGN3QXVpYTA2UUVsc2tPdGZWRndsVTVXMGdRTHlwMjdVVFlXemEtbVZwOGwweXdaVk9YRndXU1ptUV9LQjN5Z1ByaEg5aHZQVjduS05GVVZpS1NRMnV4ZFRLMjVUQ0dYM29QdUN0bWpiVGxkU0VweTUzR3h4eU1zYkRyRE1GZHh6MGE5cDjSAbwBQVVfeXFMTkJxdnF2ZG94YklqVmJ2WG80enRzX3NaN1Fxd1B3dkt4Q09mN0Nrd1BYQ1dhYmJhUWVpdkI4ZkpCSWJocVJldEg3cFlGR2FBbG8yVzY3TFQxWS1YYmE4YTNNdzJHS1QyZUVEVDY1dlhJYjV0S3FuUU9yTzFxbEl0VVFNOG5ZeDFxbDdDTkhTU2phN3ZuY0gybzNSX0I4QkdURWRGbGhlc1g2NVNFNmF2Nkg2MGsyRm9Qa2xib2Q?oc=5",
-     "title": "Itaú adota IA para renegociar dívidas e ampliar recuperação de crédito"
-    }
-   ],
-   "ids": [
-    "67a2b1ca0c6a"
-   ],
-   "snippet": "",
-   "prescore": 3.2,
-   "headline": "Itaú adota IA para renegociar dívidas e ampliar recuperação de crédito",
-   "category": "tech",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "aa05eb4b8611",
    "title": "Lula avalia pressionar Trump em meio a impasse em negociações, segundo fontes",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjUxNm93Z0U4SlRJT0RhVVl6cEI5eldoS2o5cmsyN3Y1dk5oZEJhSHQ5cWhGal9OVGc0RlZFMVZTSHNLM0RZSHVERGdoaFpNWXNtYXpuY25iX3k0cWp6OU9oYTJfVlRmZXBQeHFicjV0VHY0OG1hZUlCVHpwc1FGUGViVC0xUzIzc0xzem5faXFMWFJCZ0twWUhNSVotOUFuMk5lT0YxRkxqMUtRYlVUemw2WU4tMWdQWVHSAc4BQVVfeXFMUFRRNGZuVFZ2TjRSNEdrY1dYRDJRVm9lM3Y0N1BGREFVN3J0cWJublM5a0lTb2Rhb0swaDRPNmZKQTF0dEdHczBMblMwbWVOakx1MURyelVVWk5PXzEtREREMUZHbXFXRF9rSDBtVUZZZGYtbkZhT3ZjZGo5M1JOV1Q0cjcyOXYzQWRwVlMwYkg0VmgzUTV5MThCd1dnSzkyakJXZ3EyajRDUUhFSjZpaVN0QzB0eXdmaHU4akFza2txZkNkSGRDZXF5WFJXaUE?oc=5",
@@ -16882,28 +16952,94 @@
    "ai": false
   },
   {
-   "id": "0ff7832b039a",
-   "title": "PT escancara disputa por Meio Ambiente e pede a Lula comando de ministério",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmxjRXN4bmgyVXgwTWNHemoyMkpPa05hbENwc3hqek83NzhPRzFybTIxN2lhRFdISHVQRG1Lc3Y0cXVHYVFJaTNwX0tHOS1EN19KWkFBalRlem5PcU9qMEREc2E5Z25MTlpEUUR5OVZES1R5dWpSc2wwNDlRSGpQVHpMdDVRWmNZUUF6QUFRUWZMbkNiaURIRHNTTFpPRENmQlE5dXhtMkFmd3lJU1pJaNIBtgFBVV95cUxPRXBRSVkxUHROX0RmeUc0cU90ZVNLRW04LVgyZUZaX3N1MUhqZWN6bk5ET3JUc2dPWnRJd19SZGlIVnd0UUQyUW1yejJWRWNPQUF5ZEtUVHI5dmhUcGRadWlYbVZJT3FaU0VtUTBhZnVxVFkycE1adExKUEFOeWJvcm5IYVVQQ2YwbmZGUTRVVk5od2pycFpYS2hfdkFqQTN4NzVvMTlKbVRlaFR4QVZneEVPd2oxUQ?oc=5",
-   "published": "2026-12-11T11:05:53+00:00",
+   "id": "2c3e76c7d64b",
+   "title": "Aprovação de pacote fiscal dá fôlego, mas exigirá de Trabuco novas medidas em 2027, dizem especialistas",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/aprovacao-de-pacote-fiscal-da-folego-mas-exigira-de-trabuco-novas-medidas-em-2027-dizem-especialistas.shtml",
+   "published": "2026-12-12T02:00:00+00:00",
    "region": "BR",
    "outlets": [
     {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmxjRXN4bmgyVXgwTWNHemoyMkpPa05hbENwc3hqek83NzhPRzFybTIxN2lhRFdISHVQRG1Lc3Y0cXVHYVFJaTNwX0tHOS1EN19KWkFBalRlem5PcU9qMEREc2E5Z25MTlpEUUR5OVZES1R5dWpSc2wwNDlRSGpQVHpMdDVRWmNZUUF6QUFRUWZMbkNiaURIRHNTTFpPRENmQlE5dXhtMkFmd3lJU1pJaNIBtgFBVV95cUxPRXBRSVkxUHROX0RmeUc0cU90ZVNLRW04LVgyZUZaX3N1MUhqZWN6bk5ET3JUc2dPWnRJd19SZGlIVnd0UUQyUW1yejJWRWNPQUF5ZEtUVHI5dmhUcGRadWlYbVZJT3FaU0VtUTBhZnVxVFkycE1adExKUEFOeWJvcm5IYVVQQ2YwbmZGUTRVVk5od2pycFpYS2hfdkFqQTN4NzVvMTlKbVRlaFR4QVZneEVPd2oxUQ?oc=5",
-     "title": "PT escancara disputa por Meio Ambiente e pede a Lula comando de ministério"
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/aprovacao-de-pacote-fiscal-da-folego-mas-exigira-de-trabuco-novas-medidas-em-2027-dizem-especialistas.shtml",
+     "title": "Aprovação de pacote fiscal dá fôlego, mas exigirá de Trabuco novas medidas em 2027, dizem especialistas"
     }
    ],
    "ids": [
-    "0ff7832b039a"
+    "2c3e76c7d64b"
    ],
-   "snippet": "",
-   "prescore": 3.2,
-   "headline": "PT escancara disputa por Meio Ambiente e pede a Lula comando de ministério",
+   "snippet": "Mesmo desidratado, o pacote fiscal dá fôlego ao governo Lula 4 , mas exigirá do futuro ministro da Fazenda, Luiz Carlos Trabuco , novas medidas que ofereçam algum tipo de sinalização futura para o mercado, de acordo com economistas ouvidos pela Folha . Leia mais (12/11/2026 - 23h00)",
+   "prescore": 3.0,
+   "headline": "Aprovação de pacote fiscal dá fôlego, mas exigirá de Trabuco novas medidas em 2027, dizem especialistas",
+   "category": "mna",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Mesmo desidratado, o pacote fiscal dá fôlego ao governo Lula 4 , mas exigirá do futuro ministro da Fazenda, Luiz Carlos Trabuco , novas medidas que ofereçam algum tipo de sinalização futura para o mercado, de acordo com economistas ouvidos pela Folha . Leia mais (12/11/2026 - 23h00)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "70319d7bdb1b",
+   "title": "Minerais críticos podem gerar disputa entre PP e PT em novo mandato de Lula",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/minerais-criticos-podem-gerar-disputa-entre-pp-e-pt-em-novo-mandato-de-lula.shtml",
+   "published": "2026-12-12T02:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/minerais-criticos-podem-gerar-disputa-entre-pp-e-pt-em-novo-mandato-de-lula.shtml",
+     "title": "Minerais críticos podem gerar disputa entre PP e PT em novo mandato de Lula"
+    }
+   ],
+   "ids": [
+    "70319d7bdb1b"
+   ],
+   "snippet": "Com o início da montagem dos ministérios da gestão Lula 4, integrantes do governo já preveem uma disputa entre partidos na definição da política nacional de m inerais críticos . A principal delas deve ser travada entre o PP e o PT . Leia mais (12/11/2026 - 23h00)",
+   "prescore": 3.0,
+   "headline": "Minerais críticos podem gerar disputa entre PP e PT em novo mandato de Lula",
    "category": "politica",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
+   "summary": "Com o início da montagem dos ministérios da gestão Lula 4, integrantes do governo já preveem uma disputa entre partidos na definição da política nacional de m inerais críticos . A principal delas deve ser travada entre o PP e o PT . Leia mais (12/11/2026 - 23h00)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "aa8c4c22f0ca",
+   "title": "Motta reivindica indicar presidente da Caixa e repetir acordo feito por governo Lula com Lira",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/motta-reivindica-indicar-presidente-da-caixa-e-repetir-acordo-feito-por-governo-lula-com-lira.shtml",
+   "published": "2026-12-12T02:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/motta-reivindica-indicar-presidente-da-caixa-e-repetir-acordo-feito-por-governo-lula-com-lira.shtml",
+     "title": "Motta reivindica indicar presidente da Caixa e repetir acordo feito por governo Lula com Lira"
+    }
+   ],
+   "ids": [
+    "aa8c4c22f0ca"
+   ],
+   "snippet": "O presidente da Câmara dos Deputados , Hugo Motta (Republicanos-PB), tem reivindicado a indicação do presidente da Caixa Econômica Federal , repetindo um acordo feito pelo governo no fim de 2023 com o antecessor dele, Arthur Lira (PP-AL), hoje senador eleito. Leia mais (12/11/2026 - 23h00)",
+   "prescore": 3.0,
+   "headline": "Motta reivindica indicar presidente da Caixa e repetir acordo feito por governo Lula com Lira",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "O presidente da Câmara dos Deputados , Hugo Motta (Republicanos-PB), tem reivindicado a indicação do presidente da Caixa Econômica Federal , repetindo um acordo feito pelo governo no fim de 2023 com o antecessor dele, Arthur Lira (PP-AL), hoje senador eleito. Leia mais (12/11/2026 - 23h00)",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -17680,6 +17816,39 @@
    "ai": false
   },
   {
+   "id": "1802228852c6",
+   "title": "Espero que Lula veja de forma imparcial entrada da Polônia no G20, diz ministro",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/espero-que-lula-veja-de-forma-imparcial-entrada-da-polonia-no-g20-diz-ministro.shtml",
+   "published": "2026-12-12T02:00:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/espero-que-lula-veja-de-forma-imparcial-entrada-da-polonia-no-g20-diz-ministro.shtml",
+     "title": "Espero que Lula veja de forma imparcial entrada da Polônia no G20, diz ministro"
+    }
+   ],
+   "ids": [
+    "1802228852c6"
+   ],
+   "snippet": "Convidada pelos Estados Unidos para participar do G20 deste ano, cuja cúpula de líderes ocorre na próxima segunda-feira (14), em Miami, a Polônia tenta convencer países ainda refratários a sua entrada no grupo como membro permanente. O Brasil é um deles. Leia mais (12/11/2026 - 23h00)",
+   "prescore": 2.8,
+   "headline": "Espero que Lula veja de forma imparcial entrada da Polônia no G20, diz ministro",
+   "category": "politica",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Convidada pelos Estados Unidos para participar do G20 deste ano, cuja cúpula de líderes ocorre na próxima segunda-feira (14), em Miami, a Polônia tenta convencer países ainda refratários a sua entrada no grupo como membro permanente. O Brasil é um deles. Leia mais (12/11/2026 - 23h00)",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "edbdf4686532",
    "title": "IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances",
    "link": "https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances",
@@ -17834,6 +18003,39 @@
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "This week, Big Law has never been more profitable, and yet firms keep collapsing because, as Yale professor John Morley argues, death spiral dynamics are built into the structure of partnerships. And, Democrats won Congress on affordability, but Steven Rattner warns that the problems that got them elected are deeper, older, and harder to fix than most voters realize. Plus, if beef prices are at re",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "d4b353a120a0",
+   "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VBUjFVaV8yWVpsd3hUdm5rOFpCaUxKSUllcFhWRmZaMEgtaGZjREdHdUFfS2g4YmtJNGdPeWQtZ1lLbFhsZnh6ZGxpVGZib2VDVEVCc2hMb3h1cWFHdC1vM2o4ZW10cDBBTjQzX2F2RXRiOG5WUjBCenp5bFJHeFZGOXJwZzNhemxUV203S1EycENWX05femlJM3RjOW1nUXc?oc=5",
+   "published": "2026-12-11T23:53:57+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VBUjFVaV8yWVpsd3hUdm5rOFpCaUxKSUllcFhWRmZaMEgtaGZjREdHdUFfS2g4YmtJNGdPeWQtZ1lLbFhsZnh6ZGxpVGZib2VDVEVCc2hMb3h1cWFHdC1vM2o4ZW10cDBBTjQzX2F2RXRiOG5WUjBCenp5bFJHeFZGOXJwZzNhemxUV203S1EycENWX05femlJM3RjOW1nUXc?oc=5",
+     "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says"
+    }
+   ],
+   "ids": [
+    "d4b353a120a0"
+   ],
+   "snippet": "",
+   "prescore": 2.8,
+   "headline": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+   "category": "tech",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -18438,205 +18640,6 @@
    "is_deal": false,
    "deal": null,
    "ai": false
-  },
-  {
-   "id": "c8fa4669175a",
-   "title": "Kassab aceita convite de Lula para ser novo ministro das Cidades",
-   "link": "https://g1.globo.com/politica/blog/natuza-nery/post/2026/12/11/kassab-negociacoes-sobre-ministerios-do-governo-lula.ghtml",
-   "published": "2026-12-11T20:42:52+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "g1",
-     "link": "https://g1.globo.com/politica/blog/natuza-nery/post/2026/12/11/kassab-negociacoes-sobre-ministerios-do-governo-lula.ghtml",
-     "title": "Kassab aceita convite de Lula para ser novo ministro das Cidades"
-    }
-   ],
-   "ids": [
-    "c8fa4669175a"
-   ],
-   "snippet": "Montagem de fotos com Gilberto Kassab e Lula. Alesp e Reuters O presidente do PSD, Gilberto Kassab, aceitou nesta sexta-feira (11) o convite de Luiz Inácio Lula da Silva (PT) para ser o novo ministro das Cidades. A informação foi confirmada ao blog por fontes do governo. Mais cedo, também nesta sexta, Kassab se reuniu com o presidente reeleito no Palácio da Alvorada, em Brasília. Bastidores já indicavam que ele poderia ser nomeado para a pasta. Kassab já comandou o Ministério das Cidades. Ele assumiu a pasta em janeiro de 2015, no início do segundo mandato da então presidente Dilma Rousseff (P",
-   "prescore": 2.8,
-   "headline": "Kassab aceita convite de Lula para ser novo ministro das Cidades",
-   "category": "politica",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Montagem de fotos com Gilberto Kassab e Lula. Alesp e Reuters O presidente do PSD, Gilberto Kassab, aceitou nesta sexta-feira (11) o convite de Luiz Inácio Lula da Silva (PT) para ser o novo ministro das Cidades. A informação foi confirmada ao blog por fontes do governo. Mais cedo, também nesta sexta, Kassab se reuniu com o presidente reeleito no Palácio da Alvorada, em Brasília. Bastidores já ind",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "81f11b5824d1",
-   "title": "É #FAKE foto de Javier Milei rindo de Lula durante Mercosul; imagem foi feita com IA",
-   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/e-fake-foto-de-javier-milei-rindo-de-lula-durante-mercosul-imagem-foi-feita-com-ia.ghtml",
-   "published": "2026-12-11T20:37:56+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "g1",
-     "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/e-fake-foto-de-javier-milei-rindo-de-lula-durante-mercosul-imagem-foi-feita-com-ia.ghtml",
-     "title": "É #FAKE foto de Javier Milei rindo de Lula durante Mercosul; imagem foi feita com IA"
-    }
-   ],
-   "ids": [
-    "81f11b5824d1",
-    "81f11b5824d1"
-   ],
-   "snippet": "Imagem de Milei rindo de Lula em cúpula do Mercosul foi feita com IA g1 Circulam nas redes sociais publicações exibindo uma foto do presidente argentino Javier Milei rindo de Lula, durante a fala do presidente brasileiro durante a reunião do Mercosul. É #FAKE. Selo Fake (Horizontal) g1 🔴 Como são os posts? Desde 6 de dezembro, publicações no Instagram e no X exibem uma foto falsa de Javier Milei sentado ao lado de Lula e do chanceler brasileiro Mauro Viera, durante reunião do Mercosul. Milei aparece rindo do presidente brasileiro, enquanto ele gesticula. Veja um exemplo de legenda que acompanh",
-   "prescore": 2.8,
-   "headline": "É #FAKE foto de Javier Milei rindo de Lula durante Mercosul; imagem foi feita com IA",
-   "category": "mercados",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Imagem de Milei rindo de Lula em cúpula do Mercosul foi feita com IA g1 Circulam nas redes sociais publicações exibindo uma foto do presidente argentino Javier Milei rindo de Lula, durante a fala do presidente brasileiro durante a reunião do Mercosul. É #FAKE. Selo Fake (Horizontal) g1 🔴 Como são os posts? Desde 6 de dezembro, publicações no Instagram e no X exibem uma foto falsa de Javier Milei s",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "903f06f08995",
-   "title": "EUA pressionam líderes de Cuba a aceitar exílio sob ameaça de ação militar, diz jornal",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSkhjQ2lUOXlOcmZPQjRKV3JOOGhyZXJ0ZkhtSFJ3QU13YW9TYU1hYUlUT285QjVjVWFYM2xNVDk4MjlqZlZ0cFl1X2lOc2g2OXJ5eXpjSTNRUS1hYVBudC0zQkRlV1hHck5Qc1pxVW5mSjdleFR0UlJYbFVXZmVleGh6anMxS2hyR09oSmR5VWp0MVFNUTh5YmpEVDlUVDlLUXNMRGpYZl93WUVydXBadVF0SFhaOHdXWERiWHY5VDJVcFB5azVGSERhV3RCbmJ50gHfAUFVX3lxTFBWSTN3aV8zUUY3Mk0weXNHR2I0N1pYSEc2amkwNU0weEJSM2l5bUJoNVExUHdjWEFIbG5hOWViaGRLMzlxUzFVQnYyZDdJZktQeEEtQ21HbndmNThUTjR6cG03VE85TUJTb1JORWRQXy1MMDhhb1oxRExnR2N6ckJJeXRWSDh1eDhIc3lYaktzLWR1cnotRE1mQ1lmTzhCaFFpVkdiRWtrRnNCV0RBTjFkNHZzc0tPWHhYSGphZDhtWHdJaFZPajROWUJTb1hKY2g4aEIyLWlLdGZzanhtelE?oc=5",
-   "published": "2026-12-11T19:52:56+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSkhjQ2lUOXlOcmZPQjRKV3JOOGhyZXJ0ZkhtSFJ3QU13YW9TYU1hYUlUT285QjVjVWFYM2xNVDk4MjlqZlZ0cFl1X2lOc2g2OXJ5eXpjSTNRUS1hYVBudC0zQkRlV1hHck5Qc1pxVW5mSjdleFR0UlJYbFVXZmVleGh6anMxS2hyR09oSmR5VWp0MVFNUTh5YmpEVDlUVDlLUXNMRGpYZl93WUVydXBadVF0SFhaOHdXWERiWHY5VDJVcFB5azVGSERhV3RCbmJ50gHfAUFVX3lxTFBWSTN3aV8zUUY3Mk0weXNHR2I0N1pYSEc2amkwNU0weEJSM2l5bUJoNVExUHdjWEFIbG5hOWViaGRLMzlxUzFVQnYyZDdJZktQeEEtQ21HbndmNThUTjR6cG03VE85TUJTb1JORWRQXy1MMDhhb1oxRExnR2N6ckJJeXRWSDh1eDhIc3lYaktzLWR1cnotRE1mQ1lmTzhCaFFpVkdiRWtrRnNCV0RBTjFkNHZzc0tPWHhYSGphZDhtWHdJaFZPajROWUJTb1hKY2g4aEIyLWlLdGZzanhtelE?oc=5",
-     "title": "EUA pressionam líderes de Cuba a aceitar exílio sob ameaça de ação militar, diz jornal"
-    }
-   ],
-   "ids": [
-    "903f06f08995"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "EUA pressionam líderes de Cuba a aceitar exílio sob ameaça de ação militar, diz jornal",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "8d73599ea55b",
-   "title": "Tudo o que mudou no Copacabana Palace: edifício com 68 suítes, spa da Dior, restaurante italiano e mais; veja preços",
-   "link": "https://www.seudinheiro.com/2026/lifestyle/tudo-o-que-mudou-no-copacabana-palace-edificio-com-68-suites-spa-da-dior-restaurante-italiano-e-mais-veja-precos-sama/",
-   "published": "2026-12-11T19:30:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Seu Dinheiro",
-     "link": "https://www.seudinheiro.com/2026/lifestyle/tudo-o-que-mudou-no-copacabana-palace-edificio-com-68-suites-spa-da-dior-restaurante-italiano-e-mais-veja-precos-sama/",
-     "title": "Tudo o que mudou no Copacabana Palace: edifício com 68 suítes, spa da Dior, restaurante italiano e mais; veja preços"
-    }
-   ],
-   "ids": [
-    "8d73599ea55b"
-   ],
-   "snippet": "Após 19 meses de obras, hotel renova edifício histórico e amplia a oferta de suítes, gastronomia e experiências de luxo The post Tudo o que mudou no Copacabana Palace: edifício com 68 suítes, spa da Dior, restaurante italiano e mais; veja preços appeared first on Seu Dinheiro .",
-   "prescore": 2.8,
-   "headline": "Tudo o que mudou no Copacabana Palace: edifício com 68 suítes, spa da Dior, restaurante italiano e mais; veja preços",
-   "category": "empresas",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Após 19 meses de obras, hotel renova edifício histórico e amplia a oferta de suítes, gastronomia e experiências de luxo The post Tudo o que mudou no Copacabana Palace: edifício com 68 suítes, spa da Dior, restaurante italiano e mais; veja preços appeared first on Seu Dinheiro .",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "98cbad791159",
-   "title": "American Air Eyes First Airbus A350 Deal in Split Widebody Order",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjVGaXhlTS1wZHB0bUpEN3VRbkg0QWlYY2czUkRlSXpjRmdUTm5VVGxCSFpOUExpN3VadGJpbnkza2VSN3JpRGthaEdqaFhoM3NWbE1yUV84R1dlVDlONEtaY1M1bUxMNlJZZGtkMUZJM3dmMDJ2X0JlWWtBT2E2OFNNMzNNdWs3Y1RMUElTS0RKWUp3X2VuQkhoSGMwUWN5Z24tVldacGpSZGtuQUdjNHdrX08zZw?oc=5",
-   "published": "2026-12-11T19:28:43+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjVGaXhlTS1wZHB0bUpEN3VRbkg0QWlYY2czUkRlSXpjRmdUTm5VVGxCSFpOUExpN3VadGJpbnkza2VSN3JpRGthaEdqaFhoM3NWbE1yUV84R1dlVDlONEtaY1M1bUxMNlJZZGtkMUZJM3dmMDJ2X0JlWWtBT2E2OFNNMzNNdWs3Y1RMUElTS0RKWUp3X2VuQkhoSGMwUWN5Z24tVldacGpSZGtuQUdjNHdrX08zZw?oc=5",
-     "title": "American Air Eyes First Airbus A350 Deal in Split Widebody Order"
-    }
-   ],
-   "ids": [
-    "98cbad791159"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "American Air Eyes First Airbus A350 Deal in Split Widebody Order",
-   "category": "mna",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "bb458efcea4f",
-   "title": "Eisenkot promete ampliar efetivo militar de Israel e se reúne com Netanyahu",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQekF5dV9HazhPZmwyZGFKSUdMMkM1dHhSdnZaLVpjdVpWTkZ1SHBNTDloTVVOR3dUZHpIV1JnX2VQSVhGaEZUeVlNOVRGWG44M0hVMlRyS0hwRVFhYW9SREd5ZHZwbm93d0VmNFp5RzV2MXpvdmVmSm5oa0lQS3JjV3I4Ung0SW9CWklZRFBKc3lVUXVkNkd4cTZUWFBMRzNOX1ZRLUZCVFQxNkxuTm5mSkZXbHVncm5mLWQxRzluUlR4bmhDemFTONIB1wFBVV95cUxQZ1hYYWk0Q1hmTjNnM2JvbUswMkVTTGdITnBGeHl3Vlk2MHBaV0M2alBzZFlkUU9KYXpFMWZ4YVlhWjU4b0FXczQ5ZklDTjNRRFlsZ3hWTmNwRDZkNFZuZktsRkpkdlpCclRIMWxYMjFXX0Z5WWJXb1k0OHRkRkc5VzB4SWhBaDRKejZ5dEdySVJlSmg0d1dwUEJteEpLQWpuTXhSRUg0X2dxR0VPM2FWQ2RYb0xQdlcyczNzZDhBZVRUYktQSE1vUG1KenhkenpWdXdJMlJobw?oc=5",
-   "published": "2026-12-11T19:17:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQekF5dV9HazhPZmwyZGFKSUdMMkM1dHhSdnZaLVpjdVpWTkZ1SHBNTDloTVVOR3dUZHpIV1JnX2VQSVhGaEZUeVlNOVRGWG44M0hVMlRyS0hwRVFhYW9SREd5ZHZwbm93d0VmNFp5RzV2MXpvdmVmSm5oa0lQS3JjV3I4Ung0SW9CWklZRFBKc3lVUXVkNkd4cTZUWFBMRzNOX1ZRLUZCVFQxNkxuTm5mSkZXbHVncm5mLWQxRzluUlR4bmhDemFTONIB1wFBVV95cUxQZ1hYYWk0Q1hmTjNnM2JvbUswMkVTTGdITnBGeHl3Vlk2MHBaV0M2alBzZFlkUU9KYXpFMWZ4YVlhWjU4b0FXczQ5ZklDTjNRRFlsZ3hWTmNwRDZkNFZuZktsRkpkdlpCclRIMWxYMjFXX0Z5WWJXb1k0OHRkRkc5VzB4SWhBaDRKejZ5dEdySVJlSmg0d1dwUEJteEpLQWpuTXhSRUg0X2dxR0VPM2FWQ2RYb0xQdlcyczNzZDhBZVRUYktQSE1vUG1KenhkenpWdXdJMlJobw?oc=5",
-     "title": "Eisenkot promete ampliar efetivo militar de Israel e se reúne com Netanyahu"
-    }
-   ],
-   "ids": [
-    "bb458efcea4f"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Eisenkot promete ampliar efetivo militar de Israel e se reúne com Netanyahu",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
   }
  ],
  "sources": [
@@ -18714,14 +18717,14 @@
    "id": "folha-poder",
    "name": "Folha",
    "ok": true,
-   "count": 57,
+   "count": 58,
    "error": null
   },
   {
    "id": "folha-mundo",
    "name": "Folha",
    "ok": true,
-   "count": 42,
+   "count": 41,
    "error": null
   },
   {
@@ -18819,7 +18822,7 @@
    "id": "q-ecm-br",
    "name": "Radar Mercado de Capitais",
    "ok": true,
-   "count": 54,
+   "count": 53,
    "error": null
   },
   {
@@ -18841,7 +18844,7 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
+   "error": "do1: formato inesperado (334748 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
   },
   {
    "id": "bcb",
@@ -19061,7 +19064,7 @@
   },
   "cvm_through": "2026-12-10",
   "cvm_realtime": true,
-  "fetched_at": "2026-12-12T01:55",
+  "fetched_at": "2026-12-12T02:21",
   "complete": false,
   "v": 5
  },
@@ -19078,7 +19081,7 @@
    "name": "Diário Oficial (Cade)",
    "ok": false,
    "count": 0,
-   "error": "do1: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
+   "error": "do1: formato inesperado (334748 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js); do3: formato inesperado (334749 bytes; título: 'Imprensa Nacional'; scripts: __LOADABLE_REQUIRED_CHUNKS__,__LOADABLE_REQUIRED_CHUNKS___ext,barra-govbr-js)"
   },
   {
    "id": "bcb",
@@ -19089,11 +19092,11 @@
   }
  ],
  "stats": {
-  "raw": 1029,
-  "unique": 443,
+  "raw": 1028,
+  "unique": 439,
   "unique_all": 940,
   "sources_ok": 27,
   "sources_total": 27,
-  "seconds": 27.3
+  "seconds": 27.6
  }
 }
