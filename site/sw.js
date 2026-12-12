@@ -1,6 +1,6 @@
 /* Portal FPM — service worker: rede primeiro (o portal muda a cada hora) e, sem conexão, a última versão vista. */
-const CACHE = "fpm-v10";
-const SHELL = ["./", "index.html", "cias.html", "styles.css", "portal.css", "app.js", "cias.js", "assistente.js", "assistente.css", "menu.js", "manifest.webmanifest", "icons/icon-192.png?v=2"];
+const CACHE = "fpm-v11";
+const SHELL = ["./", "index.html", "cias.html", "styles.css", "portal.css", "app.js", "cias.js", "assistente.js", "assistente.css", "menu.js", "ui.js", "fonts/geist-latin-wght-normal.woff2", "fonts/geist-mono-latin-wght-normal.woff2", "fonts/newsreader-latin-opsz-normal.woff2", "manifest.webmanifest", "icons/icon-192.png?v=2"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).catch(() => {}));
