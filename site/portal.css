@@ -23,10 +23,10 @@
   --ink: #0e1116; --ink-2: #353b45; --muted: #69707c; --faint: #a6acb6;
   --sep: rgba(14, 17, 22, .09); --sep-strong: rgba(14, 17, 22, .16);
   --accent: #0e1116; --accent-ink: #ffffff; --accent-soft: rgba(14, 17, 22, .06);
-  --brand: #8f6a26; --brand-fill: #b08a3e; --brand-soft: rgba(176, 138, 62, .13); --brand-line: rgba(176, 138, 62, .45);
+  --brand: #7a5a1a; --brand-fill: #b08a3e; --brand-soft: rgba(176, 138, 62, .13); --brand-line: rgba(176, 138, 62, .45);
   --pos: #0f7a4f; --neg: #c0372c; --pos-soft: rgba(15, 122, 79, .1); --neg-soft: rgba(192, 55, 44, .09); --on-sem: #ffffff;
   --hot: var(--brand-fill); --warm: var(--ink); --mild: var(--muted); --cool: var(--faint);
-  --c-mna: #9a7226; --c-mercados: #17806a; --c-macro: #2f62b8; --c-politica: #8a4a9e; --c-internacional: #2b7f9e;
+  --c-mna: #7a5a1a; --c-mercados: #17806a; --c-macro: #2f62b8; --c-politica: #8a4a9e; --c-internacional: #2b7f9e;
   --c-empresas: #4a5361; --c-tech: #6753c7; --c-outros: #7b8290;
   --glass: rgba(243, 244, 246, .82); --side: rgba(243, 244, 246, .82);
   --shadow-1: 0 0 0 1px rgba(14, 17, 22, .05), 0 1px 2px rgba(14, 17, 22, .04), 0 6px 16px -10px rgba(14, 17, 22, .1);
@@ -198,7 +198,7 @@ kbd { background: var(--bg-elev); color: var(--muted); box-shadow: 0 0 0 1px var
 .chip { height: 32px; padding: 0 12px; border-radius: 999px; background: var(--bg-elev); box-shadow: var(--shadow-1); font-size: 13px; font-weight: 500; color: var(--ink-2); transition: background-color .15s ease, color .15s ease, transform .16s var(--ease-out); }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg-elev); box-shadow: none; }
 .chip .n { margin-left: 6px; font: 500 11px/1 var(--font-mono); color: var(--muted); opacity: 1; }
-.chip[aria-pressed="true"] .n { color: var(--brand-fill); }
+.chip[aria-pressed="true"] .n, .chip.on .n { color: inherit; opacity: .65; }
 .chip:active { transform: scale(.96); }
 @media (hover: hover) and (pointer: fine) {
   .chip:hover:not([aria-pressed="true"]) { background: var(--bg-2); color: var(--ink); }
@@ -257,7 +257,7 @@ kbd { background: var(--bg-elev); color: var(--muted); box-shadow: 0 0 0 1px var
 @media (prefers-reduced-motion: reduce) { .mn-pop, .mn-chev, .mn-trigger { transition: none; } .mn-pop { transform: none; } }
 
 /* ---------------------------------------------------------------- briefing */
-.main:has(#view-brief:not([hidden])) .page-head { margin: 36px 0 24px; }
+.main:has(#view-brief:not([hidden])) .page-head { margin: 44px 0 24px; }
 .brief-layout { grid-template-columns: minmax(0, 1fr) 392px; gap: 24px; }
 .brief-col { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
 .brief-aside { gap: 16px; }
@@ -754,4 +754,105 @@ th[aria-sort="ascending"] .th-sort::after { border-top-width: 0; border-bottom: 
   .brief > .widget-head, .brief > div:first-of-type { flex-wrap: wrap; gap: 8px 12px; }
   .brief-meta-row { flex-wrap: nowrap; }
   .brief-meta-row .muted { white-space: nowrap; }
+}
+
+/* ---------------------------------------------------------------- esperando os dados: o desenho da página em cinza, com um brilho que passa */
+.skel { background: linear-gradient(90deg, var(--fill-2) 0, var(--fill) 45%, var(--fill-2) 90%); background-size: 200% 100%; animation: shimmer 1.3s infinite linear; }
+.loading .market:empty::before { content: ""; display: block; height: 470px; border-radius: 10px; color: transparent;
+  background:
+    linear-gradient(90deg, transparent 0, color-mix(in srgb, var(--bg-elev) 55%, transparent) 50%, transparent 100%) 0 0 / 200% 100%,
+    repeating-linear-gradient(var(--bg-elev) 0 14px, var(--fill) 14px 26px, var(--bg-elev) 26px 52px);
+  animation: shimmer 1.3s infinite linear; }
+.loading .tldr .skel-li { padding: 14px 0; }
+@media (prefers-reduced-motion: reduce) { .skel, .loading .market:empty::before { animation: none; } }
+.side-nav:empty::before { content: ""; display: block; width: min(760px, 70vw); height: 30px; border-radius: 999px;
+  background: linear-gradient(90deg, var(--fill-2) 0, var(--fill) 45%, var(--fill-2) 90%) 0 0 / 200% 100%; animation: shimmer 1.3s infinite linear; margin-left: 10px; }
+
+/* ================================================================ acertos da revisão (12/12) */
+/* briefing: as editorias ficam na coluna principal, ao lado dos painéis, em duas colunas */
+.brief-editorias { margin-top: 8px; }
+.brief-col .brief-sections { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.brief-col .brief-sections > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+html.boot-other body.loading #view-brief { display: none; }
+
+/* base de deals: colunas com largura fixa, para a tabela nunca passar da folha */
+#view-base table.deals { table-layout: fixed; width: 100%; min-width: 0; }
+#view-base .deals th:nth-child(1) { width: 7%; } #view-base .deals th:nth-child(2) { width: 11%; } #view-base .deals th:nth-child(3) { width: 17%; }
+#view-base .deals th:nth-child(4) { width: 17%; } #view-base .deals th:nth-child(5) { width: 12%; } #view-base .deals th:nth-child(6) { width: 11%; }
+#view-base .deals th:nth-child(7) { width: 11%; } #view-base .deals th:nth-child(8) { width: 14%; }
+#view-base .deals td { overflow-wrap: anywhere; min-width: 0 !important; max-width: none !important; }
+#view-base .deals td.tl-cell { min-width: 0; max-width: none; }
+#view-base .deals .stage { white-space: normal; }
+#view-base .deals tr.none td { padding: 36px 22px; text-align: center; color: var(--muted); cursor: default; }
+#view-base .deals tr.none:hover td { background: none; }
+.more-row { display: flex; justify-content: center; margin-top: 16px; }
+/* o cabeçalho ordenável é clicável na célula inteira */
+.deals th:has(.th-sort) { padding: 0; }
+.th-sort { box-sizing: border-box; width: 100%; padding: 13px 16px 11px; }
+.deals th:first-child .th-sort { padding-left: 22px; }
+/* deals do dia: a linha abre a análise */
+#view-deals .deals tbody tr[data-dealrow] { cursor: pointer; }
+#view-deals .deals tbody tr:focus-visible { outline: 2px solid var(--brand-fill); outline-offset: -2px; }
+
+/* indicadores: quatro por linha, sem órfão */
+.stat-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+.fa textarea { resize: none; }
+
+/* menu em telas de 901 a 1400 px: itens mais justos, para caber sem rolar */
+@media (max-width: 1400px) and (min-width: 901px) {
+  .side-nav { gap: 0; }
+  .nav-item { padding: 0 9px; font-size: 13.5px; gap: 5px; }
+}
+@media (max-width: 1180px) and (min-width: 901px) {
+  .side-nav { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); }
+  .brief-col .brief-sections { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 1080px) { .stat-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+@media (max-width: 900px) {
+  /* o menu preso não deixa o texto de trás atravessar */
+  .sidebar { background: var(--bg); backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .side-nav { -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 24px), transparent); }
+  .nav-item { height: 40px; padding: 0 13px; }
+  .nav-ind { height: 40px; margin-top: -20px; }
+  .tb-btn { width: 40px; height: 40px; }
+  .listen-btn { height: 36px; }
+  .ref { padding: 7px 12px; }
+  .brief-headline { font-size: 26px; line-height: 1.14; }
+  .eyebrow-row { flex-wrap: wrap; gap: 8px 12px; }
+  .brief-meta-row { max-width: 100%; }
+  .brief-col .brief-sections { grid-template-columns: minmax(0, 1fr); }
+  .stat-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .week-grid { align-items: flex-start; }
+  .fa-index, .fa-cias { --fa-bottom: max(16px, env(safe-area-inset-bottom)); --fa-right: max(14px, env(safe-area-inset-right)); }
+  #view-base .filter-row .select-wrap { display: flex; }
+  #view-base .filter-row .select-wrap select { width: 100%; max-width: none; flex: 1; }
+  .deal-stage-row .muted { flex: 1 1 100%; }
+
+  /* base de deals no celular: cada deal vira um cartão (quem, o alvo, o valor e o estágio); o resto fica no painel */
+  #view-base .table-wrap { overflow: visible; background: none; box-shadow: none; border-radius: 0; }
+  #view-base table.deals, #view-base .deals tbody { display: block; }
+  #view-base .deals thead { display: none; }
+  #view-base .deals tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; margin-bottom: 10px; padding: 14px 16px; border-radius: 16px; background: var(--bg-elev); box-shadow: var(--shadow-1); }
+  #view-base .deals td { display: block; padding: 0 !important; border: 0; background: none !important; }
+  #view-base .deals td:nth-child(1) { grid-column: 2; grid-row: 1; text-align: right; }
+  #view-base .deals td:nth-child(2) { grid-column: 1; grid-row: 1; font: 500 11px/1.6 var(--font-mono); letter-spacing: .05em; text-transform: uppercase; color: var(--brand); }
+  #view-base .deals td:nth-child(3) { grid-column: 1 / -1; margin-top: 4px; font-size: 15.5px; font-weight: 600; letter-spacing: -.015em; }
+  #view-base .deals td:nth-child(4) { grid-column: 1 / -1; font-size: 14px; color: var(--ink-2); }
+  #view-base .deals td:nth-child(4)::before { content: "→ "; color: var(--brand-fill); }
+  #view-base .deals td:nth-child(5) { grid-column: 1; margin-top: 8px; font-size: 13.5px; align-self: center; }
+  #view-base .deals td:nth-child(6) { grid-column: 2; margin-top: 8px; align-self: center; text-align: right; }
+  #view-base .deals td:nth-child(7), #view-base .deals td:nth-child(8) { display: none; }
+  #view-base .deals .v-brl { display: inline; margin-left: 6px; }
+  #view-base .deals tbody tr.on { box-shadow: 0 0 0 1.5px var(--brand-fill); }
+  #view-base .deals tbody tr.on td:first-child { box-shadow: none; }
+  #view-base .deals tr.none { display: block; }
+}
+@media (max-width: 900px) {
+  /* manchete: rótulo e "Ouvir" na primeira linha; tempo de leitura embaixo */
+  .eyebrow-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px 12px; }
+  .brief-meta-row { display: contents; }
+  .brief-meta-row .muted { grid-column: 1 / -1; grid-row: 2; white-space: normal; }
+  .brief-meta-row .listen-btn { grid-column: 2; grid-row: 1; }
 }

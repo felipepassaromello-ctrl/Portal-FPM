@@ -739,9 +739,15 @@
     }
     const active = ["#base-q", "#base-geo", "#base-type", "#base-stage", "#base-period", "#base-value", "#base-sector"].some((id) => $(id).value);
     $("#base-clear").hidden = !active;
-    const rows = baseRows();
-    const withValue = rows.filter((d) => dealValueBrl(d.value) != null);
-    $("#base-count").textContent = `${rows.length} ${rows.length === 1 ? "deal" : "deals"} · ${withValue.length} com valor divulgado`;
+    const all = baseRows();
+    // a tabela mostra 100 deals por vez: 1.200 linhas de uma vez deixavam a página com dezenas de milhares de pixels
+    const sig = JSON.stringify([key, dir, ...["#base-q", "#base-geo", "#base-type", "#base-stage", "#base-period", "#base-value", "#base-sector", "#base-from", "#base-to"].map((id) => $(id).value)]);
+    if (sig !== state.baseSig) { state.baseSig = sig; state.baseLimit = 100; }
+    const rows = all.slice(0, state.baseLimit || 100);
+    $("#base-more").hidden = all.length <= rows.length;
+    $("#base-more-btn").textContent = `Mostrar mais ${Math.min(100, all.length - rows.length)} de ${all.length - rows.length} deals`;
+    const withValue = all.filter((d) => dealValueBrl(d.value) != null);
+    $("#base-count").textContent = `${all.length} ${all.length === 1 ? "deal" : "deals"} · ${withValue.length} com valor divulgado`;
     const valueCell = (d) => {
       const x = dealValueBrl(d.value);
       const conv = x != null && !/r\$/i.test(d.value || "");
@@ -750,7 +756,7 @@
     $("#base-body").innerHTML = rows.map((d) => `<tr data-deal="${esc(d.key)}" tabindex="0">
       <td>${esc(fmtDay(d.first_seen))}${(d.first_seen || "").slice(0, 4) !== (state.digest.date || "").slice(0, 4) ? `/${esc((d.first_seen || "").slice(2, 4))}` : ""}</td><td>${esc(d.type)}</td><td>${party(d.buyer)}</td><td>${party(d.target)}</td>
       <td>${valueCell(d)}</td><td><span class="stage">${esc(d.stage)}</span></td><td>${esc(d.sector)}</td>
-      <td class="tl-cell">${(d.timeline || []).map((t) => `<a href="${safeUrl(t.link)}" target="_blank" rel="noopener" title="${esc(t.headline)}">${esc(fmtDay(t.date))} · ${esc(t.stage)}</a>`).join("")}</td></tr>`).join("");
+      <td class="tl-cell">${(d.timeline || []).map((t) => `<a href="${safeUrl(t.link)}" target="_blank" rel="noopener" title="${esc(t.headline)}">${esc(fmtDay(t.date))} · ${esc(t.stage)}</a>`).join("")}</td></tr>`).join("") || `<tr class="none"><td colspan="8">Nenhum deal com esses filtros. <button class="link-btn" type="button" data-base-clear>Limpar filtros</button></td></tr>`;
   }
 
   // Painel do deal: a linha da tabela aberta de lado, com tudo o que a base sabe (valor, assessores, a linha do tempo
@@ -1503,7 +1509,7 @@
     }).join("");
     $("#deals-body").innerHTML = deals.map((i) => {
       const x = i.deal || {};
-      return `<tr>
+      return `<tr data-dealrow="${i.id}" tabindex="0">
         <td>${ring(i.importance, "sm")}</td>
         <td>${esc(x.type)}${br(i) ? "" : `<div class="muted small">exterior</div>`}</td><td>${ciaLinked(x.buyer)}</td><td>${ciaLinked(x.target)}</td>
         <td>${esc(x.value)}</td><td><span class="stage">${esc(x.stage)}</span>${i.update ? `<div class="muted small">antes: ${esc(i.update.from)} (${esc(fmtDay(i.update.date))})</div>` : ""}</td><td>${esc(x.sector)}</td>
@@ -1617,7 +1623,16 @@
     state.baseSort = state.baseSort.key === key ? { key, dir: -state.baseSort.dir } : { key, dir: key === "date" || key === "value" ? -1 : 1 };
     renderBase();
   });
+  const openDealRow = (e) => {
+    const tr = e.target.closest("tr[data-dealrow]");
+    if (!tr || e.target.closest("a, button") || String(getSelection()).trim()) return;
+    openReader(tr.dataset.dealrow, [...document.querySelectorAll("#deals-body tr[data-dealrow]")].map((r) => r.dataset.dealrow));
+  };
+  $("#deals-body").addEventListener("click", openDealRow);
+  $("#deals-body").addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.matches("tr[data-dealrow]")) openDealRow(e); });
+  $("#base-more-btn").onclick = () => { state.baseLimit = (state.baseLimit || 100) + 100; renderBase(); };
   $("#base-body").addEventListener("click", (e) => {
+    if (e.target.closest("[data-base-clear]")) return $("#base-clear").click();
     if (e.target.closest("a, button")) return; // links da linha (companhia, matéria) continuam links
     const tr = e.target.closest("tr[data-deal]");
     if (tr && !String(getSelection()).trim()) openDeal(tr.dataset.deal);

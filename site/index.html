@@ -104,6 +104,12 @@
       <main class="main">
         <div class="page-head">
           <h1 id="page-title" class="large-title">Briefing</h1>
+          <script>(() => {
+            const t = { feed: "Notícias", later: "Desde as 8h", agenda: "Agenda", deals: "Deals do dia", leads: "Leads", ofertas: "Ofertas públicas", base: "Base de deals", official: "Oficiais", sources: "Fontes" }[location.hash.slice(1)];
+            const h = new Date().getHours();
+            document.getElementById("page-title").textContent = t || (h >= 5 && h < 12 ? "Bom dia" : h >= 12 && h < 18 ? "Boa tarde" : "Boa noite") + ", Felipe";
+            if (t) document.documentElement.classList.add("boot-other");
+          })();</script>
           <div class="page-meta">
             <p id="dateline" class="dateline"><span class="skel skel-line" style="width:280px"></span></p>
             <!-- escolher a edição: o dia de hoje ou qualquer dia anterior -->
@@ -139,6 +145,10 @@
               <div class="widget-head"><h3 class="group-label">Desde as 8h</h3><button class="link-btn small" data-goto="later" type="button" id="brief-later-all">Ver todas</button></div>
               <ul id="brief-later" class="list-plain rows"></ul>
             </section>
+            <div class="section brief-editorias">
+              <div class="section-head"><h2 class="title-2">Por editoria</h2></div>
+              <div id="brief-sections" class="brief-sections"></div>
+            </div>
             </div>
 
             <aside class="brief-aside">
@@ -169,10 +179,6 @@
             </aside>
           </div>
 
-          <div class="section">
-            <div class="section-head"><h2 class="title-2">Por editoria</h2></div>
-            <div id="brief-sections" class="brief-sections"></div>
-          </div>
 
           <div class="split section">
             <div>
@@ -316,6 +322,7 @@
               <tbody id="base-body"></tbody>
             </table>
           </div>
+          <div id="base-more" class="more-row" hidden><button id="base-more-btn" class="btn" type="button"></button></div>
         </section>
 
         <!-- OFICIAIS -->

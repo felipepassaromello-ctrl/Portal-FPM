@@ -1,6 +1,6 @@
-/* Portal FPM, estrutura dos componentes. A linguagem visual (preto sobre branco, Hanken Grotesk, texto de cor cheia,
-   filetes cinza-claros, verde e vermelho só na variação dos mercados) está nos tokens abaixo e em portal.css, que
-   redesenha cada componente. O Mundo das companhias usa este arquivo com os valores antigos (ver o fim de mundo.css). */
+/* Portal FPM, estrutura dos componentes. A linguagem visual do portal ("grafite e latão": tokens, fontes e acabamento)
+   está em portal.css, que redefine os tokens abaixo e refina cada componente. Os valores deste arquivo são os da
+   linguagem anterior e continuam valendo só para o Mundo das companhias (ver o fim de mundo.css). */
 @font-face { font-family: "Hanken Grotesk"; font-weight: 100 900; font-display: swap; src: url("fonts/hanken-grotesk-latin-wght-normal.woff2") format("woff2"); }
 :root {
   /* preto sobre branco. Texto sempre de cor cheia: --ink-2 e --muted são a mesma tinta (a hierarquia vem de tamanho e
