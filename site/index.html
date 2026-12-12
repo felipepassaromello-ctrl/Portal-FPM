@@ -6,17 +6,18 @@
   <meta name="robots" content="noindex, nofollow, noarchive">
   <title>Portal FPM</title>
   <meta name="description" content="Briefing diário personalizado: M&A, mercados, política, macro e internacional.">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0f1113" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f3f4f6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
   <link rel="apple-touch-icon" href="icons/icon-180.png?v=2">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Portal FPM">
-  <link rel="preload" href="fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="portal.css">
-  <link rel="stylesheet" href="assistente.css">
+  <link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="portal.css?v=4">
+  <link rel="stylesheet" href="assistente.css?v=4">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23111'/><text x='16' y='20.5' font-family='-apple-system,Helvetica,Arial' font-size='10' font-weight='700' text-anchor='middle' fill='%23fff'>FPM</text></svg>">
   <script>
     // Tema escolhido à mão vale também para a barra de status do celular, que lê a cor do theme-color.
@@ -25,7 +26,7 @@
       if (t) r.dataset.theme = t; else delete r.dataset.theme;
       document.querySelectorAll('meta[name="theme-color"]').forEach((m) => {
         const dark = t ? t === "dark" : m.media.includes("dark");
-        m.content = dark ? "#0f1113" : "#ffffff";
+        m.content = dark ? "#0b0d10" : "#f3f4f6";
       });
     }
     try { fpmTheme(JSON.parse(localStorage.getItem("n1:theme"))); } catch {}
@@ -103,6 +104,12 @@
       <main class="main">
         <div class="page-head">
           <h1 id="page-title" class="large-title">Briefing</h1>
+          <script>(() => {
+            const t = { feed: "Notícias", later: "Desde as 8h", agenda: "Agenda", deals: "Deals do dia", leads: "Leads", ofertas: "Ofertas públicas", base: "Base de deals", official: "Oficiais", sources: "Fontes" }[location.hash.slice(1)];
+            const h = new Date().getHours();
+            document.getElementById("page-title").textContent = t || (h >= 5 && h < 12 ? "Bom dia" : h >= 12 && h < 18 ? "Boa tarde" : "Boa noite") + ", Felipe";
+            if (t) document.documentElement.classList.add("boot-other");
+          })();</script>
           <div class="page-meta">
             <p id="dateline" class="dateline"><span class="skel skel-line" style="width:280px"></span></p>
             <!-- escolher a edição: o dia de hoje ou qualquer dia anterior -->
@@ -138,6 +145,10 @@
               <div class="widget-head"><h3 class="group-label">Desde as 8h</h3><button class="link-btn small" data-goto="later" type="button" id="brief-later-all">Ver todas</button></div>
               <ul id="brief-later" class="list-plain rows"></ul>
             </section>
+            <div class="section brief-editorias">
+              <div class="section-head"><h2 class="title-2">Por editoria</h2></div>
+              <div id="brief-sections" class="brief-sections"></div>
+            </div>
             </div>
 
             <aside class="brief-aside">
@@ -168,10 +179,6 @@
             </aside>
           </div>
 
-          <div class="section">
-            <div class="section-head"><h2 class="title-2">Por editoria</h2></div>
-            <div id="brief-sections" class="brief-sections"></div>
-          </div>
 
           <div class="split section">
             <div>
@@ -223,6 +230,7 @@
 
         <!-- DEALS DO DIA -->
         <section id="view-deals" class="view" hidden>
+          <div id="deals-tombs" class="tombs" hidden></div>
           <p id="deals-count" class="count-line"></p>
           <div class="table-wrap">
             <table class="deals">
@@ -270,10 +278,14 @@
         <section id="view-base" class="view" hidden>
           <div id="base-summary"></div>
           <div class="filterbar">
+            <div class="filter-top">
             <label class="search-field">
-              <svg class="ic"><use href="#i-search"/></svg>
-              <input id="base-q" type="search" placeholder="Buscar comprador, alvo, setor, assessor" autocomplete="off">
-            </label>
+                <svg class="ic"><use href="#i-search"/></svg>
+                <input id="base-q" type="search" placeholder="Buscar comprador, alvo, setor, assessor" autocomplete="off">
+              </label>
+              <span id="base-count" class="count-line"></span>
+              <button id="base-export" class="btn btn-primary" type="button">Exportar para Excel</button>
+            </div>
             <div class="filter-row">
               <label class="select-wrap pill"><select id="base-geo" aria-label="Onde"><option value="">Brasil e exterior</option><option value="br">Só Brasil</option><option value="ex">Só exterior</option></select></label>
               <label class="select-wrap pill"><select id="base-type" aria-label="Tipo"><option value="">Todos os tipos</option></select></label>
@@ -294,9 +306,6 @@
                 <option value="value:-1">Maior valor</option><option value="value:1">Menor valor</option>
                 <option value="col" hidden>Pela coluna escolhida</option></select></label>
               <button id="base-clear" class="link-btn small" type="button" hidden>Limpar filtros</button>
-              <span class="spacer"></span>
-              <span id="base-count" class="muted small"></span>
-              <button id="base-export" class="btn btn-primary" type="button">Exportar para Excel</button>
             </div>
           </div>
           <div class="table-wrap">
@@ -313,6 +322,7 @@
               <tbody id="base-body"></tbody>
             </table>
           </div>
+          <div id="base-more" class="more-row" hidden><button id="base-more-btn" class="btn" type="button"></button></div>
         </section>
 
         <!-- OFICIAIS -->
@@ -408,6 +418,21 @@
   <!-- barra de abas (celular) -->
   <nav id="tabbar" class="tabbar" aria-label="Navegação"></nav>
 
+  <!-- painel do deal (Base de deals) -->
+  <dialog id="deal-panel" class="reader deal-panel" aria-label="Detalhes do deal">
+    <div class="reader-bar">
+      <div class="reader-nav">
+        <button class="tb-btn" data-deal-step="-1" type="button" title="Deal de cima (↑)" aria-label="Deal de cima"><svg class="ic"><use href="#i-up"/></svg></button>
+        <button class="tb-btn" data-deal-step="1" type="button" title="Deal de baixo (↓)" aria-label="Deal de baixo"><svg class="ic"><use href="#i-down"/></svg></button>
+        <span id="deal-pos" class="muted small"></span>
+      </div>
+      <div class="reader-actions">
+        <button class="tb-btn" data-deal-close type="button" title="Fechar (Esc)" aria-label="Fechar"><svg class="ic"><use href="#i-close"/></svg></button>
+      </div>
+    </div>
+    <div id="deal-body" class="reader-body" tabindex="-1"></div>
+  </dialog>
+
   <!-- leitor de notícia -->
   <dialog id="reader" class="reader" aria-label="Análise da notícia">
     <div class="reader-bar">
@@ -493,8 +518,9 @@
     <button id="lb-close" class="lb-btn" type="button" aria-label="Parar a leitura" title="Parar"><svg class="ic"><use href="#i-close"/></svg></button>
   </div>
   <div id="toast" class="toast" role="status" hidden></div>
-  <script src="app.js"></script>
-  <script src="menu.js"></script>
-  <script src="assistente.js"></script>
+  <script src="app.js?v=4"></script>
+  <script src="menu.js?v=4"></script>
+  <script src="ui.js?v=4"></script>
+  <script src="assistente.js?v=4"></script>
 </body>
 </html>
