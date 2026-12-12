@@ -48,6 +48,7 @@ O portal não pode ficar parado. Todo dia às 21h17 (Brasília), uma rotina do C
 
 ## Feito
 
+- 11/12 (noite) — Base de deals com o cabeçalho da tabela preso no topo (#139). Ao rolar pelos mais de 1.200 deals, o cabeçalho (Desde, Tipo, Comprador, Alvo, Valor...) fica logo abaixo do menu, e continua clicável para ordenar. Só no computador, onde a tabela cabe sem rolagem lateral. É o primeiro dos próximos passos de interação propostos ao Felipe em 10/12; os demais (busca e datas com o mesmo acabamento do menu, painel com o deal completo ao clicar, traço deslizante nas abas, esqueleto no carregamento) esperam o ok dele.
 - 10/12 (noite) — Base de deals: fusão repetida com lados invertidos e setores em famílias (#138).
   - Tesla/SpaceX e Afya/Yduqs apareciam 3 vezes cada na base, com comprador e alvo trocados ("Tesla -> SpaceX", "SpaceX -> Tesla", "Tesla / SpaceX -> SpaceX / Tesla"), e repetiam no topo ao ordenar por valor. Numa fusão os dois lados são iguais: agora a base junta fusões com as mesmas empresas, em qualquer ordem. Na base real foram exatamente esses 4 registros; a próxima coleta aplica sozinha.
   - O filtro de setor tinha 663 opções, uma para cada jeito que a análise escreve o setor ("Saúde", "Saúde / diagnóstico", "Pesquisa clínica / saúde"...). Agora são 16 famílias com a contagem (Tecnologia e IA, Financeiro, Consumo e varejo, Energia e saneamento, Saúde, Telecom e mídia...), pela primeira parte do nome. A busca continua achando o setor exato, e o Excel sai com a coluna "Família do setor".
