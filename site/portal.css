@@ -856,3 +856,6 @@ input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; a
   .brief-meta-row .muted { grid-column: 1 / -1; grid-row: 2; white-space: normal; }
   .brief-meta-row .listen-btn { grid-column: 2; grid-row: 1; }
 }
+/* o título fica na mesma altura no index e em companhias */
+body .main { padding-top: 0; }
+.cia-hero { margin-top: 28px; }
