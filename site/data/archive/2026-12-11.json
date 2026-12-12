@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:52:13.587664-03:00",
+ "generated_at": "2026-12-12T03:19:00.705709-03:00",
  "date": "2026-12-11",
  "window": {
   "start": "2026-12-10T08:00:00-03:00",
@@ -10,7 +10,7 @@
  "analysis": {
   "by": "rotina",
   "updated_at": "2026-12-11T08:18:28.844012-03:00",
-  "analyzed": 173
+  "analyzed": 171
  },
  "categories": {
   "mna": "M&A e Deals",
@@ -183,7 +183,7 @@
     5.004000186920166,
     4.936999797821045,
     4.928999900817871,
-    4.883000373840332
+    4.882999897003174
    ]
   },
   {
@@ -218,13 +218,13 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "unit": "US$",
-   "price": 47505.65,
-   "change_pct": 1.3418650368566487,
+   "price": 47557.44,
+   "change_pct": 1.4523465309580486,
    "spark": [
     47297.51953125,
     50420.12890625,
     46876.62890625,
-    47505.6484375
+    47557.44140625
    ]
   }
  ],
@@ -629,6 +629,62 @@
     "buyer": "Constellation",
     "target": "Foresea",
     "value": "não divulgado",
+    "stage": "Anunciado",
+    "sector": "Óleo e gás (perfuração offshore)",
+    "advisors": "não divulgado"
+   },
+   "lead": {
+    "signal": "IPO",
+    "company": "Constellation / Foresea (empresa combinada)",
+    "counterparty": "não divulgado",
+    "advisors": "não divulgado",
+    "why": "A Reuters aponta que a empresa combinada mira uma listagem nos EUA. Isso abre trabalho de estruturação societária, registro e fechamento da fusão para escritórios com prática em mercado de capitais e M&A."
+   },
+   "ai": true,
+   "dup_of": "89b71f36ecae"
+  },
+  {
+   "id": "594de9b9b8de",
+   "title": "Constellation and Foresea All-Share Merger to Create Third-Largest Offshore Floater Drilling Contractor - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQmdRSU5UMXlnVVdwSU5sTWNNNUJpckVaZGRYeVVwTUc1VjlIbkhnVURjVlZuVFZjdkduc1lwV2EwYno0ZUlES1Z0Y2ZqNW5TWFRTT3hrSktpRmVEc2U5cF9wOU5yanlWVXprSzNmNG5FS3VzUDk1RHF1aDNGSTM2U3ktUzVZNXkxdkNWVHdlYWttOVoyZS1jQXNfT3VkTC1DY1M3M2xLZXE3Yk9sNWV3YkNFLUY5eEg5ZXprR1FzeUNYU2lDaXlHWEdFQ2picWZadGtGdC1TR2d2MXdDN0tySnB0a0F3Y2JVWVR3?oc=5",
+   "published": "2026-12-10T17:02:05+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "IndexBox",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQmdRSU5UMXlnVVdwSU5sTWNNNUJpckVaZGRYeVVwTUc1VjlIbkhnVURjVlZuVFZjdkduc1lwV2EwYno0ZUlES1Z0Y2ZqNW5TWFRTT3hrSktpRmVEc2U5cF9wOU5yanlWVXprSzNmNG5FS3VzUDk1RHF1aDNGSTM2U3ktUzVZNXkxdkNWVHdlYWttOVoyZS1jQXNfT3VkTC1DY1M3M2xLZXE3Yk9sNWV3YkNFLUY5eEg5ZXprR1FzeUNYU2lDaXlHWEdFQ2picWZadGtGdC1TR2d2MXdDN0tySnB0a0F3Y2JVWVR3?oc=5",
+     "title": "Constellation and Foresea All-Share Merger to Create Third-Largest Offshore Floater Drilling Contractor - News and Statistics"
+    }
+   ],
+   "ids": [
+    "594de9b9b8de"
+   ],
+   "snippet": "",
+   "prescore": 5.2,
+   "headline": "Constellation e Foresea fecham fusão por troca de ações e criam a terceira maior perfuradora flutuante",
+   "category": "mna",
+   "importance": 8,
+   "importance_reason": "Detalha que a operação é toda em ações.",
+   "summary": "A IndexBox descreve a operação como fusão totalmente em ações entre Constellation e Foresea, criando a terceira maior contratada de perfuração offshore flutuante.",
+   "involves": "Constellation, Foresea, setor de perfuração offshore",
+   "interpretation": "A estrutura all-share indica ausência de pagamento em caixa e preserva a liquidez das duas empresas. A relação de troca não aparece no título.",
+   "impact": "Acionistas das duas empresas passam a dividir a empresa combinada. Sem desembolso de caixa, a alavancagem depende do endividamento já existente.",
+   "sentiment": "positivo",
+   "entities": [
+    "Constellation",
+    "Foresea"
+   ],
+   "tags": [
+    "fusão",
+    "all-share",
+    "offshore"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Fusão",
+    "buyer": "Constellation",
+    "target": "Foresea",
+    "value": "não divulgado (troca de ações)",
     "stage": "Anunciado",
     "sector": "Óleo e gás (perfuração offshore)",
     "advisors": "não divulgado"
@@ -3264,54 +3320,6 @@
    "ai": true
   },
   {
-   "id": "1693f67805ba",
-   "title": "Renault e Geely assinam acordo para distribuir veículos no Brasil, Argentina e Coreia do Sul",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3FLalpqdFRKNGNpd2diMDVnandsRVVDcGkxUE52c3ItTlYzTWtZLTd5WFo1V0tKOURzNXY1R2d5djFTMXJydWJDZ2VvV1FnaTRtQ2hCblRkSGJfMnM0UUNpdHBzaC1WMkZOc0w2ZjNDa2FVYmx0cTE5TDVaYnVQYV9JUE1VWm5BWG5peDdHZTRuaUFSNThPU0dCMDh1RldWVHZvbERrSFNWMVdKRURLdzBzMXdnWWtaZ1l1QUt3NDBLSDhCYW13cC1sZ09vUXcxZ0dJRUlmY1pLMVN2cUdtZjhaVdIB8gFBVV95cUxOa01nV0k0eXdhclNFVlRSdnFpODlyMWlUb3BkNmdFR0xoOG1oNzV6d21tX2pTa3l4aFBRM0JMb19JME1ERnF3Vi0wRXhHUFR1MFduWkZBOHU4VjF4cHRNM0hhVGJqZExMRFNIMldOQk5zVVZDOW5WMUI0RTdPcWluSmc2Tnk4NlU1X09vRXRxTzJpMWlQRjQ0WTRBSFJ4UzBKbVE0QjBLY1BLQ3Y0X3lCekplMG1QM2J0YXZuV3hpcndSTF9paVZHOFMycTUwM0stc242My1scXBnd1ZpTDZfV0VxT1NETC1qd2M4U0VtVVZlQQ?oc=5",
-   "published": "2026-12-10T12:36:52+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3FLalpqdFRKNGNpd2diMDVnandsRVVDcGkxUE52c3ItTlYzTWtZLTd5WFo1V0tKOURzNXY1R2d5djFTMXJydWJDZ2VvV1FnaTRtQ2hCblRkSGJfMnM0UUNpdHBzaC1WMkZOc0w2ZjNDa2FVYmx0cTE5TDVaYnVQYV9JUE1VWm5BWG5peDdHZTRuaUFSNThPU0dCMDh1RldWVHZvbERrSFNWMVdKRURLdzBzMXdnWWtaZ1l1QUt3NDBLSDhCYW13cC1sZ09vUXcxZ0dJRUlmY1pLMVN2cUdtZjhaVdIB8gFBVV95cUxOa01nV0k0eXdhclNFVlRSdnFpODlyMWlUb3BkNmdFR0xoOG1oNzV6d21tX2pTa3l4aFBRM0JMb19JME1ERnF3Vi0wRXhHUFR1MFduWkZBOHU4VjF4cHRNM0hhVGJqZExMRFNIMldOQk5zVVZDOW5WMUI0RTdPcWluSmc2Tnk4NlU1X09vRXRxTzJpMWlQRjQ0WTRBSFJ4UzBKbVE0QjBLY1BLQ3Y0X3lCekplMG1QM2J0YXZuV3hpcndSTF9paVZHOFMycTUwM0stc242My1scXBnd1ZpTDZfV0VxT1NETC1qd2M4U0VtVVZlQQ?oc=5",
-     "title": "Renault e Geely assinam acordo para distribuir veículos no Brasil, Argentina e Coreia do Sul"
-    }
-   ],
-   "ids": [
-    "1693f67805ba"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Renault e Geely assinam acordo para distribuir veículos no Brasil, Argentina e Coreia do Sul",
-   "category": "mna",
-   "importance": 6,
-   "importance_reason": "Parceria entre montadoras com foco no Brasil, em linha com a presença chinesa no setor.",
-   "summary": "Renault e Geely assinaram acordo para distribuir veículos no Brasil, na Argentina e na Coreia do Sul. Valores e prazos não foram divulgados.",
-   "involves": "Renault, Geely, mercados do Brasil, Argentina e Coreia do Sul.",
-   "interpretation": "Aprofunda a parceria; conecta-se ao movimento chinês no Brasil, como os kits CKD.",
-   "impact": "Amplia a oferta da Geely no Brasil e usa a rede da Renault.",
-   "sentiment": "positivo",
-   "entities": [
-    "Renault",
-    "Geely"
-   ],
-   "tags": [
-    "Renault",
-    "Geely",
-    "automotivo"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Joint venture",
-    "buyer": "Geely",
-    "target": "Distribuição de veículos (Brasil, Argentina e Coreia do Sul)",
-    "value": "não divulgado",
-    "stage": "Anunciado",
-    "sector": "Automotivo",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
    "id": "af5fc2b1ab5a",
    "title": "TSMC tem US$ 17 bilhões de receita líquida em novembro, alta anual de 63,5%",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeXZrQ1JhMWdhUFpXay1oRzN3NlN4RS14cWQ3OG5zUUtfcDdWaE8yS0xPMHZzU09YSWJTYktXTW9FbXVDVy1GaU1HVG1qZTZ5dlE0N1N6eUZvZnJERGMxRERyZ0tHdjZacmc1UFFYWWdkR0o0TVRmQmpiQ1pHcElFYWdpMlI2Z2E2NHlPV2NQS3k0MFZyUFY2RUFvc3RPMzdjQUE0NEVvUFVXdDB1WlZWcktoX04yQkNiQXRuc2tkMzVwNXFES0xkVmItU19yTlllUnfSAeABQVVfeXFMTkVDNkRJUXZQT0M4TVFXMWNNSENQQUFCLXBXUmN6V3J6a2FxYjhEZ3VHY082V3pMaE1WUzBpcVpJVC03ZVRFUl9OVFlIRU1jRS1LZXNHMHhjbXpoNnFnY3MtekxpekZYNExEMWRUQU9HVGFiMVBwUlNJdVdJNDYtWjhmVTZQMl9oNWNEbzJYQnEzT1Jib1o4UUIyX0c1TmlYS2FWQ2pLd3pJMnZxTnJBS09NM3QyT2hxZnpfR3ZLQ2VMV2ZleGtpVjdvMklPay10bHRkMWJSUTZaSlZtUTd4eGU?oc=5",
@@ -3505,6 +3513,66 @@
    "is_deal": false,
    "deal": null,
    "ai": false
+  },
+  {
+   "id": "f08f49755913",
+   "title": "Helius Minerals says Brazil acquisition process delayed but ongoing",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVRVNHAxSFJKV1hBNW44RjZGbWpmcHg1MjMyWmRFTmlLM0ZsREk1VkZZLURQTnlTeFVRbnNQZ2VlMUs2RWF2X3RFRE42TTFBdE9ZREJac0xaNGhzWWUzVW1felh5bTR2bjktRkZNb1dXUGxRZkdqbHFUOUV1VGNadnVDbTFHQ2dOcEQwWkJnWjhwZ2ZPeS1id3FabkhQMGpEWkFpVTRMdXVPOEVEbWU2VmcybVBuM3NNZHpnT0FHckg1dw?oc=5",
+   "published": "2026-12-10T12:17:29+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVRVNHAxSFJKV1hBNW44RjZGbWpmcHg1MjMyWmRFTmlLM0ZsREk1VkZZLURQTnlTeFVRbnNQZ2VlMUs2RWF2X3RFRE42TTFBdE9ZREJac0xaNGhzWWUzVW1felh5bTR2bjktRkZNb1dXUGxRZkdqbHFUOUV1VGNadnVDbTFHQ2dOcEQwWkJnWjhwZ2ZPeS1id3FabkhQMGpEWkFpVTRMdXVPOEVEbWU2VmcybVBuM3NNZHpnT0FHckg1dw?oc=5",
+     "title": "Helius Minerals says Brazil acquisition process delayed but ongoing"
+    },
+    {
+     "source": "Investing.com India",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZHVhakVFaDktWGl0QVowTVpkellDSkg1ZkVzcFF0QWhRamhlUF81Z0ViUWd6aHBtdHd0Y0NhS1RKT2tKUktkeWhuQkd1TG0wQXctZjhOVW92NkxlTU1lalBXQVRJWkZTZXk2V2NlN3Z5LXdTdC11WFh0R2NUMHRMcFJCZGhDRWVXX1VlMmxKeDNzZHczODZQcE9EQWJDOUVuVmpFY09WTGFuY1dhY2EtRGFiMjNtLUxLMUJleE56WkpKQXFxbm1F?oc=5",
+     "title": "Helius Minerals says Brazil acquisition process delayed but ongoing By Investing.com"
+    }
+   ],
+   "ids": [
+    "f08f49755913",
+    "1df552aaa3a0"
+   ],
+   "snippet": "",
+   "prescore": 6.7,
+   "headline": "Helius Minerals diz que aquisição no Brasil está atrasada, mas segue em andamento",
+   "category": "mna",
+   "importance": 5,
+   "importance_reason": "Deal de ativo de ouro no Brasil de empresa de pequeno porte, com atraso.",
+   "summary": "A Helius Minerals informou que o processo de aquisição de seu ativo no Brasil está atrasado, mas continua em andamento. O título não traz valores.",
+   "involves": "Helius Minerals, projeto no Brasil (Serra Pelada)",
+   "interpretation": "O atraso é um sinal de cautela: pode envolver licenças, aprovação regulatória ou financiamento. Não há data nova divulgada no título.",
+   "impact": "Impacto limitado ao mercado; relevante para quem acompanha mineração de ouro e o histórico do garimpo de Serra Pelada.",
+   "sentiment": "neutro",
+   "entities": [
+    "Helius Minerals"
+   ],
+   "tags": [
+    "mineração",
+    "ouro",
+    "atraso"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Aquisição",
+    "buyer": "Helius Minerals",
+    "target": "Projeto Serra Pelada",
+    "value": "não divulgado",
+    "stage": "Em negociação",
+    "sector": "Mineração (ouro)",
+    "advisors": "não divulgado"
+   },
+   "lead": {
+    "signal": "Aquisição",
+    "company": "Projeto Serra Pelada",
+    "counterparty": "Helius Minerals",
+    "advisors": "não divulgado",
+    "why": "Aquisição de ativo mineral no Pará ainda em andamento e atrasada. Há espaço para assessoria jurídica em due diligence, direitos minerários e autorizações."
+   },
+   "ai": true
   },
   {
    "id": "a9ebeb4d00c7",
@@ -3806,60 +3874,6 @@
    },
    "ai": true,
    "dup_of": "ea5074a1fbd1"
-  },
-  {
-   "id": "f08f49755913",
-   "title": "Helius Minerals says Brazil acquisition process delayed but ongoing",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVRVNHAxSFJKV1hBNW44RjZGbWpmcHg1MjMyWmRFTmlLM0ZsREk1VkZZLURQTnlTeFVRbnNQZ2VlMUs2RWF2X3RFRE42TTFBdE9ZREJac0xaNGhzWWUzVW1felh5bTR2bjktRkZNb1dXUGxRZkdqbHFUOUV1VGNadnVDbTFHQ2dOcEQwWkJnWjhwZ2ZPeS1id3FabkhQMGpEWkFpVTRMdXVPOEVEbWU2VmcybVBuM3NNZHpnT0FHckg1dw?oc=5",
-   "published": "2026-12-10T12:46:37+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVRVNHAxSFJKV1hBNW44RjZGbWpmcHg1MjMyWmRFTmlLM0ZsREk1VkZZLURQTnlTeFVRbnNQZ2VlMUs2RWF2X3RFRE42TTFBdE9ZREJac0xaNGhzWWUzVW1felh5bTR2bjktRkZNb1dXUGxRZkdqbHFUOUV1VGNadnVDbTFHQ2dOcEQwWkJnWjhwZ2ZPeS1id3FabkhQMGpEWkFpVTRMdXVPOEVEbWU2VmcybVBuM3NNZHpnT0FHckg1dw?oc=5",
-     "title": "Helius Minerals says Brazil acquisition process delayed but ongoing"
-    }
-   ],
-   "ids": [
-    "f08f49755913"
-   ],
-   "snippet": "",
-   "prescore": 5.2,
-   "headline": "Helius Minerals diz que aquisição no Brasil está atrasada, mas segue em andamento",
-   "category": "mna",
-   "importance": 5,
-   "importance_reason": "Deal de ativo de ouro no Brasil de empresa de pequeno porte, com atraso.",
-   "summary": "A Helius Minerals informou que o processo de aquisição de seu ativo no Brasil está atrasado, mas continua em andamento. O título não traz valores.",
-   "involves": "Helius Minerals, projeto no Brasil (Serra Pelada)",
-   "interpretation": "O atraso é um sinal de cautela: pode envolver licenças, aprovação regulatória ou financiamento. Não há data nova divulgada no título.",
-   "impact": "Impacto limitado ao mercado; relevante para quem acompanha mineração de ouro e o histórico do garimpo de Serra Pelada.",
-   "sentiment": "neutro",
-   "entities": [
-    "Helius Minerals"
-   ],
-   "tags": [
-    "mineração",
-    "ouro",
-    "atraso"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Helius Minerals",
-    "target": "Projeto Serra Pelada",
-    "value": "não divulgado",
-    "stage": "Em negociação",
-    "sector": "Mineração (ouro)",
-    "advisors": "não divulgado"
-   },
-   "lead": {
-    "signal": "Aquisição",
-    "company": "Projeto Serra Pelada",
-    "counterparty": "Helius Minerals",
-    "advisors": "não divulgado",
-    "why": "Aquisição de ativo mineral no Pará ainda em andamento e atrasada. Há espaço para assessoria jurídica em due diligence, direitos minerários e autorizações."
-   },
-   "ai": true
   },
   {
    "id": "ef7f01972aa9",
@@ -6133,46 +6147,6 @@
    "ai": true
   },
   {
-   "id": "823c42f9b240",
-   "title": "Exclusive | Democratic Lawmakers Seek to Ban Private Equity Ownership of Veterinary Practices",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUxkV24yZ3owNm1YajVUMXhhTHAzSnpCZHhqcFRBd0p4Zk1FZHBiQ0w0RzFndVoyRmxvUDNwTW5EU3NJWXZ1RUYxN2ptcGdxUnBScFR0OHFfVzdTWnkxazVxaXN3ZE14QU5yRmZJSTJuUjNkN1g5ZTBEYnR1cENQcm9CTTgxcnJKc19FTUdpOWo5WmUxaXdjZ0FOYy00c3g1MV9Gb3FhY1M5N0tDTG9wVDFFYklRRndyS3RMMXRLUUtiRzAyUG9kTQ?oc=5",
-   "published": "2026-12-10T12:00:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUxkV24yZ3owNm1YajVUMXhhTHAzSnpCZHhqcFRBd0p4Zk1FZHBiQ0w0RzFndVoyRmxvUDNwTW5EU3NJWXZ1RUYxN2ptcGdxUnBScFR0OHFfVzdTWnkxazVxaXN3ZE14QU5yRmZJSTJuUjNkN1g5ZTBEYnR1cENQcm9CTTgxcnJKc19FTUdpOWo5WmUxaXdjZ0FOYy00c3g1MV9Gb3FhY1M5N0tDTG9wVDFFYklRRndyS3RMMXRLUUtiRzAyUG9kTQ?oc=5",
-     "title": "Exclusive | Democratic Lawmakers Seek to Ban Private Equity Ownership of Veterinary Practices"
-    }
-   ],
-   "ids": [
-    "823c42f9b240"
-   ],
-   "snippet": "",
-   "prescore": 5.6,
-   "headline": "Democratas buscam proibir private equity em clínicas veterinárias",
-   "category": "politica",
-   "importance": 3,
-   "importance_reason": "Risco regulatório para PE nos EUA, sem efeito no Brasil.",
-   "summary": "Parlamentares democratas buscam proibir que fundos de private equity sejam donos de clínicas veterinárias, segundo o WSJ.",
-   "involves": "Parlamentares democratas, private equity.",
-   "interpretation": "Pauta política contra consolidação por PE.",
-   "impact": "Pode reduzir apetite por roll-ups veterinários nos EUA.",
-   "sentiment": "negativo",
-   "entities": [
-    "Democratas",
-    "WSJ"
-   ],
-   "tags": [
-    "private equity",
-    "regulação",
-    "veterinária"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "be6c704ae7c2",
    "title": "SpaceNow ao vivo (10/12): Ibovespa, dólar, bolsas e cripto hoje",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nQWZWMGszbi0wcVFsVFF4UXBfcE51LWV5ekx0cWZmaEhYZlpxZHB0VGp5d3B6WTNPNHdrRGpkMmVPZWZWQ2ViZWZSTTJJTVQzaHh1cWplbGh5anB2aWZZTUc5aVpQXzNHQTZFSEZTR0w3Rmdodnc?oc=5",
@@ -6264,39 +6238,6 @@
    "snippet": "",
    "prescore": 5.2,
    "headline": "Brazil warns of retaliatory measures if EU blocks MMG's acquisition of Anglo American's nickel business",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "73e388c5e513",
-   "title": "Helius Updates Serra Pelada Acquisition Process",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZUpiV0F1WVAtTE1PNGtmUnEtYm9PLUdJX09tUVJ4SmtEM0FqQ3M5UDhwNU1Lb29yMEFGRkxhTG90Y1laUU5XcV9YMzJJNi1zZVl4S1BMcHN3ckRmOHNEUU0wcTZTSDBiOXJ2RkwxSVY4bzl5TW0zMThUTndUeFZ6V2tiMGhWUWl6YjdtVjc0aVdEc01NSEt4ZmZ0VDBrYTlY?oc=5",
-   "published": "2026-12-11T04:47:01+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "TipRanks",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZUpiV0F1WVAtTE1PNGtmUnEtYm9PLUdJX09tUVJ4SmtEM0FqQ3M5UDhwNU1Lb29yMEFGRkxhTG90Y1laUU5XcV9YMzJJNi1zZVl4S1BMcHN3ckRmOHNEUU0wcTZTSDBiOXJ2RkwxSVY4bzl5TW0zMThUTndUeFZ6V2tiMGhWUWl6YjdtVjc0aVdEc01NSEt4ZmZ0VDBrYTlY?oc=5",
-     "title": "Helius Updates Serra Pelada Acquisition Process"
-    }
-   ],
-   "ids": [
-    "73e388c5e513"
-   ],
-   "snippet": "",
-   "prescore": 5.2,
-   "headline": "Helius Updates Serra Pelada Acquisition Process",
    "category": "mna",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -7360,44 +7301,6 @@
    "ai": true
   },
   {
-   "id": "9ea267472bf8",
-   "title": "Who Is Gadi Eisenkot? Meet the Man Who Unseated Israel’s Longest-Serving Leader",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR1NNbVFVdGs2Z1otWDlfYXd2czk4UXJqaERiX1d5RmlRM252UEtTVW1hVl8xMUNYbVFTZFNXblZTV1RPV0VxVUZ3RzRycjZ3RkRaTDdLM241X20yMHVCQVA1OVFWX3hqMHFBVUhwYjRjSV9pb1gyZmhCMndkVHFUaTFRQ3RhZnN0WjA0X0pBV3VEUGpMOURKQlFrWGxfWkU?oc=5",
-   "published": "2026-12-10T21:18:00+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Wall Street Journal",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR1NNbVFVdGs2Z1otWDlfYXd2czk4UXJqaERiX1d5RmlRM252UEtTVW1hVl8xMUNYbVFTZFNXblZTV1RPV0VxVUZ3RzRycjZ3RkRaTDdLM241X20yMHVCQVA1OVFWX3hqMHFBVUhwYjRjSV9pb1gyZmhCMndkVHFUaTFRQ3RhZnN0WjA0X0pBV3VEUGpMOURKQlFrWGxfWkU?oc=5",
-     "title": "Who Is Gadi Eisenkot? Meet the Man Who Unseated Israel’s Longest-Serving Leader"
-    }
-   ],
-   "ids": [
-    "9ea267472bf8"
-   ],
-   "snippet": "",
-   "prescore": 2.6,
-   "headline": "Quem é Gadi Eisenkot, o homem que derrubou o líder mais longevo de Israel",
-   "category": "internacional",
-   "importance": 3,
-   "importance_reason": "Perfil.",
-   "summary": "O WSJ traça perfil de Eisenkot, que tirou Netanyahu do poder.",
-   "involves": "Gadi Eisenkot",
-   "interpretation": "Contexto.",
-   "impact": "Sem efeito direto.",
-   "sentiment": "neutro",
-   "entities": [
-    "Eisenkot"
-   ],
-   "tags": [
-    "Israel",
-    "perfil"
-   ],
-   "is_deal": false,
-   "deal": null,
-   "ai": true
-  },
-  {
    "id": "2db240edc9b4",
    "title": "Poll on next UN leader delayed as Britain holds firm against UAE, sources say",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaVB6TmR3bkFPWU1QMDFFdWU3MVU4QnJOd2hBbHRwV1JYUEUyb1NIWnZ5QmF0UWloTkdfR0tCSXh3NTlhRHhpR1dMNzJsTW1ZUTYxUFdmb1hVVnhSaXVua2J2RzVYX1RTRW40Q1ZoSEwxbjBuRjZTYVBDemlNNklDT1dDLXJ5VHVSWUpLS2NoWl9zakdyWVQtcGRJQWp4NlhUSXBrUkdoNEdDdHFMX2JfOXVWSWw0Z2ZwYnJSa0ZZOUVRNy1R?oc=5",
@@ -7841,39 +7744,6 @@
    "is_deal": false,
    "deal": null,
    "ai": true
-  },
-  {
-   "id": "d80ba10255a3",
-   "title": "Lula terá de liderar a mudança e deixar de distribuir benesses; será um desafio",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOanpVbnEzSnU4VWNhWWhKTzdkRzBiZ3g1RmJEdmhvMjV1WDRjNDhid1h1RmNTeEtHZ0Z3NVRUMXhnREVEYlZkSkhpRGp2eEM3OXNSYkFrMzl1QlJLNm91Ykt4UllqLXhXZ25vczRBNEZwMFBuamxJREZMQmVTellnZHdNXzRfNlBDV1Y1cFpzd3A5M3J3cjUyMjdmWnpvWE90ZHFnUk5raFFlb09iT0hvWGJvRnJpNlJkVVhibkJLU2w2dXFyU0cyYlhWWdIB0AFBVV95cUxPamw1cDBtRHN5WTF5VDVaQlZGMG1ESUg4RGlYdV9PdWcyMnQ1dWktSjU0LTVXX18xOFhHZWhOWTFkVmMxczJaaG1aRTdQa21hbEE1enB1c1ZaTE9xSnVfQ1ZtbTNUQ2g2MlJYcFdfSEpBNHM1NENxLVBGY2MzY3pnUUpWRmZfekgtbjN4LTBBcGM1SnJ1U1NRbWNONU5MS3ZzT2ExV3B6NWc2OXRkX0Z5RXRESG5mVGppOTctNjN6eUtnTWlhbVcxUWZGRGxobzI1?oc=5",
-   "published": "2026-12-11T01:00:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOanpVbnEzSnU4VWNhWWhKTzdkRzBiZ3g1RmJEdmhvMjV1WDRjNDhid1h1RmNTeEtHZ0Z3NVRUMXhnREVEYlZkSkhpRGp2eEM3OXNSYkFrMzl1QlJLNm91Ykt4UllqLXhXZ25vczRBNEZwMFBuamxJREZMQmVTellnZHdNXzRfNlBDV1Y1cFpzd3A5M3J3cjUyMjdmWnpvWE90ZHFnUk5raFFlb09iT0hvWGJvRnJpNlJkVVhibkJLU2w2dXFyU0cyYlhWWdIB0AFBVV95cUxPamw1cDBtRHN5WTF5VDVaQlZGMG1ESUg4RGlYdV9PdWcyMnQ1dWktSjU0LTVXX18xOFhHZWhOWTFkVmMxczJaaG1aRTdQa21hbEE1enB1c1ZaTE9xSnVfQ1ZtbTNUQ2g2MlJYcFdfSEpBNHM1NENxLVBGY2MzY3pnUUpWRmZfekgtbjN4LTBBcGM1SnJ1U1NRbWNONU5MS3ZzT2ExV3B6NWc2OXRkX0Z5RXRESG5mVGppOTctNjN6eUtnTWlhbVcxUWZGRGxobzI1?oc=5",
-     "title": "Lula terá de liderar a mudança e deixar de distribuir benesses; será um desafio"
-    }
-   ],
-   "ids": [
-    "d80ba10255a3"
-   ],
-   "snippet": "",
-   "prescore": 3.2,
-   "headline": "Lula terá de liderar a mudança e deixar de distribuir benesses; será um desafio",
-   "category": "politica",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
   },
   {
    "id": "d8400f6dfb66",
@@ -9231,6 +9101,39 @@
    "ai": false
   },
   {
+   "id": "9118cc20f552",
+   "title": "Citigroup injects $2.4 billion to expand India operations, Bloomberg News reports",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZkhBalh6N3hDVVhqUHZtcEc5QlFDVkNvUEtNVjVhVmZ4RVNQTzJ4ZFV4UDFneVJWcUx5elJZM3NEa25nLXVjVFVZNTJNU0xOb0tNSlJsNHRuLUpGNnJabHFNNzRkUGMybWs3QXBKanB6UVBIZmFYLUxPV1JHVnV4ZFhubUhrTi1MblFGQWJ2NmZ2ZE1hamdVSS1QWTVCNzhJV3VjOXJhQU51TFFrR19lN3Fzc2xabW8?oc=5",
+   "published": "2026-12-11T10:17:36+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZkhBalh6N3hDVVhqUHZtcEc5QlFDVkNvUEtNVjVhVmZ4RVNQTzJ4ZFV4UDFneVJWcUx5elJZM3NEa25nLXVjVFVZNTJNU0xOb0tNSlJsNHRuLUpGNnJabHFNNzRkUGMybWs3QXBKanB6UVBIZmFYLUxPV1JHVnV4ZFhubUhrTi1MblFGQWJ2NmZ2ZE1hamdVSS1QWTVCNzhJV3VjOXJhQU51TFFrR19lN3Fzc2xabW8?oc=5",
+     "title": "Citigroup injects $2.4 billion to expand India operations, Bloomberg News reports"
+    }
+   ],
+   "ids": [
+    "9118cc20f552"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Citigroup injects $2.4 billion to expand India operations, Bloomberg News reports",
+   "category": "internacional",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "a3d94309990e",
    "title": "Four killed in Kyiv car blast, police say",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1VTQVY1VldkSDVXQ2dUYTF6YWRkNXZ6VXVnREk1UzVtOUVzS21FT1VOMWRySzlMSnNzWnVTczl5c0pidWhDeGtacTk2aXNuaDhBN2k4MFoyd2s4OUhiMVdFOWRKekZjNEtQbW1fUDF6cnRUajYzTUs3eVpPRGVscnNBSEZEM3Nxa2ZpNnJkZw?oc=5",
@@ -9415,6 +9318,39 @@
    "prescore": 2.6,
    "headline": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss",
    "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "c25c56a3e593",
+   "title": "Kim Jong Un’s Deeply Held State Secret: A Potential Male Heir",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUDNCZEVXNlpwZ1QwX1laenZWb2NKOGxpb1Q2UHBiX1FCWmhDdmt3WVVocnRlaHd5cXZ4YmhXdjJVb2s1UnRoLVAyWWVmRzQ1cnJFLU4wLXU1bzk1b2dYODhMa1BYRUNaQWwtMDdTaHo0OXNzWDFWM2VzRHBMV2tPTjU5NWlCd1p0c00zVEFBYS1qOXViMjJfaDAxRUpwZi1P?oc=5",
+   "published": "2026-12-11T03:00:00+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Wall Street Journal",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUDNCZEVXNlpwZ1QwX1laenZWb2NKOGxpb1Q2UHBiX1FCWmhDdmt3WVVocnRlaHd5cXZ4YmhXdjJVb2s1UnRoLVAyWWVmRzQ1cnJFLU4wLXU1bzk1b2dYODhMa1BYRUNaQWwtMDdTaHo0OXNzWDFWM2VzRHBMV2tPTjU5NWlCd1p0c00zVEFBYS1qOXViMjJfaDAxRUpwZi1P?oc=5",
+     "title": "Kim Jong Un’s Deeply Held State Secret: A Potential Male Heir"
+    }
+   ],
+   "ids": [
+    "c25c56a3e593"
+   ],
+   "snippet": "",
+   "prescore": 2.6,
+   "headline": "Kim Jong Un’s Deeply Held State Secret: A Potential Male Heir",
+   "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
    "summary": "",
@@ -9669,7 +9605,7 @@
    "id": "89741a9e7329",
    "title": "Opinion | Post-Quantum Cryptography—Now",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yRW9fNHVrUl9MNDU0MVkzM051WUpBcTBzQ2p4X2diQ25uZDR2QXZqaGt1RGJ5RXU0dXY5TmVyWDk4UmFOY0F2ZXpvT1dpZDBfTW9mTkhqSnh2MW1LMDRxQjl4V3pWb2lsZHhkWUl5VGU3bDQ?oc=5",
-   "published": "2026-12-10T22:37:00+00:00",
+   "published": "2026-12-10T22:37:40+00:00",
    "region": "INTL",
    "outlets": [
     {
@@ -10067,24 +10003,24 @@
    "ai": false
   },
   {
-   "id": "02b2f3192e9b",
-   "title": "European auto suppliers feel increasingly left behind in EV era, study finds",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2h5eEs4dTgxNmE0emNGeFJZZWhLZU1vZzBqNllPWlh1WUFXTExqSWpQV2VaNmtReDVqSEp3MjFwNnRLZUpGcUItd2JPVm5mQ25BS0dOT1dSWXphakJjdWpLaWF4TldNWlhpVjdyRGlnX1JvdGRDTGFidDRCUmlmMzRxUDFlY2dKX3F2XzdKRlZnU28tZ1pZX25sa1B1MEV2SmhxTllkLWRxaUlzdm5IT3dSQ1h3bUlDNlBWZUEySXU0SVhPa1VvTU1GNVZOanp3X2FuVA?oc=5",
-   "published": "2026-12-10T13:26:02+00:00",
+   "id": "ac023cebb7c9",
+   "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
+   "published": "2026-12-10T14:13:00+00:00",
    "region": "INTL",
    "outlets": [
     {
      "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2h5eEs4dTgxNmE0emNGeFJZZWhLZU1vZzBqNllPWlh1WUFXTExqSWpQV2VaNmtReDVqSEp3MjFwNnRLZUpGcUItd2JPVm5mQ25BS0dOT1dSWXphakJjdWpLaWF4TldNWlhpVjdyRGlnX1JvdGRDTGFidDRCUmlmMzRxUDFlY2dKX3F2XzdKRlZnU28tZ1pZX25sa1B1MEV2SmhxTllkLWRxaUlzdm5IT3dSQ1h3bUlDNlBWZUEySXU0SVhPa1VvTU1GNVZOanp3X2FuVA?oc=5",
-     "title": "European auto suppliers feel increasingly left behind in EV era, study finds"
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
+     "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'"
     }
    ],
    "ids": [
-    "02b2f3192e9b"
+    "ac023cebb7c9"
    ],
    "snippet": "",
    "prescore": 2.6,
-   "headline": "European auto suppliers feel increasingly left behind in EV era, study finds",
+   "headline": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
    "category": "internacional",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -10645,6 +10581,39 @@
    "ai": false
   },
   {
+   "id": "255f66009de7",
+   "title": "Factorial faz duas aquisições e lança laboratório de agentes de IA",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNDRxS2hNa084bGhmSVBNbHdzM3hlTTBBQ1Z0Z1lxRk90TFdLeDJwNklUemVuYkNkUlVoSnEzX0E5RWx0SDU2RExGVGdEQjdQRnp5SUF1Zy0wX1lJNVo1SkwtdU9rMjNfMnZ3bk9lbEo3bDZ6Wmc3ZDdnUzlpWlV3dnhFWmo2UDBVM3kySGtwYkM3NlVrNlJERklKRlR0M01hWHc?oc=5",
+   "published": "2026-12-10T20:30:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Startups",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNDRxS2hNa084bGhmSVBNbHdzM3hlTTBBQ1Z0Z1lxRk90TFdLeDJwNklUemVuYkNkUlVoSnEzX0E5RWx0SDU2RExGVGdEQjdQRnp5SUF1Zy0wX1lJNVo1SkwtdU9rMjNfMnZ3bk9lbEo3bDZ6Wmc3ZDdnUzlpWlV3dnhFWmo2UDBVM3kySGtwYkM3NlVrNlJERklKRlR0M01hWHc?oc=5",
+     "title": "Factorial faz duas aquisições e lança laboratório de agentes de IA"
+    }
+   ],
+   "ids": [
+    "255f66009de7"
+   ],
+   "snippet": "",
+   "prescore": 2.4,
+   "headline": "Factorial faz duas aquisições e lança laboratório de agentes de IA",
+   "category": "tech",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "b670c69145ef",
    "title": "Destaques econômicos – 11 de dezembro (10/12/2026, 17:30)",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KdlNyRFhhQkNmRlV1cTBySEhTVGF5LXRPN0dWM1lMbmh6ajFld2EzNVBzVDJSMXNDOEIwOFRNeHFjVDNSNHV6aVBEeXE2M2xlNXY1R3BJVWY?oc=5",
@@ -10981,6 +10950,39 @@
    "ai": false
   },
   {
+   "id": "ffb2642f6535",
+   "title": "Day trade: Compre Banco do Brasil (BBAS3) e venda São Martinho (SMTO3) para ganhar até 1,4% hoje (10), segundo a Ágora",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSDhlVmVvdmZTdGJTZUtjcTVsYmpCQUhNb3FKNE96YkFsZVVNYTI3c0lOV3dtZm5nLTlMVTh3T040QjllOENnaVhDbThxeGZZbWZYMzdEdnNRMlRUcmdMZWdheFE2Q0tOcXR1UzhKZC1uV1hleFU4Qmx1UWhpVXlNb1V6aVpNcnN0OUE1d0JKSjZSd0p5WXFFN3c2elRzU2hPYWRveWVHNHlER19DNDVXVGpJY1NtWW9RS2hnbEdvTmUyOE4tODZ3Rk5tT29sdDc5Y1lzR3Jn?oc=5",
+   "published": "2026-12-10T12:48:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "Money Times",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSDhlVmVvdmZTdGJTZUtjcTVsYmpCQUhNb3FKNE96YkFsZVVNYTI3c0lOV3dtZm5nLTlMVTh3T040QjllOENnaVhDbThxeGZZbWZYMzdEdnNRMlRUcmdMZWdheFE2Q0tOcXR1UzhKZC1uV1hleFU4Qmx1UWhpVXlNb1V6aVpNcnN0OUE1d0JKSjZSd0p5WXFFN3c2elRzU2hPYWRveWVHNHlER19DNDVXVGpJY1NtWW9RS2hnbEdvTmUyOE4tODZ3Rk5tT29sdDc5Y1lzR3Jn?oc=5",
+     "title": "Day trade: Compre Banco do Brasil (BBAS3) e venda São Martinho (SMTO3) para ganhar até 1,4% hoje (10), segundo a Ágora"
+    }
+   ],
+   "ids": [
+    "ffb2642f6535"
+   ],
+   "snippet": "",
+   "prescore": 2.4,
+   "headline": "Day trade: Compre Banco do Brasil (BBAS3) e venda São Martinho (SMTO3) para ganhar até 1,4% hoje (10), segundo a Ágora",
+   "category": "empresas",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "ebeabf2527bd",
    "title": "Ajuste fiscal taxa big techs, mas reduz imposto para varejo on-line",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRm1LQ2cwRkFZMmR2VlRRRzJiSExoemIwTllHa1phVkFKZjVxUXFHYl9WN0w3X250YkVGUlk4anY3YmpKLTJYZTJDUVlGUUs0SWZxMkVoZ0dDWFBYVk5iSkJMLUVhZkNnakNhcWtobFRNdlB6dk5MQ1R5TmhNQnlGd2ZtLTkzYWVZN1owNEwwb1J5cklWR1NHMXlQV01reE5xN3lXQnJ4N2hKcFExWDc4?oc=5",
@@ -11065,39 +11067,6 @@
    "snippet": "",
    "prescore": 2.4,
    "headline": "Black Forest Labs compra mimic robotics",
-   "category": "empresas",
-   "importance": 1,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "500cc8fa688e",
-   "title": "Brasil - Crescimento do Setor de Serviços (10/12/2026, 09:00)",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyYW9Yc0Rxa242VkhZMTJtNlZTMWMxSVA3cHkzcllJQ2ZfdlA5OVJWZlFkbVZLZlAyRF9WSzREWWFDWDJ2MWZDRHJsQXI3Sl9rekIyS20za0w?oc=5",
-   "published": "2026-12-10T12:00:00+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "TradeMap",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyYW9Yc0Rxa242VkhZMTJtNlZTMWMxSVA3cHkzcllJQ2ZfdlA5OVJWZlFkbVZLZlAyRF9WSzREWWFDWDJ2MWZDRHJsQXI3Sl9rekIyS20za0w?oc=5",
-     "title": "Brasil - Crescimento do Setor de Serviços (10/12/2026, 09:00)"
-    }
-   ],
-   "ids": [
-    "500cc8fa688e"
-   ],
-   "snippet": "",
-   "prescore": 2.4,
-   "headline": "Brasil - Crescimento do Setor de Serviços (10/12/2026, 09:00)",
    "category": "empresas",
    "importance": 1,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -12113,6 +12082,39 @@
    "is_deal": false,
    "deal": null,
    "ai": false
+  },
+  {
+   "id": "e739f573f28e",
+   "title": "CPI | Huaxin Wins Brazil Antitrust Approval for $1.6 Billion Cement Deal",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2pBcmcyN2dNU0loWEtGbVNCOEJ2ZFZ1N1BvUW5qeEVqRzhUNXdJeWl6dGEwTG54RlNKUmRsQU1zM3NHcThMODkwbUJjaDNxVWFENjRSQ2JyN1VtVHpNR3lSUnIwYkJGeWhmeGN6czFXTmlBMDZrcm1nM3A4UGtHVGtvcXNuNkhJM21qM3oyS2JFX1NhWkZkY1pRaVN2dUYx?oc=5",
+   "published": "2026-12-10T18:19:24+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "PYMNTS.com",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2pBcmcyN2dNU0loWEtGbVNCOEJ2ZFZ1N1BvUW5qeEVqRzhUNXdJeWl6dGEwTG54RlNKUmRsQU1zM3NHcThMODkwbUJjaDNxVWFENjRSQ2JyN1VtVHpNR3lSUnIwYkJGeWhmeGN6czFXTmlBMDZrcm1nM3A4UGtHVGtvcXNuNkhJM21qM3oyS2JFX1NhWkZkY1pRaVN2dUYx?oc=5",
+     "title": "CPI | Huaxin Wins Brazil Antitrust Approval for $1.6 Billion Cement Deal"
+    }
+   ],
+   "ids": [
+    "e739f573f28e"
+   ],
+   "snippet": "",
+   "prescore": 2.2,
+   "headline": "CPI | Huaxin Wins Brazil Antitrust Approval for $1.6 Billion Cement Deal",
+   "category": "mna",
+   "importance": 1,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
   }
  ],
  "deals": [
@@ -12694,54 +12696,6 @@
    "ai": true
   },
   {
-   "id": "1693f67805ba",
-   "title": "Renault e Geely assinam acordo para distribuir veículos no Brasil, Argentina e Coreia do Sul",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3FLalpqdFRKNGNpd2diMDVnandsRVVDcGkxUE52c3ItTlYzTWtZLTd5WFo1V0tKOURzNXY1R2d5djFTMXJydWJDZ2VvV1FnaTRtQ2hCblRkSGJfMnM0UUNpdHBzaC1WMkZOc0w2ZjNDa2FVYmx0cTE5TDVaYnVQYV9JUE1VWm5BWG5peDdHZTRuaUFSNThPU0dCMDh1RldWVHZvbERrSFNWMVdKRURLdzBzMXdnWWtaZ1l1QUt3NDBLSDhCYW13cC1sZ09vUXcxZ0dJRUlmY1pLMVN2cUdtZjhaVdIB8gFBVV95cUxOa01nV0k0eXdhclNFVlRSdnFpODlyMWlUb3BkNmdFR0xoOG1oNzV6d21tX2pTa3l4aFBRM0JMb19JME1ERnF3Vi0wRXhHUFR1MFduWkZBOHU4VjF4cHRNM0hhVGJqZExMRFNIMldOQk5zVVZDOW5WMUI0RTdPcWluSmc2Tnk4NlU1X09vRXRxTzJpMWlQRjQ0WTRBSFJ4UzBKbVE0QjBLY1BLQ3Y0X3lCekplMG1QM2J0YXZuV3hpcndSTF9paVZHOFMycTUwM0stc242My1scXBnd1ZpTDZfV0VxT1NETC1qd2M4U0VtVVZlQQ?oc=5",
-   "published": "2026-12-10T12:36:52+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3FLalpqdFRKNGNpd2diMDVnandsRVVDcGkxUE52c3ItTlYzTWtZLTd5WFo1V0tKOURzNXY1R2d5djFTMXJydWJDZ2VvV1FnaTRtQ2hCblRkSGJfMnM0UUNpdHBzaC1WMkZOc0w2ZjNDa2FVYmx0cTE5TDVaYnVQYV9JUE1VWm5BWG5peDdHZTRuaUFSNThPU0dCMDh1RldWVHZvbERrSFNWMVdKRURLdzBzMXdnWWtaZ1l1QUt3NDBLSDhCYW13cC1sZ09vUXcxZ0dJRUlmY1pLMVN2cUdtZjhaVdIB8gFBVV95cUxOa01nV0k0eXdhclNFVlRSdnFpODlyMWlUb3BkNmdFR0xoOG1oNzV6d21tX2pTa3l4aFBRM0JMb19JME1ERnF3Vi0wRXhHUFR1MFduWkZBOHU4VjF4cHRNM0hhVGJqZExMRFNIMldOQk5zVVZDOW5WMUI0RTdPcWluSmc2Tnk4NlU1X09vRXRxTzJpMWlQRjQ0WTRBSFJ4UzBKbVE0QjBLY1BLQ3Y0X3lCekplMG1QM2J0YXZuV3hpcndSTF9paVZHOFMycTUwM0stc242My1scXBnd1ZpTDZfV0VxT1NETC1qd2M4U0VtVVZlQQ?oc=5",
-     "title": "Renault e Geely assinam acordo para distribuir veículos no Brasil, Argentina e Coreia do Sul"
-    }
-   ],
-   "ids": [
-    "1693f67805ba"
-   ],
-   "snippet": "",
-   "prescore": 2.8,
-   "headline": "Renault e Geely assinam acordo para distribuir veículos no Brasil, Argentina e Coreia do Sul",
-   "category": "mna",
-   "importance": 6,
-   "importance_reason": "Parceria entre montadoras com foco no Brasil, em linha com a presença chinesa no setor.",
-   "summary": "Renault e Geely assinaram acordo para distribuir veículos no Brasil, na Argentina e na Coreia do Sul. Valores e prazos não foram divulgados.",
-   "involves": "Renault, Geely, mercados do Brasil, Argentina e Coreia do Sul.",
-   "interpretation": "Aprofunda a parceria; conecta-se ao movimento chinês no Brasil, como os kits CKD.",
-   "impact": "Amplia a oferta da Geely no Brasil e usa a rede da Renault.",
-   "sentiment": "positivo",
-   "entities": [
-    "Renault",
-    "Geely"
-   ],
-   "tags": [
-    "Renault",
-    "Geely",
-    "automotivo"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Joint venture",
-    "buyer": "Geely",
-    "target": "Distribuição de veículos (Brasil, Argentina e Coreia do Sul)",
-    "value": "não divulgado",
-    "stage": "Anunciado",
-    "sector": "Automotivo",
-    "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
    "id": "0f709d89ed61",
    "title": "Ticketmaster conclui aquisição da Bilheteria Digital após aval do Cade",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZG9vbEYxRmliS3dYTDlpVExYSGJWdFFxbFRDQWN6REd0ek5ocXR2cmRhLVgxNXNhYzlPMEctWWUtdWJpWU41Uzk0c3dERV9vTk9rQjk2M2toYlQwVWRNV1J6SnRSZ3dicnA3S1hpMUoxOERvVUh0M0lGT2ZMeU5NeWpCSHN3RHpxZjRpVjdHOXljTWVjcTVlaXRMODR4b2IwX1dJUDF5ZHNqdGdCS1hHcjVrU0hJWW1Pd3BWYTlZa1NsMVI3dmlR0gHWAUFVX3lxTE9qNjJ3Nk9Ucnc2LUNoYkFIajEtdlJ6cGRqMDN6NDhKMVlGVVV0S09lVGVlQWZIOFl3TGtvVmYwZTIzb0dGaWlBSlkzQUtKd3pEZnN2a3VxRzd5S25BMkVJZXk5ckdjelhGUUY5aHNkcnBfZEtDY3M2eEFfZkNNcXl4b3NHajNCM3RrNXYzNWJkTUpoZXhVV1ZkaUpMYmhwUTkya01PaGVRRVd4Tkx2djhyTHVlaUNGcko2RFFWZXhqbVpxRWJIWEh0eWd0OHhYZjlHemw5Y2c?oc=5",
@@ -12793,6 +12747,66 @@
     "stage": "Concluído",
     "sector": "Entretenimento / ingressos",
     "advisors": "não divulgado"
+   },
+   "ai": true
+  },
+  {
+   "id": "f08f49755913",
+   "title": "Helius Minerals says Brazil acquisition process delayed but ongoing",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVRVNHAxSFJKV1hBNW44RjZGbWpmcHg1MjMyWmRFTmlLM0ZsREk1VkZZLURQTnlTeFVRbnNQZ2VlMUs2RWF2X3RFRE42TTFBdE9ZREJac0xaNGhzWWUzVW1felh5bTR2bjktRkZNb1dXUGxRZkdqbHFUOUV1VGNadnVDbTFHQ2dOcEQwWkJnWjhwZ2ZPeS1id3FabkhQMGpEWkFpVTRMdXVPOEVEbWU2VmcybVBuM3NNZHpnT0FHckg1dw?oc=5",
+   "published": "2026-12-10T12:17:29+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVRVNHAxSFJKV1hBNW44RjZGbWpmcHg1MjMyWmRFTmlLM0ZsREk1VkZZLURQTnlTeFVRbnNQZ2VlMUs2RWF2X3RFRE42TTFBdE9ZREJac0xaNGhzWWUzVW1felh5bTR2bjktRkZNb1dXUGxRZkdqbHFUOUV1VGNadnVDbTFHQ2dOcEQwWkJnWjhwZ2ZPeS1id3FabkhQMGpEWkFpVTRMdXVPOEVEbWU2VmcybVBuM3NNZHpnT0FHckg1dw?oc=5",
+     "title": "Helius Minerals says Brazil acquisition process delayed but ongoing"
+    },
+    {
+     "source": "Investing.com India",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZHVhakVFaDktWGl0QVowTVpkellDSkg1ZkVzcFF0QWhRamhlUF81Z0ViUWd6aHBtdHd0Y0NhS1RKT2tKUktkeWhuQkd1TG0wQXctZjhOVW92NkxlTU1lalBXQVRJWkZTZXk2V2NlN3Z5LXdTdC11WFh0R2NUMHRMcFJCZGhDRWVXX1VlMmxKeDNzZHczODZQcE9EQWJDOUVuVmpFY09WTGFuY1dhY2EtRGFiMjNtLUxLMUJleE56WkpKQXFxbm1F?oc=5",
+     "title": "Helius Minerals says Brazil acquisition process delayed but ongoing By Investing.com"
+    }
+   ],
+   "ids": [
+    "f08f49755913",
+    "1df552aaa3a0"
+   ],
+   "snippet": "",
+   "prescore": 6.7,
+   "headline": "Helius Minerals diz que aquisição no Brasil está atrasada, mas segue em andamento",
+   "category": "mna",
+   "importance": 5,
+   "importance_reason": "Deal de ativo de ouro no Brasil de empresa de pequeno porte, com atraso.",
+   "summary": "A Helius Minerals informou que o processo de aquisição de seu ativo no Brasil está atrasado, mas continua em andamento. O título não traz valores.",
+   "involves": "Helius Minerals, projeto no Brasil (Serra Pelada)",
+   "interpretation": "O atraso é um sinal de cautela: pode envolver licenças, aprovação regulatória ou financiamento. Não há data nova divulgada no título.",
+   "impact": "Impacto limitado ao mercado; relevante para quem acompanha mineração de ouro e o histórico do garimpo de Serra Pelada.",
+   "sentiment": "neutro",
+   "entities": [
+    "Helius Minerals"
+   ],
+   "tags": [
+    "mineração",
+    "ouro",
+    "atraso"
+   ],
+   "is_deal": true,
+   "deal": {
+    "type": "Aquisição",
+    "buyer": "Helius Minerals",
+    "target": "Projeto Serra Pelada",
+    "value": "não divulgado",
+    "stage": "Em negociação",
+    "sector": "Mineração (ouro)",
+    "advisors": "não divulgado"
+   },
+   "lead": {
+    "signal": "Aquisição",
+    "company": "Projeto Serra Pelada",
+    "counterparty": "Helius Minerals",
+    "advisors": "não divulgado",
+    "why": "Aquisição de ativo mineral no Pará ainda em andamento e atrasada. Há espaço para assessoria jurídica em due diligence, direitos minerários e autorizações."
    },
    "ai": true
   },
@@ -12889,60 +12903,6 @@
     "stage": "Anunciado",
     "sector": "Alimentos / laticínios",
     "advisors": "não divulgado"
-   },
-   "ai": true
-  },
-  {
-   "id": "f08f49755913",
-   "title": "Helius Minerals says Brazil acquisition process delayed but ongoing",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVRVNHAxSFJKV1hBNW44RjZGbWpmcHg1MjMyWmRFTmlLM0ZsREk1VkZZLURQTnlTeFVRbnNQZ2VlMUs2RWF2X3RFRE42TTFBdE9ZREJac0xaNGhzWWUzVW1felh5bTR2bjktRkZNb1dXUGxRZkdqbHFUOUV1VGNadnVDbTFHQ2dOcEQwWkJnWjhwZ2ZPeS1id3FabkhQMGpEWkFpVTRMdXVPOEVEbWU2VmcybVBuM3NNZHpnT0FHckg1dw?oc=5",
-   "published": "2026-12-10T12:46:37+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVRVNHAxSFJKV1hBNW44RjZGbWpmcHg1MjMyWmRFTmlLM0ZsREk1VkZZLURQTnlTeFVRbnNQZ2VlMUs2RWF2X3RFRE42TTFBdE9ZREJac0xaNGhzWWUzVW1felh5bTR2bjktRkZNb1dXUGxRZkdqbHFUOUV1VGNadnVDbTFHQ2dOcEQwWkJnWjhwZ2ZPeS1id3FabkhQMGpEWkFpVTRMdXVPOEVEbWU2VmcybVBuM3NNZHpnT0FHckg1dw?oc=5",
-     "title": "Helius Minerals says Brazil acquisition process delayed but ongoing"
-    }
-   ],
-   "ids": [
-    "f08f49755913"
-   ],
-   "snippet": "",
-   "prescore": 5.2,
-   "headline": "Helius Minerals diz que aquisição no Brasil está atrasada, mas segue em andamento",
-   "category": "mna",
-   "importance": 5,
-   "importance_reason": "Deal de ativo de ouro no Brasil de empresa de pequeno porte, com atraso.",
-   "summary": "A Helius Minerals informou que o processo de aquisição de seu ativo no Brasil está atrasado, mas continua em andamento. O título não traz valores.",
-   "involves": "Helius Minerals, projeto no Brasil (Serra Pelada)",
-   "interpretation": "O atraso é um sinal de cautela: pode envolver licenças, aprovação regulatória ou financiamento. Não há data nova divulgada no título.",
-   "impact": "Impacto limitado ao mercado; relevante para quem acompanha mineração de ouro e o histórico do garimpo de Serra Pelada.",
-   "sentiment": "neutro",
-   "entities": [
-    "Helius Minerals"
-   ],
-   "tags": [
-    "mineração",
-    "ouro",
-    "atraso"
-   ],
-   "is_deal": true,
-   "deal": {
-    "type": "Aquisição",
-    "buyer": "Helius Minerals",
-    "target": "Projeto Serra Pelada",
-    "value": "não divulgado",
-    "stage": "Em negociação",
-    "sector": "Mineração (ouro)",
-    "advisors": "não divulgado"
-   },
-   "lead": {
-    "signal": "Aquisição",
-    "company": "Projeto Serra Pelada",
-    "counterparty": "Helius Minerals",
-    "advisors": "não divulgado",
-    "why": "Aquisição de ativo mineral no Pará ainda em andamento e atrasada. Há espaço para assessoria jurídica em due diligence, direitos minerários e autorizações."
    },
    "ai": true
   },
@@ -14027,6 +13987,45 @@
    "ai": false
   },
   {
+   "id": "03c723821c30",
+   "title": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/fintech-with-venezuelan-oil-stakes-is-in-ipo-talks-with-banks",
+   "published": "2026-12-11T21:03:43+00:00",
+   "region": "INTL",
+   "outlets": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-11/fintech-with-venezuelan-oil-stakes-is-in-ipo-talks-with-banks",
+     "title": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks"
+    },
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUlhMGI5ODVFTmpyNmVRVmRaX1pEdENUUE1oQzdsZUx1MVF0TW9laTUwa2d1Z09nM0pyN012UDQ5NzdRNUlYdm05QzhQQ1c2TVNrandMZlNsN25SRU1vbzI1X3V3OThEMEI0QnVVTjBpbVlXeVI0dHJJYkhKcHJHS2xURV9oQzFHTkNJOU53NTRNVXZoY3BkWmxmLXpZLVZKemlQWTExb0VQYVp5dmxQRjJ3?oc=5",
+     "title": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks"
+    }
+   ],
+   "ids": [
+    "03c723821c30",
+    "8cc32ec8322e"
+   ],
+   "snippet": "A fintech that owns stakes in some of Venezuela’s oldest oil fields is planning an initial share sale as soon as next year to fund drilling, extraction and pipeline upgrades.",
+   "prescore": 5.8,
+   "headline": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
+   "category": "mna",
+   "importance": 4,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "A fintech that owns stakes in some of Venezuela’s oldest oil fields is planning an initial share sale as soon as next year to fund drilling, extraction and pipeline upgrades.",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "b98d6cb451d9",
    "title": "O que o IPCA fora da meta muda para quem quer financiar um imóvel",
    "link": "https://www.seudinheiro.com/2026/financas-pessoais/o-que-o-ipca-fora-da-meta-muda-para-quem-quer-financiar-um-imovel-laml/",
@@ -14297,39 +14296,6 @@
    "snippet": "",
    "prescore": 5.4,
    "headline": "OpenAI planeja IPO bilionário em 2027; o que isso significa?",
-   "category": "mna",
-   "importance": 3,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "88067c81c2d4",
-   "title": "Mesh se expande no Brasil com aquisição da Aurex e acesso à rede de pagamentos Pix",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fZllDazEtbWJXa2ViYk9QS3JmTnlJTlY3Y1Zid0RROUhNel9IZEIzaTlQcWRjSDBOS0lGTm8yMG5Gd3IyWTZ1UzVOS2dhUHhmUGV6TUg0czRHVms3WHFDbW9RbDZMSURvdnVxTWx5Zw?oc=5",
-   "published": "2026-12-11T21:32:38+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fZllDazEtbWJXa2ViYk9QS3JmTnlJTlY3Y1Zid0RROUhNel9IZEIzaTlQcWRjSDBOS0lGTm8yMG5Gd3IyWTZ1UzVOS2dhUHhmUGV6TUg0czRHVms3WHFDbW9RbDZMSURvdnVxTWx5Zw?oc=5",
-     "title": "Mesh se expande no Brasil com aquisição da Aurex e acesso à rede de pagamentos Pix"
-    }
-   ],
-   "ids": [
-    "88067c81c2d4"
-   ],
-   "snippet": "",
-   "prescore": 5.4,
-   "headline": "Mesh se expande no Brasil com aquisição da Aurex e acesso à rede de pagamentos Pix",
    "category": "mna",
    "importance": 3,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -16402,39 +16368,6 @@
    "ai": false
   },
   {
-   "id": "77dce50aa854",
-   "title": "Petrobras vira dona de 100% da Logum para dominar o transporte de etanol",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ24wcGJtUWE4UWQ1Sl85bUtCRC1sX0gtbTZyTTZ4ampJU2ZUa1pWckI1XzJJcHMtd0QybUxqSWdTSmI0WWhleEszU3Q1b19oSGdSVWRKbVhDQU1EamxXVTFiTWo0RFhTaGRUS0Y4ZGUzNHZoS3JZeHhJbkFHeThQX2F4Z1NSTTlPaFY0MmlhWUh2LUFScWJESDFVelFEN2N2U3ljNDhyRFVCV0pmRy1XU182OEs1dw?oc=5",
-   "published": "2026-12-12T00:33:06+00:00",
-   "region": "BR",
-   "outlets": [
-    {
-     "source": "bra1.com.br",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ24wcGJtUWE4UWQ1Sl85bUtCRC1sX0gtbTZyTTZ4ampJU2ZUa1pWckI1XzJJcHMtd0QybUxqSWdTSmI0WWhleEszU3Q1b19oSGdSVWRKbVhDQU1EamxXVTFiTWo0RFhTaGRUS0Y4ZGUzNHZoS3JZeHhJbkFHeThQX2F4Z1NSTTlPaFY0MmlhWUh2LUFScWJESDFVelFEN2N2U3ljNDhyRFVCV0pmRy1XU182OEs1dw?oc=5",
-     "title": "Petrobras vira dona de 100% da Logum para dominar o transporte de etanol"
-    }
-   ],
-   "ids": [
-    "77dce50aa854"
-   ],
-   "snippet": "",
-   "prescore": 3.4,
-   "headline": "Petrobras vira dona de 100% da Logum para dominar o transporte de etanol",
-   "category": "empresas",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
    "id": "6ca7478837d9",
    "title": "Nvidia Scrutiny Raises National Security Questions",
    "link": "https://www.bloomberg.com/news/videos/2026-12-11/nvidia-scrutiny-raises-national-security-questions-video",
@@ -16690,6 +16623,39 @@
    "snippet": "",
    "prescore": 3.4,
    "headline": "Bolsas da Europa fecham em queda com temores sobre juros e IA e forte recuo do petróleo",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
+   "id": "1f89341661e2",
+   "title": "Bolsas americanas sobem com queda do petróleo e recuperação das ações de tecnologia",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZTGlNY0pqZFZ4cUZJaHU5Sm1semc2MDk0aHJ6Wm55ZjQyNDNBanY3WHV5OUJ6amIyWWFxcWFoTkFycXJUSUZKc1pCbEVKMDBsZHNSSmJNQ00?oc=5",
+   "published": "2026-12-11T17:36:00+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "TradeMap",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZTGlNY0pqZFZ4cUZJaHU5Sm1semc2MDk0aHJ6Wm55ZjQyNDNBanY3WHV5OUJ6amIyWWFxcWFoTkFycXJUSUZKc1pCbEVKMDBsZHNSSmJNQ00?oc=5",
+     "title": "Bolsas americanas sobem com queda do petróleo e recuperação das ações de tecnologia"
+    }
+   ],
+   "ids": [
+    "1f89341661e2"
+   ],
+   "snippet": "",
+   "prescore": 3.4,
+   "headline": "Bolsas americanas sobem com queda do petróleo e recuperação das ações de tecnologia",
    "category": "mercados",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
@@ -17932,6 +17898,39 @@
    "ai": false
   },
   {
+   "id": "451a08d4dae1",
+   "title": "A 'flor do Natal' tem folhas que parecem pétalas e libera substância tóxica; entenda",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/12/a-flor-do-natal-tem-folhas-que-parecem-petalas-e-libera-substancia-toxica-entenda.ghtml",
+   "published": "2026-12-12T06:00:01+00:00",
+   "region": "BR",
+   "outlets": [
+    {
+     "source": "g1",
+     "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/12/a-flor-do-natal-tem-folhas-que-parecem-petalas-e-libera-substancia-toxica-entenda.ghtml",
+     "title": "A 'flor do Natal' tem folhas que parecem pétalas e libera substância tóxica; entenda"
+    }
+   ],
+   "ids": [
+    "451a08d4dae1"
+   ],
+   "snippet": "Flor do Natal não é realmente flor e é venenosa; entenda Ela está nas vitrines, enfeita as mesas e dá aquele toque natalino à decoração da casa. Mas a popular “flor do Natal” tem mais pegadinhas do que parece: a poinsétia não é uma flor de verdade, e sua cor vermelha vibrante não vem de pétalas. Também conhecida como bico-de-papagaio, a planta tem um lado menos simpático: libera um látex tóxico que pode provocar alergias em pessoas e intoxicações em animais de estimação. Por isso, vale pensar bem onde colocá-la antes de levar o espírito natalino para dentro de casa. 🗒️Tem alguma sugestão de re",
+   "prescore": 2.8,
+   "headline": "A 'flor do Natal' tem folhas que parecem pétalas e libera substância tóxica; entenda",
+   "category": "mercados",
+   "importance": 2,
+   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
+   "summary": "Flor do Natal não é realmente flor e é venenosa; entenda Ela está nas vitrines, enfeita as mesas e dá aquele toque natalino à decoração da casa. Mas a popular “flor do Natal” tem mais pegadinhas do que parece: a poinsétia não é uma flor de verdade, e sua cor vermelha vibrante não vem de pétalas. Também conhecida como bico-de-papagaio, a planta tem um lado menos simpático: libera um látex tóxico qu",
+   "involves": "",
+   "interpretation": "",
+   "impact": "",
+   "sentiment": "neutro",
+   "entities": [],
+   "tags": [],
+   "is_deal": false,
+   "deal": null,
+   "ai": false
+  },
+  {
    "id": "d099173760fb",
    "title": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
    "link": "https://g1.globo.com/politica/noticia/2026/12/12/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha.ghtml",
@@ -18064,50 +18063,12 @@
    "ai": false
   },
   {
-   "id": "edbdf4686532",
-   "title": "IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances",
-   "published": "2026-12-12T01:21:50+00:00",
-   "region": "INTL",
-   "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances",
-     "title": "IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances"
-    }
-   ],
-   "ids": [
-    "edbdf4686532"
-   ],
-   "snippet": "The International Monetary Fund approved the release of $1.2 billion in loans to Pakistan, bolstering the South Asian nation’s finances as it grapples with the economic fallout from the Middle East conflict.",
-   "prescore": 2.8,
-   "headline": "IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances",
-   "category": "internacional",
-   "importance": 2,
-   "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "The International Monetary Fund approved the release of $1.2 billion in loans to Pakistan, bolstering the South Asian nation’s finances as it grapples with the economic fallout from the Middle East conflict.",
-   "involves": "",
-   "interpretation": "",
-   "impact": "",
-   "sentiment": "neutro",
-   "entities": [],
-   "tags": [],
-   "is_deal": false,
-   "deal": null,
-   "ai": false
-  },
-  {
-   "id": "27a7c458f347",
+   "id": "d558123e7063",
    "title": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUE1hSTM4d21zTi1McklZSlZDZmZnUFJ2ck1fWjhKa0JnNGlLRWVaSHU2X0tmR3VDdmxLS1ZwOE9RS0J0MTRxQ0FKclBnVTU1eEUwNUhSN19kdUlTSzJTWEFHYXpTNmFMckpEaVNKY0xCbHNTQnRCZUMydldyWHB2UlhteC1SRTBjLU45MWo2V3VLRTh1Rk81Vi0ycnRIRDVsTVZMV2NyazF5NHdLVkV1LUdZYw?oc=5",
    "published": "2026-12-12T01:00:00+00:00",
    "region": "INTL",
    "outlets": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on",
-     "title": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On"
-    },
     {
      "source": "Bloomberg",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUE1hSTM4d21zTi1McklZSlZDZmZnUFJ2ck1fWjhKa0JnNGlLRWVaSHU2X0tmR3VDdmxLS1ZwOE9RS0J0MTRxQ0FKclBnVTU1eEUwNUhSN19kdUlTSzJTWEFHYXpTNmFMckpEaVNKY0xCbHNTQnRCZUMydldyWHB2UlhteC1SRTBjLU45MWo2V3VLRTh1Rk81Vi0ycnRIRDVsTVZMV2NyazF5NHdLVkV1LUdZYw?oc=5",
@@ -18115,16 +18076,15 @@
     }
    ],
    "ids": [
-    "27a7c458f347",
     "d558123e7063"
    ],
-   "snippet": "Indian Prime Minister Narendra Modi is looking to seal two major trade deals in just over a week, seeking to shed his country’s protectionist image and build new partnerships in the face of still uncertain US ties.",
+   "snippet": "",
    "prescore": 2.8,
    "headline": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On",
    "category": "mna",
    "importance": 2,
    "importance_reason": "Nota estimada por palavras-chave (sem IA).",
-   "summary": "Indian Prime Minister Narendra Modi is looking to seal two major trade deals in just over a week, seeking to shed his country’s protectionist image and build new partnerships in the face of still uncertain US ties.",
+   "summary": "",
    "involves": "",
    "interpretation": "",
    "impact": "",
@@ -18785,7 +18745,7 @@
    "id": "q-mna-latam",
    "name": "Radar M&A LatAm",
    "ok": true,
-   "count": 54,
+   "count": 56,
    "error": null
   },
   {
@@ -19020,7 +18980,7 @@
   },
   "cvm_through": "2026-12-10",
   "cvm_realtime": true,
-  "fetched_at": "2026-12-12T05:52",
+  "fetched_at": "2026-12-12T06:19",
   "complete": false,
   "v": 5
  },
@@ -19048,11 +19008,11 @@
   }
  ],
  "stats": {
-  "raw": 1019,
-  "unique": 426,
-  "unique_all": 932,
+  "raw": 1021,
+  "unique": 425,
+  "unique_all": 933,
   "sources_ok": 27,
   "sources_total": 27,
-  "seconds": 34.1
+  "seconds": 38.9
  }
 }
